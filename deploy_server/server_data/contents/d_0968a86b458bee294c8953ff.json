@@ -1,0 +1,115 @@
+{
+  "document": {
+    "id": "minfin_order_2020_126n",
+    "title": "СГС «Отчетность казначейских платежей»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов \"отчетность по операциям системы казначейских платежей\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ \"ОТЧЕТНОСТЬ ПО ОПЕРАЦИЯМ СИСТЕМЫ КАЗНАЧЕЙСКИХ ПЛАТЕЖЕЙ\"",
+    "currentVersionId": "minfin_order_2020_126n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2020_126n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2020_126n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0005",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0006",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0007",
+          "type": "article",
+          "number": "4",
+          "title": "III. Общие требования к казначейской отчетности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0008",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Баланс операций в системе казначейских платежей (ф. 0503195)",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0010",
+          "type": "article",
+          "number": "6",
+          "title": "V. Отчет о движении денежных средств в системе казначейских платежей (ф. 0503196)",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0012",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Отчет об управлении остатками на едином казначейском счете (ф. 0503197)",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0014",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Пояснительная записка к Балансу операций в системе казначейских платежей (ф. 0503198)",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0015",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 1",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0016",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 2",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0017",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 3",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_126n_a_0018",
+          "type": "article",
+          "number": "12",
+          "title": "Приложение № 4",
+          "order": 12,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_8_2017_07_26_is_uchet_8",
+    "title": "Минфин ИС-учет-8",
+    "shortTitle": "Уточнен статус положений по бухгалтерскому учету",
+    "fullTitle": "Информационное сообщение Минфина РФ от 26.07.2017 N ИС УЧЕТ-8 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_8_2017_07_26_is_uchet_8_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_8_2017_07_26_is_uchet_8_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_8_2017_07_26_is_uchet_8_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

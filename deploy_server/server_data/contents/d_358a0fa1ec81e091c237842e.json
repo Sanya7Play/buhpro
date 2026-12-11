@@ -1,0 +1,91 @@
+{
+  "document": {
+    "id": "other_order_2006_03_21_33",
+    "title": "Приказ №33",
+    "shortTitle": "Об утверждении методических рекомендаций по ведению операторами связи раздельного учета доходов и расходов по осуществляемым видам деятельности, оказываемым услугам связи и используемым для оказания этих услуг частям сети электросвязи",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО ВЕДЕНИЮ ОПЕРАТОРАМИ СВЯЗИ РАЗДЕЛЬНОГО УЧЕТА ДОХОДОВ И РАСХОДОВ ПО ОСУЩЕСТВЛЯЕМЫМ ВИДАМ ДЕЯТЕЛЬНОСТИ, ОКАЗЫВАЕМЫМ УСЛУГАМ СВЯЗИ И ИСПОЛЬЗУЕМЫМ ДЛЯ ОКАЗАНИЯ ЭТИХ УСЛУГ ЧАСТЯМ СЕТИ ЭЛЕКТРОСВЯЗИ",
+    "currentVersionId": "other_order_2006_03_21_33_v1"
+  },
+  "contents": [
+    {
+      "id": "other_order_2006_03_21_33_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_order_2006_03_21_33_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 1",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 2",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 3",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 4",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 5",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 6",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2006_03_21_33_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 7",
+          "order": 9,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

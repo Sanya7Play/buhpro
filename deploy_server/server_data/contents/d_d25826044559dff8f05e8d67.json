@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_60",
+    "title": "БМЦ Р-60/2015 «ПРИОБРЕТЕНИЕ IPv4-АДРЕСОВ НА…»",
+    "shortTitle": "ПРИОБРЕТЕНИЕ IPv4-АДРЕСОВ НА ВТОРИЧНОМ РЫНКЕ",
+    "fullTitle": "Р-60 ОК Связь Приобретение IPv4-адресов на вторичном рынке",
+    "currentVersionId": "bmc_r_60_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_60_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_60_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

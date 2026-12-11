@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_2",
+    "title": "БМЦ Р-2/2008 «ВРЕМЕННЫЕ РАЗНИЦЫ ПО НАЛОГУ…»",
+    "shortTitle": "ВРЕМЕННЫЕ РАЗНИЦЫ ПО НАЛОГУ НА ПРИБЫЛЬ",
+    "fullTitle": "Р-2 2008-КпР",
+    "currentVersionId": "bmc_r_2_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_2_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_2_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

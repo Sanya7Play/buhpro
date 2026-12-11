@@ -1,0 +1,91 @@
+{
+  "document": {
+    "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16",
+    "title": "о порядке бухгалтерского учета производных финансовых инструментов (утв. ЦБ Р…",
+    "shortTitle": "О порядке бухгалтерского учета производных финансовых инструментов",
+    "fullTitle": "О ПОРЯДКЕ БУХГАЛТЕРСКОГО УЧЕТА ПРОИЗВОДНЫХ ФИНАНСОВЫХ ИНСТРУМЕНТОВ",
+    "currentVersionId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Определение справедливой стоимости производных финансовых инструментов",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Отражение справедливой стоимости производных финансовых инструментов на счетах бухгалтерского учета",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Бухгалтерский учет изменения справедливой стоимости производных финансовых инструментов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Бухгалтерский учет прекращения признания производных финансовых инструментов",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Глава 6. Бухгалтерский учет расчетов по обеспечению, вариационной марже, прочих промежуточных платежей, иных расчетов и платежей по производным финансовым инструментам (в ред. Указания ЦБ РФ от 16.11.2017 N 4611-У)",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Глава 7. Особенности бухгалтерского учета опционных договоров",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Глава 8. Заключительные положения",
+          "order": 9,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

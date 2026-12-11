@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_2003_11_24_105n",
+    "title": "Приказ Минфин №105н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"информация об участии в совместной деятельности\" пбу 20/03",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИНФОРМАЦИЯ ОБ УЧАСТИИ В СОВМЕСТНОЙ ДЕЯТЕЛЬНОСТИ\" ПБУ 20/03",
+    "currentVersionId": "minfin_order_2003_11_24_105n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2003_11_24_105n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2003_11_24_105n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2003_11_24_105n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2003_11_24_105n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Совместно осуществляемые операции",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2003_11_24_105n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Совместно используемые активы",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2003_11_24_105n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Совместная деятельность",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2003_11_24_105n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в бухгалтерской отчетности",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

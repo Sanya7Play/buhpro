@@ -1,0 +1,4932 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011",
+    "documentId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5",
+    "documentTitle": "МР «разработке учетной политики в сельскохозяйственных организаци…»",
+    "number": "11",
+    "title": "Приложение № 9",
+    "versionId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 9"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Регистр N 1-Д"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Учетный регистр доходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "от реализации продукции, работ и услуг"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "сельскохозяйственного предприятия _________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "за период с ________ по ________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "N п/п | Вид дохода | Основание | Дата оплаты | Сумма оплаты\n1. | Отражены доходы от продажи продукции, работ и услуг |  |  | \n1.1. | начисленные | ф. N 11-АПК, ф. N 61-АПК, ф. N 62-АПК, ф. N 63-АПК |  | \n1.2. | оплаченные | ф. N 1-АПК, ф. 2-АПК, ф. N 3-АПК, ф. N 27-АПК, ф. N 38-АПК |  | \n1.3. | по другим способам прекращения обязательств | акт зачета взаимных требований |  | \n |  |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n |  |  |  | \n |  |  |  | \n | Итого за полугодие |  |  | \n |  |  |  | \n |  |  |  | \n | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Регистр N 2-Д"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Учетный регистр доходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "от реализации товарно-материальных ценностей и прочих"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "активов (кроме основных средств) сельскохозяйственного"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "предприятия ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "за период с _______ по ________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "N п/п | Вид дохода | Основание | Дата | Сумма\n1. | Отражены доходы от продажи товарно-материальных ценностей и прочих активов (кроме основных средств) |  |  | \n1.1. | начисленные | ф. N 11-АПК, ф. N 62-АПК, ф. N 64-АПК, ф. N 65-АПК |  | \n1.2. | оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n1.3. | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n |  |  |  | \n2. | Итого за I полугодие |  |  | \n |  |  |  | \n |  |  |  | \n3. | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Регистр N 3-Д"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Учетный регистр внереализационных доходов,"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "полученных от сдачи имущества в аренду сельскохозяйственного"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "предприятия ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "N п/п | Вид дохода | Основание | Дата | Сумма\n1. | Отражены доходы от сдачи имущества в аренду (субаренду) |  |  | \n1.1. | начисленные | ф. N 43-АПК |  | \n1.2. | оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 43-АПК |  | \n1.3. | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n |  |  |  | \n |  |  |  | \n2. | Итого за I полугодие |  |  | \n |  |  |  | \n3. | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Регистр N 4-Д"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Учетный регистр прочих внереализационных доходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "сельскохозяйственной организации ________________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "N п/п | Вид дохода | Основание | Дата оплаты | Сумма оплаты\n1 | 2 | 3 | 4 | 5\n1. | Отражены доходы от: долевого участия; в виде положительной курсовой разницы; от возмещения убытков или ущерба, на основании решения суда; от использования прав на результаты интеллектуальной деятельности; в виде процентов, полученных по договорам займа, банковского счета, банковского вклада по ценным бумагам др.; от безвозмездно полученного имущества (работ, услуг) или имущественных прав; доходы прошлых лет, полученные в отчетном периоде; от благотворительной деятельности и целевых постановлений и финансирования (за исключением бюджета); списанная кредиторская задолженность; стоимость излишков ТМЦ и материалов после инвентаризации; доведение цены реализации до рыночной |  |  | \n1.1. | Начисленные | ф. N 11-АПК, ф. N 15-АПК, ф. N 39-АПК, ф. N 40-АПК, ф. N 41-АПК, ф. N 65-АПК |  | \n1.2. | Полученные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 8-АПК |  | \n1.3. | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2. | Итого за I полугодие |  |  | \n |  |  |  | \n3. | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Регистр N 5-Д"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "по приобретению основных средств сельскохозяйственной"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "организации ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма оплаты\n1 | Отражены расходы по приобретению основных средств: |  |  | \n1.1 | сформированные на момент ввода в эксплуатацию | ф. N 16-АПК, ф. N 80-АПК |  | \n1.2. | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, прил. к ф. N 6-АПК |  | \n1.3 | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Регистр N 6"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "по приобретению нематериальных активов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "сельскохозяйственной организации __________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы по приобретению нематериальных активов: |  |  | \n1.1 | сформированные на момент ввода в эксплуатацию | ф. N 72-АПК, ф. N 6-АПК |  | \n1.2. | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n1.3 | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "Регистр N 7"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "Учетный регистр расходов по ремонту основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "сельскохозяйственной организации _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы по ремонту основных средств, в т.ч. арендованных: |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "Регистр N 8"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "по арендным (лизинговым) платежам сельскохозяйственной"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "организации ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены арендные (в т.ч. лизинговые) платежи за арендуемое (в т.ч. принятое в лизинг) имущество: |  |  | \n1.1 | начисленные | ф. N 43-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "Регистр N 9"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "Учетный регистр материальных расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены материальные расходы (семена, посадочный материал, удобрения, инвентарь, и др.): |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n1.3 | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Регистр N 10"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "Учетный регистр расходов по оплате труда"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы по оплате труда работникам: |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | выплаченные в денежной форме: |  |  | \n | авансом | ф. N 85-АПК |  | \n | окончательный расчет | ф. N 59-АПК |  | \n | депонированная оплата труда | ф. N 53-АПК |  | \n1.3. | выданные в форме натуроплаты |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "Регистр N 11"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "по страховым платежам по договорам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "обязательного страхования работников и имущества"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы страховых платежей по договорам обязательного страхования работников и имущества |  |  | \n1.1 | начисленные | ф. N 38-АПК |  | \n |  |  |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "Регистр N 12"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "по суммам налога на добавленную стоимость труда"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы налога на добавленную стоимость по приобретенным товарам (работам, услугам) |  |  | \n1.1 | начисленные | ф. N 32-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "Регистр N 13"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "Учетный регистр расходов по процентам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "за пользование денежных средств (кредитов и займов)"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы процентов, уплачиваемые за предоставление в пользование денежных средств (кредитов, займов), а также расходы, связанные с оплатой услуг, оказываемых кредитными организациями |  |  | \n1.1 | начисленные | ф. N 26-АПК, ф. N 4-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "Регистр N 14"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "Учетный регистр расходов на командировки"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на командировки в установленных пределах |  |  | \n1.1 | начисленные | ф. N 7-АПК |  | \n1.2 | фактически оплаченные | ф. N 7-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "Регистр N 15"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "Учетный регистр расходов на канцелярские товары"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на канцелярские товары |  |  | \n1.1 | начисленные | ф. N 7-АПК |  | \n1.2 | фактически оплаченные | ф. N 7-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "Регистр N 16"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "Учетный регистр расходов на оплату питания"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "работников, занятых на сельскохозяйственных работах"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на питание работников, занятых на сельскохозяйственных работах: |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | фактически оплаченные | ф. N 29-АПК, ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "Регистр N 17"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "по уплачиваемым суммам налогов и сборов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы налогов и сборов, уплачиваемые в соответствии с законодательством РФ |  |  | \n1.1 | начисленные | ф. N 37-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "Регистр N 18"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "Учетный регистр расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "на оплату товаров, приобретенных сельскохозяйственной"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "организации ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00172",
+      "type": "paragraph",
+      "order": 172,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00173",
+      "type": "paragraph",
+      "order": 173,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00174",
+      "type": "paragraph",
+      "order": 174,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на оплату товаров, приобретенных для дальнейшей реализации |  |  | \n1.1 | начисленные | ф. N 30-АПК |  | \n1.2 | фактически оплаченные | ф. N 30-АПК, ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00175",
+      "type": "paragraph",
+      "order": 175,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00176",
+      "type": "paragraph",
+      "order": 176,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00177",
+      "type": "paragraph",
+      "order": 177,
+      "text": "Дата составления:"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00178",
+      "type": "paragraph",
+      "order": 178,
+      "text": "Регистр N 19"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00179",
+      "type": "paragraph",
+      "order": 179,
+      "text": "Учетный регистр прочих расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00180",
+      "type": "paragraph",
+      "order": 180,
+      "text": "сельскохозяйственной организации ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00181",
+      "type": "paragraph",
+      "order": 181,
+      "text": "за период с _______ по _______ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00182",
+      "type": "paragraph",
+      "order": 182,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00183",
+      "type": "paragraph",
+      "order": 183,
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на обеспечение пожарной безопасности, таможенные платежи, содержание служебного транспорта, плату нотариусу, аудиторские услуги, опубликование бухгалтерской отчетности, почтовые и др. услуги связи, связанные с приобретением права на использование программ ЭВМ и баз данных, на рекламу, на подготовку и освоение новых производств, информационно-консультационные услуги, повышение квалификации кадров, судебные расходы и арбитражные сборы, в виде уплаченных сумм пеней и штрафов |  |  | \n1.1 | начисленные | ф. N 6-АПК, ф. N 7-АПК, ф. N 10-АПК, Ф. N 38-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00184",
+      "type": "paragraph",
+      "order": 184,
+      "text": "Подпись лица, ответственного за составление регистра: _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00185",
+      "type": "paragraph",
+      "order": 185,
+      "text": "Расшифровка подписи _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00186",
+      "type": "paragraph",
+      "order": 186,
+      "text": "Дата составления:"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 9",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5276
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 1-Д",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5278
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5280
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "от реализации продукции, работ и услуг",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5281
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственного предприятия _________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5282
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с ________ по ________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5283
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5284
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид дохода",
+          "Основание",
+          "Дата оплаты",
+          "Сумма оплаты"
+        ],
+        [
+          "1.",
+          "Отражены доходы от продажи продукции, работ и услуг",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1.",
+          "начисленные",
+          "ф. N 11-АПК, ф. N 61-АПК, ф. N 62-АПК, ф. N 63-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2.",
+          "оплаченные",
+          "ф. N 1-АПК, ф. 2-АПК, ф. N 3-АПК, ф. N 27-АПК, ф. N 38-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3.",
+          "по другим способам прекращения обязательств",
+          "акт зачета взаимных требований",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4.",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Итого за полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид дохода | Основание | Дата оплаты | Сумма оплаты\n1. | Отражены доходы от продажи продукции, работ и услуг |  |  | \n1.1. | начисленные | ф. N 11-АПК, ф. N 61-АПК, ф. N 62-АПК, ф. N 63-АПК |  | \n1.2. | оплаченные | ф. N 1-АПК, ф. 2-АПК, ф. N 3-АПК, ф. N 27-АПК, ф. N 38-АПК |  | \n1.3. | по другим способам прекращения обязательств | акт зачета взаимных требований |  | \n |  |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n |  |  |  | \n |  |  |  | \n | Итого за полугодие |  |  | \n |  |  |  | \n |  |  |  | \n | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5433
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5436
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5438
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5440
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 2-Д",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5442
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5444
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "от реализации товарно-материальных ценностей и прочих",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5445
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "активов (кроме основных средств) сельскохозяйственного",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5446
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "предприятия ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5447
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по ________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5448
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5449
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00018",
+      "order": 18
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид дохода",
+          "Основание",
+          "Дата",
+          "Сумма"
+        ],
+        [
+          "1.",
+          "Отражены доходы от продажи товарно-материальных ценностей и прочих активов (кроме основных средств)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1.",
+          "начисленные",
+          "ф. N 11-АПК, ф. N 62-АПК, ф. N 64-АПК, ф. N 65-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2.",
+          "оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3.",
+          "по другим способам прекращения обязательств",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4.",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид дохода | Основание | Дата | Сумма\n1. | Отражены доходы от продажи товарно-материальных ценностей и прочих активов (кроме основных средств) |  |  | \n1.1. | начисленные | ф. N 11-АПК, ф. N 62-АПК, ф. N 64-АПК, ф. N 65-АПК |  | \n1.2. | оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n1.3. | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n |  |  |  | \n2. | Итого за I полугодие |  |  | \n |  |  |  | \n |  |  |  | \n3. | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5588
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5591
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5593
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 3-Д",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр внереализационных доходов,",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5599
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "полученных от сдачи имущества в аренду сельскохозяйственного",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5600
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "предприятия ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5601
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5602
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5603
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00028",
+      "order": 28
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид дохода",
+          "Основание",
+          "Дата",
+          "Сумма"
+        ],
+        [
+          "1.",
+          "Отражены доходы от сдачи имущества в аренду (субаренду)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1.",
+          "начисленные",
+          "ф. N 43-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2.",
+          "оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 43-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3.",
+          "по другим способам прекращения обязательств",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4.",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид дохода | Основание | Дата | Сумма\n1. | Отражены доходы от сдачи имущества в аренду (субаренду) |  |  | \n1.1. | начисленные | ф. N 43-АПК |  | \n1.2. | оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 43-АПК |  | \n1.3. | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n |  |  |  | \n |  |  |  | \n2. | Итого за I полугодие |  |  | \n |  |  |  | \n3. | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5732
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5735
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5737
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5739
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 4-Д",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5741
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр прочих внереализационных доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5743
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5744
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5745
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5746
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00037",
+      "order": 37
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид дохода",
+          "Основание",
+          "Дата оплаты",
+          "Сумма оплаты"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "1.",
+          "Отражены доходы от: долевого участия; в виде положительной курсовой разницы; от возмещения убытков или ущерба, на основании решения суда; от использования прав на результаты интеллектуальной деятельности; в виде процентов, полученных по договорам займа, банковского счета, банковского вклада по ценным бумагам др.; от безвозмездно полученного имущества (работ, услуг) или имущественных прав; доходы прошлых лет, полученные в отчетном периоде; от благотворительной деятельности и целевых постановлений и финансирования (за исключением бюджета); списанная кредиторская задолженность; стоимость излишков ТМЦ и материалов после инвентаризации; доведение цены реализации до рыночной",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1.",
+          "Начисленные",
+          "ф. N 11-АПК, ф. N 15-АПК, ф. N 39-АПК, ф. N 40-АПК, ф. N 41-АПК, ф. N 65-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2.",
+          "Полученные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 8-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3.",
+          "по другим способам прекращения обязательств",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4.",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид дохода | Основание | Дата оплаты | Сумма оплаты\n1 | 2 | 3 | 4 | 5\n1. | Отражены доходы от: долевого участия; в виде положительной курсовой разницы; от возмещения убытков или ущерба, на основании решения суда; от использования прав на результаты интеллектуальной деятельности; в виде процентов, полученных по договорам займа, банковского счета, банковского вклада по ценным бумагам др.; от безвозмездно полученного имущества (работ, услуг) или имущественных прав; доходы прошлых лет, полученные в отчетном периоде; от благотворительной деятельности и целевых постановлений и финансирования (за исключением бюджета); списанная кредиторская задолженность; стоимость излишков ТМЦ и материалов после инвентаризации; доведение цены реализации до рыночной |  |  | \n1.1. | Начисленные | ф. N 11-АПК, ф. N 15-АПК, ф. N 39-АПК, ф. N 40-АПК, ф. N 41-АПК, ф. N 65-АПК |  | \n1.2. | Полученные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 8-АПК |  | \n1.3. | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4. | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2. | Итого за I полугодие |  |  | \n |  |  |  | \n3. | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5865
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5868
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5870
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5872
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 5-Д",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5874
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5876
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "по приобретению основных средств сельскохозяйственной",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5877
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "организации ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5878
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5879
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5880
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00047",
+      "order": 47
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма оплаты"
+        ],
+        [
+          "1",
+          "Отражены расходы по приобретению основных средств:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "сформированные на момент ввода в эксплуатацию",
+          "ф. N 16-АПК, ф. N 80-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2.",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, прил. к ф. N 6-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "по другим способам прекращения обязательств",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма оплаты\n1 | Отражены расходы по приобретению основных средств: |  |  | \n1.1 | сформированные на момент ввода в эксплуатацию | ф. N 16-АПК, ф. N 80-АПК |  | \n1.2. | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, прил. к ф. N 6-АПК |  | \n1.3 | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5989
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5992
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5994
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5996
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 5998
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6000
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "по приобретению нематериальных активов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6001
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации __________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6002
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6003
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6004
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00057",
+      "order": 57
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы по приобретению нематериальных активов:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "сформированные на момент ввода в эксплуатацию",
+          "ф. N 72-АПК, ф. N 6-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2.",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "по другим способам прекращения обязательств",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы по приобретению нематериальных активов: |  |  | \n1.1 | сформированные на момент ввода в эксплуатацию | ф. N 72-АПК, ф. N 6-АПК |  | \n1.2. | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n1.3 | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6113
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6116
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6118
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6120
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6122
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов по ремонту основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6124
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6125
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6126
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6127
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00066",
+      "order": 66
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы по ремонту основных средств, в т.ч. арендованных:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 10-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы по ремонту основных средств, в т.ч. арендованных: |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6226
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6229
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6231
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6233
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 8",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6235
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6237
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "по арендным (лизинговым) платежам сельскохозяйственной",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6238
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "организации ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6239
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6240
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6241
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00076",
+      "order": 76
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены арендные (в т.ч. лизинговые) платежи за арендуемое (в т.ч. принятое в лизинг) имущество:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 43-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены арендные (в т.ч. лизинговые) платежи за арендуемое (в т.ч. принятое в лизинг) имущество: |  |  | \n1.1 | начисленные | ф. N 43-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6340
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6343
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6345
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6347
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 9",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6349
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр материальных расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6351
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6352
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6353
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6354
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00085",
+      "order": 85
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены материальные расходы (семена, посадочный материал, удобрения, инвентарь, и др.):",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 10-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "по другим способам прекращения обязательств",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены материальные расходы (семена, посадочный материал, удобрения, инвентарь, и др.): |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК, ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n1.3 | по другим способам прекращения обязательств |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6463
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6466
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6468
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6470
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 10",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6472
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов по оплате труда",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6474
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6475
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6476
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6477
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00094",
+      "order": 94
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы по оплате труда работникам:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 10-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "выплаченные в денежной форме:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "авансом",
+          "ф. N 85-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "окончательный расчет",
+          "ф. N 59-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "депонированная оплата труда",
+          "ф. N 53-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.3.",
+          "выданные в форме натуроплаты",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.4",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы по оплате труда работникам: |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | выплаченные в денежной форме: |  |  | \n | авансом | ф. N 85-АПК |  | \n | окончательный расчет | ф. N 59-АПК |  | \n | депонированная оплата труда | ф. N 53-АПК |  | \n1.3. | выданные в форме натуроплаты |  |  | \n |  |  |  | \n1.4 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6616
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6619
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6621
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6623
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 11",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6625
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6627
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "по страховым платежам по договорам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6628
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "обязательного страхования работников и имущества",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6629
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6630
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6631
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6632
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00105",
+      "order": 105
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены суммы страховых платежей по договорам обязательного страхования работников и имущества",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 38-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы страховых платежей по договорам обязательного страхования работников и имущества |  |  | \n1.1 | начисленные | ф. N 38-АПК |  | \n |  |  |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6741
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6744
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6746
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6748
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 12",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6750
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6752
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "по суммам налога на добавленную стоимость труда",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6753
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6754
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6755
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6756
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00115",
+      "order": 115
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены суммы налога на добавленную стоимость по приобретенным товарам (работам, услугам)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 32-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы налога на добавленную стоимость по приобретенным товарам (работам, услугам) |  |  | \n1.1 | начисленные | ф. N 32-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6855
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6858
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6860
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6862
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 13",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6864
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов по процентам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6866
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "за пользование денежных средств (кредитов и займов)",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6867
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6868
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6869
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6870
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00125",
+      "order": 125
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены суммы процентов, уплачиваемые за предоставление в пользование денежных средств (кредитов, займов), а также расходы, связанные с оплатой услуг, оказываемых кредитными организациями",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 26-АПК, ф. N 4-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы процентов, уплачиваемые за предоставление в пользование денежных средств (кредитов, займов), а также расходы, связанные с оплатой услуг, оказываемых кредитными организациями |  |  | \n1.1 | начисленные | ф. N 26-АПК, ф. N 4-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6969
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6972
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6974
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6976
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 14",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6978
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов на командировки",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6980
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6981
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6982
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 6983
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00134",
+      "order": 134
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы на командировки в установленных пределах",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 7-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 7-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на командировки в установленных пределах |  |  | \n1.1 | начисленные | ф. N 7-АПК |  | \n1.2 | фактически оплаченные | ф. N 7-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7082
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7085
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7087
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7089
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 15",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7091
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов на канцелярские товары",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7093
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7094
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7095
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7096
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00143",
+      "order": 143
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы на канцелярские товары",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 7-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 7-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на канцелярские товары |  |  | \n1.1 | начисленные | ф. N 7-АПК |  | \n1.2 | фактически оплаченные | ф. N 7-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7195
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7198
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7200
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7202
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 16",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7204
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов на оплату питания",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7206
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "работников, занятых на сельскохозяйственных работах",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7207
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7208
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7209
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7210
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00153",
+      "order": 153
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы на питание работников, занятых на сельскохозяйственных работах:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 10-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 29-АПК, ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК ф. N 6-АПК и прил. к ф. N 6-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на питание работников, занятых на сельскохозяйственных работах: |  |  | \n1.1 | начисленные | ф. N 10-АПК |  | \n1.2 | фактически оплаченные | ф. N 29-АПК, ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК ф. N 6-АПК и прил. к ф. N 6-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7309
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7312
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7314
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7316
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 17",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7320
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "по уплачиваемым суммам налогов и сборов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7321
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7322
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7323
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7324
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00163",
+      "order": 163
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены суммы налогов и сборов, уплачиваемые в соответствии с законодательством РФ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 37-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены суммы налогов и сборов, уплачиваемые в соответствии с законодательством РФ |  |  | \n1.1 | начисленные | ф. N 37-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7423
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7426
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7428
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7430
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 18",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7432
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7434
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "на оплату товаров, приобретенных сельскохозяйственной",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7435
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "организации ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7436
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00171",
+      "order": 171
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7437
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00172",
+      "order": 172
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7438
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00173",
+      "order": 173
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы на оплату товаров, приобретенных для дальнейшей реализации",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 30-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 30-АПК, ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на оплату товаров, приобретенных для дальнейшей реализации |  |  | \n1.1 | начисленные | ф. N 30-АПК |  | \n1.2 | фактически оплаченные | ф. N 30-АПК, ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7537
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00174",
+      "order": 174
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7540
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00175",
+      "order": 175
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7542
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00176",
+      "order": 176
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7544
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00177",
+      "order": 177
+    },
+    {
+      "type": "paragraph",
+      "text": "Регистр N 19",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7546
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00178",
+      "order": 178
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный регистр прочих расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7548
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00179",
+      "order": 179
+    },
+    {
+      "type": "paragraph",
+      "text": "сельскохозяйственной организации ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7549
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00180",
+      "order": 180
+    },
+    {
+      "type": "paragraph",
+      "text": "за период с _______ по _______ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7550
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00181",
+      "order": 181
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7551
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00182",
+      "order": 182
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Вид расхода",
+          "Форма регистра бухгалтерского учета",
+          "Дата оплаты",
+          "Сумма"
+        ],
+        [
+          "1",
+          "Отражены расходы на обеспечение пожарной безопасности, таможенные платежи, содержание служебного транспорта, плату нотариусу, аудиторские услуги, опубликование бухгалтерской отчетности, почтовые и др. услуги связи, связанные с приобретением права на использование программ ЭВМ и баз данных, на рекламу, на подготовку и освоение новых производств, информационно-консультационные услуги, повышение квалификации кадров, судебные расходы и арбитражные сборы, в виде уплаченных сумм пеней и штрафов",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.1",
+          "начисленные",
+          "ф. N 6-АПК, ф. N 7-АПК, ф. N 10-АПК, Ф. N 38-АПК",
+          "",
+          ""
+        ],
+        [
+          "1.2",
+          "фактически оплаченные",
+          "ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.3",
+          "признанные для целей ЕСХН",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Итого за I полугодие",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Итого за год",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Вид расхода | Форма регистра бухгалтерского учета | Дата оплаты | Сумма\n1 | Отражены расходы на обеспечение пожарной безопасности, таможенные платежи, содержание служебного транспорта, плату нотариусу, аудиторские услуги, опубликование бухгалтерской отчетности, почтовые и др. услуги связи, связанные с приобретением права на использование программ ЭВМ и баз данных, на рекламу, на подготовку и освоение новых производств, информационно-консультационные услуги, повышение квалификации кадров, судебные расходы и арбитражные сборы, в виде уплаченных сумм пеней и штрафов |  |  | \n1.1 | начисленные | ф. N 6-АПК, ф. N 7-АПК, ф. N 10-АПК, Ф. N 38-АПК |  | \n1.2 | фактически оплаченные | ф. N 1-АПК, ф. N 2-АПК, ф. N 3-АПК |  | \n |  |  |  | \n1.3 | признанные для целей ЕСХН |  |  | \n |  |  |  | \n2 | Итого за I полугодие |  |  | \n |  |  |  | \n3 | Итого за год |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7650
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00183",
+      "order": 183
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись лица, ответственного за составление регистра: _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7653
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00184",
+      "order": 184
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка подписи _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00185",
+      "order": 185
+    },
+    {
+      "type": "paragraph",
+      "text": "Дата составления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 7657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0011_b_00186",
+      "order": 186
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0010",
+    "nextArticleId": ""
+  }
+}

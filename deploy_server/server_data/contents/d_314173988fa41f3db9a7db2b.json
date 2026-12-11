@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_126",
+    "title": "БМЦ Р-126/2021 «Стоимостной лимит для ОС»",
+    "shortTitle": "Стоимостной лимит для ОС",
+    "fullTitle": "Рекомендация Р-1262021-КПР Стоимостной лимит для основных средств (утв. фондом НРБУ БМЦ 29.03.2021)",
+    "currentVersionId": "bmc_r_126_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_126_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_126_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

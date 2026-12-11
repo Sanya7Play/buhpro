@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2020_11_30_02_06_07104576",
+    "title": "СГС «Выплаты персоналу»",
+    "shortTitle": "Выплаты персоналу",
+    "fullTitle": "Выплаты персоналу",
+    "currentVersionId": "minfin_letter_2020_11_30_02_06_07104576_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2020_11_30_02_06_07104576_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2020_11_30_02_06_07104576_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2020_11_30_02_06_07104576_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

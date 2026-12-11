@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "9",
+    "title": "Приложение № 8",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 8"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "БЮДЖЕТ РАСЧЕТОВ ЗА ПОЛИГРАФИЧЕСКИЕ РАБОТЫ"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Полиграфические предприятия | Бюджет расходов на полиграфические работы на месяц |  | \n | план | факт | отклонение (+, -)\nN 1 |  |  | \nN 2 |  |  | \nИ т.д. |  |  | \nИтого |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 8",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 855
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "БЮДЖЕТ РАСЧЕТОВ ЗА ПОЛИГРАФИЧЕСКИЕ РАБОТЫ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 857
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Полиграфические предприятия",
+          "Бюджет расходов на полиграфические работы на месяц",
+          "",
+          ""
+        ],
+        [
+          "",
+          "план",
+          "факт",
+          "отклонение (+, -)"
+        ],
+        [
+          "N 1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "N 2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "И т.д.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Полиграфические предприятия | Бюджет расходов на полиграфические работы на месяц |  | \n | план | факт | отклонение (+, -)\nN 1 |  |  | \nN 2 |  |  | \nИ т.д. |  |  | \nИтого |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 881
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008",
+    "nextArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0010"
+  }
+}

@@ -1,0 +1,1171 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "19",
+    "title": "Приложение № 9",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 9"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Калькуляция себестоимости товарной продукции"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "лесозаготовок (сумма - тыс. руб., на 1 м3 - руб.)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": ".25.5.75.0.25.5.75.0.25.5.75.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Показатели | N строки | План (факт) на год | В том числе по кварталам |  |  |  |  |  |  |  | \nОбъем заготовленной древесины, тыс. м3 |  | на 1 м3 | сумма | I | II | III | IV |  |  |  | \nВнутризаводской оборот (исключается), тыс. м3 |  |  |  | на 1 м3 | сумма | на 1 м3 | сумма | на 1 м3 | сумма | на 1 м3 | сумма\nОбъем товарной продукции, тыс. м3 |  |  |  |  |  |  |  |  |  |  | \nТоварная продукция в ценах реализации, тыс. руб. |  |  |  |  |  |  |  |  |  |  | \nСтатьи расходов |  |  |  |  |  |  |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12\n1. Себестоимость товарной продукции |  |  |  |  |  |  |  |  |  |  | \nА. Валовый выпуск |  |  |  |  |  |  |  |  |  |  | \nПлата за древесину, отпускаемую на корню | 01 |  |  |  |  |  |  |  |  |  | \nСтоимость покупной древесины | 02 |  |  |  |  |  |  |  |  |  | \nОплата труда производственных рабочих | 03 |  |  |  |  |  |  |  |  |  | \nСуммы единого социального налога производственных рабочих | 04 |  |  |  |  |  |  |  |  |  | \nРасходы на подготовку и освоение производства | 05 |  |  |  |  |  |  |  |  |  | \nРасходы на содержание и эксплуатацию оборудования | 06 |  |  |  |  |  |  |  |  |  | \nУслуги лесовозного транспорта на вывозке и расходы по содержанию лесовозных дорог <*> | 07 |  |  |  |  |  |  |  |  |  | \nЦеховые расходы | 08 |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Общехозяйственные расходы"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "в том числе: работы по транспортному обслуживанию рабочих"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "09"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "10 |  |  |  |  |  |  |  |  |  |  |  |  | \nПрочие производственные расходы | 11 |  |  |  |  |  |  |  |  |  |  |  | \nВозвратные отходы (вычитаются) | 12 |  |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость валового выпуска | 13 |  |  |  |  |  |  |  |  |  |  |  | \nБ. Внутризаводской оборот | 14 |  |  |  |  |  |  |  |  |  |  |  | \nВ. Товарный выпуск | 15 |  |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость товарного выпуска | 16 |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Расходы на продажу - всего,"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "в том числе:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "перевозка продукции"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "17"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "18 |  |  |  |  |  |  |  |  |  |  |  |  | \nпогрузка в вагоны | 19 |  |  |  |  |  |  |  |  |  |  |  | \nиз нее формирование транспортных пакетов | 20 |  |  |  |  |  |  |  |  |  |  |  | \nПолная себестоимость товарной продукции | 21 |  |  |  |  |  |  |  |  |  |  |  | \nСправка |  |  |  |  |  |  |  |  |  |  |  |  | \nКоличество кубокилометров, тыс. | 22 |  |  |  |  |  |  |  |  |  |  |  | \nСреднее расстояние вывозки, км | 23 |  |  |  |  |  |  |  |  |  |  |  | \nПеревозка готовой продукции, тыс. м3 | 24 |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Погрузка готовой продукции, тыс. м3"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "из нее транспортными пакетами"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "25"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "26 |  |  |  |  |  |  |  |  |  |  |  |  | \nСредняя цена продукции лесозаготовок, руб. | 27 |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "<*> В эту статью также включены затраты по строительству временных"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "магистралей, веток, усов и сезонных дорог."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Продолжение приложения 9"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 9",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11435
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Калькуляция себестоимости товарной продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11437
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "лесозаготовок (сумма - тыс. руб., на 1 м3 - руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11438
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": ".25.5.75.0.25.5.75.0.25.5.75.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11439
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Показатели",
+          "N строки",
+          "План (факт) на год",
+          "В том числе по кварталам",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Объем заготовленной древесины, тыс. м3",
+          "",
+          "на 1 м3",
+          "сумма",
+          "I",
+          "II",
+          "III",
+          "IV",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Внутризаводской оборот (исключается), тыс. м3",
+          "",
+          "",
+          "",
+          "на 1 м3",
+          "сумма",
+          "на 1 м3",
+          "сумма",
+          "на 1 м3",
+          "сумма",
+          "на 1 м3",
+          "сумма"
+        ],
+        [
+          "Объем товарной продукции, тыс. м3",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Товарная продукция в ценах реализации, тыс. руб.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Статьи расходов",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        [
+          "1. Себестоимость товарной продукции",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "А. Валовый выпуск",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Плата за древесину, отпускаемую на корню",
+          "01",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Стоимость покупной древесины",
+          "02",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Оплата труда производственных рабочих",
+          "03",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Суммы единого социального налога производственных рабочих",
+          "04",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Расходы на подготовку и освоение производства",
+          "05",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Расходы на содержание и эксплуатацию оборудования",
+          "06",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Услуги лесовозного транспорта на вывозке и расходы по содержанию лесовозных дорог <*>",
+          "07",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Цеховые расходы",
+          "08",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 12,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Показатели | N строки | План (факт) на год | В том числе по кварталам |  |  |  |  |  |  |  | \nОбъем заготовленной древесины, тыс. м3 |  | на 1 м3 | сумма | I | II | III | IV |  |  |  | \nВнутризаводской оборот (исключается), тыс. м3 |  |  |  | на 1 м3 | сумма | на 1 м3 | сумма | на 1 м3 | сумма | на 1 м3 | сумма\nОбъем товарной продукции, тыс. м3 |  |  |  |  |  |  |  |  |  |  | \nТоварная продукция в ценах реализации, тыс. руб. |  |  |  |  |  |  |  |  |  |  | \nСтатьи расходов |  |  |  |  |  |  |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12\n1. Себестоимость товарной продукции |  |  |  |  |  |  |  |  |  |  | \nА. Валовый выпуск |  |  |  |  |  |  |  |  |  |  | \nПлата за древесину, отпускаемую на корню | 01 |  |  |  |  |  |  |  |  |  | \nСтоимость покупной древесины | 02 |  |  |  |  |  |  |  |  |  | \nОплата труда производственных рабочих | 03 |  |  |  |  |  |  |  |  |  | \nСуммы единого социального налога производственных рабочих | 04 |  |  |  |  |  |  |  |  |  | \nРасходы на подготовку и освоение производства | 05 |  |  |  |  |  |  |  |  |  | \nРасходы на содержание и эксплуатацию оборудования | 06 |  |  |  |  |  |  |  |  |  | \nУслуги лесовозного транспорта на вывозке и расходы по содержанию лесовозных дорог <*> | 07 |  |  |  |  |  |  |  |  |  | \nЦеховые расходы | 08 |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11823
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Общехозяйственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11825
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "в том числе: работы по транспортному обслуживанию рабочих",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11826
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "09",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11828
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00008",
+      "order": 8
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "10",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Прочие производственные расходы",
+          "11",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Возвратные отходы (вычитаются)",
+          "12",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Производственная себестоимость валового выпуска",
+          "13",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Б. Внутризаводской оборот",
+          "14",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "В. Товарный выпуск",
+          "15",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Производственная себестоимость товарного выпуска",
+          "16",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 14,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "10 |  |  |  |  |  |  |  |  |  |  |  |  | \nПрочие производственные расходы | 11 |  |  |  |  |  |  |  |  |  |  |  | \nВозвратные отходы (вычитаются) | 12 |  |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость валового выпуска | 13 |  |  |  |  |  |  |  |  |  |  |  | \nБ. Внутризаводской оборот | 14 |  |  |  |  |  |  |  |  |  |  |  | \nВ. Товарный выпуск | 15 |  |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость товарного выпуска | 16 |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11993
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы на продажу - всего,",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11995
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "в том числе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11996
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "перевозка продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11997
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "17",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 11999
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00013",
+      "order": 13
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "18",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "погрузка в вагоны",
+          "19",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "из нее формирование транспортных пакетов",
+          "20",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Полная себестоимость товарной продукции",
+          "21",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Справка",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Количество кубокилометров, тыс.",
+          "22",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Среднее расстояние вывозки, км",
+          "23",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Перевозка готовой продукции, тыс. м3",
+          "24",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 14,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 7,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 7,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "18 |  |  |  |  |  |  |  |  |  |  |  |  | \nпогрузка в вагоны | 19 |  |  |  |  |  |  |  |  |  |  |  | \nиз нее формирование транспортных пакетов | 20 |  |  |  |  |  |  |  |  |  |  |  | \nПолная себестоимость товарной продукции | 21 |  |  |  |  |  |  |  |  |  |  |  | \nСправка |  |  |  |  |  |  |  |  |  |  |  |  | \nКоличество кубокилометров, тыс. | 22 |  |  |  |  |  |  |  |  |  |  |  | \nСреднее расстояние вывозки, км | 23 |  |  |  |  |  |  |  |  |  |  |  | \nПеревозка готовой продукции, тыс. м3 | 24 |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12189
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Погрузка готовой продукции, тыс. м3",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12191
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "из нее транспортными пакетами",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12192
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "25",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12194
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00017",
+      "order": 17
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "26",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Средняя цена продукции лесозаготовок, руб.",
+          "27",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 14,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "26 |  |  |  |  |  |  |  |  |  |  |  |  | \nСредняя цена продукции лесозаготовок, руб. | 27 |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12239
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12242
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> В эту статью также включены затраты по строительству временных",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12243
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "магистралей, веток, усов и сезонных дорог.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12244
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение приложения 9",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 12246
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0019_b_00022",
+      "order": 22
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0018",
+    "nextArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0020"
+  }
+}

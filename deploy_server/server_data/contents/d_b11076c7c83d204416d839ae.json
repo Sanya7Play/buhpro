@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c",
+    "title": "МР «Банка России по отражению на счетах бухгалтерского учета него…»",
+    "shortTitle": "Об обязательном пенсионном страховании, договоров негосударственного пенсионного обеспечения и договоров долгосрочных сбережений",
+    "fullTitle": "ОБ ОБЯЗАТЕЛЬНОМ ПЕНСИОННОМ СТРАХОВАНИИ, ДОГОВОРОВ НЕГОСУДАРСТВЕННОГО ПЕНСИОННОГО ОБЕСПЕЧЕНИЯ И ДОГОВОРОВ ДОЛГОСРОЧНЫХ СБЕРЕЖЕНИЙ",
+    "currentVersionId": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

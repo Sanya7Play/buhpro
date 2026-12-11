@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_13",
+    "title": "БМЦ Р-13/2011 «ДОГОВОР СТРАХОВАНИЯ У…»",
+    "shortTitle": "ДОГОВОР СТРАХОВАНИЯ У СТРАХОВАТЕЛЯ",
+    "fullTitle": "Р-13 2011-КпР",
+    "currentVersionId": "bmc_r_13_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_13_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_13_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

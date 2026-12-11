@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "other_regulation_2022_04_25_793",
+    "title": "Положение №793",
+    "shortTitle": "П",
+    "fullTitle": "П",
+    "currentVersionId": "other_regulation_2022_04_25_793_v1"
+  },
+  "contents": [
+    {
+      "id": "other_regulation_2022_04_25_793_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_regulation_2022_04_25_793_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_2022_04_25_793_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_2022_04_25_793_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Отражение на счетах бухгалтерского учета операций по хранению, вывозу с территории Российской Федерации, изготовлению для кредитных организаций аффинажными организациями драгоценных металлов в виде слитков",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_2022_04_25_793_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Отражение на счетах бухгалтерского учета операций по приобретению (реализации) драгоценных металлов",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_2022_04_25_793_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Отражение на счетах бухгалтерского учета операций по привлечению и размещению драгоценных металлов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_2022_04_25_793_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Отражение на счетах бухгалтерского учета операций с монетами, содержащими драгоценные металлы",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_2022_04_25_793_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Глава 6. Заключительные положения",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

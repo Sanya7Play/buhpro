@@ -1,0 +1,59 @@
+{
+  "document": {
+    "id": "minfin_order_2019_182n",
+    "title": "СГС «Затраты по заимствованиям»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов \"затраты по заимствованиям\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ \"ЗАТРАТЫ ПО ЗАИМСТВОВАНИЯМ\"",
+    "currentVersionId": "minfin_order_2019_182n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2019_182n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2019_182n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_182n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_182n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_182n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Признание (принятие к бухгалтерскому учету) затрат по заимствованиям",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_182n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Раскрытие информации в бухгалтерской (финансовой) отчетности",
+          "order": 5,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

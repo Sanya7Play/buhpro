@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_70",
+    "title": "БМЦ Р-70/2016 «ГЕОЛОГИЧЕСКАЯ ИНФОРМАЦИЯ»",
+    "shortTitle": "ГЕОЛОГИЧЕСКАЯ ИНФОРМАЦИЯ",
+    "fullTitle": "Р-70 2018-02-16 Геологическая информация",
+    "currentVersionId": "bmc_r_70_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_70_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_70_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

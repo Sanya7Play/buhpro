@@ -1,0 +1,59 @@
+{
+  "document": {
+    "id": "minfin_pz_1_pz_1",
+    "title": "Минфин ПЗ-1",
+    "shortTitle": "Об особенностях формирования бухгалтерской отчетности некоммерческих организаций",
+    "fullTitle": "ОБ ОСОБЕННОСТЯХ ФОРМИРОВАНИЯ БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ",
+    "currentVersionId": "minfin_pz_1_pz_1_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_pz_1_pz_1_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_pz_1_pz_1_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_pz_1_pz_1_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_pz_1_pz_1_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Особенности формирования показателей",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_pz_1_pz_1_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Особенности формирования показателей Отчета",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_pz_1_pz_1_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Особенности формирования показателей Отчета о целевом",
+          "order": 5,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

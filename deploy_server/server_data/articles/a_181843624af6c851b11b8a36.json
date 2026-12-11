@@ -1,0 +1,381 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "13",
+    "title": "Приложение № 3",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 3"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РАСШИФРОВКА"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "расходов, не включаемых в валовую продукцию"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "(тыс. руб.)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": ".7142857142858.4285714285716.1428571428573.857142857143.571428571429.285714285715.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": " | Наименование расходов | Лесоэксплуатация |  |  |  | \n |  | Всего | В том числе по кварталам |  |  | \n |  |  | I | II | III | IV\n1 | 2 | 3 | 4 | 5 | 6 | 7"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "1."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Расходы по транспортировке готовой продукции до станции отправления, подвозке, вывозке и погрузке готовой продукции в транспортные средства (вагоны и т.п.) и по оплате транспортного тарифа при реализации продукции"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "- лесозаготовок"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "- шпалопиления"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "- лесопиления"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "- подсочки леса"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "- других производств |  |  |  |  |  | \n2. | Стоимость услуг, оказываемых сторонним организациям, капитальному строительству и непромышленным хозяйствам предприятия |  |  |  |  | \n3. | Строительно-монтажные работы, выполняемые персоналом предприятия для капитального ремонта жилищно-коммунального хозяйства и т.п. |  |  |  |  | \n4. | Услуги для сплавной деятельности |  |  |  |  | \n5. | Прочие списания |  |  |  |  | \n6. | Итого расходов, не включаемых в валовую продукцию |  |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Начальник планового отдела _________________"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8634
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РАСШИФРОВКА",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8636
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "расходов, не включаемых в валовую продукцию",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8637
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "(тыс. руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8638
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": ".7142857142858.4285714285716.1428571428573.857142857143.571428571429.285714285715.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8639
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Наименование расходов",
+          "Лесоэксплуатация",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Всего",
+          "В том числе по кварталам",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ]
+      ],
+      "columns": 7,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Наименование расходов | Лесоэксплуатация |  |  |  | \n |  | Всего | В том числе по кварталам |  |  | \n |  |  | I | II | III | IV\n1 | 2 | 3 | 4 | 5 | 6 | 7",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8687
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "1.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8689
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по транспортировке готовой продукции до станции отправления, подвозке, вывозке и погрузке готовой продукции в транспортные средства (вагоны и т.п.) и по оплате транспортного тарифа при реализации продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8691
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "- лесозаготовок",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8692
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "- шпалопиления",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8693
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "- лесопиления",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8694
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "- подсочки леса",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8695
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00012",
+      "order": 12
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "- других производств",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Стоимость услуг, оказываемых сторонним организациям, капитальному строительству и непромышленным хозяйствам предприятия",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "Строительно-монтажные работы, выполняемые персоналом предприятия для капитального ремонта жилищно-коммунального хозяйства и т.п.",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "Услуги для сплавной деятельности",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5.",
+          "Прочие списания",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "6.",
+          "Итого расходов, не включаемых в валовую продукцию",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 7,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "- других производств |  |  |  |  |  | \n2. | Стоимость услуг, оказываемых сторонним организациям, капитальному строительству и непромышленным хозяйствам предприятия |  |  |  |  | \n3. | Строительно-монтажные работы, выполняемые персоналом предприятия для капитального ремонта жилищно-коммунального хозяйства и т.п. |  |  |  |  | \n4. | Услуги для сплавной деятельности |  |  |  |  | \n5. | Прочие списания |  |  |  |  | \n6. | Итого расходов, не включаемых в валовую продукцию |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8776
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Начальник планового отдела _________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8779
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0013_b_00014",
+      "order": 14
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0012",
+    "nextArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0014"
+  }
+}

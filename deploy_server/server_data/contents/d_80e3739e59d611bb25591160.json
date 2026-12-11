@@ -1,0 +1,99 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2",
+    "title": "МР «бухгалтерскому учету затрат и выхода продукции в растениеводс…»",
+    "shortTitle": "бухгалтерскому учету затрат и выхода продукции в растениеводстве",
+    "fullTitle": "бухгалтерскому учету затрат и выхода продукции в растениеводстве",
+    "currentVersionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Организация первичного учета в растениеводстве",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Организация аналитического и синтетического учета",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "II. Накапливание и группировка данных первичной информации",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "III. Калькулирование себестоимости продукции",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "IV. Калькулирование себестоимости продукции растениеводства",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "I. Расчет затрат, относимых на калькулируемую продукцию",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "II. Себестоимость яблок по сортам",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "V. Управленческие аспекты учета затрат и выхода продукции",
+          "order": 10,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

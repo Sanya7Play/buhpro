@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0286",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "331.1.",
+    "title": "Статья 331.1. Утратила силу. (в ред. Федерального закона от 23.11.2020 N 374-ФЗ (ред. от 29.12.2020))",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "331.1."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0286_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 331.1. - Утратила силу. (в ред. Федерального закона от 23.11.2020 N 374-ФЗ (ред. от 29.12.2020))"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 331.1. - Утратила силу. (в ред. Федерального закона от 23.11.2020 N 374-ФЗ (ред. от 29.12.2020))",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 10207
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0286_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0285",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0287"
+  }
+}

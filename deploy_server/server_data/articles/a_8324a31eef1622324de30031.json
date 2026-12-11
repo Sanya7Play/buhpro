@@ -1,0 +1,510 @@
+{
+  "article": {
+    "id": "minfin_letter_0127_16_62_ab_a_0010",
+    "documentId": "minfin_letter_0127_16_62_ab",
+    "documentTitle": "Письмо Минфин №АБ",
+    "number": "10",
+    "title": "Приложение № 5",
+    "versionId": "minfin_letter_0127_16_62_ab_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "0127-16-62",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 5"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "НОМЕНКЛАТУРА СТАТЕЙ ВНЕПРОИЗВОДСТВЕННЫХ РАСХОДОВ"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "│ N │Номенклатура статей│ Содержание и характеристика расходов │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "│п/п│ расходов │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "├───┼───────────────────┼────────────────────────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│1. │Расходы на тару и │а) услуги своих вспомогательных цехов, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ │упаковку изделий на│связанные с изготовлением тары и упаков-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │складах готовой │ки; │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ │продукции │б) стоимость тары, приобретаемой на сто-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ │ │роне; │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │ │в) оплата затаривания и упаковки изделий│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │сторонним организациям │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│2. │Расходы на транс- │а) расходы на доставку продукции на │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│ │портировку продук- │станцию или пристань отправления, пог- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│ │ции │рузку ее в вагон и суда; │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│ │ │б) оплата услуг специализированных тран-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ │ │спортно-экспедиционных контор │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│3. │Комиссионные сборы │Отчисления, уплачиваемые сбытовым орга- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│ │ │низациям в соответствии с установленными│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│ │ │нормами и договорами │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│4. │Прочие расходы по │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│ │сбыту │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "└───┴───────────────────┴────────────────────────────────────────┘"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 5",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2773
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА СТАТЕЙ ВНЕПРОИЗВОДСТВЕННЫХ РАСХОДОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2775
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2777
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "│ N │Номенклатура статей│ Содержание и характеристика расходов │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2778
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "│п/п│ расходов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2779
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┼───────────────────┼────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2780
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│1. │Расходы на тару и │а) услуги своих вспомогательных цехов, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2781
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │упаковку изделий на│связанные с изготовлением тары и упаков-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2782
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │складах готовой │ки; │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2783
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукции │б) стоимость тары, приобретаемой на сто-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2784
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │роне; │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2785
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │в) оплата затаривания и упаковки изделий│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2786
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │сторонним организациям │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2787
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2788
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│2. │Расходы на транс- │а) расходы на доставку продукции на │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2789
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │портировку продук- │станцию или пристань отправления, пог- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2790
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ции │рузку ее в вагон и суда; │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2791
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │б) оплата услуг специализированных тран-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2792
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │спортно-экспедиционных контор │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2793
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2794
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│3. │Комиссионные сборы │Отчисления, уплачиваемые сбытовым орга- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2795
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │низациям в соответствии с установленными│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2796
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │нормами и договорами │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2797
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2798
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│4. │Прочие расходы по │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2799
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │сбыту │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2800
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "└───┴───────────────────┴────────────────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2801
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0010_b_00027",
+      "order": 27
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_letter_0127_16_62_ab_a_0009",
+    "nextArticleId": "minfin_letter_0127_16_62_ab_a_0011"
+  }
+}

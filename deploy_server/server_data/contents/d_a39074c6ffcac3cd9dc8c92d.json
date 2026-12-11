@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_30",
+    "title": "БМЦ Р-30/2013 «ЛИКВИДАЦИОННЫЕ ОБЯЗАТЕЛЬСТВА»",
+    "shortTitle": "ЛИКВИДАЦИОННЫЕ ОБЯЗАТЕЛЬСТВА",
+    "fullTitle": "Р-30-2013-КпР Учет ликвидационных обязательств",
+    "currentVersionId": "bmc_r_30_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_30_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_30_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

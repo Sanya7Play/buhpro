@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_171",
+    "title": "БМЦ Р-171 «Общепроизводственные и…»",
+    "shortTitle": "Общепроизводственные и общехозяйственные затраты",
+    "fullTitle": "Р-171-Общепроизводственные и общехозяйственные затраты",
+    "currentVersionId": "bmc_r_171_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_171_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_171_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

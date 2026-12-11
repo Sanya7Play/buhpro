@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "pismo_minfin_07_04_1557289_ob_2013_12_25_07_04_1557289_ob",
+    "title": "Письмо Минфин №07-04-1557289_Об",
+    "shortTitle": "организации и осуществлении внутреннего контроля",
+    "fullTitle": "Письмо Минфина РФ от 25.12.2013 N 07-04-1557289 Об организации и осуществлении внутреннего контроля",
+    "currentVersionId": "pismo_minfin_07_04_1557289_ob_2013_12_25_07_04_1557289_ob_v1"
+  },
+  "contents": [
+    {
+      "id": "pismo_minfin_07_04_1557289_ob_2013_12_25_07_04_1557289_ob_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "pismo_minfin_07_04_1557289_ob_2013_12_25_07_04_1557289_ob_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_07_04_1557289_ob_2013_12_25_07_04_1557289_ob_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_07_04_1557289_ob_2013_12_25_07_04_1557289_ob_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

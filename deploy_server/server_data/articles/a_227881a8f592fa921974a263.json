@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0017",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "17",
+    "title": "Приложение № 2",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0017_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 2"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1432
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0017_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0016",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0018"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "article": {
+    "id": "minfin_order_2020_255n_a_0007",
+    "documentId": "minfin_order_2020_255n",
+    "documentTitle": "СГС «Консолидированная отчетность»",
+    "number": "6",
+    "title": "V. Состав консолидированной бухгалтерской (финансовой) отчетности",
+    "versionId": "minfin_order_2020_255n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2020-10-30",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "22"
+  },
+  "content": [
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "V. Состав консолидированной бухгалтерской (финансовой) отчетности"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "22. В состав консолидированной бухгалтерской (финансовой) отчетности включаются следующие формы отчетов:"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "а) Консолидированный бухгалтерский баланс;"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "б) Консолидированный отчет о финансовых результатах;"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "в) Консолидированный отчет о движении денежных средств;"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "г) Отчет об исполнении консолидированного бюджета;"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "д) Отчет об исполнении консолидированного бюджета и бюджета государственного внебюджетного фонда;"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "е) Пояснительная записка к консолидированной бухгалтерской (финансовой) отчетности, Пояснения."
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "23. Консолидированная бухгалтерская (финансовая) отчетность составляется по формам и в порядке, установленным Министерством финансов Российской Федерации <4>."
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "--------------------"
+    },
+    {
+      "id": "minfin_order_2020_255n_a_0007_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "<4> Абзацы тридцать первый и сорок шестой статьи 165 Бюджетного кодекса Российской Федерации (Собрание законодательства Российской Федерации, 1998, N 31, ст. 3823; 2020, N 30, ст. 4742)."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "V. Состав консолидированной бухгалтерской (финансовой) отчетности",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 90
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "22. В состав консолидированной бухгалтерской (финансовой) отчетности включаются следующие формы отчетов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 91
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "а) Консолидированный бухгалтерский баланс;",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 92
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "б) Консолидированный отчет о финансовых результатах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 93
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "в) Консолидированный отчет о движении денежных средств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 94
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "г) Отчет об исполнении консолидированного бюджета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 95
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "д) Отчет об исполнении консолидированного бюджета и бюджета государственного внебюджетного фонда;",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 96
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "е) Пояснительная записка к консолидированной бухгалтерской (финансовой) отчетности, Пояснения.",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 97
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "23. Консолидированная бухгалтерская (финансовая) отчетность составляется по формам и в порядке, установленным Министерством финансов Российской Федерации <4>.",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 98
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 99
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "<4> Абзацы тридцать первый и сорок шестой статьи 165 Бюджетного кодекса Российской Федерации (Собрание законодательства Российской Федерации, 1998, N 31, ст. 3823; 2020, N 30, ст. 4742).",
+      "style": "Normal",
+      "source": {
+        "sha256": "932d6586cbebe8ae16d7b1e21a68b99990469a6c22378113c79db9616305f0ac",
+        "paragraph": 100
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_255n_a_0007_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2020_255n_a_0006",
+    "nextArticleId": ""
+  }
+}

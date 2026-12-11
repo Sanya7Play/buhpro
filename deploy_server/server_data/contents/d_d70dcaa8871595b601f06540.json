@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77",
+    "title": "polozhenie banka rossii ot 21.11.2017 n 617-p o poryadke otra",
+    "shortTitle": "О порядке отражения на счетах бухгалтерского учета кредитными организациями операций хеджирования",
+    "fullTitle": "О ПОРЯДКЕ ОТРАЖЕНИЯ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА КРЕДИТНЫМИ ОРГАНИЗАЦИЯМИ ОПЕРАЦИЙ ХЕДЖИРОВАНИЯ",
+    "currentVersionId": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Отражение на счетах бухгалтерского учета операций хеджирования справедливой стоимости",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Отражение на счетах бухгалтерского учета операций хеджирования денежных потоков",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Отражение на счетах бухгалтерского учета операций хеджирования чистой инвестиции в иностранное подразделение",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Заключительные положения",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

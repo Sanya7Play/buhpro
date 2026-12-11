@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_46_2023_09_14_is_uchet_46",
+    "title": "Минфин ИС-учет-46",
+    "shortTitle": "Бухгалтерский учет налога на сверхприбыль",
+    "fullTitle": "Информационное сообщение Минфина РФ от 14.09.2023 N ИС УЧЕТ-46 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_46_2023_09_14_is_uchet_46_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_46_2023_09_14_is_uchet_46_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_46_2023_09_14_is_uchet_46_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

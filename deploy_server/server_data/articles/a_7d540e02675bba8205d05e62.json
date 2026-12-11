@@ -1,0 +1,2943 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "36",
+    "title": "Приложение № 35",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 35"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СПРАВОЧНЫЙ МАТЕРИАЛ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Приложение 35.1"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Подразделение, организация"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "РЕЕСТР N _________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "сдачи приходных документов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "за ___________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "N п/п | Номер дневного листа прихода ГСМ | От кого поступили ГСМ | N п/п | Номер дневного листа прихода ГСМ | От кого поступили ГСМ\n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Всего принято ________________________________________ документов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Сдал ______________________ Принял ______________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "(должность, подпись) (должность, подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Приложение 35.2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Подразделение, организация"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "РЕЕСТР N _________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "сдачи расходных документов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "за ___________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "N п/п | Номер дневного листа расхода ГСМ | Кому выдано ГСМ | N п/п | Номер дневного листа расхода ГСМ | Кому выдано ГСМ\n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Всего принято ________________________________________ документов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Сдал _______________________ Принял ______________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "(должность, подпись) (должность, подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Приложение 35.3"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "(титульный лист)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "КНИГА"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "остатков ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "на складе ГСМ ___________________ ОАО"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Начата \"__\" _____________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Окончена \"__\" _____________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Приложение 35.3"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "(второй и все последующие листы)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": ".0.0.0.0.0.0.0.0.0.0.0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Дата записи | Наименование ГСМ | Дата и номер акта снятия остатков | Числится по учетным данным на складе на _________ 200_ г., кг | Фактически, кг | Естественная убыль, кг | Погрешности средств измерений | Излишек | Недостача | Подписи |  |  | \n |  |  |  |  |  |  | кг | цена, руб. | кг | цена, руб. | бухгалтер | начальник склада (кладовщик)\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13\n |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Примечание. \"Книга остатков ГСМ\" ведется в финансовом отделе предприятий ГА."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Листы книги должны быть пронумерованы, прошнурованы и скреплены мастичной (сургучной) печатью."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Приложение 35.4"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "УТВЕРЖДАЮ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Заместитель начальника"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "(наименование предприятия)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "(подпись) (фамилия, и.о.)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "\"__\" _______________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "АКТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "на определение количества авиатоплива, откачиваемого"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "из раздаточных рукавов топливозаправщиков (заправочных"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "агрегатов систем ЦЗС) и подлежащего учету при заправке ВС"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "Комиссия в составе: ___________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "(должность, фамилия, и., о.)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "установила, что количество авиатоплива, откачиваемого из раздаточных"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "рукавов диаметрами d = мм (правый) и d = мм (левый), длиной"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "1 2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "L = м и L = м, установленными _________________ на ТЗ (ЗА)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "1 2 (дата установки)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "_______________ составляет соответственно V = л и V = л и подлежит"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Гаражный номер 1 2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "учету при оформлении требований на заправку воздушных судов по форме"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "N 1-ГСМ."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "(подписи членов комиссии)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "Приложение 35.5"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "(титульный лист)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "КНИГА N __________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "регистрации учетных документов _______________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "(служба, предприятие)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "Начата \"__\" _____________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "Окончена \"__\" _____________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "(второй лист и все последующие)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "СОДЕРЖАНИЕ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Наименование документов | Страница книги | Наименование документов | Страница книги |  | \n | начальная | последующая |  | начальная | последующая\n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Приложение 35.6"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Наименование подразделения"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "ДНЕВНОЙ ЛИСТ N ____________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "расхода ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "за ________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "Кому выдано | Номер расходного требования | Наименование ГСМ |  |  | \n |  |  |  |  | \n |  | количество, кг |  |  | \n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "ИТОГО: ________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "Приложение _____________________ документов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "Сдал техник по учету ______________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "(подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Принял гл. (ст.) бухгалтер ________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "(подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "Приложение 35.7"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "КАРТА"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "учета ГСМ при техническом обслуживании"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "самолета _________ борт. N __________ по ___________ этапу"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "наработка ___________ часов _____________ в цехе N _______"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "1. УЧЕТ РАСХОДА ТОПЛИВА ПРИ РАБОТЕ АВИАТЕХНИКИ НА ЗЕМЛЕ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": ".7142857142858.4285714285716.1428571428573.857142857143.571428571429.285714285715.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "N п/п | Дата | Время работы двигателей в час | N требования | Израсходовано ГСМ | Фамилия и., о. исполнителя | Основание запусков\n1. |  |  |  |  |  | \n2. |  |  |  |  |  | \n3. |  |  |  |  |  | \n4. |  |  |  |  |  | \n5. |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Примечание: Запуск - опробование двигателей по вине промышленности"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "записывать отдельно (дефекты, бюллетени и пр.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "2. УЧЕТ ГСМ ПРИ ВЫПОЛНЕНИИ ТЕХОБСЛУЖИВАНИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": ".375.75.125.5.875.25.625.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "N п/п | Наименование ГСМ | Дата | N требования | Слито, кг | Заправлено, кг | Ф.И.О. исполнителя | Основание расходов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "I"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "топливо"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Т-1"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "ТС-2 |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "II"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "масло"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "МК-8 |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \nIII | АМГ-10 |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n | масло ОКБ-122/4 (для ТХУ) |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "Начальник (инженер) смены"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "Приложение 35.8"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "ПОРЯДОК"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "ОПРЕДЕЛЕНИЯ КОЛИЧЕСТВА И УЧЕТА АВИАТОПЛИВА, ОТКАЧИВАЕМОГО"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "ИЗ РАЗДАТОЧНЫХ РУКАВОВ ТЗ И ЗА СИСТЕМ ЦЗС"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "1. Определить полный объем авиатоплива, находящегося в раздаточном рукаве, по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "(л),"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "где d и L - соответственно внутренний диаметр (мм) и длина (м) раздаточного рукава."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "Длина раздаточного рукава измеряется рулеткой с точностью до 0,5 см; внутренний диаметр берется из технической документации."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "2. Определить остаток авиатоплива в раздаточном рукаве после его откачки, для чего:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "2.1. размотать полностью с барабана ТЗ (ЗА) раздаточный рукав и при закрытом наконечнике нижней заправки (ННЗ) заполнить его авиатопливом под давлением, не превышающим рабочее;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "2.2. переключить соответствующие краны и насосом ТЗ (ЗА) откачать авиатопливо из раздаточного рукава;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "2.3. частично демонтировать ННЗ (как это делается при осмотре сеток-фильтров), слить остаток авиатоплива из раздаточного рукава в мерную емкость, имеющую шкалу с ценой деления не более 0,5 л, и определить его количество."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "Слив авиатоплива в мерную емкость через отверстие для отбора проб с ННЗ не допускается."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "3. Значения полного объема и остатка авиатоплива в раздаточном рукаве определяется как среднее арифметическое трех измерений с оформлением результатов в произвольной форме на оборотной стороне акта."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "При повторных определениях остатка авиатоплива после демонтажа ННЗ следует избегать образования в раздаточном рукаве воздушной пробки."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "4. Определить количество авиатоплива, откачиваемого из раздаточного рукава и подлежащего учету при оформлении требований по форме N 1-ГСМ, по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "(л),"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "где - полный объем авиатоплива, находящегося в раздаточном рукаве;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "- остаток авиатоплива в раздаточном рукаве,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "и оформить акт в 2-х экземплярах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "Акты должны храниться в службах ГСМ и ССТ до изъятия раздаточного рукава из эксплуатации или изменения его длины."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "5. Занести в формуляры ТЗ (ЗА) и в таблицу, находящуюся внутри кабины управления ТЗ (ЗА), дату установки, длину и диаметр раздаточного рукава, количество авиатоплива, подлежащее учету, номер и дату утверждения акта."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "6. После заправки воздушного судна в требования по форме N 1-ГСМ записывать количество авиатоплива по показаниям счетчика-литромера ТЗ (ЗА) за вычетом количества авиатоплива, подлежащего учету."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "7. При изменении длины или установке на ТЗ (ЗА) нового раздаточного рукава заново определять количество авиатоплива, подлежащее учету с оформлением акта."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "8. Выборочный контроль за правильностью применения настоящего Порядка осуществлять ежемесячно действующей комиссией, о чем делается отметка в соответствующем акте."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "9. При выполнении работ, предусмотренных настоящим Порядком, необходимо соблюдать требования нормативных документов МГА по пожарной безопасности, охране труда и окружающей среды."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "10. Некоторые расчетные значения полного объема авиатоплива, находящегося в раздаточных рукавах, применяемых в гражданской авиации, приведены в следующей таблице:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "Диаметр раздаточного рукава, мм | Длина раздаточного рукава, м | Объем авиатоплива в раздаточном рукаве, л\n1 | 2 | 3\n35 | 20 | 22,7\n50 | 20 | 39,3\n63 | 20 | 62,3"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "Примечание: Количество авиатоплива, подлежащее учету в раздаточных рукавах стационарных заправочных агрегатов систем ЦЗС, определяется комиссией без участия представителя ССТ."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 35",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СПРАВОЧНЫЙ МАТЕРИАЛ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10599
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10601
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Подразделение, организация",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10604
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕЕСТР N _________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10606
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "сдачи приходных документов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10607
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "за ___________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10608
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10609
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00008",
+      "order": 8
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Номер дневного листа прихода ГСМ",
+          "От кого поступили ГСМ",
+          "N п/п",
+          "Номер дневного листа прихода ГСМ",
+          "От кого поступили ГСМ"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Номер дневного листа прихода ГСМ | От кого поступили ГСМ | N п/п | Номер дневного листа прихода ГСМ | От кого поступили ГСМ\n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10632
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего принято ________________________________________ документов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10635
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Сдал ______________________ Принял ______________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10637
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "(должность, подпись) (должность, подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10638
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10640
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Подразделение, организация",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10643
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕЕСТР N _________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10645
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "сдачи расходных документов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10646
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "за ___________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10647
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10648
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00018",
+      "order": 18
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Номер дневного листа расхода ГСМ",
+          "Кому выдано ГСМ",
+          "N п/п",
+          "Номер дневного листа расхода ГСМ",
+          "Кому выдано ГСМ"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Номер дневного листа расхода ГСМ | Кому выдано ГСМ | N п/п | Номер дневного листа расхода ГСМ | Кому выдано ГСМ\n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10671
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего принято ________________________________________ документов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Сдал _______________________ Принял ______________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "(должность, подпись) (должность, подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10677
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.3",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "(титульный лист)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "КНИГА",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10683
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "остатков ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "на складе ГСМ ___________________ ОАО",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Начата \"__\" _____________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Окончена \"__\" _____________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10689
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.3",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10691
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "(второй и все последующие листы)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10693
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0.0.0.0.0.0.0.0.0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10694
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00032",
+      "order": 32
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Дата записи",
+          "Наименование ГСМ",
+          "Дата и номер акта снятия остатков",
+          "Числится по учетным данным на складе на _________ 200_ г., кг",
+          "Фактически, кг",
+          "Естественная убыль, кг",
+          "Погрешности средств измерений",
+          "Излишек",
+          "Недостача",
+          "Подписи",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "кг",
+          "цена, руб.",
+          "кг",
+          "цена, руб.",
+          "бухгалтер",
+          "начальник склада (кладовщик)"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 13,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Дата записи | Наименование ГСМ | Дата и номер акта снятия остатков | Числится по учетным данным на складе на _________ 200_ г., кг | Фактически, кг | Естественная убыль, кг | Погрешности средств измерений | Излишек | Недостача | Подписи |  |  | \n |  |  |  |  |  |  | кг | цена, руб. | кг | цена, руб. | бухгалтер | начальник склада (кладовщик)\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13\n |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10794
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Примечание. \"Книга остатков ГСМ\" ведется в финансовом отделе предприятий ГА.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10797
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Листы книги должны быть пронумерованы, прошнурованы и скреплены мастичной (сургучной) печатью.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10798
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.4",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10800
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "УТВЕРЖДАЮ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10802
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Заместитель начальника",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10803
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование предприятия)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10805
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (фамилия, и.о.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10807
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "\"__\" _______________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10809
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "АКТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10811
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "на определение количества авиатоплива, откачиваемого",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10812
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "из раздаточных рукавов топливозаправщиков (заправочных",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10813
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "агрегатов систем ЦЗС) и подлежащего учету при заправке ВС",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10814
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "Комиссия в составе: ___________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10816
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "(должность, фамилия, и., о.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10819
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "установила, что количество авиатоплива, откачиваемого из раздаточных",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10820
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "рукавов диаметрами d = мм (правый) и d = мм (левый), длиной",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10821
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "1 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10822
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "L = м и L = м, установленными _________________ на ТЗ (ЗА)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10823
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "1 2 (дата установки)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10824
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "_______________ составляет соответственно V = л и V = л и подлежит",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10825
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Гаражный номер 1 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10826
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "учету при оформлении требований на заправку воздушных судов по форме",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10827
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "N 1-ГСМ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10828
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "(подписи членов комиссии)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10831
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.5",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10833
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "(титульный лист)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10835
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "КНИГА N __________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10837
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "регистрации учетных документов _______________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10838
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "(служба, предприятие)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10839
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "Начата \"__\" _____________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10841
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "Окончена \"__\" _____________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10842
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "(второй лист и все последующие)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10844
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "СОДЕРЖАНИЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10846
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10847
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00067",
+      "order": 67
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование документов",
+          "Страница книги",
+          "Наименование документов",
+          "Страница книги",
+          "",
+          ""
+        ],
+        [
+          "",
+          "начальная",
+          "последующая",
+          "",
+          "начальная",
+          "последующая"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование документов | Страница книги | Наименование документов | Страница книги |  | \n | начальная | последующая |  | начальная | последующая\n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10880
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.6",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10883
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Наименование подразделения",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10886
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "ДНЕВНОЙ ЛИСТ N ____________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10888
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "расхода ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10889
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "за ________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10890
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10891
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00074",
+      "order": 74
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Кому выдано",
+          "Номер расходного требования",
+          "Наименование ГСМ",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "количество, кг",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Кому выдано | Номер расходного требования | Наименование ГСМ |  |  | \n |  |  |  |  | \n |  | количество, кг |  |  | \n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10929
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "ИТОГО: ________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10932
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение _____________________ документов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10934
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "Сдал техник по учету ______________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10936
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10937
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Принял гл. (ст.) бухгалтер ________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10939
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10940
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.7",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10942
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "КАРТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10944
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "учета ГСМ при техническом обслуживании",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10945
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "самолета _________ борт. N __________ по ___________ этапу",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10947
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "наработка ___________ часов _____________ в цехе N _______",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10948
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "1. УЧЕТ РАСХОДА ТОПЛИВА ПРИ РАБОТЕ АВИАТЕХНИКИ НА ЗЕМЛЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10950
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": ".7142857142858.4285714285716.1428571428573.857142857143.571428571429.285714285715.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10951
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00088",
+      "order": 88
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Дата",
+          "Время работы двигателей в час",
+          "N требования",
+          "Израсходовано ГСМ",
+          "Фамилия и., о. исполнителя",
+          "Основание запусков"
+        ],
+        [
+          "1.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 7,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Дата | Время работы двигателей в час | N требования | Израсходовано ГСМ | Фамилия и., о. исполнителя | Основание запусков\n1. |  |  |  |  |  | \n2. |  |  |  |  |  | \n3. |  |  |  |  |  | \n4. |  |  |  |  |  | \n5. |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11034
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Примечание: Запуск - опробование двигателей по вине промышленности",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11037
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "записывать отдельно (дефекты, бюллетени и пр.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11038
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "2. УЧЕТ ГСМ ПРИ ВЫПОЛНЕНИИ ТЕХОБСЛУЖИВАНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11040
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": ".375.75.125.5.875.25.625.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11041
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00093",
+      "order": 93
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Наименование ГСМ",
+          "Дата",
+          "N требования",
+          "Слито, кг",
+          "Заправлено, кг",
+          "Ф.И.О. исполнителя",
+          "Основание расходов"
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Наименование ГСМ | Дата | N требования | Слито, кг | Заправлено, кг | Ф.И.О. исполнителя | Основание расходов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11056
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "I",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11058
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "топливо",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11060
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Т-1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11061
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00097",
+      "order": 97
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "ТС-2",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "ТС-2 |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11106
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "II",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11108
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "масло",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11110
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00100",
+      "order": 100
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "МК-8",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "III",
+          "АМГ-10",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "масло ОКБ-122/4 (для ТХУ)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 7,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 7,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "МК-8 |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \nIII | АМГ-10 |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n | масло ОКБ-122/4 (для ТХУ) |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11235
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "Начальник (инженер) смены",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11238
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 35.8",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11240
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "ПОРЯДОК",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11242
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "ОПРЕДЕЛЕНИЯ КОЛИЧЕСТВА И УЧЕТА АВИАТОПЛИВА, ОТКАЧИВАЕМОГО",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11243
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "ИЗ РАЗДАТОЧНЫХ РУКАВОВ ТЗ И ЗА СИСТЕМ ЦЗС",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11244
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Определить полный объем авиатоплива, находящегося в раздаточном рукаве, по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11246
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "(л),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11248
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "где d и L - соответственно внутренний диаметр (мм) и длина (м) раздаточного рукава.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "Длина раздаточного рукава измеряется рулеткой с точностью до 0,5 см; внутренний диаметр берется из технической документации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11251
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Определить остаток авиатоплива в раздаточном рукаве после его откачки, для чего:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "2.1. размотать полностью с барабана ТЗ (ЗА) раздаточный рукав и при закрытом наконечнике нижней заправки (ННЗ) заполнить его авиатопливом под давлением, не превышающим рабочее;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "2.2. переключить соответствующие краны и насосом ТЗ (ЗА) откачать авиатопливо из раздаточного рукава;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "2.3. частично демонтировать ННЗ (как это делается при осмотре сеток-фильтров), слить остаток авиатоплива из раздаточного рукава в мерную емкость, имеющую шкалу с ценой деления не более 0,5 л, и определить его количество.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "Слив авиатоплива в мерную емкость через отверстие для отбора проб с ННЗ не допускается.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11256
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Значения полного объема и остатка авиатоплива в раздаточном рукаве определяется как среднее арифметическое трех измерений с оформлением результатов в произвольной форме на оборотной стороне акта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "При повторных определениях остатка авиатоплива после демонтажа ННЗ следует избегать образования в раздаточном рукаве воздушной пробки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Определить количество авиатоплива, откачиваемого из раздаточного рукава и подлежащего учету при оформлении требований по форме N 1-ГСМ, по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11259
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "(л),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11261
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "где - полный объем авиатоплива, находящегося в раздаточном рукаве;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11263
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "- остаток авиатоплива в раздаточном рукаве,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11264
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "и оформить акт в 2-х экземплярах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11265
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "Акты должны храниться в службах ГСМ и ССТ до изъятия раздаточного рукава из эксплуатации или изменения его длины.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11266
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Занести в формуляры ТЗ (ЗА) и в таблицу, находящуюся внутри кабины управления ТЗ (ЗА), дату установки, длину и диаметр раздаточного рукава, количество авиатоплива, подлежащее учету, номер и дату утверждения акта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11267
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "6. После заправки воздушного судна в требования по форме N 1-ГСМ записывать количество авиатоплива по показаниям счетчика-литромера ТЗ (ЗА) за вычетом количества авиатоплива, подлежащего учету.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11268
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "7. При изменении длины или установке на ТЗ (ЗА) нового раздаточного рукава заново определять количество авиатоплива, подлежащее учету с оформлением акта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11269
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Выборочный контроль за правильностью применения настоящего Порядка осуществлять ежемесячно действующей комиссией, о чем делается отметка в соответствующем акте.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11270
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "9. При выполнении работ, предусмотренных настоящим Порядком, необходимо соблюдать требования нормативных документов МГА по пожарной безопасности, охране труда и окружающей среды.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11271
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Некоторые расчетные значения полного объема авиатоплива, находящегося в раздаточных рукавах, применяемых в гражданской авиации, приведены в следующей таблице:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11272
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11273
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00130",
+      "order": 130
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Диаметр раздаточного рукава, мм",
+          "Длина раздаточного рукава, м",
+          "Объем авиатоплива в раздаточном рукаве, л"
+        ],
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "35",
+          "20",
+          "22,7"
+        ],
+        [
+          "50",
+          "20",
+          "39,3"
+        ],
+        [
+          "63",
+          "20",
+          "62,3"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Диаметр раздаточного рукава, мм | Длина раздаточного рукава, м | Объем авиатоплива в раздаточном рукаве, л\n1 | 2 | 3\n35 | 20 | 22,7\n50 | 20 | 39,3\n63 | 20 | 62,3",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11302
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "Примечание: Количество авиатоплива, подлежащее учету в раздаточных рукавах стационарных заправочных агрегатов систем ЦЗС, определяется комиссией без участия представителя ССТ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11305
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036_b_00132",
+      "order": 132
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "cbr_regulation_2022_11_24_809_p_a_0009",
+    "documentId": "cbr_regulation_2022_11_24_809_p",
+    "documentTitle": "План счетов (ЦБ №809-П)",
+    "number": "9",
+    "title": "Приложение № 7",
+    "versionId": "cbr_regulation_2022_11_24_809_p_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2022-11-24",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 7"
+    },
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к приложению к Положению Банка России"
+    },
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "\"О Плане счетов бухгалтерского"
+    },
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "учета для кредитных организаций"
+    },
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "и порядке его применения\""
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "f9b425cf3b13918ebfe91c3ccee4d624d9a6493319044b86e8afd50b72014aeb",
+        "paragraph": 36370
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к приложению к Положению Банка России",
+      "style": "Normal",
+      "source": {
+        "sha256": "f9b425cf3b13918ebfe91c3ccee4d624d9a6493319044b86e8afd50b72014aeb",
+        "paragraph": 36371
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "\"О Плане счетов бухгалтерского",
+      "style": "Normal",
+      "source": {
+        "sha256": "f9b425cf3b13918ebfe91c3ccee4d624d9a6493319044b86e8afd50b72014aeb",
+        "paragraph": 36373
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "учета для кредитных организаций",
+      "style": "Normal",
+      "source": {
+        "sha256": "f9b425cf3b13918ebfe91c3ccee4d624d9a6493319044b86e8afd50b72014aeb",
+        "paragraph": 36374
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "и порядке его применения\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "f9b425cf3b13918ebfe91c3ccee4d624d9a6493319044b86e8afd50b72014aeb",
+        "paragraph": 36375
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2022_11_24_809_p_a_0009_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "cbr_regulation_2022_11_24_809_p_a_0008",
+    "nextArticleId": "cbr_regulation_2022_11_24_809_p_a_0010"
+  }
+}

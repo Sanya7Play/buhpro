@@ -1,0 +1,138 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "20",
+    "title": "Приложение № 19",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 19"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РЕГИСТР НАЛОГОВОГО УЧЕТА ПО РАСХОДАМ НА ПРОИЗВОДСТВО И РЕАЛИЗАЦИЮ ПРОДУКЦИИ"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Вид расходов | Остаток на начало месяца, руб. | Расходы за месяц, руб. | Расходы, списанные за месяц, руб. | Остаток на конец месяца, руб.\nПрямые расходы - всего |  |  |  | \nВ т.ч.: |  |  |  | \nматериальные |  |  |  | \nна оплату труда |  |  |  | \nамортизация |  |  |  | \nКосвенные расходы - всего |  |  |  | \nИтого |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 19",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1747
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕГИСТР НАЛОГОВОГО УЧЕТА ПО РАСХОДАМ НА ПРОИЗВОДСТВО И РЕАЛИЗАЦИЮ ПРОДУКЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1749
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Вид расходов",
+          "Остаток на начало месяца, руб.",
+          "Расходы за месяц, руб.",
+          "Расходы, списанные за месяц, руб.",
+          "Остаток на конец месяца, руб."
+        ],
+        [
+          "Прямые расходы - всего",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "В т.ч.:",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "материальные",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "на оплату труда",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "амортизация",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Косвенные расходы - всего",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Вид расходов | Остаток на начало месяца, руб. | Расходы за месяц, руб. | Расходы, списанные за месяц, руб. | Остаток на конец месяца, руб.\nПрямые расходы - всего |  |  |  | \nВ т.ч.: |  |  |  | \nматериальные |  |  |  | \nна оплату труда |  |  |  | \nамортизация |  |  |  | \nКосвенные расходы - всего |  |  |  | \nИтого |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1791
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019",
+    "nextArticleId": ""
+  }
+}

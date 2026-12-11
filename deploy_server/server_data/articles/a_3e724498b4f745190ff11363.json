@@ -1,0 +1,294 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "23",
+    "title": "Приложение № 22",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 22"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СОХРАННАЯ РАСПИСКА"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "В соответствии с договором от _____________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "приняты нами от ___________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "на ответственное хранение нижеследующие горюче-смазочные материалы:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ".8.6.3999999999999.2.0.7999999999997.5999999999995.4.2.0.799999999999.599999999999.4.199999999999.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Количество мест | Авиабензин | Количество мест | Авиатопливо | Количество мест | Авиамасло |  |  |  |  |  |  |  |  | \n | марка и масса нетто, кг |  | марка и масса нетто, кг |  | марка и масса нетто, кг |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Руководитель ___________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "(подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Гл. (ст.) бухгалтер ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "(подпись)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 22",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4388
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СОХРАННАЯ РАСПИСКА",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4390
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с договором от _____________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4392
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "приняты нами от ___________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4393
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "на ответственное хранение нижеследующие горюче-смазочные материалы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4394
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ".8.6.3999999999999.2.0.7999999999997.5999999999995.4.2.0.799999999999.599999999999.4.199999999999.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4395
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Количество мест",
+          "Авиабензин",
+          "Количество мест",
+          "Авиатопливо",
+          "Количество мест",
+          "Авиамасло",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "марка и масса нетто, кг",
+          "",
+          "марка и масса нетто, кг",
+          "",
+          "марка и масса нетто, кг",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 15,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Количество мест | Авиабензин | Количество мест | Авиатопливо | Количество мест | Авиамасло |  |  |  |  |  |  |  |  | \n | марка и масса нетто, кг |  | марка и масса нетто, кг |  | марка и масса нетто, кг |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4496
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Руководитель ___________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4499
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4500
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Гл. (ст.) бухгалтер ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4502
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4503
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0024"
+  }
+}

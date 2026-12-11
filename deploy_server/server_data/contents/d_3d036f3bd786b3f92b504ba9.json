@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_21",
+    "title": "БМЦ Р-21/2011 «ОПЕРАТИВНЫЙ ОБМЕН ВАЛЮТЫ ДЛЯ…»",
+    "shortTitle": "ОПЕРАТИВНЫЙ ОБМЕН ВАЛЮТЫ ДЛЯ ОБЫЧНОЙ ДЕЯТЕЛЬНОСТИ",
+    "fullTitle": "Р-21 2011-КпР",
+    "currentVersionId": "bmc_r_21_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_21_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_21_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "5",
+    "title": "Приложение № 4",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 4"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ЖУРНАЛ УЧЕТА"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "топлива при перекачке по трубопроводу"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": ".5.0.5.0.5.0.5.0.5.0.5.0.5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Дата начала перекачки, приема и сдачи смен | Наименование ГСМ | Номер паспорта | Время замера параметров ГСМ и отбора проб | Прирельсовый и расходный склад | Прирельсовый склад ГСМ | Расходный склад ГСМ | Подпись лица, ответственного за перекачку, время начала и конца перекачки |  |  |  |  |  |  |  |  |  | \n |  |  |  | плотность ГСМ, т/м3 (кг/ дм3, г/см3) | температура ГСМ, °C | отбор средней пробы ГСМ (из резервуара (номер пробы)) | номер резервуара | уровень ГСМ в резервуаре, см | количество ГСМ в резервуаре, л. Подпись лица, определившего количество | давление в трубопроводе, МПА (кгс/ см2) | заключение о проверке наличия воды. Подпись проверившего лица | номер резервуара | уровень ГСМ в резервуаре, см | количество ГСМ в резервуаре, л. Подпись лица, определившего количество | давление в трубопроводе, МПА (кгс/ см2) | заключение о проверке наличия воды. Подпись проверившего лица | \n |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2799
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ЖУРНАЛ УЧЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2801
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "топлива при перекачке по трубопроводу",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2802
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0.5.0.5.0.5.0.5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2803
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Дата начала перекачки, приема и сдачи смен",
+          "Наименование ГСМ",
+          "Номер паспорта",
+          "Время замера параметров ГСМ и отбора проб",
+          "Прирельсовый и расходный склад",
+          "Прирельсовый склад ГСМ",
+          "Расходный склад ГСМ",
+          "Подпись лица, ответственного за перекачку, время начала и конца перекачки",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "плотность ГСМ, т/м3 (кг/ дм3, г/см3)",
+          "температура ГСМ, °C",
+          "отбор средней пробы ГСМ (из резервуара (номер пробы))",
+          "номер резервуара",
+          "уровень ГСМ в резервуаре, см",
+          "количество ГСМ в резервуаре, л. Подпись лица, определившего количество",
+          "давление в трубопроводе, МПА (кгс/ см2)",
+          "заключение о проверке наличия воды. Подпись проверившего лица",
+          "номер резервуара",
+          "уровень ГСМ в резервуаре, см",
+          "количество ГСМ в резервуаре, л. Подпись лица, определившего количество",
+          "давление в трубопроводе, МПА (кгс/ см2)",
+          "заключение о проверке наличия воды. Подпись проверившего лица",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 18,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Дата начала перекачки, приема и сдачи смен | Наименование ГСМ | Номер паспорта | Время замера параметров ГСМ и отбора проб | Прирельсовый и расходный склад | Прирельсовый склад ГСМ | Расходный склад ГСМ | Подпись лица, ответственного за перекачку, время начала и конца перекачки |  |  |  |  |  |  |  |  |  | \n |  |  |  | плотность ГСМ, т/м3 (кг/ дм3, г/см3) | температура ГСМ, °C | отбор средней пробы ГСМ (из резервуара (номер пробы)) | номер резервуара | уровень ГСМ в резервуаре, см | количество ГСМ в резервуаре, л. Подпись лица, определившего количество | давление в трубопроводе, МПА (кгс/ см2) | заключение о проверке наличия воды. Подпись проверившего лица | номер резервуара | уровень ГСМ в резервуаре, см | количество ГСМ в резервуаре, л. Подпись лица, определившего количество | давление в трубопроводе, МПА (кгс/ см2) | заключение о проверке наличия воды. Подпись проверившего лица | \n |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2900
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0005_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0004",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0006"
+  }
+}

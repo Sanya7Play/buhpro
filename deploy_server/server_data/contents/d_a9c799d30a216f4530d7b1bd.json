@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_47",
+    "title": "БМЦ Р-47/2014 «ВЫРУЧКА ОТ ПРОДАЖИ ПРОДУКЦИИ…»",
+    "shortTitle": "ВЫРУЧКА ОТ ПРОДАЖИ ПРОДУКЦИИ С ДЛИТЕЛЬНЫМ ЦИК- ЛОМ ИЗГОТОВЛЕНИЯ",
+    "fullTitle": "Р-47-2014-ОК Маш Выручка от продажи продукции ДЦИ",
+    "currentVersionId": "bmc_r_47_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_47_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_47_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

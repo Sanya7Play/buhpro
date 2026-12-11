@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "fts_order_2013_01_14_20_rtf_a_0001",
+    "documentId": "fts_order_2013_01_14_20_rtf",
+    "documentTitle": "Приказ ФТС №20.rtf",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "fts_order_2013_01_14_20_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2013-01-14",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "fts_order_2013_01_14_20_rtf_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "------------------------------------------------------------------"
+    },
+    {
+      "id": "fts_order_2013_01_14_20_rtf_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ФЕДЕРАЛЬНАЯ ТАМОЖЕННАЯ СЛУЖБА"
+    },
+    {
+      "id": "fts_order_2013_01_14_20_rtf_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "------------------------------------------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "4c7f7ccebb26a15c1e31c0c7cdaea5fdcde664c6c42b162b2f8f93345ea712b0",
+        "paragraph": 4
+      },
+      "numberingPrefix": "",
+      "id": "fts_order_2013_01_14_20_rtf_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ФЕДЕРАЛЬНАЯ ТАМОЖЕННАЯ СЛУЖБА",
+      "style": "Normal",
+      "source": {
+        "sha256": "4c7f7ccebb26a15c1e31c0c7cdaea5fdcde664c6c42b162b2f8f93345ea712b0",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "fts_order_2013_01_14_20_rtf_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "4c7f7ccebb26a15c1e31c0c7cdaea5fdcde664c6c42b162b2f8f93345ea712b0",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "fts_order_2013_01_14_20_rtf_a_0001_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "fts_order_2013_01_14_20_rtf_a_0002"
+  }
+}

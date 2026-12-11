@@ -1,0 +1,744 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005",
+    "documentId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906",
+    "documentTitle": "МР «расчете величины процентного риска по активам требованиям и о…»",
+    "number": "5",
+    "title": "Глава 4. Рекомендации по расчету величины ПРБП",
+    "versionId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 4. Рекомендации по расчету величины ПРБП"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "4.1. В расчет величины ПРБП кредитной организации (головной кредитной организации банковской группы) рекомендуется включать потоки денежных средств по активам (требованиям), определенные для каждого временного интервала в разрезе валют (драгоценных металлов) и представляющие собой сумму всех отнесенных к соответствующему временному интервалу потоков денежных средств, сформированных балансовыми и внебалансовыми активами (требованиями), и потоки денежных средств по обязательствам, определенные для каждого временного интервала в разрезе валют (драгоценных металлов) и представляющие собой сумму всех отнесенных к соответствующему временному интервалу потоков денежных средств, сформированных балансовыми и внебалансовыми обязательствами, по балансовым и внебалансовым инструментам, включаемым в расчет ПРБП с учетом пункта 1.6 настоящих Методических рекомендаций."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "4.2. Кредитной организации (головной кредитной организации банковской группы) рекомендуется осуществлять расчет величины ПРБП методом оценки ЭСК следующим образом."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "4.2.1. Для каждого временного интервала в разрезе валют (драгоценных металлов) и сценариев изменения процентных ставок рекомендуется определять величину дисконт-фактора по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "ДФ(k, сц, вал) - величина дисконт-фактора;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "РС(k, сц, вал) - значение расчетной ставки дисконтирования, определенное для временного интервала k, соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок в соответствии с главой 3 настоящих Методических рекомендаций;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "T - срок до середины временного интервала k в соответствии с графой 4 таблицы 1 приложения к настоящим Методическим рекомендациям."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "4.2.2. По каждой валюте (драгоценному металлу) для каждого сценария изменения процентных ставок рекомендуется определять величину изменения ЭСК по следующей формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "- величина изменения ЭСК для соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "ДФТ(k, 0, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и базовой ставки дисконтирования по требованиям;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "ДФТ(k, сц, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок по требованиям;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "ДФО(k, 0, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и базовой ставки дисконтирования по обязательствам;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "ДФО(k, сц, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок по обязательствам;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "ПТ(k, 0, вал) - поток денежных средств по требованиям, определенный для временного интервала k, валюты (драгоценного металла) вал и базовой ставки дисконтирования по требованиям;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "ПТ(k, сц, вал) - поток денежных средств по требованиям, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "ПО(k, 0, вал) - поток денежных средств по обязательствам, определенный для временного интервала k, валюты (драгоценного металла) вал и базовой ставки дисконтирования по обязательствам;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "ПО(k, сц, вал) - поток денежных средств по обязательствам, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "ИСО - величина изменения стоимости опционов, определенная в соответствии с подпунктом 4.2.3 настоящего пункта."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "4.2.3. По опционам, базисным (базовым) активом которых является процентная ставка или инструмент, подверженный процентному риску, и опционам, встроенным в частично стандартизируемые позиции, в том числе связанным с возможностью изменения срока уплаты и (или) величины процентных платежей и (или) платежей в счет погашения основного долга, рекомендуется осуществлять расчет величины изменения ЭСК, обусловленного потенциальным изменением справедливой стоимости опциона при изменении процентных ставок, а также при изменении волатильности справедливой стоимости базисного (базового) актива."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Стоимость опциона, рассчитываемая для каждого сценария изменения процентных ставок, рекомендуется определять с использованием метода определения стоимости опциона, установленного в учетной политике кредитной организации (головной кредитной организации банковской группы), или с использованием метода определения стоимости опциона, используемого при ценообразовании продукта, в который данный опцион встроен."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Для каждого опциона, включаемого в расчет ПРБП, изменение стоимости рекомендуется определять, как разницу между стоимостью опциона, рассчитанной для соответствующего сценария изменения процентных ставок с одновременным увеличением вмененной волатильности справедливой стоимости базисного (базового) актива на 25 процентов, и текущей стоимостью опциона, рассчитанной с использованием базовой ставки дисконтирования."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "В качестве данных для определения стоимости опциона, рассчитанной для каждого сценария изменения процентных ставок, в части значений процентных ставок рекомендуется использовать величины, определенные в соответствии с главой 3 настоящих Методических рекомендаций для рассматриваемого сценария изменения процентных ставок, величину вмененной волатильности справедливой стоимости базисного (базового) актива рекомендуется принимать равной величине, определенной в соответствии с абзацем третьим настоящего подпункта."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Совокупное изменение стоимости опционов, включаемых в расчет ПРБП, рекомендуется определять как разность между совокупным изменением стоимости проданных опционов и совокупным изменением стоимости приобретенных опционов."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "4.2.4. Величину ПРБП, рассчитанную методом оценки ЭСК, рекомендуется определять исходя из наибольшей величины изменения ЭСК по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "ПРБПэск - величина ПРБП, рассчитанная методом оценки ЭСК;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "сц - сценарий изменения процентных ставок;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "вал - наименование валюты (драгоценного металла);"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "- величина изменения ЭСК, определенная в соответствии с подпунктом 4.2.2 настоящего пункта."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "4.3. Кредитной организации (головной кредитной организации банковской группы) рекомендуется осуществлять расчет величины ПРБП методом оценки ЧПД по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "ПРБПЧПД - величина ПРБП, рассчитанная методом оценки ЧПД;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "ПТ(k, сц, вал) - поток денежных средств по требованиям, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "ПО(k, сц, вал) - поток денежных средств по обязательствам, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "ПСС(сц, вал) - величина параллельного сдвига кривой процентных ставок, определенная для сценария сц и валюты вал в соответствии с графой 2 таблицы 3 приложения к настоящим Методическим рекомендациям;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "знак(сц) - принимает значение 1 для сценария параллельного сдвига кривой процентных ставок вверх и -1 для сценария параллельного сдвига кривой процентных ставок вниз;"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "сц - сценарий параллельного сдвига кривой процентных ставок вверх или параллельного сдвига кривой процентных ставок вниз."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "T(k) - срок до середины временного интервала k в соответствии с графой 4 таблицы 1 приложения к настоящим Методическим рекомендациям."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 4. Рекомендации по расчету величины ПРБП",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 216
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "4.1. В расчет величины ПРБП кредитной организации (головной кредитной организации банковской группы) рекомендуется включать потоки денежных средств по активам (требованиям), определенные для каждого временного интервала в разрезе валют (драгоценных металлов) и представляющие собой сумму всех отнесенных к соответствующему временному интервалу потоков денежных средств, сформированных балансовыми и внебалансовыми активами (требованиями), и потоки денежных средств по обязательствам, определенные для каждого временного интервала в разрезе валют (драгоценных металлов) и представляющие собой сумму всех отнесенных к соответствующему временному интервалу потоков денежных средств, сформированных балансовыми и внебалансовыми обязательствами, по балансовым и внебалансовым инструментам, включаемым в расчет ПРБП с учетом пункта 1.6 настоящих Методических рекомендаций.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 218
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2. Кредитной организации (головной кредитной организации банковской группы) рекомендуется осуществлять расчет величины ПРБП методом оценки ЭСК следующим образом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 219
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2.1. Для каждого временного интервала в разрезе валют (драгоценных металлов) и сценариев изменения процентных ставок рекомендуется определять величину дисконт-фактора по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 220
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 224
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "ДФ(k, сц, вал) - величина дисконт-фактора;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 225
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "РС(k, сц, вал) - значение расчетной ставки дисконтирования, определенное для временного интервала k, соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок в соответствии с главой 3 настоящих Методических рекомендаций;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 226
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "T - срок до середины временного интервала k в соответствии с графой 4 таблицы 1 приложения к настоящим Методическим рекомендациям.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 227
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2.2. По каждой валюте (драгоценному металлу) для каждого сценария изменения процентных ставок рекомендуется определять величину изменения ЭСК по следующей формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 228
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 232
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "- величина изменения ЭСК для соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 233
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "ДФТ(k, 0, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и базовой ставки дисконтирования по требованиям;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 234
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "ДФТ(k, сц, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок по требованиям;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 235
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "ДФО(k, 0, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и базовой ставки дисконтирования по обязательствам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 236
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "ДФО(k, сц, вал) - величина дисконт-фактора, определенная для временного интервала k, соответствующей валюты (драгоценного металла) и сценария изменения процентных ставок по обязательствам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 237
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "ПТ(k, 0, вал) - поток денежных средств по требованиям, определенный для временного интервала k, валюты (драгоценного металла) вал и базовой ставки дисконтирования по требованиям;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 238
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "ПТ(k, сц, вал) - поток денежных средств по требованиям, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 239
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО(k, 0, вал) - поток денежных средств по обязательствам, определенный для временного интервала k, валюты (драгоценного металла) вал и базовой ставки дисконтирования по обязательствам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 240
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО(k, сц, вал) - поток денежных средств по обязательствам, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 241
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "ИСО - величина изменения стоимости опционов, определенная в соответствии с подпунктом 4.2.3 настоящего пункта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 242
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2.3. По опционам, базисным (базовым) активом которых является процентная ставка или инструмент, подверженный процентному риску, и опционам, встроенным в частично стандартизируемые позиции, в том числе связанным с возможностью изменения срока уплаты и (или) величины процентных платежей и (или) платежей в счет погашения основного долга, рекомендуется осуществлять расчет величины изменения ЭСК, обусловленного потенциальным изменением справедливой стоимости опциона при изменении процентных ставок, а также при изменении волатильности справедливой стоимости базисного (базового) актива.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 243
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость опциона, рассчитываемая для каждого сценария изменения процентных ставок, рекомендуется определять с использованием метода определения стоимости опциона, установленного в учетной политике кредитной организации (головной кредитной организации банковской группы), или с использованием метода определения стоимости опциона, используемого при ценообразовании продукта, в который данный опцион встроен.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 244
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Для каждого опциона, включаемого в расчет ПРБП, изменение стоимости рекомендуется определять, как разницу между стоимостью опциона, рассчитанной для соответствующего сценария изменения процентных ставок с одновременным увеличением вмененной волатильности справедливой стоимости базисного (базового) актива на 25 процентов, и текущей стоимостью опциона, рассчитанной с использованием базовой ставки дисконтирования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 245
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "В качестве данных для определения стоимости опциона, рассчитанной для каждого сценария изменения процентных ставок, в части значений процентных ставок рекомендуется использовать величины, определенные в соответствии с главой 3 настоящих Методических рекомендаций для рассматриваемого сценария изменения процентных ставок, величину вмененной волатильности справедливой стоимости базисного (базового) актива рекомендуется принимать равной величине, определенной в соответствии с абзацем третьим настоящего подпункта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 246
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Совокупное изменение стоимости опционов, включаемых в расчет ПРБП, рекомендуется определять как разность между совокупным изменением стоимости проданных опционов и совокупным изменением стоимости приобретенных опционов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 247
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2.4. Величину ПРБП, рассчитанную методом оценки ЭСК, рекомендуется определять исходя из наибольшей величины изменения ЭСК по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 248
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРБПэск - величина ПРБП, рассчитанная методом оценки ЭСК;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "сц - сценарий изменения процентных ставок;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "вал - наименование валюты (драгоценного металла);",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "- величина изменения ЭСК, определенная в соответствии с подпунктом 4.2.2 настоящего пункта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 256
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "4.3. Кредитной организации (головной кредитной организации банковской группы) рекомендуется осуществлять расчет величины ПРБП методом оценки ЧПД по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 263
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРБПЧПД - величина ПРБП, рассчитанная методом оценки ЧПД;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 264
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "ПТ(k, сц, вал) - поток денежных средств по требованиям, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 265
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО(k, сц, вал) - поток денежных средств по обязательствам, определенный для временного интервала k, валюты (драгоценного металла) вал и сценария изменения процентных ставок сц;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 266
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "ПСС(сц, вал) - величина параллельного сдвига кривой процентных ставок, определенная для сценария сц и валюты вал в соответствии с графой 2 таблицы 3 приложения к настоящим Методическим рекомендациям;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 267
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "знак(сц) - принимает значение 1 для сценария параллельного сдвига кривой процентных ставок вверх и -1 для сценария параллельного сдвига кривой процентных ставок вниз;",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 268
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "сц - сценарий параллельного сдвига кривой процентных ставок вверх или параллельного сдвига кривой процентных ставок вниз.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 269
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "T(k) - срок до середины временного интервала k в соответствии с графой 4 таблицы 1 приложения к настоящим Методическим рекомендациям.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 270
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005_b_00040",
+      "order": 40
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0004",
+    "nextArticleId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006"
+  }
+}

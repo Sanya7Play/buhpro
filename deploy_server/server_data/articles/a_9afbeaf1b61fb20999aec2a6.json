@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0009",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "9",
+    "title": "IV. Уход за посевами: прореживание, междурядная обработка, окучивание, борьба с болезнями и вредителями, полив, орошение и др.",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "IV. Уход за посевами: прореживание, междурядная обработка, окучивание, борьба с болезнями и вредителями, полив, орошение и др."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "IV. Уход за посевами: прореживание, междурядная обработка, окучивание, борьба с болезнями и вредителями, полив, орошение и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 422
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0009_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0008",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0010"
+  }
+}

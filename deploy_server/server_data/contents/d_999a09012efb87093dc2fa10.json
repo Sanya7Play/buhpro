@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_7_2017_07_20_is_uchet_7",
+    "title": "Минфин ИС-учет-7",
+    "shortTitle": "Нормы данного Федерального закона вступают в силу с 19 июля 2017 г.",
+    "fullTitle": "Информационное сообщение Минфина РФ от 20.07.2017 N ИС УЧЕТ-7 О консолидированной финансовой",
+    "currentVersionId": "minfin_is_uchet_7_2017_07_20_is_uchet_7_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_7_2017_07_20_is_uchet_7_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_7_2017_07_20_is_uchet_7_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

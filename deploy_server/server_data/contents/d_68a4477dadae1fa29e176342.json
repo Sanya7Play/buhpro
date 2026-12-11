@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "minfin_letter_1992_07_24_59",
+    "title": "Письмо Минфин №59",
+    "shortTitle": "О рекомендациях по применению учетных регистров бухгалтерского учета на предприятиях",
+    "fullTitle": "О РЕКОМЕНДАЦИЯХ ПО ПРИМЕНЕНИЮ УЧЕТНЫХ РЕГИСТРОВ БУХГАЛТЕРСКОГО УЧЕТА НА ПРЕДПРИЯТИЯХ",
+    "currentVersionId": "minfin_letter_1992_07_24_59_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_1992_07_24_59_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_1992_07_24_59_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_1992_07_24_59_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_1992_07_24_59_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2112 @@
+{
+  "article": {
+    "id": "minfin_letter_0127_16_62_ab_a_0012",
+    "documentId": "minfin_letter_0127_16_62_ab",
+    "documentTitle": "Письмо Минфин №АБ",
+    "number": "12",
+    "title": "Приложение № 10",
+    "versionId": "minfin_letter_0127_16_62_ab_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "0127-16-62",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 10"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СМЕТА ЗАТРАТ НА ПРОИЗВОДСТВО"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "(в тыс. руб.)"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "┌───┬──────────────────────────┬───┬─────────────────────────────┐"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "│ N │ Содержание затрат │По │ По плану на 19__ год │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│п/п│ │от-├─────┬───────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│ │ │че-│всего│в том числе по кварта- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ │ │ту │ │лам │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │ │за │ ├─────┬─────┬─────┬─────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ │ │год│ │ I │ II │ III │ IV │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "├───┼──────────────────────────┼───┼─────┼─────┼─────┼─────┼─────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│1 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│2 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│3 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│4 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│5 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│6 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│7 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│8 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│9 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "│10 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│11 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│12 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│13 │Итого затрат на производ- │- │16174│3850 │4100 │4300 │3924 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│ │ство │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│14 │Затраты на работы и услу- │- │224 │62 │50 │50 │62 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│ │ги, не включаемые в вало- │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│ │вую продукцию │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│14а│в том числе возмещаемые за│- │50 │13 │12 │12 │13 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│ │счет фонда освоения новой │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│ │техники │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "│15 │Изменение остатков расхо- │- │+140 │- │- │- │+140 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "│ │дов будущих периодов │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│16 │Изменение себестоимости │- │- │- │- │- │- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│ │остатков незавершенного │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│ │производства, полуфабрика-│ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│ │тов, инструментов и прис- │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "│ │пособлений собственной │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "│ │выработки, не включаемых в│ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "│ │валовую продукцию (для │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "│ │предприятий, где по дейст-│ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│ │вующим положениям измене- │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ │ния остатков незавершенно-│ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│ │го производства в валовую │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "│ │продукцию не включаются) │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│17 │Изменение остатков резер- │- │- │- │- │- │- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│ │вов предстоящих расходов │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│18 │Себестоимость валовой про-│- │15810│3700 │4050 │4250 │3722 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "│ │дукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "│19 │Списание себестоимости ос-│- │+902 │+225 │+225 │+225 │+227 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "│ │татков незавершенного про-│ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "│ │изводства и инструментов │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "│ │собственной выработки │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "│20 │Производственная себесто- │- │14908│3563 │3825 │4025 │3495 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "│ │имость товарной продукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "│21 │Непроизводственные расходы│- │460 │100 │115 │130 │115 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "│22 │Полная себестоимость то- │- │15368│3663 │3940 │4159 │3610 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "│ │варной продукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│22а│в т.ч. повышенные затраты │- │10 │- │- │5 │5 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│ │первого года массового │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "│ │производства, возмещаемые │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "│ │за счет фонда освоения но-│ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "│ │вой техники │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│23 │Товарная продукция │- │16600│3950 │4250 │4500 │3900 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "│24 │Прибыли (+), убытки (-) │- │1232 │+287 │+310 │+345 │+290 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│ │от производства товарной │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "│ │продукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "│25 │Затраты на один рубль то- │- │92,58│92,73│92,71│92,33│92,56│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "│ │варной продукции в коп. │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "│26 │Изменение себестоимости │- │-15 │- │- │- │-15 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "│ │остатков нереализованной │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "│ │продукции (на складе и │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "│ │отгруженных) │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│27 │Прочие затраты, не включа-│- │- │- │- │- │- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│ │емые в себестоимость реа- │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "│ │лизуемой продукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "│28 │Себестоимость реализуемой │- │15343│3663 │3940 │4150 │3590 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "│ │товарной продукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "│29 │Реализуемая продукция │- │16535│3934 │4234 │4483 │3884 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "│30 │Прибыль (+), убытки (-) от│- │+1192│+271 │+294 │+333 │+294 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "│ │реализации продукции │ │ │ │ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "└───┴──────────────────────────┴───┴─────┴─────┴─────┴─────┴─────┘"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "Примечание. На предприятиях, где повышенные затраты первого года массового или серийного производства осваиваемых изделий возмещаются за счет средств фонда освоения новой техники:"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "а) после строки 22 \"Полная себестоимость товарной продукции\" приводится строка 22а \"в том числе повышенные затраты первого года массового производства, возмещаемые за счет фонда освоения новой техники\";"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "б) себестоимость реализуемой продукции равна полной себестоимости товарной продукции (стр. 22) за вычетом повышенных расходов, возмещаемых за счет фонда освоения новой техники и других затрат, не входящих в себестоимость реализованной продукции, плюс (минус) увеличение (уменьшение) себестоимости остатков нереализованной продукции."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 10",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2868
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СМЕТА ЗАТРАТ НА ПРОИЗВОДСТВО",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2870
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "(в тыс. руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2872
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───┬──────────────────────────┬───┬─────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2873
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "│ N │ Содержание затрат │По │ По плану на 19__ год │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2874
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│п/п│ │от-├─────┬───────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2875
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │че-│всего│в том числе по кварта- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2876
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ту │ │лам │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2877
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │за │ ├─────┬─────┬─────┬─────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2878
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │год│ │ I │ II │ III │ IV │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2879
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┼──────────────────────────┼───┼─────┼─────┼─────┼─────┼─────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2880
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│1 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2881
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2882
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│2 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2883
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2884
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│3 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2885
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2886
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│4 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2887
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2888
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│5 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2889
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2890
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│6 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2891
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2892
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│7 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2893
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2894
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│8 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2895
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2896
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│9 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2897
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2898
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "│10 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2899
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2900
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│11 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2901
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2902
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│12 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2903
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2904
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│13 │Итого затрат на производ- │- │16174│3850 │4100 │4300 │3924 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2905
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ство │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2906
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2907
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│14 │Затраты на работы и услу- │- │224 │62 │50 │50 │62 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2908
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ги, не включаемые в вало- │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2909
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │вую продукцию │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2910
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2911
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│14а│в том числе возмещаемые за│- │50 │13 │12 │12 │13 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2912
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │счет фонда освоения новой │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2913
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │техники │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2914
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2915
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "│15 │Изменение остатков расхо- │- │+140 │- │- │- │+140 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2916
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │дов будущих периодов │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2917
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2918
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│16 │Изменение себестоимости │- │- │- │- │- │- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2919
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │остатков незавершенного │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2920
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │производства, полуфабрика-│ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2921
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │тов, инструментов и прис- │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2922
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │пособлений собственной │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2923
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │выработки, не включаемых в│ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2924
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │валовую продукцию (для │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2925
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │предприятий, где по дейст-│ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2926
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │вующим положениям измене- │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2927
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ния остатков незавершенно-│ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2928
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │го производства в валовую │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2929
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукцию не включаются) │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2930
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2931
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│17 │Изменение остатков резер- │- │- │- │- │- │- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2932
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │вов предстоящих расходов │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2933
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2934
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│18 │Себестоимость валовой про-│- │15810│3700 │4050 │4250 │3722 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2935
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │дукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2936
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2937
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "│19 │Списание себестоимости ос-│- │+902 │+225 │+225 │+225 │+227 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2938
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │татков незавершенного про-│ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2939
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │изводства и инструментов │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2940
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │собственной выработки │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2941
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2942
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "│20 │Производственная себесто- │- │14908│3563 │3825 │4025 │3495 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2943
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │имость товарной продукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2944
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2945
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "│21 │Непроизводственные расходы│- │460 │100 │115 │130 │115 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2946
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2947
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "│22 │Полная себестоимость то- │- │15368│3663 │3940 │4159 │3610 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2948
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │варной продукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2949
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2950
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│22а│в т.ч. повышенные затраты │- │10 │- │- │5 │5 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2951
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │первого года массового │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2952
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │производства, возмещаемые │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2953
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │за счет фонда освоения но-│ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2954
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │вой техники │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2955
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2956
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│23 │Товарная продукция │- │16600│3950 │4250 │4500 │3900 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2957
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2958
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "│24 │Прибыли (+), убытки (-) │- │1232 │+287 │+310 │+345 │+290 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2959
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │от производства товарной │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2960
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2961
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2962
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "│25 │Затраты на один рубль то- │- │92,58│92,73│92,71│92,33│92,56│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2963
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │варной продукции в коп. │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2964
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2965
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "│26 │Изменение себестоимости │- │-15 │- │- │- │-15 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2966
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │остатков нереализованной │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2967
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукции (на складе и │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2968
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │отгруженных) │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2969
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2970
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│27 │Прочие затраты, не включа-│- │- │- │- │- │- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2971
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │емые в себестоимость реа- │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2972
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │лизуемой продукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2973
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2974
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "│28 │Себестоимость реализуемой │- │15343│3663 │3940 │4150 │3590 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2975
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │товарной продукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2976
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2977
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "│29 │Реализуемая продукция │- │16535│3934 │4234 │4483 │3884 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2978
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2979
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "│30 │Прибыль (+), убытки (-) от│- │+1192│+271 │+294 │+333 │+294 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2980
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │реализации продукции │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2981
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "└───┴──────────────────────────┴───┴─────┴─────┴─────┴─────┴─────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2982
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "Примечание. На предприятиях, где повышенные затраты первого года массового или серийного производства осваиваемых изделий возмещаются за счет средств фонда освоения новой техники:",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2984
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "а) после строки 22 \"Полная себестоимость товарной продукции\" приводится строка 22а \"в том числе повышенные затраты первого года массового производства, возмещаемые за счет фонда освоения новой техники\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2985
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "б) себестоимость реализуемой продукции равна полной себестоимости товарной продукции (стр. 22) за вычетом повышенных расходов, возмещаемых за счет фонда освоения новой техники и других затрат, не входящих в себестоимость реализованной продукции, плюс (минус) увеличение (уменьшение) себестоимости остатков нереализованной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2986
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0012_b_00116",
+      "order": 116
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_letter_0127_16_62_ab_a_0011",
+    "nextArticleId": "minfin_letter_0127_16_62_ab_a_0013"
+  }
+}

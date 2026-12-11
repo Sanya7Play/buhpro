@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_38_2022_03_25_is_uchet_38",
+    "title": "Минфин ИС-учет-38",
+    "shortTitle": "Утверждена Программа разработки федеральных стандартов бухгалтерского учета на 2022 - 2026 гг.",
+    "fullTitle": "Информационное сообщение Минфина РФ от 25.03.2022 N ИС УЧЕТ-38 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_38_2022_03_25_is_uchet_38_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_38_2022_03_25_is_uchet_38_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_38_2022_03_25_is_uchet_38_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

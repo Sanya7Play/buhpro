@@ -1,0 +1,204 @@
+{
+  "article": {
+    "id": "bmc_r_19_a_0001",
+    "documentId": "bmc_r_19",
+    "documentTitle": "БМЦ Р-19/2011 «РЕЗЕРВ ДЛЯ ЗАПАСОВ ПО…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "bmc_r_19_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2011-02-25",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "bmc_r_19_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Разработана"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Некоммерческой организацией"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ФОНД «НРБУ «БМЦ»"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Принята Комитетом по рекомендациям 2011-02-25"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "РЕКОМЕНДАЦИЯ Р-19/2011 КпР"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "«РЕЗЕРВ ДЛЯ ЗАПАСОВ ПО ЗАКЛЮЧЕННЫМ ДОГОВОРАМ»"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ОПИСАНИЕ ПРОБЛЕМЫ"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Обязана ли организация создавать резерв под обесценение товаров или готовой продукции, по которым уже заключены договоры продажи, но которые ещё не отгружены покупателю, либо уже отгружены, но право собственности ещё не перешло?"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "РЕШЕНИЕ"
+    },
+    {
+      "id": "bmc_r_19_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "1. Если по состоянию на отчётную дату организация заключила договор на продажу товаров или готовой продукции, по цене ниже их балансовой стоимости, выручка по которому ещё не признана, то организация создаёт резерв под снижение стоимости материальных ценностей на разницу между балансовой стоимостью и ценой продажи указанных запасов. При этом не имеет значения факт отгрузки этих запасов покупателю."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Разработана",
+      "style": "afb",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Некоммерческой организацией",
+      "style": "afb",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ФОНД «НРБУ «БМЦ»",
+      "style": "",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Принята Комитетом по рекомендациям 2011-02-25",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕКОМЕНДАЦИЯ Р-19/2011 КпР",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "«РЕЗЕРВ ДЛЯ ЗАПАСОВ ПО ЗАКЛЮЧЕННЫМ ДОГОВОРАМ»",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 13
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ОПИСАНИЕ ПРОБЛЕМЫ",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Обязана ли организация создавать резерв под обесценение товаров или готовой продукции, по которым уже заключены договоры продажи, но которые ещё не отгружены покупателю, либо уже отгружены, но право собственности ещё не перешло?",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕШЕНИЕ",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_19_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Если по состоянию на отчётную дату организация заключила договор на продажу товаров или готовой продукции, по цене ниже их балансовой стоимости, выручка по которому ещё не признана, то организация создаёт резерв под снижение стоимости материальных ценностей на разницу между балансовой стоимостью и ценой продажи указанных запасов. При этом не имеет значения факт отгрузки этих запасов покупателю.",
+      "style": "af9",
+      "source": {
+        "sha256": "83bddccccde8ba670163ba53e980b516bf95bb3144476f39553f5c81d02fae1c",
+        "paragraph": 21
+      },
+      "numberingPrefix": "1.",
+      "id": "bmc_r_19_a_0001_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": ""
+  }
+}

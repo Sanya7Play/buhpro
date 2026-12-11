@@ -1,0 +1,3167 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd",
+    "documentTitle": "МР «Инструкция по планированию, учету и калькулированию себестоим…»",
+    "number": "2",
+    "title": "Приложение № 1",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "МЕТОДИКА РАСЧЕТА СЕБЕСТОИМОСТИ ПО ТЕХНИКО - ЭКОНОМИЧЕСКИМ ФАКТОРАМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "1. Под факторами снижения (повышения) себестоимости понимаются такие изменения в условиях производственной деятельности предприятия, которые оказывают влияние на абсолютную величину издержек производства и на уровень затрат на рубль товарной продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "2. Расчет себестоимости продукции по технико - экономическим факторам может проводиться по следующей схеме:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "определяются затраты базового года на рубль товарной продукции или себестоимость единицы продукции (базовым уровнем затрат являются затраты предшествующего периода);"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "путем умножения затрат базового периода на объем товарной продукции планируемого периода (или на количество товарной продукции в натуральном выражении) подсчитывается ее себестоимость при сохранении условий производства и реализации продукции базового периода (без учета влияния на цены повышения качества продукции и других условий);"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "определяется снижение (повышение) затрат, включаемых в себестоимость продукции, обусловленное влиянием отдельных технико - экономических факторов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "3. Влияние на изменение себестоимости продукции определяется по следующим группам факторов:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "3.1. Повышение технического уровня производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Внедрение новой прогрессивной технологии, механизация и автоматизация производственных процессов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Совершенствование применяемой техники и технологии производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Улучшение использования и применение новых видов материалов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Прочие факторы, повышающие технический уровень производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "3.2. Улучшение организации производства и труда."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Совершенствование управления и организации производства, сокращение затрат на управление."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Улучшение организации труда (специализация ремонтных работ, совмещение профессий)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Улучшение использования основных фондов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Улучшение материально - технического снабжения и использования материальных ресурсов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Ликвидация излишних затрат и потерь."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Прочие факторы, повышающие уровень организации производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "3.3. Изменение объема, структуры и размещения производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Снижение затрат в результате роста объема производства: относительное сокращение условно - постоянных расходов (кроме амортизации)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Относительное сокращение амортизационных отчислений."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Изменение структуры (номенклатуры и ассортимента) продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Изменение размещения производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "3.4. Улучшение использования природных ресурсов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Изменение состава и качества природного сырья."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Изменение объемов подготовительных работ при добыче природного сырья."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Изменение способов добычи природного сырья."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Другие природные условия."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "3.5. Развитие производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Ввод и освоение новых предприятий и производств."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Подготовка и освоение производства на действующих предприятиях."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Прочие факторы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "4. При определении экономии, обусловленной действием всех технико - экономических факторов (кроме изменения объема производимой продукции и использования основных фондов), учитывается снижение только переменных, прямо пропорциональных объему производства расходов. Относительная (в расчете на 1 рубль товарной продукции) экономия условно - постоянных расходов и амортизационных отчислений рассматриваются как результат увеличения (уменьшения) объема производимой продукции и улучшения использования основных фондов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Влияние каждого из технико - экономических факторов на уровень затрат на производство определяется путем расчетов по приведенной далее методике."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "5. Экономия, обусловленная повышением уровня техники и организации производства, определяется с учетом времени проведения соответствующих мероприятий. Если намеченное в плане мероприятие проводится не с начала года, то в расчете отражается только часть эффекта, полученного за период с начала внедрения мероприятия до конца года. Если мероприятие внедрено в базовом периоде, то в планируемом периоде должна быть учтена переходящая экономия от проведения мероприятий в базовом периоде."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Эта экономия равна разнице между величиной переменных затрат на единицу продукции в базовом периоде и их величиной после проведения организационно - технических мероприятий, умноженной на объем производства соответствующих видов продукции в планируемом периоде."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Формула:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Эг = | (Зб - з1) | x Пп,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Зб - среднегодовые переменные затраты на единицу продукции в базовом периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "з1 - переменные затраты на единицу продукции после проведения организационно - технических мероприятий;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "Пп - объем продукции, производимой в планируемом периоде после проведения организационно - технических мероприятий."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "6. Основой для расчета экономии текущих затрат, обусловленной механизацией и автоматизацией производственных процессов, внедрением передовой технологии и автоматизированных производственных систем управления, является график внедрения достижений науки и техники в производство. Все другие технические мероприятия рассматриваются как модернизация и улучшение эксплуатации применяемой техники и технологии производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "Сумма экономии от снижения себестоимости в результате внедрения в производство достижений науки и техники и осуществления других организационно - технических мероприятий складывается в основном из уменьшения расходов материальных ресурсов и затрат на оплату труда."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "Учитывается также изменение амортизационных отчислений, связанное с использованием основных фондов новой техники."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "7. Величина экономии (удорожания) по каждому из факторов определяется комплексно, по всем видам (элементам) затрат, а общее изменение каждого вида затрат является суммой результатов действия многих факторов. Поэтому при расчетах влияния каждого технико - экономического фактора необходимо использовать показатели экономии материальных ресурсов, затрат на оплату труда, связанных с влиянием только конкретного фактора. Такие показатели имеются в плане мероприятий по экономии материальных ресурсов и в расчете производительности труда по факторам, группировка которых должна соответствовать группировке факторов изменения себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "8. Экономия от снижения материальных затрат в связи с изменением норм расхода под влиянием факторов повышения технического уровня производства 77определяется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "Э = | (Н0 - Н1) | x Цс x П"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Н0 и Н1 - норма расхода сырья, материалов, топлива, энергии на единицу продукции до и после проведения соответствующего мероприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Цс - цена (себестоимость) единицы ресурса до проведения мероприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "П - количество продукции, выпускаемой с момента проведения мероприятия до конца года."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Экономия отдельных видов сырья, материалов, топлива и энергии определяется путем расчета влияния каждого фактора из группы повышения технического уровня производства на изменение норм расхода материальных ресурсов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "9. Экономия, получаемая в результате внедрения новых видов и замены потребляемых материалов, топлива и энергии, должна отражать результаты применения более экономичных видов материальных ресурсов (внедрение заменителей, прогрессивных материалов и др.). Она складывается из уменьшения затрат, обусловленных изменением структуры потребляемых материалов, топлива, энергии и влияния изменения средних цен на эти ресурсы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Величина уменьшения затрат на производство за счет изменения структуры потребляемых материальных ресурсов определяется исходя из средних цен каждого вида сырья, материалов, топлива и энергии, сложившихся в базовом периоде."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Влияние изменения цен подсчитывается путем умножения разницы в средних ценах того или иного вида материальных ресурсов (например, разница в средней цене 1 т условного топлива) в планируемом и базовом году на объем потребления этого вида ресурсов в планируемом периоде. В составе этого фактора определяется воздействие на себестоимость только тех изменений в структуре сырья, материалов, топлива и энергии, которые не связаны с увеличением или уменьшением объема производства отдельных видов продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "Если использование новых видов или замена потребляемых материалов, топлива и энергии осуществлены в результате внедрения организационно - технических мероприятий, то экономия может быть показана по фактору \"Повышение технического уровня производства\"."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "10. Экономия от уменьшения расходов на оплату труда и отчислений на социальное и медицинское страхование в результате снижения трудоемкости продукции, как правило, определяется исходя из численности и среднемесячной оплаты высвобождающихся работников (соответствующих категорий) по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Эт = Ч x От x (1 + | Г | ) x М,\n | 100 | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "Ч - количество высвобождающихся работников;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "От - среднемесячная оплата труда данной категории работников в базовом периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "Г - установленный процент отчислений в общественные фонды на социальные нужды в базовом периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "М - число месяцев с момента проведения мероприятия до конца планируемого периода."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "11. При определении экономии по фактору \"совершенствование управления производством\" учитывается эффективность таких мероприятий, как укрупнение цехов и участков, внедрение бесцеховой структуры управления, арендного и коллективного подряда, рациональное изменение структуры рудоуправлений и цехов, внедрение автоматизированных систем управления производством и др. Путем осуществления указанных мероприятий, наряду с совершенствованием управления достигается экономия по оплате труда и отчислениям в общественные фонды на социальные нужды."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "12. По фактору \"изменение материально - технического снабжения\" отражается влияние условий материально - технического снабжения на величину транспортно - заготовительных расходов, а также на структуру, качество и средние цены поставляемых материальных ресурсов. При этом подсчитывается эффективность мероприятий, обеспечивающих снижение транспортно - заготовительных расходов в результате сокращения расстояний и улучшения способов доставки, сокращения заготовительно - складских расходов, а также влияние объективных факторов, повышающих стоимость транспортно - заготовительных расходов при доставке соответствующих материалов. При этом составляются отдельные расчеты экономии или удорожания перевозок важнейших грузов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Изменение качества и структуры поставляемых материальных ресурсов учитывается по двум составляющим:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "влияние изменения качества поставляемых материальных ресурсов определяется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "ДЕЛЬТА З = | (Нб x Цб - Нп x Цп) | x Пп,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "ДЕЛЬТА З - сумма изменения затрат;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Нб и Нп - норма расхода материальных ресурсов в базовом и плановом периоде в соответствии с их качеством;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "Цб и Цп - цена единицы материальных ресурсов в базовом и плановом периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "Пп - объем продукции в плановом периоде, для которой предназначены указанные материальные ресурсы;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "влияние изменения структуры поставляемых материальных ресурсов на их стоимость определяется по методике, предусмотренной в пункте 9."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "При этом необходимо проследить, чтобы влияние изменений структуры и качества поставляемых материальных ресурсов на их стоимость не было учтено повторно, например, по фактору \"повышение технического уровня производства\"."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "13. В расчетах влияния изменения объема и структуры производимой продукции выделяются следующие основные факторы:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "относительное изменение условно - постоянных расходов (кроме амортизации), обусловленное изменением объема производимой продукции;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "степень использования основных производственных фондов и связанное с этим относительное изменение амортизационных отчислений;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "изменение структуры (номенклатуры и ассортимента) продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "Изменение объема производимой продукции ведет к относительному (в расчете на 1 рубль или единицу товарной продукции) изменению условно - постоянных расходов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "Амортизация и ремонтный фонд (где он создан) относятся к условно - постоянным расходам, но относительное изменение этих затрат определяется путем расчета отдельных факторов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "Величина относительного сокращения условно - постоянных расходов определяется исходя из удельного веса этих расходов в себестоимости товарной продукции базового периода."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "Учитывая, что рост объема производимой продукции вызывает некоторое увеличение условно - постоянных расходов, для расчетов планируемого периода удельный вес условно - постоянных расходов базового периода уточняется. Для этого условно - постоянные расходы приводятся к полностью постоянным с помощью следующей формулы:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "Уп = | У x (Тп - Тз)\n | Тп"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "Уп - удельный вес приведенных условно - постоянных расходов в себестоимости товарной продукции базового периода или в отдельных элементах затрат (статьях расхода), %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "У - удельный вес условно - постоянных расходов в себестоимости товарной продукции или в отдельных элементах затрат (статьях расхода) в базовом периоде, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Тп - темп прироста объема товарной продукции в планируемом периоде в сравнении с базовым, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "Тз - темп прироста данного вида затрат в связи с ростом объема производства в %."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "Относительная экономия на условно - постоянных расходах в результате увеличения объема производства определяется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "Эп = | Сб x Уп x Т\n | 100 x 100"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Эп - экономия на условно - постоянных расходах, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "Сб - себестоимость товарной продукции или отдельные элементы затрат (статьи расходов) в базовом году, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Уп - удельный вес приведенных постоянных расходов в себестоимости товарной продукции или отдельных элементов затрат (статей расходов) базового периода, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "Т - темп прироста товарной продукции в планируемом периоде в сравнении с базовым, %."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "Экономия на условно - постоянных расходах подсчитывается исходя из темпа прироста товарной продукции без учета увеличения (уменьшения) ее объема в связи с изменением цен, повышением качества продукции и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "14. Влияние изменения амортизационных отчислений на себестоимость продукции в результате изменения объема производства продукции определяется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "За = | Аб Ап | x Пп x Кб,\n | Пб Пп | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "За - экономия (удорожание) в связи с относительным изменением амортизационных отчислений, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "Аб - общая сумма амортизационных отчислений в базовом периоде, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "Ап - общая сумма амортизационных отчислений в планируемом периоде, за исключением учтенной в факторе \"Повышение технического уровня\", тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "Пп и Пб - объем продукции в плановом и базовом периодах;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "Кб - коэффициент, учитывающий величину амортизационных отчислений, относимых на себестоимость продукции, в базовом периоде."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "Аналогично подсчитывается экономия (удорожание) в связи с относительным изменением отчислений в ремонтный фонд."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "15. Влияние ввода новых и ликвидации устаревших, малоэффективных предприятий, цехов, производств и агрегатов определяется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "Эвл = | Пп x | (Сп - Сб)\n |  | 100"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "Эвл - экономия или повышение затрат в связи с вводом нового или ликвидации устаревшего цеха, производства, агрегата;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "Пп - объем товарной продукции нового (ликвидируемого) цеха, производства, агрегата в планируемом периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "Сб - затраты на 1 рубль товарной продукции предприятия в базовом периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "Сп - затраты на 1 рубль товарной продукции по введенному или ликвидируемому объекту."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "Новые предприятия, цехи, производства, агрегаты, выделяемые в расчетах по данному фактору, не включаются в расчеты по всем другим факторам (изменения структуры продукции, размещения производства, природных условий и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "Влияние этого фактора рассчитывается по полному кругу затрат (переменных и условно - постоянных), включаемых в себестоимость продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "Результаты расчетов следует тщательно анализировать путем сопоставления проектной и плановой себестоимости, а также с затратами аналогичных действующих предприятий."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "16. Влияние фактора \"Улучшение использования природных ресурсов\" определяется следующим образом:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "16.1. Расчет изменения объемов горно - подготовительных работ при добыче руды (песков) производится по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "Эк = | Сб x Дп x | (Кп - Кб),"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "Эк - экономия (удорожание) от изменения коэффициента погашения горно - подготовительных работ, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "Сб - себестоимость 1 куб. м горно - подготовительных работ в базовом периоде, руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "Дп - объем добычи руды (песков) в планируемом периоде, тыс. т;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "Кп и Кб - коэффициенты погашения горно - подготовительных работ в планируемом и базовом периодах, куб. м/т."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "Если изменение коэффициента погашения горно - подготовительных работ происходит за счет уменьшения их остатка на конец планируемого периода, то себестоимость 1 куб. м горно - подготовительных работ принимается по полной себестоимости 1 куб. м, сложившейся на начало планируемого периода."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "При изменении коэффициента погашения в результате уменьшения объемов производства горно - подготовительных работ в планируемом периоде себестоимость 1 куб. м принимается только в доле переменных затрат."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "16.2. Экономия от увеличения удельного веса добычи руды открытым способом определяется на основе данных о себестоимости добычи одной тонны при подземном и открытом способах и удельном весе каждого вида работ в общем объеме производства базового и планируемого периода. Разница средней себестоимости добычи в планируемом и базовом периоде, умноженная на объем производства по плану, дает сумму экономии, получаемую в результате увеличения удельного веса более прогрессивных способов добычи полезных ископаемых."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "Влияние изменения способов добычи природного сырья учитывается в тех случаях, когда на одном и том же предприятии используются одновременно различные способы, отличающиеся своей экономичностью."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "Аналогичным образом определяется влияние на уровень затрат наличия изменения в размещении объемов добычи руд на двух или более карьерах (шахтах) с различным уровнем себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "16.3. Экономия (удорожание) от изменения содержания металлов в руде определяется как сумма прироста (снижения) выпуска металлов в продуктах обогащения, оцененная по переменным расходам на единицу металла в базовом периоде:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "Эсод = | Дп x | Мп - Мб | x | Иб | x Сб,\n |  | 100 |  | 100 | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "Эсод - экономия (удорожание) от изменения содержания металла в руде, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "Дп - планируемый объем добычи и переработки руды, тыс. т;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "Мб и Мп - содержание металла в руде соответственно в базовом периоде и по плану, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "Иб - извлечение металла в концентрат в базовом периоде, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "Сб - себестоимость 1 т металла в концентрате, определенная по переменным расходам базового периода, руб."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "Расчет изменения содержания в руде ведется по каждому металлу в отдельности."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "16.4. Экономия (удорожание) от изменения извлечения металлов при обогащении рассчитывается по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "Эиз = | Дп | Мб | x | Ип - Иб | x Сб,\n |  | 100 |  | 100 | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "Эиз - экономия (удорожание) от изменения извлечения, тыс. руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "Дп - планируемый объем переработки руды, тыс. т;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "Мб - содержание металла в руде в базовом периоде, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "Иб и Ип - извлечение металла в концентраты в базовом периоде и по плану, %;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "Сб - себестоимость единицы металла в концентрате базового периода, определенная по переменным расходам, руб."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "При переработке комплексных руд экономия от повышения извлечения при обогащении рассчитывается по каждому металлу отдельно."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "Из общей суммы экономии следует выделять экономию, учтенную в плане внедрения достижений науки и техники, т.к. эта экономия учтена в предыдущих факторах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "17. Влияние на себестоимость таких факторов, как изменение размещения производства по предприятиям, входящим в объединение, изменение цен на материалы, топливо и энергию или изменение условий оплаты труда, вводимое по решению Правительства в планируемом году, определяется на основании специальных расчетов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "Специальные расчеты также должны быть составлены для определения влияния на объем товарной продукции изменения оптовых цен, если таковое будет иметь место в планируемом периоде."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "Влияние на себестоимость продукции условий изменения оплаты труда рассчитывается с учетом отчислений в общественные фонды на социальные нужды (социальное и медицинское страхование и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "18. Себестоимость товарной продукции планируемого периода в сопоставимых с базовым периодом ценах и условиях определяется исходя из себестоимости товарной продукции планируемого периода, подсчитанной по уровню затрат базового периода, с учетом суммы экономии (удорожания) по итогу влияния перечисленных выше технико - экономических факторов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "Для определения себестоимости товарной продукции планируемого периода в ценах и условиях плана необходимо величину себестоимости товарной продукции планируемого периода, подсчитанную в сопоставимых с предыдущим периодом ценах и условиях, увеличить или уменьшить на величину влияния на себестоимость изменения цен на сырье, материалы, топливо, энергию и изменения условий оплаты труда, вводимые в планируемом периоде. Данные об этих изменениях вносятся в сводный расчет на основании специальных расчетов, прилагаемых к форме сводного расчета."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "19. Заключительным этапом сводного расчета является расчет показателя снижения затрат на 1 рубль товарной продукции планируемого периода в сравнении с затратами на 1 рубль товарной продукции базового периода."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "Затраты на 1 рубль товарной продукции планируемого периода определяются путем деления себестоимости этой продукции, исчисленной в ценах и условиях планируемого периода, на объем товарной продукции планируемого периода, исчисленной с учетом влияния на ее объем изменения цен, вводимых в планируемом периоде, и качества продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "При составлении сводного расчета должна быть обеспечена тождественность итоговых показателей по объему товарной продукции и ее себестоимости, как в целом, так и в разрезе экономических элементов с аналогичными показателями других разделов плана."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "В сводном расчете не должен быть допущен повторный счет экономии по отдельным расчетам, в которых снижение материальных, трудовых и денежных затрат обусловлено влиянием не одного, а нескольких технико - экономических факторов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "Во избежание повторного счета в расчетах, отражающих влияние на себестоимость нескольких факторов, выделяются величины влияния каждого фактора в отдельности."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "20. Приведенная методика расчета влияния на себестоимость продукции технико - экономических факторов может быть использована при проведении анализа изменения себестоимости за отчетный период."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 581
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "МЕТОДИКА РАСЧЕТА СЕБЕСТОИМОСТИ ПО ТЕХНИКО - ЭКОНОМИЧЕСКИМ ФАКТОРАМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 583
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Под факторами снижения (повышения) себестоимости понимаются такие изменения в условиях производственной деятельности предприятия, которые оказывают влияние на абсолютную величину издержек производства и на уровень затрат на рубль товарной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 584
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчет себестоимости продукции по технико - экономическим факторам может проводиться по следующей схеме:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 585
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "определяются затраты базового года на рубль товарной продукции или себестоимость единицы продукции (базовым уровнем затрат являются затраты предшествующего периода);",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 586
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "путем умножения затрат базового периода на объем товарной продукции планируемого периода (или на количество товарной продукции в натуральном выражении) подсчитывается ее себестоимость при сохранении условий производства и реализации продукции базового периода (без учета влияния на цены повышения качества продукции и других условий);",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 587
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "определяется снижение (повышение) затрат, включаемых в себестоимость продукции, обусловленное влиянием отдельных технико - экономических факторов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 588
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Влияние на изменение себестоимости продукции определяется по следующим группам факторов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 589
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "3.1. Повышение технического уровня производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 590
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Внедрение новой прогрессивной технологии, механизация и автоматизация производственных процессов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 591
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Совершенствование применяемой техники и технологии производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 592
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Улучшение использования и применение новых видов материалов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 593
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Прочие факторы, повышающие технический уровень производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 594
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "3.2. Улучшение организации производства и труда.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Совершенствование управления и организации производства, сокращение затрат на управление.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 596
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Улучшение организации труда (специализация ремонтных работ, совмещение профессий).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Улучшение использования основных фондов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 598
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Улучшение материально - технического снабжения и использования материальных ресурсов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 599
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Ликвидация излишних затрат и потерь.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 600
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Прочие факторы, повышающие уровень организации производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 601
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "3.3. Изменение объема, структуры и размещения производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 602
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Снижение затрат в результате роста объема производства: относительное сокращение условно - постоянных расходов (кроме амортизации).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 603
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Относительное сокращение амортизационных отчислений.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 604
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение структуры (номенклатуры и ассортимента) продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 605
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение размещения производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 606
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "3.4. Улучшение использования природных ресурсов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 607
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение состава и качества природного сырья.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 608
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение объемов подготовительных работ при добыче природного сырья.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 609
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение способов добычи природного сырья.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 610
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Другие природные условия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "3.5. Развитие производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 612
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Ввод и освоение новых предприятий и производств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 613
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Подготовка и освоение производства на действующих предприятиях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 614
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Прочие факторы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 615
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "4. При определении экономии, обусловленной действием всех технико - экономических факторов (кроме изменения объема производимой продукции и использования основных фондов), учитывается снижение только переменных, прямо пропорциональных объему производства расходов. Относительная (в расчете на 1 рубль товарной продукции) экономия условно - постоянных расходов и амортизационных отчислений рассматриваются как результат увеличения (уменьшения) объема производимой продукции и улучшения использования основных фондов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 616
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Влияние каждого из технико - экономических факторов на уровень затрат на производство определяется путем расчетов по приведенной далее методике.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 617
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Экономия, обусловленная повышением уровня техники и организации производства, определяется с учетом времени проведения соответствующих мероприятий. Если намеченное в плане мероприятие проводится не с начала года, то в расчете отражается только часть эффекта, полученного за период с начала внедрения мероприятия до конца года. Если мероприятие внедрено в базовом периоде, то в планируемом периоде должна быть учтена переходящая экономия от проведения мероприятий в базовом периоде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 618
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Эта экономия равна разнице между величиной переменных затрат на единицу продукции в базовом периоде и их величиной после проведения организационно - технических мероприятий, умноженной на объем производства соответствующих видов продукции в планируемом периоде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 619
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Формула:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 620
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00039",
+      "order": 39
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эг =",
+          "(Зб - з1)",
+          "x Пп,"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Эг = | (Зб - з1) | x Пп,",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 624
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 625
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Зб - среднегодовые переменные затраты на единицу продукции в базовом периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 626
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "з1 - переменные затраты на единицу продукции после проведения организационно - технических мероприятий;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 627
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "Пп - объем продукции, производимой в планируемом периоде после проведения организационно - технических мероприятий.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 628
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Основой для расчета экономии текущих затрат, обусловленной механизацией и автоматизацией производственных процессов, внедрением передовой технологии и автоматизированных производственных систем управления, является график внедрения достижений науки и техники в производство. Все другие технические мероприятия рассматриваются как модернизация и улучшение эксплуатации применяемой техники и технологии производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 629
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма экономии от снижения себестоимости в результате внедрения в производство достижений науки и техники и осуществления других организационно - технических мероприятий складывается в основном из уменьшения расходов материальных ресурсов и затрат на оплату труда.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 630
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "Учитывается также изменение амортизационных отчислений, связанное с использованием основных фондов новой техники.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 631
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Величина экономии (удорожания) по каждому из факторов определяется комплексно, по всем видам (элементам) затрат, а общее изменение каждого вида затрат является суммой результатов действия многих факторов. Поэтому при расчетах влияния каждого технико - экономического фактора необходимо использовать показатели экономии материальных ресурсов, затрат на оплату труда, связанных с влиянием только конкретного фактора. Такие показатели имеются в плане мероприятий по экономии материальных ресурсов и в расчете производительности труда по факторам, группировка которых должна соответствовать группировке факторов изменения себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 632
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Экономия от снижения материальных затрат в связи с изменением норм расхода под влиянием факторов повышения технического уровня производства 77определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 633
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00049",
+      "order": 49
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Э =",
+          "(Н0 - Н1)",
+          "x Цс x П"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Э = | (Н0 - Н1) | x Цс x П",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 637
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Н0 и Н1 - норма расхода сырья, материалов, топлива, энергии на единицу продукции до и после проведения соответствующего мероприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 638
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "Цс - цена (себестоимость) единицы ресурса до проведения мероприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 639
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "П - количество продукции, выпускаемой с момента проведения мероприятия до конца года.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 640
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Экономия отдельных видов сырья, материалов, топлива и энергии определяется путем расчета влияния каждого фактора из группы повышения технического уровня производства на изменение норм расхода материальных ресурсов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 641
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Экономия, получаемая в результате внедрения новых видов и замены потребляемых материалов, топлива и энергии, должна отражать результаты применения более экономичных видов материальных ресурсов (внедрение заменителей, прогрессивных материалов и др.). Она складывается из уменьшения затрат, обусловленных изменением структуры потребляемых материалов, топлива, энергии и влияния изменения средних цен на эти ресурсы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 642
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Величина уменьшения затрат на производство за счет изменения структуры потребляемых материальных ресурсов определяется исходя из средних цен каждого вида сырья, материалов, топлива и энергии, сложившихся в базовом периоде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 643
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Влияние изменения цен подсчитывается путем умножения разницы в средних ценах того или иного вида материальных ресурсов (например, разница в средней цене 1 т условного топлива) в планируемом и базовом году на объем потребления этого вида ресурсов в планируемом периоде. В составе этого фактора определяется воздействие на себестоимость только тех изменений в структуре сырья, материалов, топлива и энергии, которые не связаны с увеличением или уменьшением объема производства отдельных видов продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 644
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "Если использование новых видов или замена потребляемых материалов, топлива и энергии осуществлены в результате внедрения организационно - технических мероприятий, то экономия может быть показана по фактору \"Повышение технического уровня производства\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 645
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Экономия от уменьшения расходов на оплату труда и отчислений на социальное и медицинское страхование в результате снижения трудоемкости продукции, как правило, определяется исходя из численности и среднемесячной оплаты высвобождающихся работников (соответствующих категорий) по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 646
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00059",
+      "order": 59
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эт = Ч x От x (1 +",
+          "Г",
+          ") x М,"
+        ],
+        [
+          "",
+          "100",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Эт = Ч x От x (1 + | Г | ) x М,\n | 100 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 653
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 654
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "Ч - количество высвобождающихся работников;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "От - среднемесячная оплата труда данной категории работников в базовом периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 656
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "Г - установленный процент отчислений в общественные фонды на социальные нужды в базовом периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "М - число месяцев с момента проведения мероприятия до конца планируемого периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 658
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "11. При определении экономии по фактору \"совершенствование управления производством\" учитывается эффективность таких мероприятий, как укрупнение цехов и участков, внедрение бесцеховой структуры управления, арендного и коллективного подряда, рациональное изменение структуры рудоуправлений и цехов, внедрение автоматизированных систем управления производством и др. Путем осуществления указанных мероприятий, наряду с совершенствованием управления достигается экономия по оплате труда и отчислениям в общественные фонды на социальные нужды.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 659
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "12. По фактору \"изменение материально - технического снабжения\" отражается влияние условий материально - технического снабжения на величину транспортно - заготовительных расходов, а также на структуру, качество и средние цены поставляемых материальных ресурсов. При этом подсчитывается эффективность мероприятий, обеспечивающих снижение транспортно - заготовительных расходов в результате сокращения расстояний и улучшения способов доставки, сокращения заготовительно - складских расходов, а также влияние объективных факторов, повышающих стоимость транспортно - заготовительных расходов при доставке соответствующих материалов. При этом составляются отдельные расчеты экономии или удорожания перевозок важнейших грузов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 660
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение качества и структуры поставляемых материальных ресурсов учитывается по двум составляющим:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 661
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "влияние изменения качества поставляемых материальных ресурсов определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 662
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00069",
+      "order": 69
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "ДЕЛЬТА З =",
+          "(Нб x Цб - Нп x Цп)",
+          "x Пп,"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "ДЕЛЬТА З = | (Нб x Цб - Нп x Цп) | x Пп,",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 666
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 667
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "ДЕЛЬТА З - сумма изменения затрат;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 668
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Нб и Нп - норма расхода материальных ресурсов в базовом и плановом периоде в соответствии с их качеством;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 669
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "Цб и Цп - цена единицы материальных ресурсов в базовом и плановом периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 670
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "Пп - объем продукции в плановом периоде, для которой предназначены указанные материальные ресурсы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 671
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "влияние изменения структуры поставляемых материальных ресурсов на их стоимость определяется по методике, предусмотренной в пункте 9.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 672
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "При этом необходимо проследить, чтобы влияние изменений структуры и качества поставляемых материальных ресурсов на их стоимость не было учтено повторно, например, по фактору \"повышение технического уровня производства\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 673
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "13. В расчетах влияния изменения объема и структуры производимой продукции выделяются следующие основные факторы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "относительное изменение условно - постоянных расходов (кроме амортизации), обусловленное изменением объема производимой продукции;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 675
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "степень использования основных производственных фондов и связанное с этим относительное изменение амортизационных отчислений;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "изменение структуры (номенклатуры и ассортимента) продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 677
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение объема производимой продукции ведет к относительному (в расчете на 1 рубль или единицу товарной продукции) изменению условно - постоянных расходов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "Амортизация и ремонтный фонд (где он создан) относятся к условно - постоянным расходам, но относительное изменение этих затрат определяется путем расчета отдельных факторов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "Величина относительного сокращения условно - постоянных расходов определяется исходя из удельного веса этих расходов в себестоимости товарной продукции базового периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 680
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "Учитывая, что рост объема производимой продукции вызывает некоторое увеличение условно - постоянных расходов, для расчетов планируемого периода удельный вес условно - постоянных расходов базового периода уточняется. Для этого условно - постоянные расходы приводятся к полностью постоянным с помощью следующей формулы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00085",
+      "order": 85
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Уп =",
+          "У x (Тп - Тз)"
+        ],
+        [
+          "",
+          "Тп"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Уп = | У x (Тп - Тз)\n | Тп",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 686
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "Уп - удельный вес приведенных условно - постоянных расходов в себестоимости товарной продукции базового периода или в отдельных элементах затрат (статьях расхода), %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "У - удельный вес условно - постоянных расходов в себестоимости товарной продукции или в отдельных элементах затрат (статьях расхода) в базовом периоде, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 689
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Тп - темп прироста объема товарной продукции в планируемом периоде в сравнении с базовым, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 690
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "Тз - темп прироста данного вида затрат в связи с ростом объема производства в %.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 691
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "Относительная экономия на условно - постоянных расходах в результате увеличения объема производства определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 692
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00092",
+      "order": 92
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эп =",
+          "Сб x Уп x Т"
+        ],
+        [
+          "",
+          "100 x 100"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Эп = | Сб x Уп x Т\n | 100 x 100",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 697
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 698
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "Эп - экономия на условно - постоянных расходах, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 699
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "Сб - себестоимость товарной продукции или отдельные элементы затрат (статьи расходов) в базовом году, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 700
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Уп - удельный вес приведенных постоянных расходов в себестоимости товарной продукции или отдельных элементов затрат (статей расходов) базового периода, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 701
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "Т - темп прироста товарной продукции в планируемом периоде в сравнении с базовым, %.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 702
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "Экономия на условно - постоянных расходах подсчитывается исходя из темпа прироста товарной продукции без учета увеличения (уменьшения) ее объема в связи с изменением цен, повышением качества продукции и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 703
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "14. Влияние изменения амортизационных отчислений на себестоимость продукции в результате изменения объема производства продукции определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 704
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00100",
+      "order": 100
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "За =",
+          "Аб Ап",
+          "x Пп x Кб,"
+        ],
+        [
+          "",
+          "Пб Пп",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "За = | Аб Ап | x Пп x Кб,\n | Пб Пп | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 711
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 713
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "За - экономия (удорожание) в связи с относительным изменением амортизационных отчислений, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 714
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "Аб - общая сумма амортизационных отчислений в базовом периоде, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 715
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "Ап - общая сумма амортизационных отчислений в планируемом периоде, за исключением учтенной в факторе \"Повышение технического уровня\", тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 716
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "Пп и Пб - объем продукции в плановом и базовом периодах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 717
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "Кб - коэффициент, учитывающий величину амортизационных отчислений, относимых на себестоимость продукции, в базовом периоде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 718
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналогично подсчитывается экономия (удорожание) в связи с относительным изменением отчислений в ремонтный фонд.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 719
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "15. Влияние ввода новых и ликвидации устаревших, малоэффективных предприятий, цехов, производств и агрегатов определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 720
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00109",
+      "order": 109
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эвл =",
+          "Пп x",
+          "(Сп - Сб)"
+        ],
+        [
+          "",
+          "",
+          "100"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Эвл = | Пп x | (Сп - Сб)\n |  | 100",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 727
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 728
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "Эвл - экономия или повышение затрат в связи с вводом нового или ликвидации устаревшего цеха, производства, агрегата;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 729
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "Пп - объем товарной продукции нового (ликвидируемого) цеха, производства, агрегата в планируемом периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 730
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "Сб - затраты на 1 рубль товарной продукции предприятия в базовом периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 731
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "Сп - затраты на 1 рубль товарной продукции по введенному или ликвидируемому объекту.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 732
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "Новые предприятия, цехи, производства, агрегаты, выделяемые в расчетах по данному фактору, не включаются в расчеты по всем другим факторам (изменения структуры продукции, размещения производства, природных условий и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 733
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "Влияние этого фактора рассчитывается по полному кругу затрат (переменных и условно - постоянных), включаемых в себестоимость продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 734
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "Результаты расчетов следует тщательно анализировать путем сопоставления проектной и плановой себестоимости, а также с затратами аналогичных действующих предприятий.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 735
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "16. Влияние фактора \"Улучшение использования природных ресурсов\" определяется следующим образом:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 736
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "16.1. Расчет изменения объемов горно - подготовительных работ при добыче руды (песков) производится по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 737
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00120",
+      "order": 120
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эк =",
+          "Сб x Дп x",
+          "(Кп - Кб),"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Эк = | Сб x Дп x | (Кп - Кб),",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 741
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 742
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "Эк - экономия (удорожание) от изменения коэффициента погашения горно - подготовительных работ, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 743
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "Сб - себестоимость 1 куб. м горно - подготовительных работ в базовом периоде, руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 744
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "Дп - объем добычи руды (песков) в планируемом периоде, тыс. т;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 745
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "Кп и Кб - коэффициенты погашения горно - подготовительных работ в планируемом и базовом периодах, куб. м/т.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 746
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "Если изменение коэффициента погашения горно - подготовительных работ происходит за счет уменьшения их остатка на конец планируемого периода, то себестоимость 1 куб. м горно - подготовительных работ принимается по полной себестоимости 1 куб. м, сложившейся на начало планируемого периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 747
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "При изменении коэффициента погашения в результате уменьшения объемов производства горно - подготовительных работ в планируемом периоде себестоимость 1 куб. м принимается только в доле переменных затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 748
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "16.2. Экономия от увеличения удельного веса добычи руды открытым способом определяется на основе данных о себестоимости добычи одной тонны при подземном и открытом способах и удельном весе каждого вида работ в общем объеме производства базового и планируемого периода. Разница средней себестоимости добычи в планируемом и базовом периоде, умноженная на объем производства по плану, дает сумму экономии, получаемую в результате увеличения удельного веса более прогрессивных способов добычи полезных ископаемых.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 749
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "Влияние изменения способов добычи природного сырья учитывается в тех случаях, когда на одном и том же предприятии используются одновременно различные способы, отличающиеся своей экономичностью.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 750
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналогичным образом определяется влияние на уровень затрат наличия изменения в размещении объемов добычи руд на двух или более карьерах (шахтах) с различным уровнем себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 751
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "16.3. Экономия (удорожание) от изменения содержания металлов в руде определяется как сумма прироста (снижения) выпуска металлов в продуктах обогащения, оцененная по переменным расходам на единицу металла в базовом периоде:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 752
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00132",
+      "order": 132
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эсод =",
+          "Дп x",
+          "Мп - Мб",
+          "x",
+          "Иб",
+          "x Сб,"
+        ],
+        [
+          "",
+          "",
+          "100",
+          "",
+          "100",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Эсод = | Дп x | Мп - Мб | x | Иб | x Сб,\n |  | 100 |  | 100 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 765
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 767
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "Эсод - экономия (удорожание) от изменения содержания металла в руде, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 768
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "Дп - планируемый объем добычи и переработки руды, тыс. т;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 769
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "Мб и Мп - содержание металла в руде соответственно в базовом периоде и по плану, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 770
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "Иб - извлечение металла в концентрат в базовом периоде, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 771
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "Сб - себестоимость 1 т металла в концентрате, определенная по переменным расходам базового периода, руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 772
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчет изменения содержания в руде ведется по каждому металлу в отдельности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 773
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "16.4. Экономия (удорожание) от изменения извлечения металлов при обогащении рассчитывается по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 774
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00141",
+      "order": 141
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Эиз =",
+          "Дп",
+          "Мб",
+          "x",
+          "Ип - Иб",
+          "x Сб,"
+        ],
+        [
+          "",
+          "",
+          "100",
+          "",
+          "100",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Эиз = | Дп | Мб | x | Ип - Иб | x Сб,\n |  | 100 |  | 100 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 787
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 788
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "Эиз - экономия (удорожание) от изменения извлечения, тыс. руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 789
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "Дп - планируемый объем переработки руды, тыс. т;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 790
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "Мб - содержание металла в руде в базовом периоде, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 791
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "Иб и Ип - извлечение металла в концентраты в базовом периоде и по плану, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 792
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "Сб - себестоимость единицы металла в концентрате базового периода, определенная по переменным расходам, руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 793
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "При переработке комплексных руд экономия от повышения извлечения при обогащении рассчитывается по каждому металлу отдельно.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 794
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "Из общей суммы экономии следует выделять экономию, учтенную в плане внедрения достижений науки и техники, т.к. эта экономия учтена в предыдущих факторах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 795
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "17. Влияние на себестоимость таких факторов, как изменение размещения производства по предприятиям, входящим в объединение, изменение цен на материалы, топливо и энергию или изменение условий оплаты труда, вводимое по решению Правительства в планируемом году, определяется на основании специальных расчетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 796
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "Специальные расчеты также должны быть составлены для определения влияния на объем товарной продукции изменения оптовых цен, если таковое будет иметь место в планируемом периоде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 797
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "Влияние на себестоимость продукции условий изменения оплаты труда рассчитывается с учетом отчислений в общественные фонды на социальные нужды (социальное и медицинское страхование и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 798
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "18. Себестоимость товарной продукции планируемого периода в сопоставимых с базовым периодом ценах и условиях определяется исходя из себестоимости товарной продукции планируемого периода, подсчитанной по уровню затрат базового периода, с учетом суммы экономии (удорожания) по итогу влияния перечисленных выше технико - экономических факторов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 799
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "Для определения себестоимости товарной продукции планируемого периода в ценах и условиях плана необходимо величину себестоимости товарной продукции планируемого периода, подсчитанную в сопоставимых с предыдущим периодом ценах и условиях, увеличить или уменьшить на величину влияния на себестоимость изменения цен на сырье, материалы, топливо, энергию и изменения условий оплаты труда, вводимые в планируемом периоде. Данные об этих изменениях вносятся в сводный расчет на основании специальных расчетов, прилагаемых к форме сводного расчета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 800
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "19. Заключительным этапом сводного расчета является расчет показателя снижения затрат на 1 рубль товарной продукции планируемого периода в сравнении с затратами на 1 рубль товарной продукции базового периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 801
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на 1 рубль товарной продукции планируемого периода определяются путем деления себестоимости этой продукции, исчисленной в ценах и условиях планируемого периода, на объем товарной продукции планируемого периода, исчисленной с учетом влияния на ее объем изменения цен, вводимых в планируемом периоде, и качества продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 802
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "При составлении сводного расчета должна быть обеспечена тождественность итоговых показателей по объему товарной продукции и ее себестоимости, как в целом, так и в разрезе экономических элементов с аналогичными показателями других разделов плана.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 803
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "В сводном расчете не должен быть допущен повторный счет экономии по отдельным расчетам, в которых снижение материальных, трудовых и денежных затрат обусловлено влиянием не одного, а нескольких технико - экономических факторов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 804
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "Во избежание повторного счета в расчетах, отражающих влияние на себестоимость нескольких факторов, выделяются величины влияния каждого фактора в отдельности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 805
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "20. Приведенная методика расчета влияния на себестоимость продукции технико - экономических факторов может быть использована при проведении анализа изменения себестоимости за отчетный период.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 806
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002_b_00161",
+      "order": 161
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0001",
+    "nextArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003"
+  }
+}

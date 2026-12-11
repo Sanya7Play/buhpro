@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "rosfinmonitoring_rekomendaciyah_po_ispolneniyu_2018_04_25",
+    "title": "Росфинмониторинг «рекомендациях по исполнению…»",
+    "shortTitle": "рекомендациях по исполнению лицами, осуществляющими",
+    "fullTitle": "Информация Росфинмониторинга от 25.04.2018 О рекомендациях по исполнению лицами, осуществляющими",
+    "currentVersionId": "rosfinmonitoring_rekomendaciyah_po_ispolneniyu_2018_04_25_v1"
+  },
+  "contents": [
+    {
+      "id": "rosfinmonitoring_rekomendaciyah_po_ispolneniyu_2018_04_25_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "rosfinmonitoring_rekomendaciyah_po_ispolneniyu_2018_04_25_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

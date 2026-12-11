@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "minfin_order_2002_11_19_114n",
+    "title": "Приказ Минфин №114н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"учет расчетов по налогу на прибыль организаций\" пбу 18/02",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ РАСЧЕТОВ ПО НАЛОГУ НА ПРИБЫЛЬ ОРГАНИЗАЦИЙ\" ПБУ 18/02",
+    "currentVersionId": "minfin_order_2002_11_19_114n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2002_11_19_114n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Постоянные и временные разницы (в ред. Приказа Минфина РФ от 20.11.2018 N 236н)",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Отложенные налоговые активы и отложенные налоговые обязательства, их признание и отражение в бухгалтерском учете",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Учет налога на прибыль",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в бухгалтерской отчетности",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2002_11_19_114n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

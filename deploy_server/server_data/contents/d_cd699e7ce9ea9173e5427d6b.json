@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_40_2022_07_18_is_uchet_40",
+    "title": "Минфин ИС-учет-40",
+    "shortTitle": "Новый порядок учета нематериальных активов",
+    "fullTitle": "Информационное сообщение Минфина РФ от 18.07.2022 N ИС УЧЕТ-40 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_40_2022_07_18_is_uchet_40_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_40_2022_07_18_is_uchet_40_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_40_2022_07_18_is_uchet_40_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

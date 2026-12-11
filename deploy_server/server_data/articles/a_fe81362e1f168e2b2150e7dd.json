@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0348",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "333.54.",
+    "title": "Статья 333.54. Налоговая ставка",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "333.54."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0348_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 333.54. Налоговая ставка"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0348_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Налоговая ставка устанавливается в размере 50 процентов."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 333.54. Налоговая ставка",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 14660
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0348_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Налоговая ставка устанавливается в размере 50 процентов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 14661
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0348_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0347",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0349"
+  }
+}

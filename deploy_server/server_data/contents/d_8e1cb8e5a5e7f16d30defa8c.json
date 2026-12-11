@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_instruction_2025_04_14_7044",
+    "title": "Указание №7044",
+    "shortTitle": "У",
+    "fullTitle": "У",
+    "currentVersionId": "other_instruction_2025_04_14_7044_v1"
+  },
+  "contents": [
+    {
+      "id": "other_instruction_2025_04_14_7044_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_instruction_2025_04_14_7044_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

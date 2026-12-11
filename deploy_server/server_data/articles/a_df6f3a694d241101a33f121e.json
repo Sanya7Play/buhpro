@@ -1,0 +1,654 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "29",
+    "title": "Приложение № 18",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 18"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ВНЕРЕАЛИЗАЦИОННЫЕ РАСХОДЫ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "1. В соответствии со ст. 265 главы 25 Налогового кодекса РФ в состав внереализационных расходов, не связанных с производством и реализацией, включаются обоснованные затраты на осуществление деятельности, непосредственно не связанной с производством и (или) реализацией. К таким расходам относятся:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1) расходы на содержание переданного по договору аренды (лизинга) имущества (включая амортизацию по этому имуществу)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Для организаций, предоставляющих на систематической основе за плату во временное пользование и (или) временное владение и пользование свое имущество и (или) исключительные права, возникающие из патентов на изобретения, промышленные образцы и другие виды интеллектуальной собственности, расходами, связанными с производством и реализацией, считаются расходы, связанные с этой деятельностью;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "2) расходы в виде процентов по долговым обязательствам любого вида, в том числе процентов, начисленных по ценным бумагам и иным обязательствам, выпущенным (эмитированным) налогоплательщиком с учетом особенностей, предусмотренных статьей 269 НК \"Особенности отнесения процентов по долговым обязательствам к расходам\" (для банков особенности определения расходов в виде процентов определяются в соответствии со статьями 269 и 291 НК)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "При эти расходом признаются проценты по долговым обязательствам любого вида вне зависимости от характера предоставленного кредита или займа (текущего и (или) инвестиционного). Расходом признается только сумма процентов, начисленных за фактическое время пользования заемными средствами (фактическое время нахождения указанных ценных бумаг у третьих лиц) и доходности, установленной эмитентом (ссудодателем);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "3) расходы на организацию выпуска собственных ценных бумаг, в частности на подготовку проспекта эмиссии ценных бумаг, изготовление или приобретение бланков, регистрацию ценных бумаг, расходы, связанные с обслуживанием собственных ценных бумаг, в том числе расходы на услуги реестродержателя, депозитария, платежного агента по процентным (дивидендным) платежам, расходы, связанные с ведением реестра, предоставлением информации акционерам в соответствии с законодательством Российской Федерации, и другие аналогичные расходы;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "4) расходы, связанные с обслуживанием приобретенных налогоплательщиком ценных бумаг, в том числе оплата услуг реестродержателя, депозитария, расходы, связанные с получением информации в соответствии с законодательством Российской Федерации, и другие аналогичные расходы;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "5) расходы в виде отрицательной курсовой разницы, возникающей от переоценки имущества в виде валютных ценностей и требований (обязательств), стоимость которых выражена в иностранной валюте, в том числе по валютным счетам в банках, проводимой в связи с изменением официального курса иностранной валюты к рублю Российской Федерации, установленного Центральным банком Российской Федерации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Отрицательной курсовой разницей признается курсовая разница, возникающая при уценке имущества в виде валютных ценностей и требований, выраженных в иностранной валюте, или при дооценке выраженных в иностранной валюте обязательств;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "5.1) расходы в виде суммовой разницы, возникающей у налогоплательщика, если сумма возникших обязательств и требований, исчисленная по установленному соглашением сторон курсу условных денежных единиц на дату реализации (оприходования) товаров (работ, услуг), имущественных прав, не соответствует фактически поступившей (уплаченной) сумме в рублях;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "6) расходы в виде отрицательной (положительной) разницы, образующейся вследствие отклонения курса продажи (покупки) иностранной валюты от официального курса Центрального банка Российской Федерации, установленного на дату перехода права собственности на иностранную валюту (особенности определения расходов банков от этих операций устанавливаются статьей 291 НК);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "7) расходы налогоплательщика, применяющего метод начисления, на формирование резервов по сомнительным долгам (в порядке, установленном статьей 266 Налогового кодекса);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "8) расходы на ликвидацию выводимых из эксплуатации основных средств, включая суммы недоначисленной в соответствии с установленным сроком полезного использования амортизации, а также расходы на ликвидацию объектов незавершенного строительства и иного имущества, монтаж которого не завершен (расходы на демонтаж, разборку, вывоз разобранного имущества), охрану недр и другие аналогичные работы;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "9) расходы, связанные с консервацией и расконсервацией производственных мощностей и объектов, в том числе затраты на содержание законсервированных производственных мощностей и объектов;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "10) судебные расходы и арбитражные сборы;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "11) затраты на аннулированные производственные заказы, а также затраты на производство, не давшее продукции. Признание расходов по аннулированным заказам, а также затрат на производство, не давшее продукции, осуществляется на основании актов налогоплательщика, утвержденных руководителем или уполномоченным им лицом, в размере прямых затрат, определяемых в соответствии со статьями 318 \"Порядок определения суммы расходов на производство и реализацию\" и 319 \"Порядок оценки остатков незавершенного производства, остатков готовой продукции, товаров отгруженных\" НК;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "12) расходы по операциям с тарой, если иное не предусмотрено положениями пункта 3 статьи 254 НК;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "13) расходы в виде признанных должником или подлежащих уплате должником на основании решения суда, вступившего в законную силу, штрафов, пеней и (или) иных санкций за нарушение договорных или долговых обязательств, а также расходы на возмещение причиненного ущерба;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "14) расходы в виде сумм налогов, относящихся к поставленным товарно-материальным ценностям, работам, услугам, если кредиторская задолженность (обязательства перед кредиторами) по такой поставке списана в отчетном периоде в соответствии с пунктом 18 статьи 250 Налогового кодекса;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "15) расходы на услуги банков, в том числе связанные с установкой и эксплуатацией электронных систем документооборота между банком и клиентами, в том числе систем \"клиент-банк\";"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "16) расходы на проведение ежегодного собрания акционеров (участников, пайщиков), в частности, расходы, связанные с арендой помещений, подготовкой и рассылкой необходимой для проведения собраний информации, и иные расходы, непосредственно связанные с проведением собрания;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "17) в виде не подлежащих компенсации из бюджета расходов на проведение работ по мобилизационной подготовке, включая затраты на содержание мощностей и объектов, загруженных (используемых) частично, но необходимых для выполнения мобилизационного плана;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "18) расходы по операциям с финансовыми инструментами срочных сделок с учетом положений статей 301 - 305 Налогового кодекса;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "19) расходы в виде отчислений организациям, входящим в структуру РОСТО, для аккумулирования и перераспределения средств в целях обеспечения подготовки в соответствии с законодательством Российской Федерации граждан по военно-учетным специальностям, военно-патриотического воспитания молодежи, развития авиационных, технических и военно-прикладных видов спорта;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "20) другие обоснованные расходы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "2. К внереализационным расходам приравниваются убытки, полученные налогоплательщиком в отчетном (налоговом) периоде:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "1) в виде убытков прошлых налоговых периодов, выявленных в текущем отчетном (налоговом) периоде;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "2) суммы безнадежных долгов, а в случае, если налогоплательщик принял решение о создании резерва по сомнительным долгам, суммы безнадежных долгов, не покрытые за счет средств резерва;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "3) потери от простоев по внутрипроизводственным причинам;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "4) не компенсируемые виновниками потери от простоев по внешним причинам;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "5) расходы в виде недостачи материальных ценностей в производстве и на складах, на предприятиях торговли в случае отсутствия виновных лиц, а также убытки от хищений, виновники которых не установлены. В данных случаях факт отсутствия виновных лиц должен быть документально подтвержден уполномоченным органом государственной власти;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "6) потери от стихийных бедствий, пожаров, аварий и других чрезвычайных ситуаций, включая затраты, связанные с предотвращением или ликвидацией последствий стихийных бедствий или чрезвычайных ситуаций."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "7) убытки по сделке уступки права требования в порядке, установленном статьей 279 НК."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 18",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ВНЕРЕАЛИЗАЦИОННЫЕ РАСХОДЫ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "1. В соответствии со ст. 265 главы 25 Налогового кодекса РФ в состав внереализационных расходов, не связанных с производством и реализацией, включаются обоснованные затраты на осуществление деятельности, непосредственно не связанной с производством и (или) реализацией. К таким расходам относятся:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1) расходы на содержание переданного по договору аренды (лизинга) имущества (включая амортизацию по этому имуществу).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Для организаций, предоставляющих на систематической основе за плату во временное пользование и (или) временное владение и пользование свое имущество и (или) исключительные права, возникающие из патентов на изобретения, промышленные образцы и другие виды интеллектуальной собственности, расходами, связанными с производством и реализацией, считаются расходы, связанные с этой деятельностью;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13256
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "2) расходы в виде процентов по долговым обязательствам любого вида, в том числе процентов, начисленных по ценным бумагам и иным обязательствам, выпущенным (эмитированным) налогоплательщиком с учетом особенностей, предусмотренных статьей 269 НК \"Особенности отнесения процентов по долговым обязательствам к расходам\" (для банков особенности определения расходов в виде процентов определяются в соответствии со статьями 269 и 291 НК).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "При эти расходом признаются проценты по долговым обязательствам любого вида вне зависимости от характера предоставленного кредита или займа (текущего и (или) инвестиционного). Расходом признается только сумма процентов, начисленных за фактическое время пользования заемными средствами (фактическое время нахождения указанных ценных бумаг у третьих лиц) и доходности, установленной эмитентом (ссудодателем);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "3) расходы на организацию выпуска собственных ценных бумаг, в частности на подготовку проспекта эмиссии ценных бумаг, изготовление или приобретение бланков, регистрацию ценных бумаг, расходы, связанные с обслуживанием собственных ценных бумаг, в том числе расходы на услуги реестродержателя, депозитария, платежного агента по процентным (дивидендным) платежам, расходы, связанные с ведением реестра, предоставлением информации акционерам в соответствии с законодательством Российской Федерации, и другие аналогичные расходы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13259
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "4) расходы, связанные с обслуживанием приобретенных налогоплательщиком ценных бумаг, в том числе оплата услуг реестродержателя, депозитария, расходы, связанные с получением информации в соответствии с законодательством Российской Федерации, и другие аналогичные расходы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13260
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "5) расходы в виде отрицательной курсовой разницы, возникающей от переоценки имущества в виде валютных ценностей и требований (обязательств), стоимость которых выражена в иностранной валюте, в том числе по валютным счетам в банках, проводимой в связи с изменением официального курса иностранной валюты к рублю Российской Федерации, установленного Центральным банком Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13261
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Отрицательной курсовой разницей признается курсовая разница, возникающая при уценке имущества в виде валютных ценностей и требований, выраженных в иностранной валюте, или при дооценке выраженных в иностранной валюте обязательств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13262
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "5.1) расходы в виде суммовой разницы, возникающей у налогоплательщика, если сумма возникших обязательств и требований, исчисленная по установленному соглашением сторон курсу условных денежных единиц на дату реализации (оприходования) товаров (работ, услуг), имущественных прав, не соответствует фактически поступившей (уплаченной) сумме в рублях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13263
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "6) расходы в виде отрицательной (положительной) разницы, образующейся вследствие отклонения курса продажи (покупки) иностранной валюты от официального курса Центрального банка Российской Федерации, установленного на дату перехода права собственности на иностранную валюту (особенности определения расходов банков от этих операций устанавливаются статьей 291 НК);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13264
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "7) расходы налогоплательщика, применяющего метод начисления, на формирование резервов по сомнительным долгам (в порядке, установленном статьей 266 Налогового кодекса);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13265
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "8) расходы на ликвидацию выводимых из эксплуатации основных средств, включая суммы недоначисленной в соответствии с установленным сроком полезного использования амортизации, а также расходы на ликвидацию объектов незавершенного строительства и иного имущества, монтаж которого не завершен (расходы на демонтаж, разборку, вывоз разобранного имущества), охрану недр и другие аналогичные работы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13266
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "9) расходы, связанные с консервацией и расконсервацией производственных мощностей и объектов, в том числе затраты на содержание законсервированных производственных мощностей и объектов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13267
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "10) судебные расходы и арбитражные сборы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13268
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "11) затраты на аннулированные производственные заказы, а также затраты на производство, не давшее продукции. Признание расходов по аннулированным заказам, а также затрат на производство, не давшее продукции, осуществляется на основании актов налогоплательщика, утвержденных руководителем или уполномоченным им лицом, в размере прямых затрат, определяемых в соответствии со статьями 318 \"Порядок определения суммы расходов на производство и реализацию\" и 319 \"Порядок оценки остатков незавершенного производства, остатков готовой продукции, товаров отгруженных\" НК;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13269
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "12) расходы по операциям с тарой, если иное не предусмотрено положениями пункта 3 статьи 254 НК;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13270
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "13) расходы в виде признанных должником или подлежащих уплате должником на основании решения суда, вступившего в законную силу, штрафов, пеней и (или) иных санкций за нарушение договорных или долговых обязательств, а также расходы на возмещение причиненного ущерба;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13271
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "14) расходы в виде сумм налогов, относящихся к поставленным товарно-материальным ценностям, работам, услугам, если кредиторская задолженность (обязательства перед кредиторами) по такой поставке списана в отчетном периоде в соответствии с пунктом 18 статьи 250 Налогового кодекса;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13272
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "15) расходы на услуги банков, в том числе связанные с установкой и эксплуатацией электронных систем документооборота между банком и клиентами, в том числе систем \"клиент-банк\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13273
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "16) расходы на проведение ежегодного собрания акционеров (участников, пайщиков), в частности, расходы, связанные с арендой помещений, подготовкой и рассылкой необходимой для проведения собраний информации, и иные расходы, непосредственно связанные с проведением собрания;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13274
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "17) в виде не подлежащих компенсации из бюджета расходов на проведение работ по мобилизационной подготовке, включая затраты на содержание мощностей и объектов, загруженных (используемых) частично, но необходимых для выполнения мобилизационного плана;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13275
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "18) расходы по операциям с финансовыми инструментами срочных сделок с учетом положений статей 301 - 305 Налогового кодекса;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13276
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "19) расходы в виде отчислений организациям, входящим в структуру РОСТО, для аккумулирования и перераспределения средств в целях обеспечения подготовки в соответствии с законодательством Российской Федерации граждан по военно-учетным специальностям, военно-патриотического воспитания молодежи, развития авиационных, технических и военно-прикладных видов спорта;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13277
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "20) другие обоснованные расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13278
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "2. К внереализационным расходам приравниваются убытки, полученные налогоплательщиком в отчетном (налоговом) периоде:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13279
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "1) в виде убытков прошлых налоговых периодов, выявленных в текущем отчетном (налоговом) периоде;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13280
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "2) суммы безнадежных долгов, а в случае, если налогоплательщик принял решение о создании резерва по сомнительным долгам, суммы безнадежных долгов, не покрытые за счет средств резерва;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13281
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "3) потери от простоев по внутрипроизводственным причинам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13282
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "4) не компенсируемые виновниками потери от простоев по внешним причинам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13283
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "5) расходы в виде недостачи материальных ценностей в производстве и на складах, на предприятиях торговли в случае отсутствия виновных лиц, а также убытки от хищений, виновники которых не установлены. В данных случаях факт отсутствия виновных лиц должен быть документально подтвержден уполномоченным органом государственной власти;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13284
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "6) потери от стихийных бедствий, пожаров, аварий и других чрезвычайных ситуаций, включая затраты, связанные с предотвращением или ликвидацией последствий стихийных бедствий или чрезвычайных ситуаций.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13285
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "7) убытки по сделке уступки права требования в порядке, установленном статьей 279 НК.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13286
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0029_b_00035",
+      "order": 35
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0028",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0030"
+  }
+}

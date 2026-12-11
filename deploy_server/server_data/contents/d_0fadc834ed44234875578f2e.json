@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_69",
+    "title": "БМЦ Р-69/2016 «ВКЛЮЧЕНИЕ ДОЛГОВЫХ ЗАТРАТ В…»",
+    "shortTitle": "ВКЛЮЧЕНИЕ ДОЛГОВЫХ ЗАТРАТ В СТОИМОСТЬ ПРОИЗВОДИМОЙ ПРОДУКЦИИ",
+    "fullTitle": "Р-69-2016 КпР Долговые затраты в стоимости продукции",
+    "currentVersionId": "bmc_r_69_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_69_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_69_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

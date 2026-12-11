@@ -1,0 +1,798 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd",
+    "documentTitle": "МР «Инструкция по планированию, учету и калькулированию себестоим…»",
+    "number": "4",
+    "title": "Приложение № 3",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 3"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "НОМЕНКЛАТУРА"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "СТАТЕЙ ОБЩЕПРОИЗВОДСТВЕННЫХ РАСХОДОВ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1. Содержание аппарата управления цеха."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды персонала управления цеха в соответствии с номенклатурой должностей, относящихся к аппарату управления."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "2. Содержание прочего цехового персонала."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды инженерно - технических и других работников (не относящихся к управленческому персоналу)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "3. Амортизация на полное восстановление зданий, сооружений и инвентаря."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Амортизационные отчисления по действующим нормам на основные средства (производственные здания, сооружения, передаточные устройства - трубопроводы, кабельные и воздушные линии электропередач и связи, инвентарь) цехов, кроме амортизации, включенной в расходы на содержание и эксплуатацию оборудования."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "4. Ремонт зданий, сооружений и инвентаря."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Отчисления в ремонтный фонд (если он образуется) производятся по нормативам, определенным предприятием."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Затраты на ремонт производственных зданий и сооружений: стоимость потребленных ремонтно - строительных материалов, оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды рабочих, выполняющих ремонтные работы, стоимость услуг ремонтных цехов, а также работ, выполненных подрядными организациями, и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "5. Содержание зданий, сооружений и инвентаря."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Расходы по содержанию производственных зданий, сооружений и инвентаря цеха: стоимость материалов, израсходованных на хозяйственные нужды цехов, а также на содержание электросети, отопительной сети, водоснабжения и канализации, на содержание помещений в чистоте; стоимость топлива, израсходованного на отопление, расходы на кондиционирование воздуха; оплата труда (включая компенсации) с отчислениями на социальные нужды вспомогательных рабочих, занятых на разных хозяйственных работах (содержание отопительной сети и уборка проездов и площадей, закрепленных за цехом, производственных и других помещений, дымоходов, очистка крыш от снега и т.п.); стоимость энергии, воды, пара, потребленных на хозяйственные нужды, и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "6. Испытания, опыты и исследования, рационализация и изобретательство."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Расходы по содержанию цеховых лабораторий (оплата труда с отчислениями на социальные нужды, материалы и др.), а также расходы по проведению опытов, исследований и испытаний материалов, полуфабрикатов и готовой продукции, производимых для цеха на стороне (в лаборатории другого цеха, общезаводской, стороннего предприятия или организации), и рационализаторские предложения цехового значения. Расходы на изобретательство, осуществляемые в соответствии с действующим положением об изобретениях и не являющиеся капитальными затратами (оплата труда рабочих, включая компенсации, с отчислениями на социальные нужды, за работы по подготовке, внедрению и испытанию изобретений и рационализаторских предложений, расход материалов на изготовление опытных образцов и моделей и на проведение испытаний; стоимость услуг цехов, а также работ сторонних организаций, выполненных для этой цели; выплата авторских вознаграждений за рационализаторские предложения, оплата за консультации, экспертизы, техническую разработку и т.п.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "7. Охрана труда."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Затраты по обеспечению нормальных условий труда и техники безопасности:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "устройство и содержание ограждений машин и их движущихся частей, люков, отверстий, сигнализации, прочих видов устройств некапитального характера, обеспечивающих технику безопасности;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "устройство и содержание дезинфекционных камер, умывальников, душевых, бань и прачечных, мастерских по химической чистке и ремонту спецодежды и спецобуви;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "обеспечение специальной одеждой, обувью, защитными приспособлениями, спецпитанием (в случаях, предусмотренных законодательством);"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "содержание установок по газированию воды, кипятильников, баков, раздевалок, шкафчиков для спецодежды, сушилок, комнаты отдыха;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "износ спецодежды, обуви, индивидуальных средств защиты."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "8. Износ малоценного и быстроизнашивающегося инвентаря."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Сумма износа малоценного и быстроизнашивающегося хозяйственного инвентаря цехов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "9. Прочие расходы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Другие расходы, не предусмотренные предыдущими статьями:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "оплата труда рабочих за время испытания на установление квалификации учеников индивидуального и бригадного ученичества за начальный период производственного обучения, когда они не дают продукции; доплата до среднего заработка и другие предусмотренные действующими положениями доплаты цеховому персоналу;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "вознаграждение за выслугу лет и по итогам года цеховому персоналу с отчислениями на социальные нужды;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "расходы на оплату проезда к месту использования отпуска и обратно рабочим и цеховому персоналу, а также расходы на оплату проезда и провоза багажа им и членам их семей при увольнении по окончании срока трудового договора, где установлены эти льготы;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "стоимость перевозки рабочих к месту работы и обратно цеховым транспортом, где эта перевозка установлена соответствующим решением;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "расходы по содержанию очистных сооружений, услуги других цехов по обезвреживанию отходящих производственных газов;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "расходы по переработке, перестановке и перепланировке оборудования внутри цеха, не являющиеся капитальными затратами, и разные другие расходы, возникающие эпизодически;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "отклонения от цен на материалы, списанные на отдельные статьи цеховых расходов;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "пособия по нетрудоспособности, возникшей вследствие производственных травм, выплачиваемые на основании судебных решений, вынесенных в текущем году, и др."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "10. Потери от простоев."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Оплата труда с отчислениями на социальные нужды рабочих за время простоя по вине цеха, а также доплата рабочим, которые за время простоя были использованы на работах, требующих применения менее квалифицированного труда. Стоимость сырья, материалов, топлива, энергии, израсходованных в период простоя по вине цеха."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "11. Плата за кредит."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Оплата процентов за краткосрочные кредиты банков, взятые на нужды цеха (кроме процентов по просроченным ссудам и ссудам, полученным на восполнение недостатка собственных оборотных средств и на приобретение основных средств и нематериальных активов);"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "оплата процентов за приобретение материальных ресурсов (проведение работ, оказание услуг сторонними предприятиями) в кредит, предоставляемые поставщиком материальных ресурсов (производителем работ, услуг), если их нельзя отнести ни к одной из указанных выше статей."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "12. Непроизводственные расходы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Затраты по гарантийному обслуживанию и ремонту изделий, на которые установлен срок службы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Потери и недостачи материальных ценностей в производстве и цеховых кладовых в пределах норм естественной убыли и прочие непроизводительные расходы цехового характера, не предусмотренные предыдущими статьями."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 828
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 830
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "СТАТЕЙ ОБЩЕПРОИЗВОДСТВЕННЫХ РАСХОДОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 831
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Содержание аппарата управления цеха.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 832
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды персонала управления цеха в соответствии с номенклатурой должностей, относящихся к аппарату управления.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 833
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Содержание прочего цехового персонала.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 834
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды инженерно - технических и других работников (не относящихся к управленческому персоналу).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 835
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Амортизация на полное восстановление зданий, сооружений и инвентаря.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 836
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Амортизационные отчисления по действующим нормам на основные средства (производственные здания, сооружения, передаточные устройства - трубопроводы, кабельные и воздушные линии электропередач и связи, инвентарь) цехов, кроме амортизации, включенной в расходы на содержание и эксплуатацию оборудования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 837
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Ремонт зданий, сооружений и инвентаря.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 838
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Отчисления в ремонтный фонд (если он образуется) производятся по нормативам, определенным предприятием.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 839
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на ремонт производственных зданий и сооружений: стоимость потребленных ремонтно - строительных материалов, оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды рабочих, выполняющих ремонтные работы, стоимость услуг ремонтных цехов, а также работ, выполненных подрядными организациями, и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 840
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Содержание зданий, сооружений и инвентаря.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 841
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по содержанию производственных зданий, сооружений и инвентаря цеха: стоимость материалов, израсходованных на хозяйственные нужды цехов, а также на содержание электросети, отопительной сети, водоснабжения и канализации, на содержание помещений в чистоте; стоимость топлива, израсходованного на отопление, расходы на кондиционирование воздуха; оплата труда (включая компенсации) с отчислениями на социальные нужды вспомогательных рабочих, занятых на разных хозяйственных работах (содержание отопительной сети и уборка проездов и площадей, закрепленных за цехом, производственных и других помещений, дымоходов, очистка крыш от снега и т.п.); стоимость энергии, воды, пара, потребленных на хозяйственные нужды, и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 842
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Испытания, опыты и исследования, рационализация и изобретательство.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 843
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по содержанию цеховых лабораторий (оплата труда с отчислениями на социальные нужды, материалы и др.), а также расходы по проведению опытов, исследований и испытаний материалов, полуфабрикатов и готовой продукции, производимых для цеха на стороне (в лаборатории другого цеха, общезаводской, стороннего предприятия или организации), и рационализаторские предложения цехового значения. Расходы на изобретательство, осуществляемые в соответствии с действующим положением об изобретениях и не являющиеся капитальными затратами (оплата труда рабочих, включая компенсации, с отчислениями на социальные нужды, за работы по подготовке, внедрению и испытанию изобретений и рационализаторских предложений, расход материалов на изготовление опытных образцов и моделей и на проведение испытаний; стоимость услуг цехов, а также работ сторонних организаций, выполненных для этой цели; выплата авторских вознаграждений за рационализаторские предложения, оплата за консультации, экспертизы, техническую разработку и т.п.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 844
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Охрана труда.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 845
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты по обеспечению нормальных условий труда и техники безопасности:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 846
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "устройство и содержание ограждений машин и их движущихся частей, люков, отверстий, сигнализации, прочих видов устройств некапитального характера, обеспечивающих технику безопасности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 847
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "устройство и содержание дезинфекционных камер, умывальников, душевых, бань и прачечных, мастерских по химической чистке и ремонту спецодежды и спецобуви;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 848
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "обеспечение специальной одеждой, обувью, защитными приспособлениями, спецпитанием (в случаях, предусмотренных законодательством);",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 849
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "содержание установок по газированию воды, кипятильников, баков, раздевалок, шкафчиков для спецодежды, сушилок, комнаты отдыха;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 850
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "износ спецодежды, обуви, индивидуальных средств защиты.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 851
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Износ малоценного и быстроизнашивающегося инвентаря.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 852
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма износа малоценного и быстроизнашивающегося хозяйственного инвентаря цехов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 853
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Прочие расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 854
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Другие расходы, не предусмотренные предыдущими статьями:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 855
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "оплата труда рабочих за время испытания на установление квалификации учеников индивидуального и бригадного ученичества за начальный период производственного обучения, когда они не дают продукции; доплата до среднего заработка и другие предусмотренные действующими положениями доплаты цеховому персоналу;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 856
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "вознаграждение за выслугу лет и по итогам года цеховому персоналу с отчислениями на социальные нужды;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 857
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы на оплату проезда к месту использования отпуска и обратно рабочим и цеховому персоналу, а также расходы на оплату проезда и провоза багажа им и членам их семей при увольнении по окончании срока трудового договора, где установлены эти льготы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 858
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "стоимость перевозки рабочих к месту работы и обратно цеховым транспортом, где эта перевозка установлена соответствующим решением;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 859
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы по содержанию очистных сооружений, услуги других цехов по обезвреживанию отходящих производственных газов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 860
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы по переработке, перестановке и перепланировке оборудования внутри цеха, не являющиеся капитальными затратами, и разные другие расходы, возникающие эпизодически;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 861
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "отклонения от цен на материалы, списанные на отдельные статьи цеховых расходов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 862
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "пособия по нетрудоспособности, возникшей вследствие производственных травм, выплачиваемые на основании судебных решений, вынесенных в текущем году, и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 863
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Потери от простоев.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 864
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Оплата труда с отчислениями на социальные нужды рабочих за время простоя по вине цеха, а также доплата рабочим, которые за время простоя были использованы на работах, требующих применения менее квалифицированного труда. Стоимость сырья, материалов, топлива, энергии, израсходованных в период простоя по вине цеха.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 865
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Плата за кредит.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 866
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Оплата процентов за краткосрочные кредиты банков, взятые на нужды цеха (кроме процентов по просроченным ссудам и ссудам, полученным на восполнение недостатка собственных оборотных средств и на приобретение основных средств и нематериальных активов);",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 867
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "оплата процентов за приобретение материальных ресурсов (проведение работ, оказание услуг сторонними предприятиями) в кредит, предоставляемые поставщиком материальных ресурсов (производителем работ, услуг), если их нельзя отнести ни к одной из указанных выше статей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 868
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "12. Непроизводственные расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 869
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты по гарантийному обслуживанию и ремонту изделий, на которые установлен срок службы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 870
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Потери и недостачи материальных ценностей в производстве и цеховых кладовых в пределах норм естественной убыли и прочие непроизводительные расходы цехового характера, не предусмотренные предыдущими статьями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 871
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004_b_00043",
+      "order": 43
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003",
+    "nextArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0005"
+  }
+}

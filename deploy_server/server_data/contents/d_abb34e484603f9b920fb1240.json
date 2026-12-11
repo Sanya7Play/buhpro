@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_3",
+    "title": "БМЦ Р-3/2008 «ДОХОДЫ И РАСХОДЫ ОТ…»",
+    "shortTitle": "ДОХОДЫ И РАСХОДЫ ОТ ПЕРЕРАСЧЕТА СТОИМОСТИ АКТИВОВ И ОБЯЗАТЕЛЬСТВ",
+    "fullTitle": "Р-3 2008-КпР",
+    "currentVersionId": "bmc_r_3_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_3_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_3_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

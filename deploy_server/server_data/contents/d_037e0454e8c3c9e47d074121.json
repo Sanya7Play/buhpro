@@ -1,0 +1,59 @@
+{
+  "document": {
+    "id": "minagri_order_2003_06_06_792",
+    "title": "План счетов (Минсельхоз №792)",
+    "shortTitle": "Об утверждении методических рекомендаций по бухгалтерскому учету затрат на производство и калькулированию себестоимости продукции (работ, услуг)",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО БУХГАЛТЕРСКОМУ УЧЕТУ ЗАТРАТ НА ПРОИЗВОДСТВО И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ ПРОДУКЦИИ (РАБОТ, УСЛУГ)",
+    "currentVersionId": "minagri_order_2003_06_06_792_v1"
+  },
+  "contents": [
+    {
+      "id": "minagri_order_2003_06_06_792_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minagri_order_2003_06_06_792_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2003_06_06_792_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2003_06_06_792_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 1",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2003_06_06_792_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 2",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2003_06_06_792_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 3",
+          "order": 5,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

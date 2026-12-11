@@ -1,0 +1,762 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "25",
+    "title": "Приложение № 10",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Сельскохозяйственная организация __________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Ведомость распределения затрат по эксплуатации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "машинно-тракторного парка"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "за ________________ 20__ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "┌──────┬───────┬────────┬───────┬────────┬─────────────┬───────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│Наиме-│Код │Наимено-│Код це-│Код │ База для │ Код синтетического и │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│нова- │струк- │вание │левого │синтети-│распределения│ аналитического учета │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ние │турного│групп │исполь-│ческого │ │ (кредит) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│объек-│подраз-│машинно-│зования│и анали-├─────┬───────┼───────┬───────┬───────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│та │деления│трактор-│групп │тическо-│един.│коли- │аморти-│затраты│прочие │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│учета │ │ного │МТП │го учета│изме-│чество │зация │ на │нерасп-│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │ │парка │ │(дебет) │рения│(сумма)│(руб.) │ремонт │реде- │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │ │ │ │ │ │ │(руб.) │ленные │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│ │ │ │ │ │ │ │ │ │затраты│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│ │ │ │ │ │ │ │ │ │(руб.) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "├──────┼───────┼────────┼───────┼────────┼─────┼───────┴───────┼───────┼───────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 8 │ 9 │ 10 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "└──────┴───────┴────────┴───────┴────────┴─────┴───────────────┴───────┴───────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Итого по группе машинно-тракторного парка"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Итого по статье затрат"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Итого по субсчету"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Приложение 10"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Сельскохозяйственная организация __________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Ведомость распределения калькуляционных разниц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "транспортных работ МТП"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "за ________________ 20__ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "┌────────────────────────┬────────────────┬──────────────────┬─────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│ Распределение │ Объект │ База для │ Сумма │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│ калькуляционных разниц │ калькуляции │ распределения │ отклонений │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "├───────┬───────┬────────┼───────┬────────┼───────┬──────────┼──────┬──────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│код │наиме- │код син-│наиме- │код син-│единица│количество│больше│меньше│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│струк- │нование│тетичес-│нование│тетичес-│измере-│ (сумма) │ (+) │ (-) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "│турного│объекта│кого и │объекта│кого и │ния │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│подраз-│ │аналити-│ │аналити-│ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│деления│ │ческого │ │ческого │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│ │ │учета │ │учета │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│ │ │(дебет) │ │(кредит)│ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "├───────┼───────┼────────┼───────┼────────┼───────┼──────────┼──────┼──────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "└───────┴───────┴────────┴───────┴────────┴───────┴──────────┴──────┴──────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Примечание: Расчет себестоимости транспортных работ и услуг тракторов и калькуляционных разниц по объектам калькуляции производится в соответствии с Методическими указаниями о порядке закрытия счетов бухгалтерского учета в сельскохозяйственных предприятиях от ноября 1976 г. N 289-1. Расшифровка расчетов должна быть приведена в начале машинограммы."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Сельскохозяйственная организация __________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1638
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Ведомость распределения затрат по эксплуатации",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1640
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "машинно-тракторного парка",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1641
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "за ________________ 20__ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1643
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┬───────┬────────┬───────┬────────┬─────────────┬───────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1645
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│Наиме-│Код │Наимено-│Код це-│Код │ База для │ Код синтетического и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1646
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│нова- │струк- │вание │левого │синтети-│распределения│ аналитического учета │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1647
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ние │турного│групп │исполь-│ческого │ │ (кредит) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1648
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│объек-│подраз-│машинно-│зования│и анали-├─────┬───────┼───────┬───────┬───────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1649
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│та │деления│трактор-│групп │тическо-│един.│коли- │аморти-│затраты│прочие │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1650
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│учета │ │ного │МТП │го учета│изме-│чество │зация │ на │нерасп-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1651
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │парка │ │(дебет) │рения│(сумма)│(руб.) │ремонт │реде- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1652
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │(руб.) │ленные │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1653
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │затраты│",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1654
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │(руб.) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼───────┼────────┼───────┼────────┼─────┼───────┴───────┼───────┼───────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1656
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 8 │ 9 │ 10 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴───────┴────────┴───────┴────────┴─────┴───────────────┴───────┴───────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1658
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по группе машинно-тракторного парка",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1660
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по статье затрат",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1661
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по субсчету",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1662
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 10",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1664
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Сельскохозяйственная организация __________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1666
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Ведомость распределения калькуляционных разниц",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1668
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "транспортных работ МТП",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1669
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "за ________________ 20__ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1671
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────────────────────────┬────────────────┬──────────────────┬─────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1673
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Распределение │ Объект │ База для │ Сумма │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│ калькуляционных разниц │ калькуляции │ распределения │ отклонений │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1675
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "├───────┬───────┬────────┼───────┬────────┼───────┬──────────┼──────┬──────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│код │наиме- │код син-│наиме- │код син-│единица│количество│больше│меньше│",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1677
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│струк- │нование│тетичес-│нование│тетичес-│измере-│ (сумма) │ (+) │ (-) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "│турного│объекта│кого и │объекта│кого и │ния │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│подраз-│ │аналити-│ │аналити-│ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1680
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│деления│ │ческого │ │ческого │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │учета │ │учета │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │(дебет) │ │(кредит)│ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1683
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "├───────┼───────┼────────┼───────┼────────┼───────┼──────────┼──────┼──────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1685
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "└───────┴───────┴────────┴───────┴────────┴───────┴──────────┴──────┴──────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Примечание: Расчет себестоимости транспортных работ и услуг тракторов и калькуляционных разниц по объектам калькуляции производится в соответствии с Методическими указаниями о порядке закрытия счетов бухгалтерского учета в сельскохозяйственных предприятиях от ноября 1976 г. N 289-1. Расшифровка расчетов должна быть приведена в начале машинограммы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0025_b_00041",
+      "order": 41
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0024",
+    "nextArticleId": ""
+  }
+}

@@ -1,0 +1,1464 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "37",
+    "title": "Приложение № 36",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 36"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ПРИМЕР"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "РАСЧЕТА И ПРИМЕНЕНИЯ ПОГРЕШНОСТЕЙ ПРИБОРОВ И МЕР"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ВМЕСТИМОСТИ НЕФТЕПРОДУКТОВ ПРИ ИНВЕНТАРИЗАЦИИ ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "В ПРЕДПРИЯТИЯХ ВТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Для приема и хранения топлива ТС-1 и авиабензина Б-91/115 склад ГСМ аэропорта, расположенного в 1-й климатической зоне, располагает следующей резервуарной емкостью:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "- под топливо ТС-1 - вертикальные металлические резервуары емкостью по 700 м3: установленные наземно - 2 шт.; установленные в казематах - 2 шт.;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "- под авиабензин - вертикальный металлический резервуар емкостью 400 м3, установленный в каземате - 1 шт.; наземные горизонтальные резервуары емкостью по 60 м3 - 5 шт."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "На 1 июня в резервуарах склада ГСМ находилось 1000 т топлива ТС-1 и 250 т авиабензина Б-91/115."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "В первой пятидневке июня на склад ГСМ в железнодорожных цистернах поступило 500 т ТС-1, которые были слиты в казематный резервуар. Кроме того, в это же время на склад автоцистернами доставлено 150 т авиабензина Б-91/115, которые были полностью слиты в горизонтальные резервуары."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "В середине месяца по железной дороге в аэропорт поставлено еще 450 т ТС-1, которые были слиты в освободившийся к тому времени тот же казематный резервуар."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Авиабензин и топливо в течение месяца выдавались на заправку самолетов, причем заправка авиабензином производилась с помощью топливозаправщиков, а заправка топливом - через систему ЦЗС, построенную на базе сборно-разборного трубопровода диаметром 100 мм и длиной 1,2 км."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Согласно данным бухгалтерского учета ГСМ в аэропорту, на заправку самолетов в июне месяце было израсходовано все прибывшее в аэропорт количество авиаГСМ (950 т ТС-1 и 150 т Б-91/115) и на 1 июля на складе ГСМ должно оставаться 1000 т топлива ТС-1 и 250 т авиабензина Б-91/115."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Однако в результате снятия фактических остатков ГСМ на 1 июля и перерасчета замеренного в резервуарах склада количества ГСМ в весовые единицы инвентаризационная комиссия установила следующее:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "1-й вариант: В емкостях склада ГСМ определено наличие 993,5 т топлива ТС-1."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Для принятия окончательного решения относительно недостачи топлива ТС-1 в количестве 6500 кг в первую очередь определяются нормальные потери топлива (естественная убыль) во время его приема, хранения и выдачи (отпуске) на заправку самолетов за июнь месяц в соответствии с Приложением 32 настоящей инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Исходя из условий примера, сумма этих потерь составит 500 кг, т.е. выявленная в результате инвентаризации недостача топлива на 6000 кг превышает величину его естественной убыли."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "В этом случае инвентаризационная комиссия должна определить, находится ли величина выявленной недостачи топлива в пределах погрешностей, допускаемых при определении количества топлива в резервуарах, а затем при необходимости в своих расчетах дополнительно принять во внимание допускаемую погрешность на жидкостные счетчики."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Так, в результате расчета находится количество ТС-1, соответствующее допустимой погрешности на замер топлива, оставшегося в резервуарах склада ГСМ на конец июня:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "кг,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "где 993,5 - количество топлива ТС-1 (в т), установленное замером на складе ГСМ к концу июня;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "0,5% - принятая Госстандартом СССР погрешность, в пределах которой допускается неточность при определении количества нефтепродуктов в вертикальных резервуарах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Количество ТС-1, соответствующее допустимой погрешности на жидкостные счетчики, через которые было прокачено все топливо, выданное в июне месяце на заправку самолетов, будет равно:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "кг,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "где 950 - количество топлива ТС-1 (в т), выданное на заправку самолетов в июне месяце;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "0,5% - допустимая погрешность на жидкостные счетчики, установленные на заправочных агрегатах системы ЦЗС."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Таким образом, складывая величины и , получим:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "кг"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "т.е. за счет погрешностей величина недостачи в данном случае может быть допущена в пределах 9717,5 кг, что покрывает фактически выявленную при замере недостачу."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "По итогам расчетов комиссия представляет руководителю предприятия необходимые материалы для списания топлива ТС-1 в пределах установленной естественной убыли в количестве 500 кг. В книге остатков ГСМ в этом случае указывается, что на 1 июля на складе ГСМ аэропорта имеется в наличии 999,5 т топлива ТС-1, т.е. то количество топлива, которое значится на этот же период по бухгалтерским данным, но за вычетом естественной убыли за июнь."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "2-й вариант: В емкостях склада ГСМ определено наличие 989,7 т топлива ТС-1."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "В этом случае для принятия окончательного решения относительно недостачи топлива ТС-1 в количестве 10300 кг инвентаризационная комиссия путем последовательных расчетов находит, что, исходя из условий примера, естественная убыль топлива за июнь будет равна 500 кг (см. вариант 1), т.е. выявленная недостача топлива на 9800 кг превышает величину его естественной убыли."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Количество топлива ТС-1, соответствующее допустимой погрешности на замер топлива, оставшегося в резервуарах склада на конец июня, составит:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "кг,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "где 989,7 - количество топлива ТС-1 (в т), оставшееся в этом случае в резервуарах склада ГСМ к концу июня;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "0,5% - погрешность, в пределах которой допускается неточность при определении количества ГСМ в вертикальных резервуарах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Количество топлива ТС-1, соответствующее допустимой погрешности на жидкостные счетчики, через которые было прокачано все выданное на заправку самолетов топливо, исходя из условий примера, и в данном случае будет составлять:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Складывая величины и , получим:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "кг"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "т.е. величина недостачи в данном случае на 101 кг превышает даже предельно допустимую величину, на которую может быть допущено расхождение между фактическим наличием топлива на складе и бухгалтерскими данными."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "На основании произведенных расчетов инвентаризационная комиссия должна указать в Книге остатков ГСМ, что на 1 июля на складе ГСМ аэропорта имеется в наличии 999,399 кг топлива ТС-1, т.е. количество топлива, значащееся на это же число по бухгалтерским данным (1000 т), но за вычетом 101 кг = 500 кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "В этом случае руководителем аэропорта должно быть принято решение о списании топлива ТС-1 в количестве 601 кг (500 + 101). Причины возникновения недостачи должны быть расследованы. По результатам расследования руководитель принимает меры к устранению причин образования недостач и решает вопрос о привлечении к ответственности должностных лиц, по вине которых в аэропорту образовались недостачи нефтепродукта."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "3-й вариант: В емкостях склада ГСМ находится 250,5 т авиабензина Б-91/115."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "В данном случае инвентаризационная комиссия, исходя из условий примера, расчетным путем установила, что количество авиабензина Б-91/115, соответствующее погрешностям, в пределах которых может быть допущена неточность при замере количества авиабензина в вертикальном и горизонтальном резервуарах, не должно превышать следующей величины:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "кг,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "где 215 - количество авиабензина (в т), оставшееся к концу июня в вертикальных резервуарах склада;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "35,5 - количество авиабензина (в т), замеренное в конце июня в горизонтальных резервуарах склада;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "0,5% - допустимая погрешность при определении количества нефтепродуктов, находящихся в вертикальных резервуарах;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "0,8% - допустимая погрешность при определении количества нефтепродуктов, находившихся в горизонтальных резервуарах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "кг"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Таким образом, выявленные в результате инвентаризации излишки авиабензина Б-91/115 находятся в пределах допускаемых погрешностей."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "В этом случае инвентаризационная комиссия должна указать в Книге остатков ГСМ, что на 1 июля на складе ГСМ аэропорта имеется в наличии 250 т авиабензина Б-91/115, т.е. то количество авиабензина, которое значится на это же число по бухгалтерским данным. Естественная убыль авиабензина за июнь месяц в случае выявления излишков при расчетах во внимание не принимается."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "Выявленные в данном случае излишки авиабензина в количестве 500 кг оприходованию не подлежат."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "4-й вариант: В емкостях склада ГСМ находится 253 т авиабензина Б-91/115."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Для принятия окончательного решения относительно выявленных излишков авиабензина Б-91/115 в этом случае, исходя из условий примера, расчетным путем определяют:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "1. Количественное значение допустимых отклонений от результатов замера авиабензина в вертикальном и горизонтальных резервуарах, которое составит:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "кг,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "где 220 - количество авиабензина (в т), оставшееся к концу июня в вертикальном резервуаре емкостью 400 м3;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "33 - количество авиабензина (в т), замеренное в конце июня в горизонтальных резервуарах склада;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "0,5% - допустимая погрешность при определении количества нефтепродуктов, находящихся в вертикальных резервуарах;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "0,8% - допустимая погрешность при определении количества нефтепродуктов, находящихся в горизонтальных резервуарах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "2. Количество авиабензина Б-91/115, соответствующее допустимой погрешности на жидкостные счетчики, через которые было прокачано все выданное в ТЗ количество авиабензина за июнь, равно:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "кг,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "где 150 - количество авиабензина Б-91/115 (в т), выданное на заправку самолетов в июне месяце;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "0,5% - допустимая погрешность на жидкостные счетчики, установленные на пунктах налива Б-91/115 в топливозаправщики и автоцистерны."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "3. Максимальная величина, на которую в данном случае может быть допущено расхождение между фактическим наличием авиабензина на складе и данными его бухгалтерского учета:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Сравнивая полученный результат с величиной выявленных излишков, приходим к выводу, что излишки в данном случае на 886 кг превышают даже максимально допустимую величину:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "3000 кг - 2114 кг = 886 кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "На основании произведенных расчетов инвентаризационная комиссия отражает в Книге остатков ГСМ, что на 1 июля на складе ГСМ аэропорта имеется в наличии 250886 кг авиабензина Б-91/115, т.е. количество авиабензина, значащееся на это же число по бухгалтерским данным (250 т), плюс 886 кг, на которые выявленные при снятии остатков излишки превысили свою предельно допустимую величину."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "В этом случае руководителем предприятия должно быть принято решение об оприходовании авиабензина Б-91/115 в количестве 886 кг, а также должны быть расследованы причины образования излишков."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "5-й вариант: На складе ГСМ находится 999,8 т топлива ТС-1 и 249,5 т авиабензина Б-91/115."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "Для принятия окончательного решения относительно недостачи топлива ТС-1 в количестве 200 кг и недостачи авиабензина в количестве 500 кг в первую очередь находятся нормальные потери (естественная убыль) топлива и авиабензина при их приеме, хранении и выдаче (отпуске) на заправку самолетов за июнь месяц."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "Сумма этих потерь для топлива ТС-1 составит 500 кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "Сумма естественной убыли для авиабензина Б-91/115, исходя из условий примера, составит 559,1 кг (в соответствии с приложением 30 к настоящей инструкции)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "Таким образом, на основании произведенных расчетов приходим к выводу, что выявленная в результате инвентаризации недостача топлива ТС-1 в количестве 200 кг, а также недостача авиабензина Б-91/115 в количестве 500 кг находится в пределах естественной убыли этих нефтепродуктов за месяц."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "В Книге остатков ГСМ отражается, что на 1 июня на складе ГСМ имеется в наличии 999,8 т топлива ТС-1 и 249,5 т авиабензина Б-91/115."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "В этом случае руководством предприятия должно быть принято решение о списании естественной убыли в количестве 200 кг топлива ТС-1 и 500 кг авиабензина Б-91/115."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 36",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11307
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРИМЕР",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11309
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "РАСЧЕТА И ПРИМЕНЕНИЯ ПОГРЕШНОСТЕЙ ПРИБОРОВ И МЕР",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11310
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ВМЕСТИМОСТИ НЕФТЕПРОДУКТОВ ПРИ ИНВЕНТАРИЗАЦИИ ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11311
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "В ПРЕДПРИЯТИЯХ ВТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11312
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Для приема и хранения топлива ТС-1 и авиабензина Б-91/115 склад ГСМ аэропорта, расположенного в 1-й климатической зоне, располагает следующей резервуарной емкостью:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11314
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "- под топливо ТС-1 - вертикальные металлические резервуары емкостью по 700 м3: установленные наземно - 2 шт.; установленные в казематах - 2 шт.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11315
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "- под авиабензин - вертикальный металлический резервуар емкостью 400 м3, установленный в каземате - 1 шт.; наземные горизонтальные резервуары емкостью по 60 м3 - 5 шт.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11316
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "На 1 июня в резервуарах склада ГСМ находилось 1000 т топлива ТС-1 и 250 т авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11317
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "В первой пятидневке июня на склад ГСМ в железнодорожных цистернах поступило 500 т ТС-1, которые были слиты в казематный резервуар. Кроме того, в это же время на склад автоцистернами доставлено 150 т авиабензина Б-91/115, которые были полностью слиты в горизонтальные резервуары.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "В середине месяца по железной дороге в аэропорт поставлено еще 450 т ТС-1, которые были слиты в освободившийся к тому времени тот же казематный резервуар.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11319
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Авиабензин и топливо в течение месяца выдавались на заправку самолетов, причем заправка авиабензином производилась с помощью топливозаправщиков, а заправка топливом - через систему ЦЗС, построенную на базе сборно-разборного трубопровода диаметром 100 мм и длиной 1,2 км.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11320
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Согласно данным бухгалтерского учета ГСМ в аэропорту, на заправку самолетов в июне месяце было израсходовано все прибывшее в аэропорт количество авиаГСМ (950 т ТС-1 и 150 т Б-91/115) и на 1 июля на складе ГСМ должно оставаться 1000 т топлива ТС-1 и 250 т авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11321
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Однако в результате снятия фактических остатков ГСМ на 1 июля и перерасчета замеренного в резервуарах склада количества ГСМ в весовые единицы инвентаризационная комиссия установила следующее:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11322
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "1-й вариант: В емкостях склада ГСМ определено наличие 993,5 т топлива ТС-1.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11323
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Для принятия окончательного решения относительно недостачи топлива ТС-1 в количестве 6500 кг в первую очередь определяются нормальные потери топлива (естественная убыль) во время его приема, хранения и выдачи (отпуске) на заправку самолетов за июнь месяц в соответствии с Приложением 32 настоящей инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11324
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Исходя из условий примера, сумма этих потерь составит 500 кг, т.е. выявленная в результате инвентаризации недостача топлива на 6000 кг превышает величину его естественной убыли.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11325
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае инвентаризационная комиссия должна определить, находится ли величина выявленной недостачи топлива в пределах погрешностей, допускаемых при определении количества топлива в резервуарах, а затем при необходимости в своих расчетах дополнительно принять во внимание допускаемую погрешность на жидкостные счетчики.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11326
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Так, в результате расчета находится количество ТС-1, соответствующее допустимой погрешности на замер топлива, оставшегося в резервуарах склада ГСМ на конец июня:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11327
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "кг,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11329
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "где 993,5 - количество топлива ТС-1 (в т), установленное замером на складе ГСМ к концу июня;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11331
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "0,5% - принятая Госстандартом СССР погрешность, в пределах которой допускается неточность при определении количества нефтепродуктов в вертикальных резервуарах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11332
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Количество ТС-1, соответствующее допустимой погрешности на жидкостные счетчики, через которые было прокачено все топливо, выданное в июне месяце на заправку самолетов, будет равно:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11333
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "кг,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11335
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "где 950 - количество топлива ТС-1 (в т), выданное на заправку самолетов в июне месяце;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11337
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "0,5% - допустимая погрешность на жидкостные счетчики, установленные на заправочных агрегатах системы ЦЗС.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким образом, складывая величины и , получим:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11339
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "кг",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11341
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "т.е. за счет погрешностей величина недостачи в данном случае может быть допущена в пределах 9717,5 кг, что покрывает фактически выявленную при замере недостачу.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11343
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "По итогам расчетов комиссия представляет руководителю предприятия необходимые материалы для списания топлива ТС-1 в пределах установленной естественной убыли в количестве 500 кг. В книге остатков ГСМ в этом случае указывается, что на 1 июля на складе ГСМ аэропорта имеется в наличии 999,5 т топлива ТС-1, т.е. то количество топлива, которое значится на этот же период по бухгалтерским данным, но за вычетом естественной убыли за июнь.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11344
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "2-й вариант: В емкостях склада ГСМ определено наличие 989,7 т топлива ТС-1.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11345
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае для принятия окончательного решения относительно недостачи топлива ТС-1 в количестве 10300 кг инвентаризационная комиссия путем последовательных расчетов находит, что, исходя из условий примера, естественная убыль топлива за июнь будет равна 500 кг (см. вариант 1), т.е. выявленная недостача топлива на 9800 кг превышает величину его естественной убыли.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11346
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Количество топлива ТС-1, соответствующее допустимой погрешности на замер топлива, оставшегося в резервуарах склада на конец июня, составит:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11347
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "кг,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11349
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "где 989,7 - количество топлива ТС-1 (в т), оставшееся в этом случае в резервуарах склада ГСМ к концу июня;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11351
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "0,5% - погрешность, в пределах которой допускается неточность при определении количества ГСМ в вертикальных резервуарах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11352
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Количество топлива ТС-1, соответствующее допустимой погрешности на жидкостные счетчики, через которые было прокачано все выданное на заправку самолетов топливо, исходя из условий примера, и в данном случае будет составлять:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11353
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11355
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Складывая величины и , получим:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11357
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "кг",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "т.е. величина недостачи в данном случае на 101 кг превышает даже предельно допустимую величину, на которую может быть допущено расхождение между фактическим наличием топлива на складе и бухгалтерскими данными.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11361
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "На основании произведенных расчетов инвентаризационная комиссия должна указать в Книге остатков ГСМ, что на 1 июля на складе ГСМ аэропорта имеется в наличии 999,399 кг топлива ТС-1, т.е. количество топлива, значащееся на это же число по бухгалтерским данным (1000 т), но за вычетом 101 кг = 500 кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11362
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае руководителем аэропорта должно быть принято решение о списании топлива ТС-1 в количестве 601 кг (500 + 101). Причины возникновения недостачи должны быть расследованы. По результатам расследования руководитель принимает меры к устранению причин образования недостач и решает вопрос о привлечении к ответственности должностных лиц, по вине которых в аэропорту образовались недостачи нефтепродукта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11363
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "3-й вариант: В емкостях склада ГСМ находится 250,5 т авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11364
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "В данном случае инвентаризационная комиссия, исходя из условий примера, расчетным путем установила, что количество авиабензина Б-91/115, соответствующее погрешностям, в пределах которых может быть допущена неточность при замере количества авиабензина в вертикальном и горизонтальном резервуарах, не должно превышать следующей величины:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11365
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "кг,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11367
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "где 215 - количество авиабензина (в т), оставшееся к концу июня в вертикальных резервуарах склада;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11369
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "35,5 - количество авиабензина (в т), замеренное в конце июня в горизонтальных резервуарах склада;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11370
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "0,5% - допустимая погрешность при определении количества нефтепродуктов, находящихся в вертикальных резервуарах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11371
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "0,8% - допустимая погрешность при определении количества нефтепродуктов, находившихся в горизонтальных резервуарах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11372
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "кг",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11374
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11376
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким образом, выявленные в результате инвентаризации излишки авиабензина Б-91/115 находятся в пределах допускаемых погрешностей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11378
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае инвентаризационная комиссия должна указать в Книге остатков ГСМ, что на 1 июля на складе ГСМ аэропорта имеется в наличии 250 т авиабензина Б-91/115, т.е. то количество авиабензина, которое значится на это же число по бухгалтерским данным. Естественная убыль авиабензина за июнь месяц в случае выявления излишков при расчетах во внимание не принимается.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11379
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "Выявленные в данном случае излишки авиабензина в количестве 500 кг оприходованию не подлежат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11380
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "4-й вариант: В емкостях склада ГСМ находится 253 т авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11381
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Для принятия окончательного решения относительно выявленных излишков авиабензина Б-91/115 в этом случае, исходя из условий примера, расчетным путем определяют:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11382
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Количественное значение допустимых отклонений от результатов замера авиабензина в вертикальном и горизонтальных резервуарах, которое составит:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11383
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "кг,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11385
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "где 220 - количество авиабензина (в т), оставшееся к концу июня в вертикальном резервуаре емкостью 400 м3;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11387
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "33 - количество авиабензина (в т), замеренное в конце июня в горизонтальных резервуарах склада;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11388
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "0,5% - допустимая погрешность при определении количества нефтепродуктов, находящихся в вертикальных резервуарах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11389
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "0,8% - допустимая погрешность при определении количества нефтепродуктов, находящихся в горизонтальных резервуарах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11390
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Количество авиабензина Б-91/115, соответствующее допустимой погрешности на жидкостные счетчики, через которые было прокачано все выданное в ТЗ количество авиабензина за июнь, равно:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11391
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "кг,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11393
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "где 150 - количество авиабензина Б-91/115 (в т), выданное на заправку самолетов в июне месяце;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11395
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "0,5% - допустимая погрешность на жидкостные счетчики, установленные на пунктах налива Б-91/115 в топливозаправщики и автоцистерны.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11396
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Максимальная величина, на которую в данном случае может быть допущено расхождение между фактическим наличием авиабензина на складе и данными его бухгалтерского учета:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11397
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11399
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Сравнивая полученный результат с величиной выявленных излишков, приходим к выводу, что излишки в данном случае на 886 кг превышают даже максимально допустимую величину:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11401
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "3000 кг - 2114 кг = 886 кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11403
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "На основании произведенных расчетов инвентаризационная комиссия отражает в Книге остатков ГСМ, что на 1 июля на складе ГСМ аэропорта имеется в наличии 250886 кг авиабензина Б-91/115, т.е. количество авиабензина, значащееся на это же число по бухгалтерским данным (250 т), плюс 886 кг, на которые выявленные при снятии остатков излишки превысили свою предельно допустимую величину.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11405
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае руководителем предприятия должно быть принято решение об оприходовании авиабензина Б-91/115 в количестве 886 кг, а также должны быть расследованы причины образования излишков.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11406
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "5-й вариант: На складе ГСМ находится 999,8 т топлива ТС-1 и 249,5 т авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11407
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "Для принятия окончательного решения относительно недостачи топлива ТС-1 в количестве 200 кг и недостачи авиабензина в количестве 500 кг в первую очередь находятся нормальные потери (естественная убыль) топлива и авиабензина при их приеме, хранении и выдаче (отпуске) на заправку самолетов за июнь месяц.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11408
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма этих потерь для топлива ТС-1 составит 500 кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11409
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма естественной убыли для авиабензина Б-91/115, исходя из условий примера, составит 559,1 кг (в соответствии с приложением 30 к настоящей инструкции).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11410
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким образом, на основании произведенных расчетов приходим к выводу, что выявленная в результате инвентаризации недостача топлива ТС-1 в количестве 200 кг, а также недостача авиабензина Б-91/115 в количестве 500 кг находится в пределах естественной убыли этих нефтепродуктов за месяц.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11411
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "В Книге остатков ГСМ отражается, что на 1 июня на складе ГСМ имеется в наличии 999,8 т топлива ТС-1 и 249,5 т авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11412
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае руководством предприятия должно быть принято решение о списании естественной убыли в количестве 200 кг топлива ТС-1 и 500 кг авиабензина Б-91/115.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 11413
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0037_b_00080",
+      "order": 80
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036",
+    "nextArticleId": ""
+  }
+}

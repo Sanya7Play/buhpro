@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_99",
+    "title": "БМЦ Р-99/2018 «ДОХОД ОТ ПРОДАЖИ ПРЕДМЕТОВ…»",
+    "shortTitle": "ДОХОД ОТ ПРОДАЖИ ПРЕДМЕТОВ ЛИЗИНГА",
+    "fullTitle": "Р-99-Доход от продажи по возврату лизинга",
+    "currentVersionId": "bmc_r_99_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_99_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_99_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

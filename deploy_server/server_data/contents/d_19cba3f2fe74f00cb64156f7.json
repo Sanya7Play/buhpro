@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "minfin_order_2020_09_17_204n",
+    "title": "ФСБУ 6/2020 «ОСНОВНЫЕ СРЕДСТВА»",
+    "shortTitle": "Об утверждении федеральных стандартов бухгалтерского учета фсбу 6/2020 \"основные средства\" и фсбу 26/2020 \"капитальные вложения\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНЫХ СТАНДАРТОВ БУХГАЛТЕРСКОГО УЧЕТА ФСБУ 6/2020 \"ОСНОВНЫЕ СРЕДСТВА\" И ФСБУ 26/2020 \"КАПИТАЛЬНЫЕ ВЛОЖЕНИЯ\"",
+    "currentVersionId": "minfin_order_2020_09_17_204n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2020_09_17_204n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2020_09_17_204n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_09_17_204n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_09_17_204n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

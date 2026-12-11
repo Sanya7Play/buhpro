@@ -1,0 +1,1338 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "22",
+    "title": "Приложение № 11",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 11"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РАСЧЕТ ОБРАЗОВАНИЯ РЕЗЕРВА ДЛЯ СПИСАНИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ПОТЕРЬ ЗЕРНА ЗА СЧЕТ УЛУЧШЕНИЯ ЕГО КАЧЕСТВА"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ПО ВЛАЖНОСТИ И СОРНОЙ ПРИМЕСИ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "В процессе хранения хлебопродукты изменяют свое качество по влажности и сорной примеси, а это приводит к потере веса."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Потери веса происходят в течение всего времени их хранения, а их списание будет возможно только после окончания расхода всей партии зерна, что не позволяет равномерно формировать затраты на производство выпускаемой продукции на промышленных предприятиях и затраты на приемку, обработку, хранение и реализацию хлебопродуктов на хлебоприемных предприятиях."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Для равномерного включения потерь хлебопродуктов при хранении в затраты создается резерв предстоящих платежей."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Резерв предстоящих платежей создается на количество израсходованных хлебопродуктов по культурам за месяц."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Исходными данными для определения суммы резерва служат данные о количестве и стоимости израсходованных хлебопродуктов за месяц, указанных в журналах по учету передаваемых хлебопродуктов в переработку и отгруженных покупателям, и средневзвешенном качестве по влажности и сорной примеси, указанных в книгах количественно-качественного учета (форма N 36). Для определения суммы резерва составляется расчет."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Расчет определения резерва предстоящих платежей"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "на количество переработанных и реализованных"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "хлебопродуктов за текущий месяц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "(в %%).375.75.125.5.875.25.625.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Культура | Влажность зерна | Сорная примесь | Всего |  |  |  | \n | по приходу | по расходу | разница | по приходу | по расходу | разница | \nПшеница сильная | 15,6 | 14,5 | 1,1 | 1,6 | 1,1 | 0,5 | 1,6\nПшеница мягкая | 15,8 | 14,5 | 1,3 | 1,8 | 1,2 | 0,6 | 1,9\nЯчмень | 16,0 | 14,8 | 1,2 | 2,0 | 1,4 | 0,6 | 1,8"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Для установления обоснованности изменения веса зерна в зависимости от изменения качества пользуются формулами:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "а)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "100 (а - б)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "X = -----------,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "100 - б"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "X - искомый процент убыли в весе;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "а - показатель влажности по приходу, %;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "б - показатель влажности по расходу, %;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "б)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "(в - г) x (100 - д)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Х = -------------------,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "100 - г"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "где:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "X - искомый процент убыли в весе;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "в - сорная примесь по приходу, %;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "г - сорная примесь по расходу, %;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "д - размер убыли от снижения влажности в %, исчисленный по"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "формуле, приведенной в пункте \"а\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "100 (15,6 - 14,5) 110"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Пшеница сильная Х = ----------------- = ----- = 1,29%"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "100 - 14,5 85,5"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "(1,6 - 1,1) x (100 - 1,29) 0,5 x 98,71 49,36"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "X = -------------------------- = ------------ = ------ = 0,5%"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "100 - 1,1 98,9 98,9"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Всего 1,29 + 0,5 = 1,79%."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "100 (15,8 - 14,5) 130"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Пшеница мягкая Х = ----------------- = ----- = 1,52%"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "100 - 14,5 85,5"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "(1,8 - 1,2) x (100 - 1,52) 0,6 x 98,48 59,088"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "X = -------------------------- = ----------- = ------- = 0,58%"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "100 - 1,2 98,8 98,8"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "Всего 1,52 + 0,58 = 2,1%."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "100 (16,0 - 14,8) 120"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "Ячмень Х = ------------------ = ----- = 1,41%"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "100 - 14,8 85,2"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "(2,0 - 1,4) х (100 - 1,41) 0,6 x 98,59"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "X = -------------------------- = ------------ = 0,6%"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "100 - 1,4 98,6"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Всего 1,41 + 0,6 = 2,01%."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "Пшеница сильная: (2000 т x 1,79) / 100 = 35,8 т x 1850 = 66,23"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "т. р.,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "в т.ч. федерального фонда (1800 x 1,79) / 100 = 32,2 т x 1850"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "= 59,57 т. р."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "Пшеница мягкая: (1500 x 2,1) / 100 = 31,5 т x 1570 = 49,455 т."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "р.,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "в т.ч. регионального фонда (1000 x 2,1) / 100 = 21,0 т x 1570"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "= 32,97 т. р."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "Ячмень: (1000 x 2,01) / 100 = 20,1 x 1000 = 20,1 т. р.,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "в т.ч. из федерального фонда (1000 x 2,01) / 100 = 20,1 т x"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "1000 = 20,1 т. р."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "Согласно расчету составляется бухгалтерская проводка по дебету счета 20 \"Основное производство\" и кредиту счета 96 \"Резерв предстоящих расходов\" в сумме 115,685 т. р. (по пшенице сильной 66,23 т. р. и пшенице мягкой 49,455 т. р.), а по отгруженному ячменю - по дебету счета 45 \"Товары отгруженные\" или 90 \"Продажи\" и кредиту счета 96 \"Резерв предстоящих расходов\" 20,1 т. р."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "На хлебоприемных предприятиях на исчисленные суммы по расчету бухгалтерская проводка составляется по дебету счета 44 \"Издержки обращения\" и кредиту счета 96 \"Резерв предстоящих расходов\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Аналитический учет по счету 96 \"Резерв предстоящих расходов\" открывается на каждую культуру (партию). По окончании партии зерна составляется акт зачистки по форме 30, и оказавшаяся стоимость недостачи после утверждения акта списывается в дебет счета 94 \"Недостачи и потери от порчи ценностей\" с кредита счета 10 \"Сырье и материалы\" или 41 \"Товары\", а с кредита счета 94 \"Недостачи и потери от порчи ценностей\" в дебет счета 20 \"Основное производство\" или 44 \"Издержки обращения\" - недостача в пределах норм естественной убыли при хранении; 96 \"Резерв предстоящих расходов\" - недостачи, оказавшиеся за счет улучшения качества по влажности и сорной примеси, и 73-2 \"Расчеты по возмещению материального ущерба\" - неоправданные недостачи."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Если после окончания партии зерна и списания по ней стоимости недостачи, оказавшейся за счет улучшения качества по влажности и сорной примеси, на счете 96 \"Резерв предстоящих расходов\" останутся свободные средства (излишне созданный резерв), то они должны быть сторнированы, если резерв образован в текущем году, и списаны на счет 99 \"Прибыли и убытки\", если резерв образован в прошлый отчетный период."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Комбикормовые заводы, работающие с многокомпонентным весовым дозированием компонентов комбикормов, таких расчетов не составляют и резерва не создают."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 11",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11746
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РАСЧЕТ ОБРАЗОВАНИЯ РЕЗЕРВА ДЛЯ СПИСАНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11748
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ПОТЕРЬ ЗЕРНА ЗА СЧЕТ УЛУЧШЕНИЯ ЕГО КАЧЕСТВА",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11749
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ВЛАЖНОСТИ И СОРНОЙ ПРИМЕСИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11750
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "В процессе хранения хлебопродукты изменяют свое качество по влажности и сорной примеси, а это приводит к потере веса.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11752
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Потери веса происходят в течение всего времени их хранения, а их списание будет возможно только после окончания расхода всей партии зерна, что не позволяет равномерно формировать затраты на производство выпускаемой продукции на промышленных предприятиях и затраты на приемку, обработку, хранение и реализацию хлебопродуктов на хлебоприемных предприятиях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11753
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Для равномерного включения потерь хлебопродуктов при хранении в затраты создается резерв предстоящих платежей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11754
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Резерв предстоящих платежей создается на количество израсходованных хлебопродуктов по культурам за месяц.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11755
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Исходными данными для определения суммы резерва служат данные о количестве и стоимости израсходованных хлебопродуктов за месяц, указанных в журналах по учету передаваемых хлебопродуктов в переработку и отгруженных покупателям, и средневзвешенном качестве по влажности и сорной примеси, указанных в книгах количественно-качественного учета (форма N 36). Для определения суммы резерва составляется расчет.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11756
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчет определения резерва предстоящих платежей",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11758
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "на количество переработанных и реализованных",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11759
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "хлебопродуктов за текущий месяц",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11760
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "(в %%).375.75.125.5.875.25.625.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11762
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00013",
+      "order": 13
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Культура",
+          "Влажность зерна",
+          "Сорная примесь",
+          "Всего",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "по приходу",
+          "по расходу",
+          "разница",
+          "по приходу",
+          "по расходу",
+          "разница",
+          ""
+        ],
+        [
+          "Пшеница сильная",
+          "15,6",
+          "14,5",
+          "1,1",
+          "1,6",
+          "1,1",
+          "0,5",
+          "1,6"
+        ],
+        [
+          "Пшеница мягкая",
+          "15,8",
+          "14,5",
+          "1,3",
+          "1,8",
+          "1,2",
+          "0,6",
+          "1,9"
+        ],
+        [
+          "Ячмень",
+          "16,0",
+          "14,8",
+          "1,2",
+          "2,0",
+          "1,4",
+          "0,6",
+          "1,8"
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Культура | Влажность зерна | Сорная примесь | Всего |  |  |  | \n | по приходу | по расходу | разница | по приходу | по расходу | разница | \nПшеница сильная | 15,6 | 14,5 | 1,1 | 1,6 | 1,1 | 0,5 | 1,6\nПшеница мягкая | 15,8 | 14,5 | 1,3 | 1,8 | 1,2 | 0,6 | 1,9\nЯчмень | 16,0 | 14,8 | 1,2 | 2,0 | 1,4 | 0,6 | 1,8",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11837
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Для установления обоснованности изменения веса зерна в зависимости от изменения качества пользуются формулами:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11840
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "а)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11841
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "100 (а - б)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11843
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "X = -----------,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11844
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - б",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11845
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11847
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "X - искомый процент убыли в весе;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11848
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "а - показатель влажности по приходу, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11849
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "б - показатель влажности по расходу, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11850
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "б)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11851
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "(в - г) x (100 - д)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11853
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Х = -------------------,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11854
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - г",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11855
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "где:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11857
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "X - искомый процент убыли в весе;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11858
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "в - сорная примесь по приходу, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11859
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "г - сорная примесь по расходу, %;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11860
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "д - размер убыли от снижения влажности в %, исчисленный по",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11861
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "формуле, приведенной в пункте \"а\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11862
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "100 (15,6 - 14,5) 110",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11864
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Пшеница сильная Х = ----------------- = ----- = 1,29%",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11865
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - 14,5 85,5",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11866
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "(1,6 - 1,1) x (100 - 1,29) 0,5 x 98,71 49,36",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11868
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "X = -------------------------- = ------------ = ------ = 0,5%",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11869
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - 1,1 98,9 98,9",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11870
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего 1,29 + 0,5 = 1,79%.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11872
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "100 (15,8 - 14,5) 130",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11874
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Пшеница мягкая Х = ----------------- = ----- = 1,52%",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11875
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - 14,5 85,5",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11876
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "(1,8 - 1,2) x (100 - 1,52) 0,6 x 98,48 59,088",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11878
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "X = -------------------------- = ----------- = ------- = 0,58%",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11879
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - 1,2 98,8 98,8",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11880
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего 1,52 + 0,58 = 2,1%.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11882
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "100 (16,0 - 14,8) 120",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11884
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "Ячмень Х = ------------------ = ----- = 1,41%",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11885
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - 14,8 85,2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11886
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "(2,0 - 1,4) х (100 - 1,41) 0,6 x 98,59",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11888
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "X = -------------------------- = ------------ = 0,6%",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11889
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "100 - 1,4 98,6",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11890
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего 1,41 + 0,6 = 2,01%.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11892
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "Пшеница сильная: (2000 т x 1,79) / 100 = 35,8 т x 1850 = 66,23",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11894
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "т. р.,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11895
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "в т.ч. федерального фонда (1800 x 1,79) / 100 = 32,2 т x 1850",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11896
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "= 59,57 т. р.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11897
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "Пшеница мягкая: (1500 x 2,1) / 100 = 31,5 т x 1570 = 49,455 т.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11898
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "р.,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11899
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "в т.ч. регионального фонда (1000 x 2,1) / 100 = 21,0 т x 1570",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11900
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "= 32,97 т. р.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11901
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "Ячмень: (1000 x 2,01) / 100 = 20,1 x 1000 = 20,1 т. р.,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11902
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "в т.ч. из федерального фонда (1000 x 2,01) / 100 = 20,1 т x",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11903
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "1000 = 20,1 т. р.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11904
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "Согласно расчету составляется бухгалтерская проводка по дебету счета 20 \"Основное производство\" и кредиту счета 96 \"Резерв предстоящих расходов\" в сумме 115,685 т. р. (по пшенице сильной 66,23 т. р. и пшенице мягкой 49,455 т. р.), а по отгруженному ячменю - по дебету счета 45 \"Товары отгруженные\" или 90 \"Продажи\" и кредиту счета 96 \"Резерв предстоящих расходов\" 20,1 т. р.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11905
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "На хлебоприемных предприятиях на исчисленные суммы по расчету бухгалтерская проводка составляется по дебету счета 44 \"Издержки обращения\" и кредиту счета 96 \"Резерв предстоящих расходов\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11906
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналитический учет по счету 96 \"Резерв предстоящих расходов\" открывается на каждую культуру (партию). По окончании партии зерна составляется акт зачистки по форме 30, и оказавшаяся стоимость недостачи после утверждения акта списывается в дебет счета 94 \"Недостачи и потери от порчи ценностей\" с кредита счета 10 \"Сырье и материалы\" или 41 \"Товары\", а с кредита счета 94 \"Недостачи и потери от порчи ценностей\" в дебет счета 20 \"Основное производство\" или 44 \"Издержки обращения\" - недостача в пределах норм естественной убыли при хранении; 96 \"Резерв предстоящих расходов\" - недостачи, оказавшиеся за счет улучшения качества по влажности и сорной примеси, и 73-2 \"Расчеты по возмещению материального ущерба\" - неоправданные недостачи.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11907
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Если после окончания партии зерна и списания по ней стоимости недостачи, оказавшейся за счет улучшения качества по влажности и сорной примеси, на счете 96 \"Резерв предстоящих расходов\" останутся свободные средства (излишне созданный резерв), то они должны быть сторнированы, если резерв образован в текущем году, и списаны на счет 99 \"Прибыли и убытки\", если резерв образован в прошлый отчетный период.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11908
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Комбикормовые заводы, работающие с многокомпонентным весовым дозированием компонентов комбикормов, таких расчетов не составляют и резерва не создают.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11909
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0022_b_00070",
+      "order": 70
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0021",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0023"
+  }
+}

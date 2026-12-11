@@ -1,0 +1,748 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "13",
+    "title": "Приложение № 12",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 12"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Типовая форма N М2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "──────┬──────┬──────┬─────────┬───────── │ │Доверенность действительна"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "N │ Дата │Срок │Должность│Расписка │ │по \"__\" _______________ 200__ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "дове-│выдачи│дейст-│и фамилия│в полу- │ │____________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "рен- │ │вия │лица, ко-│чении │ │наименование потребителя и его адрес"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ности│ │ │торому │доверен- │ │____________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ │ │выдана │ности │ │наименование плательщика и его адрес"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │ │доверен- │ │Л│Счет N ______ в ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ │ │ность │ │и│ (наименование банка)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "──────┼──────┼──────┼─────────┼───────── │н│"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │ │ │ │и│ ДОВЕРЕННОСТЬ N ___________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │ │ │я│"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│ │ │ │ │ │Дата выдачи \"__\" ___________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "──────┴──────┴──────┼─────────┼───────── │о│Выдана _____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Наименование │Номер и │Отметка │т│ должность, фамилия, имя,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "поставщика │дата на- │о выпол- │р│ отчество"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│ряда (или│нении │е│Паспорт серии ______ N _____________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│заменяю- │поруче- │з│от \"__\" ______ 19__ г. выдан _______"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│щего на- │ния │а│________ милиции гор. ______________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│ряд доку-│ │ │на получение от ____________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│мента) │ │ │ (наименование"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "────────────────────┼─────────┼───────── │ │____________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│ │ │ │ организации-поставщика)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ │ │ │товарно-материальных ценностей"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│ │ │ │по _________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "────────────────────┴─────────┴───────── │ │ номер и дата наряда, фактуры и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Перечень товарно-материальных ценностей,"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "подлежащих получению"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": ".75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "N N по порядку | Наименование товарно-материальных ценностей | Единица измерения | Количество (прописью)\n |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Подпись тов. _______________________________________ настоящим удостоверяем"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "(образец подписи лица, получившего"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "доверенность)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Руководитель предприятия __________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "(организация, учреждение)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "М.П."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Главный бухгалтер __________________________________________________"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 12",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3455
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Типовая форма N М2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3457
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "──────┬──────┬──────┬─────────┬───────── │ │Доверенность действительна",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3459
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "N │ Дата │Срок │Должность│Расписка │ │по \"__\" _______________ 200__ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3460
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "дове-│выдачи│дейст-│и фамилия│в полу- │ │____________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3461
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "рен- │ │вия │лица, ко-│чении │ │наименование потребителя и его адрес",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3462
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ности│ │ │торому │доверен- │ │____________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3463
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │выдана │ности │ │наименование плательщика и его адрес",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3464
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │доверен- │ │Л│Счет N ______ в ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3465
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ность │ │и│ (наименование банка)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3466
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "──────┼──────┼──────┼─────────┼───────── │н│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3467
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │и│ ДОВЕРЕННОСТЬ N ___________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3468
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │я│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3469
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │Дата выдачи \"__\" ___________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3470
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "──────┴──────┴──────┼─────────┼───────── │о│Выдана _____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3471
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Наименование │Номер и │Отметка │т│ должность, фамилия, имя,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3472
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "поставщика │дата на- │о выпол- │р│ отчество",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3473
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│ряда (или│нении │е│Паспорт серии ______ N _____________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3474
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│заменяю- │поруче- │з│от \"__\" ______ 19__ г. выдан _______",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3475
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│щего на- │ния │а│________ милиции гор. ______________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3476
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│ряд доку-│ │ │на получение от ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3477
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│мента) │ │ │ (наименование",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3478
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "────────────────────┼─────────┼───────── │ │____________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3479
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ организации-поставщика)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3480
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │товарно-материальных ценностей",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3481
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │по _________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3482
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "────────────────────┴─────────┴───────── │ │ номер и дата наряда, фактуры и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3483
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Перечень товарно-материальных ценностей,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3485
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "подлежащих получению",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3486
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": ".75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3487
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00030",
+      "order": 30
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N N по порядку",
+          "Наименование товарно-материальных ценностей",
+          "Единица измерения",
+          "Количество (прописью)"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N N по порядку | Наименование товарно-материальных ценностей | Единица измерения | Количество (прописью)\n |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3534
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись тов. _______________________________________ настоящим удостоверяем",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3537
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "(образец подписи лица, получившего",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3538
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "доверенность)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3539
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Руководитель предприятия __________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3541
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "(организация, учреждение)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3542
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "М.П.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3543
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Главный бухгалтер __________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3544
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0013_b_00038",
+      "order": 38
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0012",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0014"
+  }
+}

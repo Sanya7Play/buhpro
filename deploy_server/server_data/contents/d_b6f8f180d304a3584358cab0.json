@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_20",
+    "title": "БМЦ Р-20/2011 «СВЕРНУТОЕ ПРЕДСТАВЛЕНИЕ НДС…»",
+    "shortTitle": "СВЕРНУТОЕ ПРЕДСТАВЛЕНИЕ НДС В ОТЧЕТЕ О ДВИЖЕНИИ ДЕНЕЖНЫХ СРЕДСТВ",
+    "fullTitle": "Р-20 2011-КпР",
+    "currentVersionId": "bmc_r_20_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_20_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_20_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

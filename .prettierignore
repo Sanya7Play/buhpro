@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+build
+package-lock.json
+next-env.d.ts
+.idea
+# компоненты shadcn генерируются CLI — не трогаем их стиль
+components/ui
+AGENTS.md

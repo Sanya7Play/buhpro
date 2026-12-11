@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "prikaz_34n_1998_07_29_34n",
+    "title": "Приказ №34Н",
+    "shortTitle": "Об утверждении положения по ведению бухгалтерского учета и бухгалтерской отчетности в российской федерации",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО ВЕДЕНИЮ БУХГАЛТЕРСКОГО УЧЕТА И БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ В РОССИЙСКОЙ ФЕДЕРАЦИИ",
+    "currentVersionId": "prikaz_34n_1998_07_29_34n_v1"
+  },
+  "contents": [
+    {
+      "id": "prikaz_34n_1998_07_29_34n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Основные правила ведения бухгалтерского учета",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Основные правила составления и представления бухгалтерской отчетности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Порядок представления бухгалтерской отчетности",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Основные правила сводной бухгалтерской отчетности",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "prikaz_34n_1998_07_29_34n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Хранение документов бухгалтерского учета",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

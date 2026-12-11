@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2020_02_06_07_105552",
+    "title": "Методрекомендации к СГС «Связанные стороны»",
+    "shortTitle": "информация о связанных сторонах",
+    "fullTitle": "Методические рекомендации по применению федерального стандарта бухгалтерского учета для организаций государственного сектора \"информация о связанных сторонах\"",
+    "currentVersionId": "minfin_letter_2020_02_06_07_105552_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2020_02_06_07_105552_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2020_02_06_07_105552_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2020_02_06_07_105552_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

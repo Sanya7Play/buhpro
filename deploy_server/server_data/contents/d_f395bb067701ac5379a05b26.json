@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_87",
+    "title": "БМЦ Р-87/2017 «УНИФИКАЦИЯ УЧЕТНОЙ ПОЛИТИКИ…»",
+    "shortTitle": "УНИФИКАЦИЯ УЧЕТНОЙ ПОЛИТИКИ ПО ФСБУ И ПО МСФО",
+    "fullTitle": "Р-87-2017 КпР Унификация УП по ФСБУ и по МСФО",
+    "currentVersionId": "bmc_r_87_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_87_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_87_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

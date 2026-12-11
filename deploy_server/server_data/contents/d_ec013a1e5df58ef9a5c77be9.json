@@ -1,0 +1,99 @@
+{
+  "document": {
+    "id": "fns_order_2018_02_27_mmv_7_6114",
+    "title": "Приказ ФНС №ММВ-7-6114@",
+    "shortTitle": "Об утверждении рекомендуемых форматов представления бухгалтерской (финансовой) отчетности негосударственных пенсионных фондов в электронной форме",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ РЕКОМЕНДУЕМЫХ ФОРМАТОВ ПРЕДСТАВЛЕНИЯ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ НЕГОСУДАРСТВЕННЫХ ПЕНСИОННЫХ ФОНДОВ В ЭЛЕКТРОННОЙ ФОРМЕ",
+    "currentVersionId": "fns_order_2018_02_27_mmv_7_6114_v1"
+  },
+  "contents": [
+    {
+      "id": "fns_order_2018_02_27_mmv_7_6114_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 3",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 4",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 5",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 6",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 7",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 8",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "fns_order_2018_02_27_mmv_7_6114_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 9",
+          "order": 10,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

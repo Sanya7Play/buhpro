@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "cbr_regulation_2022_08_01_803_p",
+    "title": "План счетов (ЦБ №803-П)",
+    "shortTitle": "О плане счетов бухгалтерского учета для некредитных финансовых организаций, бюро кредитных историй, кредитных рейтинговых агентств и порядке его применения",
+    "fullTitle": "О ПЛАНЕ СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ НЕКРЕДИТНЫХ ФИНАНСОВЫХ ОРГАНИЗАЦИЙ, БЮРО КРЕДИТНЫХ ИСТОРИЙ, КРЕДИТНЫХ РЕЙТИНГОВЫХ АГЕНТСТВ И ПОРЯДКЕ ЕГО ПРИМЕНЕНИЯ",
+    "currentVersionId": "cbr_regulation_2022_08_01_803_p_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_regulation_2022_08_01_803_p_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_regulation_2022_08_01_803_p_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_08_01_803_p_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_08_01_803_p_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

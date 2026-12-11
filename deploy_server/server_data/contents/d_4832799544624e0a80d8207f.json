@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_147",
+    "title": "БМЦ Р-147/2023 «Бухгалтерский учет аренды»",
+    "shortTitle": "Бухгалтерский учет аренды",
+    "fullTitle": "Р-147-Инвестиция в аренду в балансе",
+    "currentVersionId": "bmc_r_147_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_147_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_147_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

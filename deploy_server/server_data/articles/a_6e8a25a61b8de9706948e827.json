@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0486",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "390.",
+    "title": "Статья 390. Налоговая база",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "390."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0486_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 390. Налоговая база"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0486_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1. Налоговая база определяется как кадастровая стоимость земельных участков, признаваемых объектом налогообложения в соответствии со статьей 389 настоящего Кодекса."
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0486_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "2. Пункт утратил силу. (в ред. Федерального закона от 15.04.2019 N 63-ФЗ)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 390. Налоговая база",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17824
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0486_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Налоговая база определяется как кадастровая стоимость земельных участков, признаваемых объектом налогообложения в соответствии со статьей 389 настоящего Кодекса.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17825
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0486_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Пункт утратил силу. (в ред. Федерального закона от 15.04.2019 N 63-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17826
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0486_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0485",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0487"
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "document": {
+    "id": "minfin_order_2000_10_31_94n",
+    "title": "План счетов (Минфин №94н)",
+    "shortTitle": "Об утверждении плана счетов бухгалтерского учета финансово - хозяйственной деятельности организации и инструкции по его применению",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПЛАНА СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА ФИНАНСОВО - ХОЗЯЙСТВЕННОЙ ДЕЯТЕЛЬНОСТИ ОРГАНИЗАЦИИ И ИНСТРУКЦИИ ПО ЕГО ПРИМЕНЕНИЮ",
+    "currentVersionId": "minfin_order_2000_10_31_94n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2000_10_31_94n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Раздел I. ВНЕОБОРОТНЫЕ АКТИВЫ",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Раздел II. ПРОИЗВОДСТВЕННЫЕ ЗАПАСЫ",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Раздел III. ЗАТРАТЫ НА ПРОИЗВОДСТВО",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Раздел IV. ГОТОВАЯ ПРОДУКЦИЯ И ТОВАРЫ",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Раздел V. ДЕНЕЖНЫЕ СРЕДСТВА",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Раздел VI. РАСЧЕТЫ",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Раздел VII. КАПИТАЛ",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Раздел VIII. ФИНАНСОВЫЕ РЕЗУЛЬТАТЫ",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Раздел I. Внеоборотные активы",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "Раздел II. Производственные запасы",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0012",
+          "type": "article",
+          "number": "12",
+          "title": "Раздел III. Затраты на производство",
+          "order": 12,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0013",
+          "type": "article",
+          "number": "13",
+          "title": "Раздел IV. Готовая продукция и товары",
+          "order": 13,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0014",
+          "type": "article",
+          "number": "14",
+          "title": "Раздел V. Денежные средства",
+          "order": 14,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0015",
+          "type": "article",
+          "number": "15",
+          "title": "Раздел VI. Расчеты",
+          "order": 15,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0016",
+          "type": "article",
+          "number": "16",
+          "title": "Раздел VII. Капитал",
+          "order": 16,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2000_10_31_94n_a_0017",
+          "type": "article",
+          "number": "17",
+          "title": "Раздел VIII. Финансовые результаты",
+          "order": 17,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

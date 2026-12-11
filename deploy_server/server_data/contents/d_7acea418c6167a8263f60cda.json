@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minagri_order_2004_02_02_74",
+    "title": "Приказ Минсельхоз №74",
+    "shortTitle": "Об утверждении методических рекомендаций по бухгалтерскому учету займов и кредитов в организациях агропромышленного комплекса",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО БУХГАЛТЕРСКОМУ УЧЕТУ ЗАЙМОВ И КРЕДИТОВ В ОРГАНИЗАЦИЯХ АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА",
+    "currentVersionId": "minagri_order_2004_02_02_74_v1"
+  },
+  "contents": [
+    {
+      "id": "minagri_order_2004_02_02_74_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minagri_order_2004_02_02_74_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2004_02_02_74_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

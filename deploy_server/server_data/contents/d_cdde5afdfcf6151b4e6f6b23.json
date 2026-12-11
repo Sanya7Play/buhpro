@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_64_2026_04_13_is_uchet_64",
+    "title": "Минфин ИС-учет-64",
+    "shortTitle": "Уточнена терминология стандартов МСФО",
+    "fullTitle": "Информационное сообщение Минфина РФ от 13.04.2026 N ИС учет-64 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_64_2026_04_13_is_uchet_64_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_64_2026_04_13_is_uchet_64_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_64_2026_04_13_is_uchet_64_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

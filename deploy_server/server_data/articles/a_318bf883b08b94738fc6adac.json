@@ -1,0 +1,132 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006",
+    "documentId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906",
+    "documentTitle": "МР «расчете величины процентного риска по активам требованиям и о…»",
+    "number": "6",
+    "title": "Глава 5. Заключительные положения",
+    "versionId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 5. Заключительные положения"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Настоящие Методические рекомендации подлежат опубликованию в \"Вестнике Банка России\"."
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Первый заместитель"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Председателя Центрального банка"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Д.В.ТУЛИН"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 5. Заключительные положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 272
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Настоящие Методические рекомендации подлежат опубликованию в \"Вестнике Банка России\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 273
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Первый заместитель",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 275
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Председателя Центрального банка",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 276
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 277
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Д.В.ТУЛИН",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 278
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006_b_00006",
+      "order": 6
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005",
+    "nextArticleId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0007"
+  }
+}

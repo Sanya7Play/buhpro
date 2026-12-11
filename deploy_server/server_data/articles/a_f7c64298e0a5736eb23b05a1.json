@@ -1,0 +1,204 @@
+{
+  "article": {
+    "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001",
+    "documentId": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy",
+    "documentTitle": "Письмо Минфин №ВД-4-14134@_Государственный",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2020-03-10",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ФЕДЕРАЛЬНАЯ НАЛОГОВАЯ СЛУЖБА"
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ГОСУДАРСТВЕННЫЙ ИНФОРМАЦИОННЫЙ РЕСУРС БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ"
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Федеральная налоговая служба в рамках формирования государственного информационного ресурса бухгалтерской (финансовой) отчетности в соответствии с Федеральным законом от 06.12.2011 N 402-ФЗ \"О бухгалтерском учете\" (в редакции Федерального закона от 28.11.2018 N 444-ФЗ) и в дополнение к ранее направленному письму от 31.07.2019 N БА-4-1/15052@ сообщает следующее."
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Контрольные соотношения (далее - КС) были доработаны с учетом возможности округления показателей бухгалтерской (финансовой) отчетности, связанной с переводом показателей из рублей в тысячи рублей в диапазоне +/- 4."
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Также сообщаем, что КС по КНД 0710099 N 12 и 13, проверяющие правильность заполнения строк 2400 \"Чистая прибыль (убыток)\" и 2500 \"Совокупный финансовый результат периода\" отчета о финансовых результатах (ОКУД 0710002) не применяются по отчетности за 2019 год."
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Доведите данное письмо до нижестоящих налоговых органов и налогоплательщиков."
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Государственный советник"
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "1 класса"
+    },
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Д.В. ВОЛЬВАЧ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ФЕДЕРАЛЬНАЯ НАЛОГОВАЯ СЛУЖБА",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 3
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ГОСУДАРСТВЕННЫЙ ИНФОРМАЦИОННЫЙ РЕСУРС БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Федеральная налоговая служба в рамках формирования государственного информационного ресурса бухгалтерской (финансовой) отчетности в соответствии с Федеральным законом от 06.12.2011 N 402-ФЗ \"О бухгалтерском учете\" (в редакции Федерального закона от 28.11.2018 N 444-ФЗ) и в дополнение к ранее направленному письму от 31.07.2019 N БА-4-1/15052@ сообщает следующее.",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Контрольные соотношения (далее - КС) были доработаны с учетом возможности округления показателей бухгалтерской (финансовой) отчетности, связанной с переводом показателей из рублей в тысячи рублей в диапазоне +/- 4.",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Также сообщаем, что КС по КНД 0710099 N 12 и 13, проверяющие правильность заполнения строк 2400 \"Чистая прибыль (убыток)\" и 2500 \"Совокупный финансовый результат периода\" отчета о финансовых результатах (ОКУД 0710002) не применяются по отчетности за 2019 год.",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Доведите данное письмо до нижестоящих налоговых органов и налогоплательщиков.",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Государственный советник",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "1 класса",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Д.В. ВОЛЬВАЧ",
+      "style": "Normal",
+      "source": {
+        "sha256": "01bbb2874d9672047d77805cc4c38a8501011f192e39322f6586cf917c6bd4d7",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": ""
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "document": {
+    "id": "minfin_order_2021_84n",
+    "title": "СГС «Государственная казна»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов \"государственная (муниципальная) казна\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ \"ГОСУДАРСТВЕННАЯ (МУНИЦИПАЛЬНАЯ) КАЗНА\"",
+    "currentVersionId": "minfin_order_2021_84n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2021_84n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2021_84n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Признание (принятие к бюджетному учету) и оценка нефинансовых активов имущества казны",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Реклассификация нефинансовых активов имущества казны",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "V. Переоценка стоимости нефинансовых активов имущества казны",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0008",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Амортизация нефинансовых активов имущества казны",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0009",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Прекращение признания (выбытие с бюджетного учета) нефинансовых активов имущества казны",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0010",
+          "type": "article",
+          "number": "9",
+          "title": "VIII. Методы оценки нефинансовых активов имущества казны",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_84n_a_0011",
+          "type": "article",
+          "number": "10",
+          "title": "IX. Раскрытие информации о нефинансовых активах имущества казны в бюджетной отчетности",
+          "order": 10,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

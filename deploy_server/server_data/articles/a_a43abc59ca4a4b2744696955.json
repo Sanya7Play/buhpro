@@ -1,0 +1,2400 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "13",
+    "title": "VI. Калькулирование себестоимости работ, выполненных",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "VI. Калькулирование себестоимости работ, выполненных"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "машинно-тракторным парком"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "103. На основании аналитического учета затрат на субсчете 23-3 \"Машинно-тракторный парк\" и сводных данных о выработке на тракторных и комбайновых работах в конце года определяется фактическая себестоимость выполненных работ."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Информационной базой для составления отчетных калькуляций себестоимости работ, выполненных сельскохозяйственной техникой, служат данные \"Производственных отчетов\" (ф. N 83-АПК), составляемые применительно к содержанию и эксплуатации машинно-тракторного парка. Однако следует иметь в виду, что при ведении учета по четвертому варианту расходы на оплату труда трактористов-машинистов и комбайнов, отчисления на социальные нужды, а также стоимость нефтепродуктов, использованных тракторами, на счете 23-3 \"Машинно-тракторный парк\" не учитывают. Их включают в состав прямых затрат основного производства. В связи с этим информационным источником о сумме начисленной оплаты труда трактористам-машинистам и комбайнерам, а также стоимости использованных нефтепродуктов на сельскохозяйственных работах тракторов и уборочных работах самоходных машин являются данные \"Накопительных ведомостей по учету затрат машинно-тракторного парка (комбайнов)\" или \"Производственных отчетов по растениеводству\", где стоимость израсходованных нефтепродуктов, а также оплата труда трактористам-машинистам и комбайнерам выделяются в качестве самостоятельных показателей\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "По машинно-тракторному парку объектом калькуляции являются отработанные условные эталонные гектары, выполненные тонно-километры, а также общие отработанные условные эталонные гектары. Соответственно калькуляционным единицами являются один отработанный условный эталонный гектар, один тонно-километр и один общий условный эталонный гектар, т.е. исчисляются три показателя себестоимости: себестоимость условного эталонного гектара по сельскохозяйственным работам машинно-тракторного парка, себестоимость тонно-километра по транспортным работам тракторов и общая себестоимость одного условного эталонного гектара по всем работам машинно-тракторного парка."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Себестоимость одного условного эталонного гектара исчисляется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "┌────────────────────────────────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ Р + З + А + З + З + Р │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ о.т. н р.т.о. п о.п. │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│С1 = ----------------------------------------- │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ усл.эт.га К │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ усл.эт.га │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "└────────────────────────────────────────────────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "где С1 - себестоимость одного условного эталонного гектара,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "усл.эт.га"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "выработанного тракторами, руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Р - расходы на оплату труда трактористов-машинистов и отчисления"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "о.т."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "на социальные нужды, руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "З - затраты на нефтепродукты, руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "н"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "А - амортизационные отчисления по машинно-тракторному парку, руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "З - затраты на ремонт и техническое обслуживание основных"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "р.т.о."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "средств машинно-тракторного парка, руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "З - прочие затраты на содержание и эксплуатацию машинно-тракторного"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "п"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "парка (услуги вспомогательных производств, расход инвентаря, спецодежды и"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "обуви и др.), руб.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Р - общепроизводственные расходы машинно-тракторного парка;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "о.п."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "К - количество выполненных условных эталонных гектаров."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "усл.эт.га"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Калькулирование себестоимости работ по машинно-тракторному парку отражено в форме калькуляционного листа (табл. 7)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Таблица 7"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Калькуляция себестоимости работ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "по машинно-тракторному парку"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "┌───┬────────────────────────────────────────────────┬───────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│ N │ Показатели │ Значение │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│п/п│ │ показателей │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "├───┼────────────────────────────────────────────────┼───────────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│ │ Затраты по эксплуатации машинно- │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ │ тракторного парка, руб: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│ 1 │на сельскохозяйственных работах ............... │ 764010 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│ 2 │на тракторных работах ......................... │ 198642 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "│ │ Объем выработки: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "│ 3 │на сельскохозяйственных работах в условных │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│ │эталонных гектарах ............................ │ 14100 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│ │ На транспортных работах: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "│ 4 │в тонно-километрах ............................ │ 40900 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "│ 5 │в условных эталонных гектарах ................. │ 4410 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "│ │ Себестоимость единиц работ, руб.: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ 6 │1 усл. эт. га по сельскохозяйственным работам │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│ │(п. 1 : п. 3) ................................. │ 54,19 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ 7 │1 т/км по транспортным работам │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│ │(п. 2 : п. 4) ................................. │ 4,86 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│ 8 │1 усл. эт. га по всем тракторным работам │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│ │[(п. 1 + п. 2) : (п. 3 + п. 5)] ............... │ 52,01 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "└───┴────────────────────────────────────────────────┴───────────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "104. В конце года после отнесения всех затрат по сельскохозяйственным работам машинно-тракторного парка на объекты учета основного производства делают корректировку до фактической себестоимости списанных в течение года на счета потребителей транспортных работ и услуг машинно-тракторного парка по плановой себестоимости тонно-километра."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Определение и списание калькуляционных разниц при закрытии аналитического счета \"Затраты на содержание машинно-тракторного парка на транспортных работах\" приведены в таблице 8."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Таблица 8"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "Списание калькуляционных разниц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "при закрытии аналитического счета \"Затраты на содержание"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "машинно-тракторного парка на транспортных работах\""
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "┌────┬────────────────────────────────────────────────────┬──────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "│ N │ Показатели │ Значения │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│п/п │ │ показателей │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "├────┼────────────────────────────────────────────────────┼──────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "│1. │Фактические затраты (по дебету счета), руб. │ 198642 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "│2. │Списано в течение года (по кредиту счета), руб. │ 1374410 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "│3. │Подлежит дополнительному списанию (или │ 61232 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "│ │сторнированию), руб. │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│4. │Всего выполнено тонно-километров │ 40900 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│5. │Исключаются, тонно-километры: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "│ │- по перевозкам для энергетических производств │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "│ │- по перевозкам для водоснабжения │ 365 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "│ │- по перевозкам для ремонтной мастерской │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "│ │- по перевозкам для автотранспорта │ 370 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│ │- по перевозкам для МТП (самообслуживанию) │ 208 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "│6. │Тонно-километры, принимаемые в расчет (п. 4 - п. 5) │ 285 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "│7. │Калькуляционная разница на один тонно-километр - │ 39672 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│ │коэффициент для распределения (п. 3 : п. 6), руб. │ 1,54345 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "└────┴────────────────────────────────────────────────────┴──────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "Распределение затрат"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "┌────────────────────────────────┬──────────┬────────────┬───────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "│ Объекты калькуляции │ Тонно- │ Сумма │ Дебет счетов │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "│ │километры │разниц, руб.│ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "├────────────────────────────────┼──────────┼────────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "│Картофель │ 2841 │ 4385 │ 20-1-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "│Силосные культуры │ 6470 │ 9986 │ 20-1-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "│ Итого по растениеводству: │ 9311 │ 14371 │ 20-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│Молочное стадо │ 16437 │ 25370 │ 20-2-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│Молодняк крупного рогатого скота│ 11320 │ 17472 │ 20-2-2 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│Пчеловодство │ 126 │ 194 │ 20-2-3 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "│ Итого по животноводству: │ 27883 │ 43036 │ 20-2 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│Пилорама │ 1352 │ 2087 │ 20-3-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "│Реализация услуг на сторону │ 1126 │ 1738 │ 90-4 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "├────────────────────────────────┼──────────┼────────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "│Всего │ 39672 │ 61232 │ Кредит 23-3-2 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "└────────────────────────────────┴──────────┴────────────┴───────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "105. По зерноуборочным, картофелеуборочным, свеклоуборочным и другим самоходным комбайнам калькулируется себестоимость выполненных работ. Калькуляционными единицами здесь является гектар убранной площади и сбор одной тонны урожая. Их себестоимость исчисляется делением фактических затрат на содержание и эксплуатацию отдельных видов комбайнов на соответствующий объем выполненных работ."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "Себестоимость одного гектара убранной площади определяется по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "Р + З + А + З + З + Р"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "о.т. н р.т.о. п о.п."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "С = --------------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "1 га К"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "га"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "Затраты на комбайновую уборку одной тонны урожая, т.е. себестоимости сбора одной тонны продукции исчисляют по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "Р + З + А + З + З + Р"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "о.т. н р.т.о. п о.п."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "С = --------------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "1 т К"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "т"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "В числителе этих формул приведены все затраты на содержание и"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "эксплуатацию комбайнов, а в знаменателе отражается количество убранных"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "гектаров посевов зерновых и зернобобовых культур, картофеля, сахарной"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "свеклы и других сельскохозяйственных культур (К ) и количество собранной"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "га"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "продукции в тоннах (К ) (остальные условные обозначения - прежние)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "т"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "Применение обеих единиц позволяет всесторонне оценить эффективность использования машин и обеспечивает необходимую информацию для анализа их работ."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "106. Аналитический учет затрат по содержанию и эксплуатации машин и оборудования ведут по статьям: \"Материальные затраты\", \"Оплата труда\", \"Отчисления на социальные нужды\", \"Амортизация основных средств\", \"Ремонт основных средств\", \"Работы и услуги других вспомогательных производств\", \"Прочие затраты\", \"Общепроизводственные расходы машинно-тракторного парка\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "Однако здесь не учитывают стоимость нефтепродуктов, расходуемых тракторами на сельскохозяйственных работах в растениеводстве, оплату труда трактористов-машинистов на этих работах и отчисления на социальные нужды. Затраты по этим статьям относят непосредственно (прямым путем) по соответствующим аналитическим счетам возделывания сельскохозяйственных культур, незавершенного производства, а также содержания отдельных видов и технологических групп скота. При этом дебетуют субсчета 20-1 \"Растениеводство\", 20-2 \"Животноводство\" и др. и кредитуют соответственно счета 10-4 \"Топливо\", 70 \"Расчеты с персоналом по оплате труда\", 69 \"Расчеты по социальному страхованию и обеспечению\"."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "VI. Калькулирование себестоимости работ, выполненных",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 877
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "машинно-тракторным парком",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 878
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "103. На основании аналитического учета затрат на субсчете 23-3 \"Машинно-тракторный парк\" и сводных данных о выработке на тракторных и комбайновых работах в конце года определяется фактическая себестоимость выполненных работ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 880
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Информационной базой для составления отчетных калькуляций себестоимости работ, выполненных сельскохозяйственной техникой, служат данные \"Производственных отчетов\" (ф. N 83-АПК), составляемые применительно к содержанию и эксплуатации машинно-тракторного парка. Однако следует иметь в виду, что при ведении учета по четвертому варианту расходы на оплату труда трактористов-машинистов и комбайнов, отчисления на социальные нужды, а также стоимость нефтепродуктов, использованных тракторами, на счете 23-3 \"Машинно-тракторный парк\" не учитывают. Их включают в состав прямых затрат основного производства. В связи с этим информационным источником о сумме начисленной оплаты труда трактористам-машинистам и комбайнерам, а также стоимости использованных нефтепродуктов на сельскохозяйственных работах тракторов и уборочных работах самоходных машин являются данные \"Накопительных ведомостей по учету затрат машинно-тракторного парка (комбайнов)\" или \"Производственных отчетов по растениеводству\", где стоимость израсходованных нефтепродуктов, а также оплата труда трактористам-машинистам и комбайнерам выделяются в качестве самостоятельных показателей\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 881
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "По машинно-тракторному парку объектом калькуляции являются отработанные условные эталонные гектары, выполненные тонно-километры, а также общие отработанные условные эталонные гектары. Соответственно калькуляционным единицами являются один отработанный условный эталонный гектар, один тонно-километр и один общий условный эталонный гектар, т.е. исчисляются три показателя себестоимости: себестоимость условного эталонного гектара по сельскохозяйственным работам машинно-тракторного парка, себестоимость тонно-километра по транспортным работам тракторов и общая себестоимость одного условного эталонного гектара по всем работам машинно-тракторного парка.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 882
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость одного условного эталонного гектара исчисляется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 883
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────────────────────────────────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 885
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Р + З + А + З + З + Р │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 886
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ о.т. н р.т.о. п о.п. │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 887
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│С1 = ----------------------------------------- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 888
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ усл.эт.га К │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 889
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ усл.эт.га │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 890
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "└────────────────────────────────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 891
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "где С1 - себестоимость одного условного эталонного гектара,",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 893
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "усл.эт.га",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 894
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "выработанного тракторами, руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 895
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Р - расходы на оплату труда трактористов-машинистов и отчисления",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 896
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "о.т.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 897
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "на социальные нужды, руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 898
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "З - затраты на нефтепродукты, руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 899
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "н",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 900
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "А - амортизационные отчисления по машинно-тракторному парку, руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 901
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "З - затраты на ремонт и техническое обслуживание основных",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 902
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "р.т.о.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 903
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "средств машинно-тракторного парка, руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 904
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "З - прочие затраты на содержание и эксплуатацию машинно-тракторного",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 905
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "п",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 906
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "парка (услуги вспомогательных производств, расход инвентаря, спецодежды и",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 907
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "обуви и др.), руб.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 908
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Р - общепроизводственные расходы машинно-тракторного парка;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 909
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "о.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 910
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "К - количество выполненных условных эталонных гектаров.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 911
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "усл.эт.га",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 912
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Калькулирование себестоимости работ по машинно-тракторному парку отражено в форме калькуляционного листа (табл. 7).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 913
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 915
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Калькуляция себестоимости работ",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 917
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "по машинно-тракторному парку",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 918
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───┬────────────────────────────────────────────────┬───────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 920
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│ N │ Показатели │ Значение │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 921
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│п/п│ │ показателей │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 922
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┼────────────────────────────────────────────────┼───────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 923
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ Затраты по эксплуатации машинно- │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 924
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ тракторного парка, руб: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 925
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 926
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 1 │на сельскохозяйственных работах ............... │ 764010 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 927
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 2 │на тракторных работах ......................... │ 198642 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 928
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 929
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ Объем выработки: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 930
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 3 │на сельскохозяйственных работах в условных │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 931
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │эталонных гектарах ............................ │ 14100 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 932
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 933
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ На транспортных работах: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 934
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 935
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 4 │в тонно-километрах ............................ │ 40900 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 936
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 5 │в условных эталонных гектарах ................. │ 4410 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 937
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 938
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ Себестоимость единиц работ, руб.: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 939
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 940
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 6 │1 усл. эт. га по сельскохозяйственным работам │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 941
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │(п. 1 : п. 3) ................................. │ 54,19 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 942
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 943
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 7 │1 т/км по транспортным работам │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 944
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │(п. 2 : п. 4) ................................. │ 4,86 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 945
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 946
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 8 │1 усл. эт. га по всем тракторным работам │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 947
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │[(п. 1 + п. 2) : (п. 3 + п. 5)] ............... │ 52,01 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 948
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "└───┴────────────────────────────────────────────────┴───────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 949
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "104. В конце года после отнесения всех затрат по сельскохозяйственным работам машинно-тракторного парка на объекты учета основного производства делают корректировку до фактической себестоимости списанных в течение года на счета потребителей транспортных работ и услуг машинно-тракторного парка по плановой себестоимости тонно-километра.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 951
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Определение и списание калькуляционных разниц при закрытии аналитического счета \"Затраты на содержание машинно-тракторного парка на транспортных работах\" приведены в таблице 8.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 952
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 8",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 954
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "Списание калькуляционных разниц",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 956
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "при закрытии аналитического счета \"Затраты на содержание",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 957
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "машинно-тракторного парка на транспортных работах\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 958
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────┬────────────────────────────────────────────────────┬──────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 960
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "│ N │ Показатели │ Значения │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 961
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│п/п │ │ показателей │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 962
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "├────┼────────────────────────────────────────────────────┼──────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 963
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "│1. │Фактические затраты (по дебету счета), руб. │ 198642 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 964
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "│2. │Списано в течение года (по кредиту счета), руб. │ 1374410 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 965
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "│3. │Подлежит дополнительному списанию (или │ 61232 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 966
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │сторнированию), руб. │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 967
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│4. │Всего выполнено тонно-километров │ 40900 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 968
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│5. │Исключаются, тонно-километры: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 969
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │- по перевозкам для энергетических производств │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 970
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │- по перевозкам для водоснабжения │ 365 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 971
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │- по перевозкам для ремонтной мастерской │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 972
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │- по перевозкам для автотранспорта │ 370 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 973
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │- по перевозкам для МТП (самообслуживанию) │ 208 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 974
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "│6. │Тонно-километры, принимаемые в расчет (п. 4 - п. 5) │ 285 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 975
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "│7. │Калькуляционная разница на один тонно-километр - │ 39672 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 976
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │коэффициент для распределения (п. 3 : п. 6), руб. │ 1,54345 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 977
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "└────┴────────────────────────────────────────────────────┴──────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 978
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение затрат",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 980
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────────────────────────────────┬──────────┬────────────┬───────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 982
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Объекты калькуляции │ Тонно- │ Сумма │ Дебет счетов │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 983
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │километры │разниц, руб.│ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 984
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────────────────┼──────────┼────────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 985
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "│Картофель │ 2841 │ 4385 │ 20-1-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 986
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "│Силосные культуры │ 6470 │ 9986 │ 20-1-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 987
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Итого по растениеводству: │ 9311 │ 14371 │ 20-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 988
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│Молочное стадо │ 16437 │ 25370 │ 20-2-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 989
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│Молодняк крупного рогатого скота│ 11320 │ 17472 │ 20-2-2 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 990
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│Пчеловодство │ 126 │ 194 │ 20-2-3 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 991
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Итого по животноводству: │ 27883 │ 43036 │ 20-2 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 992
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│Пилорама │ 1352 │ 2087 │ 20-3-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 993
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "│Реализация услуг на сторону │ 1126 │ 1738 │ 90-4 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 994
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────────────────┼──────────┼────────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 995
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "│Всего │ 39672 │ 61232 │ Кредит 23-3-2 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 996
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "└────────────────────────────────┴──────────┴────────────┴───────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 997
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "105. По зерноуборочным, картофелеуборочным, свеклоуборочным и другим самоходным комбайнам калькулируется себестоимость выполненных работ. Калькуляционными единицами здесь является гектар убранной площади и сбор одной тонны урожая. Их себестоимость исчисляется делением фактических затрат на содержание и эксплуатацию отдельных видов комбайнов на соответствующий объем выполненных работ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 999
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость одного гектара убранной площади определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1000
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "Р + З + А + З + З + Р",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1002
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "о.т. н р.т.о. п о.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1003
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "С = --------------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1004
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "1 га К",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1005
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "га",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1006
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на комбайновую уборку одной тонны урожая, т.е. себестоимости сбора одной тонны продукции исчисляют по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1008
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "Р + З + А + З + З + Р",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1010
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "о.т. н р.т.о. п о.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1011
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "С = --------------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1012
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "1 т К",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1013
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "т",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1014
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "В числителе этих формул приведены все затраты на содержание и",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1016
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "эксплуатацию комбайнов, а в знаменателе отражается количество убранных",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1017
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "гектаров посевов зерновых и зернобобовых культур, картофеля, сахарной",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1018
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "свеклы и других сельскохозяйственных культур (К ) и количество собранной",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1019
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "га",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1020
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "продукции в тоннах (К ) (остальные условные обозначения - прежние).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1021
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "т",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1022
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "Применение обеих единиц позволяет всесторонне оценить эффективность использования машин и обеспечивает необходимую информацию для анализа их работ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1023
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "106. Аналитический учет затрат по содержанию и эксплуатации машин и оборудования ведут по статьям: \"Материальные затраты\", \"Оплата труда\", \"Отчисления на социальные нужды\", \"Амортизация основных средств\", \"Ремонт основных средств\", \"Работы и услуги других вспомогательных производств\", \"Прочие затраты\", \"Общепроизводственные расходы машинно-тракторного парка\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1024
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "Однако здесь не учитывают стоимость нефтепродуктов, расходуемых тракторами на сельскохозяйственных работах в растениеводстве, оплату труда трактористов-машинистов на этих работах и отчисления на социальные нужды. Затраты по этим статьям относят непосредственно (прямым путем) по соответствующим аналитическим счетам возделывания сельскохозяйственных культур, незавершенного производства, а также содержания отдельных видов и технологических групп скота. При этом дебетуют субсчета 20-1 \"Растениеводство\", 20-2 \"Животноводство\" и др. и кредитуют соответственно счета 10-4 \"Топливо\", 70 \"Расчеты с персоналом по оплате труда\", 69 \"Расчеты по социальному страхованию и обеспечению\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1025
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0013_b_00132",
+      "order": 132
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0012",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0014"
+  }
+}

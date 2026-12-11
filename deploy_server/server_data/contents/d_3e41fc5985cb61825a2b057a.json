@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_170",
+    "title": "БМЦ Р-170/2025 «Запасы»",
+    "shortTitle": "Запасы",
+    "fullTitle": "Р-170-Сверхнормативные затраты",
+    "currentVersionId": "bmc_r_170_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_170_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_170_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

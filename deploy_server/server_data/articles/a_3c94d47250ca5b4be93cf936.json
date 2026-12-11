@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "19",
+    "title": "Приложение № 18",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 18"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РЕГИСТР-РАСЧЕТ ПО ОПРЕДЕЛЕНИЮ ПЕРВОНАЧАЛЬНОЙ СТОИМОСТИ ОБЪЕКТА ОСНОВНЫХ СРЕДСТВ"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "N п/п | Наименование объекта | N акта приемки | П/начальная стоимость по данным б/учета | Сумма процентов за банковский кредит | П/начальная стоимость для целей н/обложения\n |  |  |  |  | \n |  |  |  |  | \n |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 18",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1717
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕГИСТР-РАСЧЕТ ПО ОПРЕДЕЛЕНИЮ ПЕРВОНАЧАЛЬНОЙ СТОИМОСТИ ОБЪЕКТА ОСНОВНЫХ СРЕДСТВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1719
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Наименование объекта",
+          "N акта приемки",
+          "П/начальная стоимость по данным б/учета",
+          "Сумма процентов за банковский кредит",
+          "П/начальная стоимость для целей н/обложения"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Наименование объекта | N акта приемки | П/начальная стоимость по данным б/учета | Сумма процентов за банковский кредит | П/начальная стоимость для целей н/обложения\n |  |  |  |  | \n |  |  |  |  | \n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1745
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0019_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0018",
+    "nextArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0020"
+  }
+}

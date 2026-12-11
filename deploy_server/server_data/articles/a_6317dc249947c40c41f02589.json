@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd",
+    "documentTitle": "МР «Инструкция по планированию, учету и калькулированию себестоим…»",
+    "number": "13",
+    "title": "Приложение № 12",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 12"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ИНСТРУКЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ ПРОДУКЦИИ НА ПРЕДПРИЯТИЯХ ПО ОБРАБОТКЕ ДРАГОЦЕННЫХ МЕТАЛЛОВ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 12",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4458
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ИНСТРУКЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4460
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ ПРОДУКЦИИ НА ПРЕДПРИЯТИЯХ ПО ОБРАБОТКЕ ДРАГОЦЕННЫХ МЕТАЛЛОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4461
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012",
+    "nextArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0014"
+  }
+}

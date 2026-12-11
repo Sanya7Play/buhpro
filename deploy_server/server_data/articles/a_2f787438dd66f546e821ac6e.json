@@ -1,0 +1,258 @@
+{
+  "article": {
+    "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005",
+    "documentId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108",
+    "documentTitle": "о порядке бухгалтерского учета отложенных налоговых обязательств и отложенных…",
+    "number": "5",
+    "title": "Глава 4. Периодичность отражения в бухгалтерском учете отложенных налоговых обязательств и отложенных налоговых активов",
+    "versionId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 4. Периодичность отражения в бухгалтерском учете отложенных налоговых обязательств и отложенных налоговых активов"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "4.1. В целях настоящего Положения под отчетным периодом понимаются: первый квартал, полугодие, девять месяцев и год. Начиная с первого отчетного периода после вступления в силу настоящего Положения отложенные налоговые обязательства и отложенные налоговые активы, определенные на конец первого квартала, полугодия и девяти месяцев, в бухгалтерском учете отражаются не позднее 45 календарных дней со дня окончания соответствующего отчетного периода, а определенные на конец года - в период отражения в бухгалтерском учете событий после отчетной даты, то есть в период до даты составления годовой бухгалтерской (финансовой) отчетности."
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Бухгалтерский учет отложенных налоговых обязательств и отложенных налоговых активов ведется только на балансе головного офиса кредитной организации."
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Отражение в бухгалтерском учете отложенных налоговых обязательств и отложенных налоговых активов на конец каждого месяца в течение отчетных периодов, указанных в настоящем пункте, утверждается кредитной организацией в учетной политике. (в ред. Указания ЦБ РФ от 24.02.2025 N 6999-У)"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "4.2. Кредитная организация на конец каждого отчетного периода, указанного в пункте 4.1 настоящего Положения, формирует ведомость расчета отложенных налоговых обязательств и отложенных налоговых активов с указанием остатков на активных (пассивных) балансовых счетах, за исключением остатков на счетах, указанных в пункте 1.4 настоящего Положения, для их сравнения с налоговой базой, определения вида временных разниц и сумм отложенных налоговых обязательств и отложенных налоговых активов."
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Форма ведомости расчета отложенных налоговых обязательств и отложенных налоговых активов утверждается кредитной организацией во внутренних документах. При этом в указанной ведомости за соответствующий период должна содержаться следующая информация:"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "остатки на активных (пассивных) балансовых счетах на конец отчетного периода;"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "налоговая база, учитываемая при расчете налога на прибыль на конец отчетного периода;"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "налогооблагаемые временные разницы, рассчитанные на конец отчетного периода;"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "вычитаемые временные разницы, рассчитанные на конец отчетного периода;"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "суммы отложенных налоговых обязательств, изменение величины которых учитывается на счетах по учету финансового результата и (или) на счетах по учету добавочного капитала, рассчитанные на конец отчетного периода;"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "суммы отложенных налоговых активов по вычитаемым временным разницам, изменение величины которых учитывается на счетах по учету финансового результата и (или) на счетах по учету добавочного капитала, рассчитанные на конец отчетного периода;"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "суммы отложенных налоговых активов по перенесенным на будущее убыткам, рассчитанные на конец отчетного периода."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 4. Периодичность отражения в бухгалтерском учете отложенных налоговых обязательств и отложенных налоговых активов",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 173
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "4.1. В целях настоящего Положения под отчетным периодом понимаются: первый квартал, полугодие, девять месяцев и год. Начиная с первого отчетного периода после вступления в силу настоящего Положения отложенные налоговые обязательства и отложенные налоговые активы, определенные на конец первого квартала, полугодия и девяти месяцев, в бухгалтерском учете отражаются не позднее 45 календарных дней со дня окончания соответствующего отчетного периода, а определенные на конец года - в период отражения в бухгалтерском учете событий после отчетной даты, то есть в период до даты составления годовой бухгалтерской (финансовой) отчетности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 174
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерский учет отложенных налоговых обязательств и отложенных налоговых активов ведется только на балансе головного офиса кредитной организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 175
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Отражение в бухгалтерском учете отложенных налоговых обязательств и отложенных налоговых активов на конец каждого месяца в течение отчетных периодов, указанных в настоящем пункте, утверждается кредитной организацией в учетной политике. (в ред. Указания ЦБ РФ от 24.02.2025 N 6999-У)",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 176
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2. Кредитная организация на конец каждого отчетного периода, указанного в пункте 4.1 настоящего Положения, формирует ведомость расчета отложенных налоговых обязательств и отложенных налоговых активов с указанием остатков на активных (пассивных) балансовых счетах, за исключением остатков на счетах, указанных в пункте 1.4 настоящего Положения, для их сравнения с налоговой базой, определения вида временных разниц и сумм отложенных налоговых обязательств и отложенных налоговых активов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 177
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма ведомости расчета отложенных налоговых обязательств и отложенных налоговых активов утверждается кредитной организацией во внутренних документах. При этом в указанной ведомости за соответствующий период должна содержаться следующая информация:",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 178
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "остатки на активных (пассивных) балансовых счетах на конец отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 179
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "налоговая база, учитываемая при расчете налога на прибыль на конец отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 180
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "налогооблагаемые временные разницы, рассчитанные на конец отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 181
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "вычитаемые временные разницы, рассчитанные на конец отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 182
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "суммы отложенных налоговых обязательств, изменение величины которых учитывается на счетах по учету финансового результата и (или) на счетах по учету добавочного капитала, рассчитанные на конец отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 183
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "суммы отложенных налоговых активов по вычитаемым временным разницам, изменение величины которых учитывается на счетах по учету финансового результата и (или) на счетах по учету добавочного капитала, рассчитанные на конец отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 184
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "суммы отложенных налоговых активов по перенесенным на будущее убыткам, рассчитанные на конец отчетного периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 185
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005_b_00013",
+      "order": 13
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0004",
+    "nextArticleId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006"
+  }
+}

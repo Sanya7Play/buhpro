@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce",
+    "title": "prikaz minfina rossii ot 27.08.2019 n 134n red. ot 10.02.20",
+    "shortTitle": "О совете по стандартам бухгалтерского учета государственных финансов",
+    "fullTitle": "О СОВЕТЕ ПО СТАНДАРТАМ БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ",
+    "currentVersionId": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Функция и права",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Осуществление основной функции",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Состав",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Порядок деятельности",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

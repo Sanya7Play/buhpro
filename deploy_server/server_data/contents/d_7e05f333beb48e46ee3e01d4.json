@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "minfin_order_2019_184n",
+    "title": "СГС «Выплаты персоналу»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов \"выплаты персоналу\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ \"ВЫПЛАТЫ ПЕРСОНАЛУ\"",
+    "currentVersionId": "minfin_order_2019_184n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2019_184n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2019_184n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_184n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_184n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_184n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Признание (принятие к бухгалтерскому учету) и оценка при признании объектов учета выплат персоналу",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_184n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Последующая оценка объектов учета выплат персоналу",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_184n_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "V. Прекращение признания (выбытие с бухгалтерского учета) объектов учета выплат персоналу",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2019_184n_a_0008",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Раскрытие информации об объектах учета выплат персоналу (результатах операций с ними) в бухгалтерской (финансовой) отчетности",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

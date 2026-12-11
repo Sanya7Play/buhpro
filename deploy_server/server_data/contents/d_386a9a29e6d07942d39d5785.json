@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_67",
+    "title": "БМЦ Р-67/2016 «ОТЛОЖЕННЫЙ НАЛОГОВЫЙ АКТИВ…»",
+    "shortTitle": "ОТЛОЖЕННЫЙ НАЛОГОВЫЙ АКТИВ ОТ УБЫТКА КОНСОЛИДИРОВАННОЙ ГРУППЫ НАЛОГОПЛАТЕЛЬЩИКОВ",
+    "fullTitle": "Р-67-2016 КпР ОНА от убытка КГН",
+    "currentVersionId": "bmc_r_67_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_67_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_67_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "document": {
+    "id": "minagri_order_2001_06_13_654",
+    "title": "План счетов (Минсельхоз №654)",
+    "shortTitle": "Об утверждении плана счетов бухгалтерского учета финансово - хозяйственной деятельности предприятий и организаций агропромышленного комплекса и методических рекомендаций по его применению",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПЛАНА СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА ФИНАНСОВО - ХОЗЯЙСТВЕННОЙ ДЕЯТЕЛЬНОСТИ ПРЕДПРИЯТИЙ И ОРГАНИЗАЦИЙ АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА И МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО ЕГО ПРИМЕНЕНИЮ",
+    "currentVersionId": "minagri_order_2001_06_13_654_v1"
+  },
+  "contents": [
+    {
+      "id": "minagri_order_2001_06_13_654_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minagri_order_2001_06_13_654_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "Раздел 1. Внеоборотные активы",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "Раздел 2. Производственные запасы",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "Раздел 3. Затраты на производство",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "Раздел 4. Готовая продукция и товары",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "Раздел 5. Денежные средства",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0008",
+          "type": "article",
+          "number": "7",
+          "title": "Раздел 6. Расчеты",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0009",
+          "type": "article",
+          "number": "8",
+          "title": "Раздел 7. Капитал",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0010",
+          "type": "article",
+          "number": "9",
+          "title": "Раздел 8. Финансовые результаты",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0011",
+          "type": "article",
+          "number": "10",
+          "title": "Раздел 1. ВНЕОБОРОТНЫЕ АКТИВЫ",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0012",
+          "type": "article",
+          "number": "11",
+          "title": "Раздел 2. ПРОИЗВОДСТВЕННЫЕ ЗАПАСЫ",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2001_06_13_654_a_0013",
+          "type": "article",
+          "number": "12",
+          "title": "Раздел 3. ЗАТРАТЫ НА ПРОИЗВОДСТВО",
+          "order": 12,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "fts_order_2013_01_14_20_rtf",
+    "title": "Приказ ФТС №20.rtf",
+    "shortTitle": "Об утверждении инструкции по обороту боевого ручного стрелкового и иного оружия, боеприпасов и патронов к нему, а также холодного оружия",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ ПО ОБОРОТУ БОЕВОГО РУЧНОГО СТРЕЛКОВОГО И ИНОГО ОРУЖИЯ, БОЕПРИПАСОВ И ПАТРОНОВ К НЕМУ, А ТАКЖЕ ХОЛОДНОГО ОРУЖИЯ",
+    "currentVersionId": "fts_order_2013_01_14_20_rtf_v1"
+  },
+  "contents": [
+    {
+      "id": "fts_order_2013_01_14_20_rtf_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "fts_order_2013_01_14_20_rtf_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "fts_order_2013_01_14_20_rtf_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "fts_order_2013_01_14_20_rtf_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 1",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "fts_order_2013_01_14_20_rtf_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 2",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

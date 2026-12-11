@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_27",
+    "title": "БМЦ Р-27/2012 «ЛИКВИДАЦИИЯ ОС С ДЛИТЕЛЬНЫМ…»",
+    "shortTitle": "ЛИКВИДАЦИИЯ ОСНОВНЫХ СРЕДСТВ С ДЛИТЕЛЬНЫМ ДЕМОНТАЖОМ",
+    "fullTitle": "Р-27-2012-КпР Ликвидация ОС c длительным демонтажом",
+    "currentVersionId": "bmc_r_27_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_27_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_27_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

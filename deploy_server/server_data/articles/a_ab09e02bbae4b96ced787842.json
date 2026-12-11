@@ -1,0 +1,1879 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "5",
+    "title": "IV. УЧЕТ ВСПОМОГАТЕЛЬНЫХ ПРОИЗВОДСТВ",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "IV. УЧЕТ ВСПОМОГАТЕЛЬНЫХ ПРОИЗВОДСТВ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "4.1. Общие положения"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "На мукомольно-крупяных и комбикормовых предприятиях, кроме основных производственных цехов, предназначенных для выработки продукции, имеются вспомогательные цехи, обслуживающие основное производство. К цехам вспомогательного производства относятся: энергосиловые цехи; ремонтно-механические мастерские, автомобильный транспорт; сушильное хозяйство; цехи реализации и другие."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Услуги и работа внутризаводского характера, выполняемые цехами вспомогательного производства для основных и других вспомогательных цехов, а также общезаводских служб, относятся на цехи и службы-потребители в плане по сметной себестоимости (без включения общепроизводственных расходов), а в текущем учете - по фактической себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Услуги цехов вспомогательного производства в тех случаях, когда они оказываются в небольших количествах и потребляются внутри предприятия, могут обособленно не калькулироваться. Затраты по содержанию таких производств следует относить непосредственно на счета по обслуживанию и управлению производством и общехозяйственные расходы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "При этом должен быть обеспечен надлежащий контроль за произведенными затратами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Учет затрат вспомогательных цехов организуется по элементам затрат:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "а) Материальные затраты за вычетом отходов,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "б) Затраты на оплату труда,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "в) Амортизация основных средств,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "г) Прочие расходы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "4.2. Энергосиловые цехи"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Затраты на содержание паросиловых установок, стационарных и передвижных электростанций, а также трансформирующих и распределительных центральных устройств, принимающих электроэнергию от государственных электростанций, учитываются по вышеуказанным элементам затрат."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "В составе расходов энергосилового цеха учитываются оплата труда, отчисления на социальное страхование и другие (медицинское страхование рабочих и инженерно-технических работников, занятых в энергосиловом цехе). Дежурные электромонтеры, обслуживающие двигатели технологических цехов, предусматриваются в штатах соответствующих цехов, и их заработная плата учитывается по статье \"Расходы на обслуживание и управление производством\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Затраты на топливо для собственных паросиловых и дизельных установок определяются по прогрессивным нормам расхода топлива на 1 т продукции или на другую единицу объема работ (зерносушения, объема работ элеватора и т.д.). Одновременно определяется потребность в топливе для нужд освещения и отопления исходя из существующих на предприятии отопительных систем."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Затраты на топливо определяются исходя из покупной стоимости по действующим ценам и всех расходов по оплате железнодорожного тарифа и водного фрахта по выгрузке и доставке топлива на склад предприятия и со склада предприятия на электросиловую станцию."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Таким же образом учитываются расходы на оплату электроэнергии, полученной со стороны. Электроэнергия со стороны оплачивается по двухставочным тарифам: за 1 кВт установленной мощности трансформаторов и электродвигателей и, кроме того, за 1 кВт-час потребляемой энергии."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Так же учитываются стоимость воды, потребляемой силовой станцией, и оплата за спуск и очистку сточных вод в общественные водоемы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "В затратах на ремонт учитываются только расходы на ремонт энергетического оборудования, а также зданий и сооружений энергосилового цеха."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Амортизационные отчисления основных средств энергосиловых цехов исчисляются по установленным нормам с первоначальной стоимости этих средств за все время работы предприятия, включая временные перерывы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Кроме того, учитываются расходы на смазочные материалы, а также расходы по уборке, освещению и отоплению цеха, износ малоценных и быстроизнашивающихся инструментов и инвентаря и прочие мелкие расходы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Затраты электросиловых цехов распределяются между отдельными цехами-потребителями прямо пропорционально количеству потребляемой ими энергии."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "В плане распределение затрат производится по мощности энергопотребляющих систем (электродвигателей, осветительной и нагревательной сети и т.п.)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "В учете затраты распределяются на основе показателей измерительных приборов, отражающих фактическое потребление энергии отдельными цехами и производствами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Учет затрат вспомогательных производств ведется в журнале учета затрат по электросиловому цеху (табл. 4.1)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Такие журналы открываются на каждый вид вспомогательного производства, а их затраты распределяются аналогичным образом по потребителям выполненных работ тем или иным вспомогательным производством."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Журналы и таблицы в бухгалтерском учете ведутся в рублях."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Пример планирования и распределения затрат по потребителям для учета вспомогательного производства по электросиловому цеху:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "расход электроэнергии за месяц определен планом 1200000 кВт.ч, в том числе:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "на выработку муки 900000 кВт.ч"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "на выгрузку зерна 200000 кВт.ч"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "на общехозяйственные расходы 60000 кВт.ч"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "на жилищное хозяйство 40000 кВт.ч"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Затраты в планируемом периоде по электроцеху составили 780,0 тыс. рублей."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Расходы вспомогательных производств передаются собственным потребителям по себестоимости. В этом случае себестоимость 1 кВт.ч (780000 / 1200000) = 0,65 руб., а стоимость 1 кВт.ч каждого элемента затрат определяется путем деления суммы затрат по каждому элементу на общее количество потребленной энергии:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "материальные затраты (698040 / 1200000) = 0,5817 руб. и так по каждому элементу."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Полученную общую, а также по каждому элементу себестоимость одного кВт.ч умножают на количество потребленной электроэнергии каждым потребителем и получают сумму затрат всего и по каждому элементу в отдельности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Таблица 4.1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "ЖУРНАЛ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "учета затрат по электросиловому цеху"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "за _________________ 200_ год"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": ".7.4.1000000000004.8.5.200000000001.900000000001.6.3.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "N п/ п | Затраты по элементам (учитываются на счете 23-1) | Расходы, планируемые на содержание электростанций, учитываются на счетах бухгалтерского учета: (с кредита счетов) | Всего затрат т. р. | Стоимость 1 кВт.ч (руб.) |  |  |  |  | \n |  | 02 | 10 | 68 | 69 | 70 | 76 |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n1. | Материальные затраты |  | 3,44 |  |  |  | 694,6 | 698,04 | 0,5817\n2. | Затраты на оплату труда |  |  |  | 18,48 | 45,0 |  | 63,48 | 0,0529\n3. | Амортизация основных средств | 16,92 |  |  |  |  |  | 16,92 | 0,0141\n4. | Прочие расходы |  |  | 1,56 |  |  |  | 1,56 | 0,0013\n5. | ВСЕГО | 16,92 | 3,44 | 1,56 | 18,48 | 45,0 | 694,6 | 780,0 | 0,65"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "Распределение затрат по элементам по направлениям израсходованной электроэнергии следующее:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "1) на выработку муки израсходовано 900000 кВт.ч, а расходы составили 585,0 т. р. (900000 x 0,65), в т.ч. по элементам:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "материальные затраты 523,53 т. р. (900000 x 0,5817),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "затраты на оплату труда 47,61 т. р. (900000 x 0,0529),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "амортизация основных средств 12,69 т. р. (900000 x 0,0141),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "прочие расходы 1,17 т. р. (900000 x 0,0013)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "2) на выгрузку зерна израсходовано 200000 кВт.ч, расходы составили 130,0 т. р. (200000 x 0,65), в т.ч.:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "материальные затраты 116,34 т. р. (200000 x 0,5817),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "затраты на оплату труда 10,58 т. р. (200000 x 0,0529),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "амортизация основных средств 2,82 т. р. (200000 x 0,0141),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "прочие расходы 0,26 т. р. (200000 x 0,0013)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "3) на общехозяйственные расходы израсходовано 60000 кВт.ч, соответственно расходы составили 39,0 т. р. (60000 x 0,65), в т.ч.:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "материальные затраты 34,9 т. р. (60000 x 0,5817),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "затраты на оплату труда 3,17 т. р. (60000 x 0,0529),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "амортизация основных средств 0,85 т. р. (60000 x 0,0141),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "прочие расходы 0,08 т. р. (60000 x 0,0013)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "4) на жилищное хозяйство израсходовано 40000 кВт.ч, расходы составили 26,0 т. р. (40000 x 0,65), в т.ч. по элементам:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "материальные затраты 23,27 т. р. (40000 x 0,5817),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "затраты на оплату труда 2,12 т. р. (40000 x 0,0529),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "амортизация основных средств 0,56 т. р. (40000 x 0,0141),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "прочие расходы 0,05 т. р. (40000 x 0,0013)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "Данные расчетов по определению затрат электроцеха по потребителям отражены в табл. 4.2. Аналогичный порядок распределения затрат и по другим видам вспомогательных производств."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "Таблица 4.2"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Распределение затрат электроцеха по потребителям"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "тыс. руб..0.0.0.0.0.0.0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "N п/п | Наименование потребителей | Материальные затраты | Оплата труда и соц. нужд | Амортизация основных средств | Прочие расходы | Всего расходов | В дебет счетов | С кредита счетов\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n1. | Мельница | 523,53 | 47,61 | 12,69 | 1,17 | 585,0 | 20 | 23-1\n2. | На выгрузку зерна | 116,34 | 10,58 | 2,82 | 0,26 | 130,0 | 16 | 23-1\n3. | На общехо- зяйственные расходы | 34,9 | 3,17 | 0,85 | 0,08 | 39,0 | 26 | 23-1\n4. | На жилищное хозяйство | 23,27 | 2,12 | 0,56 | 0,05 | 26,0 | 29 | 23-1\n | Всего | 698,04 | 63,48 | 16,92 | 1,56 | 780,0 |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "4.3. Ремонтно-механические мастерские"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "К ремонтно-механическим мастерским относятся обособленные механические, столярные и кузнечные мастерские, оснащенные соответствующим оборудованием и инструментами, обслуживающие нужды предприятия. Основная задача мастерских - выполнение работ по капитальному и текущему ремонту оборудования, зданий и сооружений различных цехов предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "Расходы по ремонтно-механическим мастерским состоят из заработной платы и отчислений на социальное страхование и другие нужды инженерно-технического персонала и рабочих мастерской, занятых на ремонте и обслуживании оборудования, входящих в состав бригад основных цехов, стоимости материалов, используемых мастерской при выполнении ремонтных работ и обслуживании по заказам цехов-заказчиков."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Все материалы, расходуемые мастерской, оцениваются по полной себестоимости, включающей покупную стоимость и все расходы, связанные с получением и доставкой материалов на склад предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "Электроэнергия для приведения в движение оборудования мастерских оценивается по сложившейся на предприятии себестоимости этой энергии. Плановый объем расхода энергии определяется исходя из норм расхода электроэнергии и установленной мощности электродвигателей и установок. Начисление амортизации производится от первоначальной стоимости основных средств мастерской по установленным нормам, а также затрат, связанных с отоплением, износом малоценных быстроизнашивающихся предметов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "Для учета затрат по ремонтно-механическим мастерским применяется позаказный метод. Поэтому все расходы, связанные с выполнением каждого заказа, относятся прямо на каждый заказ. Заработная плата, отчисления на социальное страхование и другие социальные нужды, начисленная амортизация распределяются между заказами пропорционально прямым затратам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "4.4. Автомобильный транспорт"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "Учет эксплуатационных затрат по автотранспорту производится на основе утвержденных нормативов по оплате труда шоферов, по расходу топлива, горючего и автопокрышек и по размеру амортизационных отчислений с 1000 км пробега в зависимости от марки машины и объемов работ или времени использования машин."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "Расходы по эксплуатации автомобильного транспорта учитываются в разрезе элементов затрат. По предусмотренным элементам затрат отражаются расходы на оплату труда шоферов, инженерно-технического персонала, работников, занятых ремонтом и обслуживанием автотранспорта, гаражей и других основных средств; отчисления на социальное страхование и обязательное медицинское страхование; услуги сторонних организаций по содержанию автотранспорта; материалы и запасные части, использованные на ремонт и обслуживание автотранспорта и гаража; топливо, горючее, смазочные материалы, израсходованные на пробег автомобилей в пределах установленных норм, и внутригаражный расход горючего, не связанный с ремонтом автомобилей. Учитываются затраты на восстановление износа и ремонт автомобильных шин, исчисляемые по установленным нормам на 1000 км пробега автомобилей в зависимости от марки машин; отчисления на амортизацию автомобилей по установленным нормам на 1000 км пробега, а также амортизация на гаражи и другие основные фонды, принадлежащие автотранспортному цеху; расходы на содержание гаража (отопление, освещение, уборка) и прочие мелкие расходы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "Калькуляционной единицей для грузового автотранспорта служит тонно-километр, по специальным машинам (тягачам, кранам, бульдозерам и т.д.) - 1 машино-час."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Расходы по автотранспорту распределяются исходя из объема выполненных работ и перевозок для отдельных цехов - потребителей услуг автотранспорта."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "4.5. Сушка и очистка зерна"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "К сушильно-очистительному хозяйству относятся обособленные сушилки, зерноочистительные машины и механизмы, установки активной вентиляции и другие виды зданий, сооружений и оборудования, предназначенных для сушки и очистки зерна."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "Расходы по сушке и очистке зерна складываются из заработной платы и отчислений на социальные нужды основного персонала, топлива и электроэнергии, израсходованных на сушку, очистку, активное вентилирование, амортизации основных средств, расходов по содержанию и ремонту сушильного хозяйства, расходов по перемещению зерна на зерносушилку и с зерносушилки в склад, а также других расходов, связанных с сушкой и очисткой зерна."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "В конце месяца вся сумма расходов по сушке и очистке зерна (сумма статей 1 - 5) списывается с кредита счета 23 в дебет счета 16 \"Отклонение в стоимости материалов от учетных цен\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "4.6. Цех по реализации продукции,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "не вырабатываемой предприятием"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "К цеху по реализации продукции, не вырабатываемой предприятием, относятся здания (склад), оборудование и другие средства хозяйства, предназначенные для приемки, размещения, хранения и реализации продукции, поступающей на предприятие для последующей реализации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "Расходы, связанные с операциями по реализации продукции, складываются из заработной платы и отчислений на социальные нужды основного персонала цеха (нач. цеха, работников, обслуживающих цех), амортизационных отчислений основных средств цеха, топлива и электроэнергии, связанных с освещением и отоплением цеха, а также израсходованных на погрузку и выгрузку продукции, расходов, связанных с содержанием и ремонтом основных средств цеха, части управленческих расходов, относящихся к содержанию цеха, и других расходов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "В конце месяца вся сумма расходов, связанная с реализацией продукции, списывается с кредита счета 23 \"Вспомогательное производство\" в дебет счета 90 \"Продажи\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "4.7. Обмолот кукурузы"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "На дебет счета 23 с кредита счета 10 или 41-1 на хлебоприемных предприятиях относится стоимость по учетной цене сданной в обмолот кукурузы в початках. На дебет счета также относятся все расходы, связанные с обмолотом кукурузы: заработная плата рабочих с отчислениями; электроэнергия; амортизация основных средств и расходы, связанные с их содержанием; оплата услуг сторонних организаций за выполненные работы по обмолоту кукурузы; доля общехозяйственных расходов и другие."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "Кукуруза в зерне на склад приходуется по сложившейся себестоимости по акту обмолота. Кукурузные стержни приходуются на склад по цене их реализации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "Фактический выход кукурузы в зерне необходимо сопоставить с расчетом выходов кукурузы, составленным лабораторией."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "IV. УЧЕТ ВСПОМОГАТЕЛЬНЫХ ПРОИЗВОДСТВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5336
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "4.1. Общие положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "На мукомольно-крупяных и комбикормовых предприятиях, кроме основных производственных цехов, предназначенных для выработки продукции, имеются вспомогательные цехи, обслуживающие основное производство. К цехам вспомогательного производства относятся: энергосиловые цехи; ремонтно-механические мастерские, автомобильный транспорт; сушильное хозяйство; цехи реализации и другие.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5340
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Услуги и работа внутризаводского характера, выполняемые цехами вспомогательного производства для основных и других вспомогательных цехов, а также общезаводских служб, относятся на цехи и службы-потребители в плане по сметной себестоимости (без включения общепроизводственных расходов), а в текущем учете - по фактической себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5341
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Услуги цехов вспомогательного производства в тех случаях, когда они оказываются в небольших количествах и потребляются внутри предприятия, могут обособленно не калькулироваться. Затраты по содержанию таких производств следует относить непосредственно на счета по обслуживанию и управлению производством и общехозяйственные расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5342
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "При этом должен быть обеспечен надлежащий контроль за произведенными затратами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5343
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет затрат вспомогательных цехов организуется по элементам затрат:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5344
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "а) Материальные затраты за вычетом отходов,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5345
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "б) Затраты на оплату труда,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5346
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "в) Амортизация основных средств,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5347
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "г) Прочие расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5348
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2. Энергосиловые цехи",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5350
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на содержание паросиловых установок, стационарных и передвижных электростанций, а также трансформирующих и распределительных центральных устройств, принимающих электроэнергию от государственных электростанций, учитываются по вышеуказанным элементам затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5352
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "В составе расходов энергосилового цеха учитываются оплата труда, отчисления на социальное страхование и другие (медицинское страхование рабочих и инженерно-технических работников, занятых в энергосиловом цехе). Дежурные электромонтеры, обслуживающие двигатели технологических цехов, предусматриваются в штатах соответствующих цехов, и их заработная плата учитывается по статье \"Расходы на обслуживание и управление производством\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5353
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на топливо для собственных паросиловых и дизельных установок определяются по прогрессивным нормам расхода топлива на 1 т продукции или на другую единицу объема работ (зерносушения, объема работ элеватора и т.д.). Одновременно определяется потребность в топливе для нужд освещения и отопления исходя из существующих на предприятии отопительных систем.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5354
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на топливо определяются исходя из покупной стоимости по действующим ценам и всех расходов по оплате железнодорожного тарифа и водного фрахта по выгрузке и доставке топлива на склад предприятия и со склада предприятия на электросиловую станцию.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5355
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким же образом учитываются расходы на оплату электроэнергии, полученной со стороны. Электроэнергия со стороны оплачивается по двухставочным тарифам: за 1 кВт установленной мощности трансформаторов и электродвигателей и, кроме того, за 1 кВт-час потребляемой энергии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5356
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Так же учитываются стоимость воды, потребляемой силовой станцией, и оплата за спуск и очистку сточных вод в общественные водоемы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5357
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "В затратах на ремонт учитываются только расходы на ремонт энергетического оборудования, а также зданий и сооружений энергосилового цеха.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5358
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Амортизационные отчисления основных средств энергосиловых цехов исчисляются по установленным нормам с первоначальной стоимости этих средств за все время работы предприятия, включая временные перерывы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Кроме того, учитываются расходы на смазочные материалы, а также расходы по уборке, освещению и отоплению цеха, износ малоценных и быстроизнашивающихся инструментов и инвентаря и прочие мелкие расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5360
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты электросиловых цехов распределяются между отдельными цехами-потребителями прямо пропорционально количеству потребляемой ими энергии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5361
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "В плане распределение затрат производится по мощности энергопотребляющих систем (электродвигателей, осветительной и нагревательной сети и т.п.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5362
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "В учете затраты распределяются на основе показателей измерительных приборов, отражающих фактическое потребление энергии отдельными цехами и производствами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5363
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет затрат вспомогательных производств ведется в журнале учета затрат по электросиловому цеху (табл. 4.1).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5364
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Такие журналы открываются на каждый вид вспомогательного производства, а их затраты распределяются аналогичным образом по потребителям выполненных работ тем или иным вспомогательным производством.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5365
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Журналы и таблицы в бухгалтерском учете ведутся в рублях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5366
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Пример планирования и распределения затрат по потребителям для учета вспомогательного производства по электросиловому цеху:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5367
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "расход электроэнергии за месяц определен планом 1200000 кВт.ч, в том числе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5368
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "на выработку муки 900000 кВт.ч",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5370
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "на выгрузку зерна 200000 кВт.ч",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5371
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "на общехозяйственные расходы 60000 кВт.ч",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5372
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "на жилищное хозяйство 40000 кВт.ч",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5373
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты в планируемом периоде по электроцеху составили 780,0 тыс. рублей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5375
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы вспомогательных производств передаются собственным потребителям по себестоимости. В этом случае себестоимость 1 кВт.ч (780000 / 1200000) = 0,65 руб., а стоимость 1 кВт.ч каждого элемента затрат определяется путем деления суммы затрат по каждому элементу на общее количество потребленной энергии:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5376
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "материальные затраты (698040 / 1200000) = 0,5817 руб. и так по каждому элементу.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5377
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Полученную общую, а также по каждому элементу себестоимость одного кВт.ч умножают на количество потребленной электроэнергии каждым потребителем и получают сумму затрат всего и по каждому элементу в отдельности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5378
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 4.1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5380
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "ЖУРНАЛ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5382
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "учета затрат по электросиловому цеху",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5383
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "за _________________ 200_ год",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5384
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": ".7.4.1000000000004.8.5.200000000001.900000000001.6.3.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5385
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00042",
+      "order": 42
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/ п",
+          "Затраты по элементам (учитываются на счете 23-1)",
+          "Расходы, планируемые на содержание электростанций, учитываются на счетах бухгалтерского учета: (с кредита счетов)",
+          "Всего затрат т. р.",
+          "Стоимость 1 кВт.ч (руб.)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "02",
+          "10",
+          "68",
+          "69",
+          "70",
+          "76",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "1.",
+          "Материальные затраты",
+          "",
+          "3,44",
+          "",
+          "",
+          "",
+          "694,6",
+          "698,04",
+          "0,5817"
+        ],
+        [
+          "2.",
+          "Затраты на оплату труда",
+          "",
+          "",
+          "",
+          "18,48",
+          "45,0",
+          "",
+          "63,48",
+          "0,0529"
+        ],
+        [
+          "3.",
+          "Амортизация основных средств",
+          "16,92",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "16,92",
+          "0,0141"
+        ],
+        [
+          "4.",
+          "Прочие расходы",
+          "",
+          "",
+          "1,56",
+          "",
+          "",
+          "",
+          "1,56",
+          "0,0013"
+        ],
+        [
+          "5.",
+          "ВСЕГО",
+          "16,92",
+          "3,44",
+          "1,56",
+          "18,48",
+          "45,0",
+          "694,6",
+          "780,0",
+          "0,65"
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/ п | Затраты по элементам (учитываются на счете 23-1) | Расходы, планируемые на содержание электростанций, учитываются на счетах бухгалтерского учета: (с кредита счетов) | Всего затрат т. р. | Стоимость 1 кВт.ч (руб.) |  |  |  |  | \n |  | 02 | 10 | 68 | 69 | 70 | 76 |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n1. | Материальные затраты |  | 3,44 |  |  |  | 694,6 | 698,04 | 0,5817\n2. | Затраты на оплату труда |  |  |  | 18,48 | 45,0 |  | 63,48 | 0,0529\n3. | Амортизация основных средств | 16,92 |  |  |  |  |  | 16,92 | 0,0141\n4. | Прочие расходы |  |  | 1,56 |  |  |  | 1,56 | 0,0013\n5. | ВСЕГО | 16,92 | 3,44 | 1,56 | 18,48 | 45,0 | 694,6 | 780,0 | 0,65",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5539
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение затрат по элементам по направлениям израсходованной электроэнергии следующее:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5542
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "1) на выработку муки израсходовано 900000 кВт.ч, а расходы составили 585,0 т. р. (900000 x 0,65), в т.ч. по элементам:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5543
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "материальные затраты 523,53 т. р. (900000 x 0,5817),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5544
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "затраты на оплату труда 47,61 т. р. (900000 x 0,0529),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5545
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизация основных средств 12,69 т. р. (900000 x 0,0141),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5546
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "прочие расходы 1,17 т. р. (900000 x 0,0013).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5547
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "2) на выгрузку зерна израсходовано 200000 кВт.ч, расходы составили 130,0 т. р. (200000 x 0,65), в т.ч.:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5548
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "материальные затраты 116,34 т. р. (200000 x 0,5817),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5549
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "затраты на оплату труда 10,58 т. р. (200000 x 0,0529),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5550
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизация основных средств 2,82 т. р. (200000 x 0,0141),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5551
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "прочие расходы 0,26 т. р. (200000 x 0,0013).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5552
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "3) на общехозяйственные расходы израсходовано 60000 кВт.ч, соответственно расходы составили 39,0 т. р. (60000 x 0,65), в т.ч.:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5553
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "материальные затраты 34,9 т. р. (60000 x 0,5817),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5554
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "затраты на оплату труда 3,17 т. р. (60000 x 0,0529),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5555
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизация основных средств 0,85 т. р. (60000 x 0,0141),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5556
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "прочие расходы 0,08 т. р. (60000 x 0,0013).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5557
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "4) на жилищное хозяйство израсходовано 40000 кВт.ч, расходы составили 26,0 т. р. (40000 x 0,65), в т.ч. по элементам:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5558
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "материальные затраты 23,27 т. р. (40000 x 0,5817),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5559
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "затраты на оплату труда 2,12 т. р. (40000 x 0,0529),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5560
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизация основных средств 0,56 т. р. (40000 x 0,0141),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5561
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "прочие расходы 0,05 т. р. (40000 x 0,0013)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5562
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "Данные расчетов по определению затрат электроцеха по потребителям отражены в табл. 4.2. Аналогичный порядок распределения затрат и по другим видам вспомогательных производств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5563
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 4.2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5565
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение затрат электроцеха по потребителям",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5567
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "тыс. руб..0.0.0.0.0.0.0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5569
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00068",
+      "order": 68
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Наименование потребителей",
+          "Материальные затраты",
+          "Оплата труда и соц. нужд",
+          "Амортизация основных средств",
+          "Прочие расходы",
+          "Всего расходов",
+          "В дебет счетов",
+          "С кредита счетов"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "1.",
+          "Мельница",
+          "523,53",
+          "47,61",
+          "12,69",
+          "1,17",
+          "585,0",
+          "20",
+          "23-1"
+        ],
+        [
+          "2.",
+          "На выгрузку зерна",
+          "116,34",
+          "10,58",
+          "2,82",
+          "0,26",
+          "130,0",
+          "16",
+          "23-1"
+        ],
+        [
+          "3.",
+          "На общехо- зяйственные расходы",
+          "34,9",
+          "3,17",
+          "0,85",
+          "0,08",
+          "39,0",
+          "26",
+          "23-1"
+        ],
+        [
+          "4.",
+          "На жилищное хозяйство",
+          "23,27",
+          "2,12",
+          "0,56",
+          "0,05",
+          "26,0",
+          "29",
+          "23-1"
+        ],
+        [
+          "",
+          "Всего",
+          "698,04",
+          "63,48",
+          "16,92",
+          "1,56",
+          "780,0",
+          "",
+          ""
+        ]
+      ],
+      "columns": 9,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Наименование потребителей | Материальные затраты | Оплата труда и соц. нужд | Амортизация основных средств | Прочие расходы | Всего расходов | В дебет счетов | С кредита счетов\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n1. | Мельница | 523,53 | 47,61 | 12,69 | 1,17 | 585,0 | 20 | 23-1\n2. | На выгрузку зерна | 116,34 | 10,58 | 2,82 | 0,26 | 130,0 | 16 | 23-1\n3. | На общехо- зяйственные расходы | 34,9 | 3,17 | 0,85 | 0,08 | 39,0 | 26 | 23-1\n4. | На жилищное хозяйство | 23,27 | 2,12 | 0,56 | 0,05 | 26,0 | 29 | 23-1\n | Всего | 698,04 | 63,48 | 16,92 | 1,56 | 780,0 |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5694
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "4.3. Ремонтно-механические мастерские",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5697
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "К ремонтно-механическим мастерским относятся обособленные механические, столярные и кузнечные мастерские, оснащенные соответствующим оборудованием и инструментами, обслуживающие нужды предприятия. Основная задача мастерских - выполнение работ по капитальному и текущему ремонту оборудования, зданий и сооружений различных цехов предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5699
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по ремонтно-механическим мастерским состоят из заработной платы и отчислений на социальное страхование и другие нужды инженерно-технического персонала и рабочих мастерской, занятых на ремонте и обслуживании оборудования, входящих в состав бригад основных цехов, стоимости материалов, используемых мастерской при выполнении ремонтных работ и обслуживании по заказам цехов-заказчиков.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5700
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Все материалы, расходуемые мастерской, оцениваются по полной себестоимости, включающей покупную стоимость и все расходы, связанные с получением и доставкой материалов на склад предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5701
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "Электроэнергия для приведения в движение оборудования мастерских оценивается по сложившейся на предприятии себестоимости этой энергии. Плановый объем расхода энергии определяется исходя из норм расхода электроэнергии и установленной мощности электродвигателей и установок. Начисление амортизации производится от первоначальной стоимости основных средств мастерской по установленным нормам, а также затрат, связанных с отоплением, износом малоценных быстроизнашивающихся предметов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5702
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "Для учета затрат по ремонтно-механическим мастерским применяется позаказный метод. Поэтому все расходы, связанные с выполнением каждого заказа, относятся прямо на каждый заказ. Заработная плата, отчисления на социальное страхование и другие социальные нужды, начисленная амортизация распределяются между заказами пропорционально прямым затратам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5703
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "4.4. Автомобильный транспорт",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5705
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет эксплуатационных затрат по автотранспорту производится на основе утвержденных нормативов по оплате труда шоферов, по расходу топлива, горючего и автопокрышек и по размеру амортизационных отчислений с 1000 км пробега в зависимости от марки машины и объемов работ или времени использования машин.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5707
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по эксплуатации автомобильного транспорта учитываются в разрезе элементов затрат. По предусмотренным элементам затрат отражаются расходы на оплату труда шоферов, инженерно-технического персонала, работников, занятых ремонтом и обслуживанием автотранспорта, гаражей и других основных средств; отчисления на социальное страхование и обязательное медицинское страхование; услуги сторонних организаций по содержанию автотранспорта; материалы и запасные части, использованные на ремонт и обслуживание автотранспорта и гаража; топливо, горючее, смазочные материалы, израсходованные на пробег автомобилей в пределах установленных норм, и внутригаражный расход горючего, не связанный с ремонтом автомобилей. Учитываются затраты на восстановление износа и ремонт автомобильных шин, исчисляемые по установленным нормам на 1000 км пробега автомобилей в зависимости от марки машин; отчисления на амортизацию автомобилей по установленным нормам на 1000 км пробега, а также амортизация на гаражи и другие основные фонды, принадлежащие автотранспортному цеху; расходы на содержание гаража (отопление, освещение, уборка) и прочие мелкие расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5708
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "Калькуляционной единицей для грузового автотранспорта служит тонно-километр, по специальным машинам (тягачам, кранам, бульдозерам и т.д.) - 1 машино-час.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5709
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по автотранспорту распределяются исходя из объема выполненных работ и перевозок для отдельных цехов - потребителей услуг автотранспорта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5710
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "4.5. Сушка и очистка зерна",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5712
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "К сушильно-очистительному хозяйству относятся обособленные сушилки, зерноочистительные машины и механизмы, установки активной вентиляции и другие виды зданий, сооружений и оборудования, предназначенных для сушки и очистки зерна.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5714
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по сушке и очистке зерна складываются из заработной платы и отчислений на социальные нужды основного персонала, топлива и электроэнергии, израсходованных на сушку, очистку, активное вентилирование, амортизации основных средств, расходов по содержанию и ремонту сушильного хозяйства, расходов по перемещению зерна на зерносушилку и с зерносушилки в склад, а также других расходов, связанных с сушкой и очисткой зерна.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5715
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "В конце месяца вся сумма расходов по сушке и очистке зерна (сумма статей 1 - 5) списывается с кредита счета 23 в дебет счета 16 \"Отклонение в стоимости материалов от учетных цен\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5716
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "4.6. Цех по реализации продукции,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5718
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "не вырабатываемой предприятием",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5719
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "К цеху по реализации продукции, не вырабатываемой предприятием, относятся здания (склад), оборудование и другие средства хозяйства, предназначенные для приемки, размещения, хранения и реализации продукции, поступающей на предприятие для последующей реализации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5721
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы, связанные с операциями по реализации продукции, складываются из заработной платы и отчислений на социальные нужды основного персонала цеха (нач. цеха, работников, обслуживающих цех), амортизационных отчислений основных средств цеха, топлива и электроэнергии, связанных с освещением и отоплением цеха, а также израсходованных на погрузку и выгрузку продукции, расходов, связанных с содержанием и ремонтом основных средств цеха, части управленческих расходов, относящихся к содержанию цеха, и других расходов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5722
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "В конце месяца вся сумма расходов, связанная с реализацией продукции, списывается с кредита счета 23 \"Вспомогательное производство\" в дебет счета 90 \"Продажи\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5723
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "4.7. Обмолот кукурузы",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5725
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "На дебет счета 23 с кредита счета 10 или 41-1 на хлебоприемных предприятиях относится стоимость по учетной цене сданной в обмолот кукурузы в початках. На дебет счета также относятся все расходы, связанные с обмолотом кукурузы: заработная плата рабочих с отчислениями; электроэнергия; амортизация основных средств и расходы, связанные с их содержанием; оплата услуг сторонних организаций за выполненные работы по обмолоту кукурузы; доля общехозяйственных расходов и другие.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5727
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "Кукуруза в зерне на склад приходуется по сложившейся себестоимости по акту обмолота. Кукурузные стержни приходуются на склад по цене их реализации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5728
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "Фактический выход кукурузы в зерне необходимо сопоставить с расчетом выходов кукурузы, составленным лабораторией.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5729
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0005_b_00093",
+      "order": 93
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0004",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0006"
+  }
+}

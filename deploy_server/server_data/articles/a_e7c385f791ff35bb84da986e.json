@@ -1,0 +1,1632 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "24",
+    "title": "Приложение № 6",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 6"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ПРИМЕР РАСЧЕТА"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "СЕБЕСТОИМОСТИ ПИЛОМАТЕРИАЛОВ, ЩЕПЫ ТЕХНОЛОГИЧЕСКОЙ И ОПИЛОК"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "(ПРИ АГРЕГАТНОЙ РАСПИЛОВКЕ) (ЦИФРЫ УСЛОВНЫЕ)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Исходные данные:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Цена приобретения 1 м3 пиловочного сырья - 37 руб."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Распилено сырья - 131,2 м3."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Выработано неторцованных пиломатериалов - 66,4 тыс. м3."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Выработано торцованных пиломатериалов - 57,6 тыс. м3."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Стоимость обработки 1 м3 щепы - 2,58 руб."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Стоимость обработки 1 м3 опилок - 0,96 руб."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Таблица 1"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Баланс сырья, распиленного на агрегате ЛАПБ"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": ".75.5.25.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Вид продукции | Условное обозначение | Объем, т. м3 | Доля, % от распиленного сырья\n1 | 2 | 3 | 4\nПиломатериалы торцованные | Пт | 57,6 | 43,9\n |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Несортированная щепа:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "всего | Щнс | 49,8 | 37,9\nкондиционная | Щк | 44,9 | 34,2\nотсев | Що | 4,9 | 3,7\n |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Кусковые отходы от торцовки досок:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "всего | Ок | 8,6 | 6,6\nщепа кондиционная | Щко | 7,8 | 6,0\nотсев | Щоо | 0,8 | 0,6\n |  |  | \nОпилки | Ом | 8,0 | 6,1\n |  |  | \nУсушка, распыл | УР | 7,2 | 5,5"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "На основе баланса распиленного сырья (табл. 1) определяется доля древесины, израсходованной на выработку каждого вида продукции, по формулам:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "П = ПТ + Ок + УР; (1) П = 43,9 + 6,6 + 5,5 = 56,0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Щ = Щк + Що; (2) Щ = 34,2 + 3,7 = 37,9"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "О = Ом; (3) О = 6,1"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "где П, Щ, О - доля древесины, израсходованной на выработку пиломатериалов, щепы и опилок (учитываются опилки, реализованные на сторону, своим непромышленным хозяйствам и используемые в производстве)."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "В результате выполненных по формулам (1 - 3) расчетов получены коэффициенты распределения общих затрат на обработку по видам продукции: пиломатериалы - 0,56, щепа технологическая - 0,38, опилки - 0,06."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Стоимость пиловочного сырья распределяется по видам продукции с учетом ее потребительской стоимости. Для расчета стоимости сырья для производства щепы технологической применяется формула:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Ссi = Пщ / П - Со (4)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "где Ссi - стоимость сырья в цене щепы;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Пщ - цена 1 м3 щепы технологической;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "П - прибыль в цене (38,7%);"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Со - стоимость обработки."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "После определения стоимости сырья (Сс) определяем цену отходов по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Ц = Сс / Кр (5)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "где Кр - норма расхода сырья на 1 м3 технологической щепы для ЦБП - 1,15, ДВП, ДСП и гидролиза - 1,1."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "В нашем примере вырабатывается технологическая щепа для ЦБП марок Ц-1, Ц-2, Ц-3 хвойных пород, для ДСП (ПС) и гидролиза ГП-1."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Таблица 2"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Расчет стоимости технологической щепы по назначениям"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "(цифры условные)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Назначение и порода щепы | Марки | Объем производства, м3 | Цена 1 м3 щепы, руб. | Стоимость щепы, тыс. руб."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Щепа сульфитная (ель, пихта)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Ц-1"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Ц-2"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "178,7"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "21,4"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "45-00"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "43-79"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "8041,50"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "937,11 |  |  |  | \nЩепа сульфатная (все хвойные породы) | Ц-3 | 14,8 | 39-00 | 577,20\nИтого ЦБП хвойн. |  | 214,9 | 44-47 | 9555,81\nЩепа для ДСП | ПС | 7,4 | 30-00 | 222,00\nЩепа для гидролиза | ГП-1 | 1,7 | 30-00 | 51,00\nИтого |  | 224,0 | 43-88 | 9828,8"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "Расчеты по определению стоимости отходов лесопиления на агрегатах на основе формул (4, 5) сведены в табл. 3."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Таблица 3"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Расчет стоимости отходов для производства щепы"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "(цифры условные)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": ".5.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "Показатели | \nСредняя цена, руб. | 43,88\nРентабельность, % | 38,70\nПолная себестоимость, руб. | 31,64"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "в т.ч.:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "- обработка, руб. | 2,58\n- стоимость сырья, руб. | 29,06\nНорма расхода, м3/м3 | 1,148\nСтоимость 1 м3 отходов, руб. | 25,31"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "Для расчета стоимости отходов, полученных на агрегатах и используемых для производства 1 м3 опилок, из цены 1 м3 опилок вычитают стоимость обработки и нормативную прибыль, заложенную в цену (в размере 20,8%):"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "руб."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Распределение общих расходов от агрегата на выпускаемые виды продукции (пиломатериалы, щепу технологическую и опилки) представлено в табл. 4."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "Таблица 4"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "Распределение общих расходов на агрегате по видам продукции"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "(цифры условные)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": ".4.8.200000000001.6.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "Статьи расходов | Расходы на агрегате, тыс. руб. | Распределение расходов |  | \n |  | пиломатериалы 56% | щепа технологическая 38% | опилки 6%\n1 | 2 | 3 | 4 | 5\nИзрасходовано сырья, т. м3 | 131,2 | 73,5 | 49,8 | 7,9\nСтоимость сырья | 4854,4 | 3582,0 | 1260,4 | 12,0\nОплата труда производственных рабочих | 58,1 | 32,5 | 22,0 | 3,6\nСуммы единого социального налога | 20,7 | 11,6 | 7,8 | 1,3\nСуммы начисленной амортизации | 43,1 | 24,2 | 16,3 | 2,6\nРасходы по содержанию и эксплуатации машин и оборудования | 17,2 | 9,6 | 6,5 | 1,1\nЦеховые расходы | 0,8 | 0,4 | 0,3 | 0,1\nЦеховая себестоимость | 4994,3 | 3660,2 | 1313,4 | 20,7\nна единицу | - | 49,80 | 26,37 | 2,62"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "Таким образом, стоимость сырья в щепе технологической (табл. 4) равна 1260,4 тыс. руб. (25,31 x 49,8), стоимость сырья в затратах на производство опилок равна 12,0 тыс. руб. (1,52 x 7,9). Стоимость сырья, израсходованного на производство пиломатериалов, равна 3582,0 и определяется путем вычитания из общей стоимости пиловочного сырья 4854,4 тыс. руб., стоимость сырья на технологическую щепу - 1260,4 тыс. руб. и стоимость опилок - 12,0 тыс. руб. (4854,4 - 1260,4 - 12,0)."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Таким образом, методика распределения расходов при агрегатной переработке древесины по видам продукции сводится к следующим основным положениям:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "1. Себестоимость распределяется по трем видам продукции: пиломатериалы, щепа технологическая, опилки."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "2. Применяется дифференцированный подход к распределению калькуляционных статей себестоимости:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "- стоимость пиловочного сырья - с учетом его потребительской стоимости;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "- расходы на обработку древесины - пропорционально объемам сырья, израсходованного на производство конкретного вида продукции."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "3. Коэффициенты распределения расходов по обработке древесины рассчитываются на основе баланса по двум переделам: непосредственно при выходе с агрегата и на завершающей стадии обработки (торцованные пиломатериалы и кондиционная щепа)."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Для внедрения предложенного метода распределения комплексных расходов необходимо организовать на лесопильных предприятиях точный учет производственных издержек по переделам, выделяя участок агрегатной переработки сырья. Для повышения точности калькулирования фактической себестоимости продукции лесопиления необходимо раздельно учитывать объем продукции, полученной на агрегате."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17645
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРИМЕР РАСЧЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17647
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "СЕБЕСТОИМОСТИ ПИЛОМАТЕРИАЛОВ, ЩЕПЫ ТЕХНОЛОГИЧЕСКОЙ И ОПИЛОК",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17648
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "(ПРИ АГРЕГАТНОЙ РАСПИЛОВКЕ) (ЦИФРЫ УСЛОВНЫЕ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17649
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Исходные данные:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17651
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Цена приобретения 1 м3 пиловочного сырья - 37 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17652
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Распилено сырья - 131,2 м3.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17653
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Выработано неторцованных пиломатериалов - 66,4 тыс. м3.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17654
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Выработано торцованных пиломатериалов - 57,6 тыс. м3.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17655
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость обработки 1 м3 щепы - 2,58 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17656
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость обработки 1 м3 опилок - 0,96 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17657
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17659
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Баланс сырья, распиленного на агрегате ЛАПБ",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17661
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": ".75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17662
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00014",
+      "order": 14
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Вид продукции",
+          "Условное обозначение",
+          "Объем, т. м3",
+          "Доля, % от распиленного сырья"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        [
+          "Пиломатериалы торцованные",
+          "Пт",
+          "57,6",
+          "43,9"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Вид продукции | Условное обозначение | Объем, т. м3 | Доля, % от распиленного сырья\n1 | 2 | 3 | 4\nПиломатериалы торцованные | Пт | 57,6 | 43,9\n |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17690
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Несортированная щепа:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17692
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00016",
+      "order": 16
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "всего",
+          "Щнс",
+          "49,8",
+          "37,9"
+        ],
+        [
+          "кондиционная",
+          "Щк",
+          "44,9",
+          "34,2"
+        ],
+        [
+          "отсев",
+          "Що",
+          "4,9",
+          "3,7"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "всего | Щнс | 49,8 | 37,9\nкондиционная | Щк | 44,9 | 34,2\nотсев | Що | 4,9 | 3,7\n |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17720
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Кусковые отходы от торцовки досок:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17722
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00018",
+      "order": 18
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "всего",
+          "Ок",
+          "8,6",
+          "6,6"
+        ],
+        [
+          "щепа кондиционная",
+          "Щко",
+          "7,8",
+          "6,0"
+        ],
+        [
+          "отсев",
+          "Щоо",
+          "0,8",
+          "0,6"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Опилки",
+          "Ом",
+          "8,0",
+          "6,1"
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Усушка, распыл",
+          "УР",
+          "7,2",
+          "5,5"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "всего | Ок | 8,6 | 6,6\nщепа кондиционная | Щко | 7,8 | 6,0\nотсев | Щоо | 0,8 | 0,6\n |  |  | \nОпилки | Ом | 8,0 | 6,1\n |  |  | \nУсушка, распыл | УР | 7,2 | 5,5",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17771
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "На основе баланса распиленного сырья (табл. 1) определяется доля древесины, израсходованной на выработку каждого вида продукции, по формулам:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17774
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "П = ПТ + Ок + УР; (1) П = 43,9 + 6,6 + 5,5 = 56,0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17776
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Щ = Щк + Що; (2) Щ = 34,2 + 3,7 = 37,9",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17777
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "О = Ом; (3) О = 6,1",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17778
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "где П, Щ, О - доля древесины, израсходованной на выработку пиломатериалов, щепы и опилок (учитываются опилки, реализованные на сторону, своим непромышленным хозяйствам и используемые в производстве).",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17780
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "В результате выполненных по формулам (1 - 3) расчетов получены коэффициенты распределения общих затрат на обработку по видам продукции: пиломатериалы - 0,56, щепа технологическая - 0,38, опилки - 0,06.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17781
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость пиловочного сырья распределяется по видам продукции с учетом ее потребительской стоимости. Для расчета стоимости сырья для производства щепы технологической применяется формула:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17782
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Ссi = Пщ / П - Со (4)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17784
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "где Ссi - стоимость сырья в цене щепы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17786
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Пщ - цена 1 м3 щепы технологической;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17787
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "П - прибыль в цене (38,7%);",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17788
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Со - стоимость обработки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17789
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "После определения стоимости сырья (Сс) определяем цену отходов по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17790
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Ц = Сс / Кр (5)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17792
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "где Кр - норма расхода сырья на 1 м3 технологической щепы для ЦБП - 1,15, ДВП, ДСП и гидролиза - 1,1.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17794
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "В нашем примере вырабатывается технологическая щепа для ЦБП марок Ц-1, Ц-2, Ц-3 хвойных пород, для ДСП (ПС) и гидролиза ГП-1.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17795
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17797
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчет стоимости технологической щепы по назначениям",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17799
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "(цифры условные)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17800
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17801
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00039",
+      "order": 39
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Назначение и порода щепы",
+          "Марки",
+          "Объем производства, м3",
+          "Цена 1 м3 щепы, руб.",
+          "Стоимость щепы, тыс. руб."
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Назначение и порода щепы | Марки | Объем производства, м3 | Цена 1 м3 щепы, руб. | Стоимость щепы, тыс. руб.",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17810
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Щепа сульфитная (ель, пихта)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17812
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Ц-1",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17814
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Ц-2",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17815
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "178,7",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17817
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "21,4",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17818
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "45-00",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17820
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "43-79",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17821
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "8041,50",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17823
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00048",
+      "order": 48
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "937,11",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Щепа сульфатная (все хвойные породы)",
+          "Ц-3",
+          "14,8",
+          "39-00",
+          "577,20"
+        ],
+        [
+          "Итого ЦБП хвойн.",
+          "",
+          "214,9",
+          "44-47",
+          "9555,81"
+        ],
+        [
+          "Щепа для ДСП",
+          "ПС",
+          "7,4",
+          "30-00",
+          "222,00"
+        ],
+        [
+          "Щепа для гидролиза",
+          "ГП-1",
+          "1,7",
+          "30-00",
+          "51,00"
+        ],
+        [
+          "Итого",
+          "",
+          "224,0",
+          "43-88",
+          "9828,8"
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 5,
+          "rowSpan": 1
+        }
+      ],
+      "text": "937,11 |  |  |  | \nЩепа сульфатная (все хвойные породы) | Ц-3 | 14,8 | 39-00 | 577,20\nИтого ЦБП хвойн. |  | 214,9 | 44-47 | 9555,81\nЩепа для ДСП | ПС | 7,4 | 30-00 | 222,00\nЩепа для гидролиза | ГП-1 | 1,7 | 30-00 | 51,00\nИтого |  | 224,0 | 43-88 | 9828,8",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17874
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты по определению стоимости отходов лесопиления на агрегатах на основе формул (4, 5) сведены в табл. 3.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17877
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17879
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчет стоимости отходов для производства щепы",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17881
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "(цифры условные)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17882
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17883
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00054",
+      "order": 54
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Показатели",
+          ""
+        ],
+        [
+          "Средняя цена, руб.",
+          "43,88"
+        ],
+        [
+          "Рентабельность, %",
+          "38,70"
+        ],
+        [
+          "Полная себестоимость, руб.",
+          "31,64"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Показатели | \nСредняя цена, руб. | 43,88\nРентабельность, % | 38,70\nПолная себестоимость, руб. | 31,64",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17898
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "в т.ч.:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17900
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00056",
+      "order": 56
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "- обработка, руб.",
+          "2,58"
+        ],
+        [
+          "- стоимость сырья, руб.",
+          "29,06"
+        ],
+        [
+          "Норма расхода, м3/м3",
+          "1,148"
+        ],
+        [
+          "Стоимость 1 м3 отходов, руб.",
+          "25,31"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "- обработка, руб. | 2,58\n- стоимость сырья, руб. | 29,06\nНорма расхода, м3/м3 | 1,148\nСтоимость 1 м3 отходов, руб. | 25,31",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17915
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "Для расчета стоимости отходов, полученных на агрегатах и используемых для производства 1 м3 опилок, из цены 1 м3 опилок вычитают стоимость обработки и нормативную прибыль, заложенную в цену (в размере 20,8%):",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17918
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17920
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение общих расходов от агрегата на выпускаемые виды продукции (пиломатериалы, щепу технологическую и опилки) представлено в табл. 4.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17922
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17924
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение общих расходов на агрегате по видам продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17926
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "(цифры условные)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17927
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": ".4.8.200000000001.6.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 17928
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00064",
+      "order": 64
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Статьи расходов",
+          "Расходы на агрегате, тыс. руб.",
+          "Распределение расходов",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "пиломатериалы 56%",
+          "щепа технологическая 38%",
+          "опилки 6%"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "Израсходовано сырья, т. м3",
+          "131,2",
+          "73,5",
+          "49,8",
+          "7,9"
+        ],
+        [
+          "Стоимость сырья",
+          "4854,4",
+          "3582,0",
+          "1260,4",
+          "12,0"
+        ],
+        [
+          "Оплата труда производственных рабочих",
+          "58,1",
+          "32,5",
+          "22,0",
+          "3,6"
+        ],
+        [
+          "Суммы единого социального налога",
+          "20,7",
+          "11,6",
+          "7,8",
+          "1,3"
+        ],
+        [
+          "Суммы начисленной амортизации",
+          "43,1",
+          "24,2",
+          "16,3",
+          "2,6"
+        ],
+        [
+          "Расходы по содержанию и эксплуатации машин и оборудования",
+          "17,2",
+          "9,6",
+          "6,5",
+          "1,1"
+        ],
+        [
+          "Цеховые расходы",
+          "0,8",
+          "0,4",
+          "0,3",
+          "0,1"
+        ],
+        [
+          "Цеховая себестоимость",
+          "4994,3",
+          "3660,2",
+          "1313,4",
+          "20,7"
+        ],
+        [
+          "на единицу",
+          "-",
+          "49,80",
+          "26,37",
+          "2,62"
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Статьи расходов | Расходы на агрегате, тыс. руб. | Распределение расходов |  | \n |  | пиломатериалы 56% | щепа технологическая 38% | опилки 6%\n1 | 2 | 3 | 4 | 5\nИзрасходовано сырья, т. м3 | 131,2 | 73,5 | 49,8 | 7,9\nСтоимость сырья | 4854,4 | 3582,0 | 1260,4 | 12,0\nОплата труда производственных рабочих | 58,1 | 32,5 | 22,0 | 3,6\nСуммы единого социального налога | 20,7 | 11,6 | 7,8 | 1,3\nСуммы начисленной амортизации | 43,1 | 24,2 | 16,3 | 2,6\nРасходы по содержанию и эксплуатации машин и оборудования | 17,2 | 9,6 | 6,5 | 1,1\nЦеховые расходы | 0,8 | 0,4 | 0,3 | 0,1\nЦеховая себестоимость | 4994,3 | 3660,2 | 1313,4 | 20,7\nна единицу | - | 49,80 | 26,37 | 2,62",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18045
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким образом, стоимость сырья в щепе технологической (табл. 4) равна 1260,4 тыс. руб. (25,31 x 49,8), стоимость сырья в затратах на производство опилок равна 12,0 тыс. руб. (1,52 x 7,9). Стоимость сырья, израсходованного на производство пиломатериалов, равна 3582,0 и определяется путем вычитания из общей стоимости пиловочного сырья 4854,4 тыс. руб., стоимость сырья на технологическую щепу - 1260,4 тыс. руб. и стоимость опилок - 12,0 тыс. руб. (4854,4 - 1260,4 - 12,0).",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18048
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким образом, методика распределения расходов при агрегатной переработке древесины по видам продукции сводится к следующим основным положениям:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18049
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Себестоимость распределяется по трем видам продукции: пиломатериалы, щепа технологическая, опилки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18050
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Применяется дифференцированный подход к распределению калькуляционных статей себестоимости:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18051
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "- стоимость пиловочного сырья - с учетом его потребительской стоимости;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18052
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "- расходы на обработку древесины - пропорционально объемам сырья, израсходованного на производство конкретного вида продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18053
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Коэффициенты распределения расходов по обработке древесины рассчитываются на основе баланса по двум переделам: непосредственно при выходе с агрегата и на завершающей стадии обработки (торцованные пиломатериалы и кондиционная щепа).",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18054
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Для внедрения предложенного метода распределения комплексных расходов необходимо организовать на лесопильных предприятиях точный учет производственных издержек по переделам, выделяя участок агрегатной переработки сырья. Для повышения точности калькулирования фактической себестоимости продукции лесопиления необходимо раздельно учитывать объем продукции, полученной на агрегате.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18055
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024_b_00073",
+      "order": 73
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0023",
+    "nextArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025"
+  }
+}

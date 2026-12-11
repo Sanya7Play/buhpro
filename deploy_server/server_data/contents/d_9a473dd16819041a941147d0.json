@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_79",
+    "title": "БМЦ Р-79/2017 «ПРЕФЕРЕНЦИИ ОТ ПОСТАВЩИКОВ»",
+    "shortTitle": "ПРЕФЕРЕНЦИИ ОТ ПОСТАВЩИКОВ",
+    "fullTitle": "Р-79-2017 ОК Торг Преференции от поставщиков",
+    "currentVersionId": "bmc_r_79_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_79_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_79_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

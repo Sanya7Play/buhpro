@@ -1,0 +1,478 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005",
+    "documentId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9",
+    "documentTitle": "МР «Методические положения по планированию, учету и калькулирован…»",
+    "number": "5",
+    "title": "Приложение № 4",
+    "versionId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 4"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Минтопэнерго РФ"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "для квартальной и годовой"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "отчетности"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "ОТЧЕТНАЯ КАЛЬКУЛЯЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "ОТПУЩЕННОГО ПРИРОДНОГО ГАЗА"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ЗА _______ 19__ Г."
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": " | Форма N 6-гс | коды\n | по ОКУД | 0790152\n | Дата\n(год, месяц,\nчисло | \nМинистерство (главное управление) | ................................................ | по ОООГУ\nОтрасль (вид деятельности) | ................................................ | по ОКОНХ\nОрган хозяйственного управления | ................................................ | по ОКПО\nПредприятие | ................................................ | по ОКПО"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Контрольная сумма"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Наименование показателей | Код строки | План | Фактически с начала отчетного года\nI. Основные натуральные показатели |  |  | \nПолучено газа со стороны, тыс. куб. м | 010 |  | \nОтпущено газа - всего тыс. куб. м | 020 |  | \nв том числе: |  |  | \nнаселению, тыс. куб. м | 021 |  | \nкоммунально - бытовым потребителям, тыс. куб. м | 022 |  | \nпромышленным предприятиям, тыс. куб. м | 023 |  | \nКоммерческие потери газа, куб. м | 030 |  | \nII. Полная себестоимость отпущенного природного газа <*> |  |  | \nОплата полученного газа | 040 |  | \nМатериальные затраты (без оплаты полученного газа) | 050 |  | \nРасходы на оплату труда | 060 |  | \nОтчисления на социальные нужды | 070 |  | \nАмортизация основных фондов | 080 |  | \nПрочие расходы | 090 |  | \nв т.ч. отчисления во внебюджетные фонды | 091 |  | \nВсего расходов (сумма стр. 040 - 090) | 100 |  | \nВсего доходов по действующим тарифам | 110 |  | \nв том числе: |  |  | \nот населения | 111 |  | \nот других потребителей | 112 |  | \nПолная себестоимость 1000 куб. м газа (стр. 100 : 020), руб. | 120 |  | \nСредний тариф (отпускная цена) за 1000 куб. м газа (стр. 110 : 020), руб. | 130 |  | "
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "--------------------"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "<*> По предприятию расходы и доходы отражаются в руб., в сводном отчете - в тыс. руб."
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Руководитель | Главный бухгалтер"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1041
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Минтопэнерго РФ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1043
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "для квартальной и годовой",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1044
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "отчетности",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1045
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТЧЕТНАЯ КАЛЬКУЛЯЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1047
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТПУЩЕННОГО ПРИРОДНОГО ГАЗА",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1048
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ЗА _______ 19__ Г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1049
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Форма N 6-гс",
+          "коды"
+        ],
+        [
+          "",
+          "по ОКУД",
+          "0790152"
+        ],
+        [
+          "",
+          "Дата\n(год, месяц,\nчисло",
+          ""
+        ],
+        [
+          "Министерство (главное управление)",
+          "................................................",
+          "по ОООГУ"
+        ],
+        [
+          "Отрасль (вид деятельности)",
+          "................................................",
+          "по ОКОНХ"
+        ],
+        [
+          "Орган хозяйственного управления",
+          "................................................",
+          "по ОКПО"
+        ],
+        [
+          "Предприятие",
+          "................................................",
+          "по ОКПО"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Форма N 6-гс | коды\n | по ОКУД | 0790152\n | Дата\n(год, месяц,\nчисло | \nМинистерство (главное управление) | ................................................ | по ОООГУ\nОтрасль (вид деятельности) | ................................................ | по ОКОНХ\nОрган хозяйственного управления | ................................................ | по ОКПО\nПредприятие | ................................................ | по ОКПО",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1074
+      },
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Контрольная сумма",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1076
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование показателей",
+          "Код строки",
+          "План",
+          "Фактически с начала отчетного года"
+        ],
+        [
+          "I. Основные натуральные показатели",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Получено газа со стороны, тыс. куб. м",
+          "010",
+          "",
+          ""
+        ],
+        [
+          "Отпущено газа - всего тыс. куб. м",
+          "020",
+          "",
+          ""
+        ],
+        [
+          "в том числе:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "населению, тыс. куб. м",
+          "021",
+          "",
+          ""
+        ],
+        [
+          "коммунально - бытовым потребителям, тыс. куб. м",
+          "022",
+          "",
+          ""
+        ],
+        [
+          "промышленным предприятиям, тыс. куб. м",
+          "023",
+          "",
+          ""
+        ],
+        [
+          "Коммерческие потери газа, куб. м",
+          "030",
+          "",
+          ""
+        ],
+        [
+          "II. Полная себестоимость отпущенного природного газа <*>",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Оплата полученного газа",
+          "040",
+          "",
+          ""
+        ],
+        [
+          "Материальные затраты (без оплаты полученного газа)",
+          "050",
+          "",
+          ""
+        ],
+        [
+          "Расходы на оплату труда",
+          "060",
+          "",
+          ""
+        ],
+        [
+          "Отчисления на социальные нужды",
+          "070",
+          "",
+          ""
+        ],
+        [
+          "Амортизация основных фондов",
+          "080",
+          "",
+          ""
+        ],
+        [
+          "Прочие расходы",
+          "090",
+          "",
+          ""
+        ],
+        [
+          "в т.ч. отчисления во внебюджетные фонды",
+          "091",
+          "",
+          ""
+        ],
+        [
+          "Всего расходов (сумма стр. 040 - 090)",
+          "100",
+          "",
+          ""
+        ],
+        [
+          "Всего доходов по действующим тарифам",
+          "110",
+          "",
+          ""
+        ],
+        [
+          "в том числе:",
+          "",
+          "",
+          ""
+        ],
+        [
+          "от населения",
+          "111",
+          "",
+          ""
+        ],
+        [
+          "от других потребителей",
+          "112",
+          "",
+          ""
+        ],
+        [
+          "Полная себестоимость 1000 куб. м газа (стр. 100 : 020), руб.",
+          "120",
+          "",
+          ""
+        ],
+        [
+          "Средний тариф (отпускная цена) за 1000 куб. м газа (стр. 110 : 020), руб.",
+          "130",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 1,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 9,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 19,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Наименование показателей | Код строки | План | Фактически с начала отчетного года\nI. Основные натуральные показатели |  |  | \nПолучено газа со стороны, тыс. куб. м | 010 |  | \nОтпущено газа - всего тыс. куб. м | 020 |  | \nв том числе: |  |  | \nнаселению, тыс. куб. м | 021 |  | \nкоммунально - бытовым потребителям, тыс. куб. м | 022 |  | \nпромышленным предприятиям, тыс. куб. м | 023 |  | \nКоммерческие потери газа, куб. м | 030 |  | \nII. Полная себестоимость отпущенного природного газа <*> |  |  | \nОплата полученного газа | 040 |  | \nМатериальные затраты (без оплаты полученного газа) | 050 |  | \nРасходы на оплату труда | 060 |  | \nОтчисления на социальные нужды | 070 |  | \nАмортизация основных фондов | 080 |  | \nПрочие расходы | 090 |  | \nв т.ч. отчисления во внебюджетные фонды | 091 |  | \nВсего расходов (сумма стр. 040 - 090) | 100 |  | \nВсего доходов по действующим тарифам | 110 |  | \nв том числе: |  |  | \nот населения | 111 |  | \nот других потребителей | 112 |  | \nПолная себестоимость 1000 куб. м газа (стр. 100 : 020), руб. | 120 |  | \nСредний тариф (отпускная цена) за 1000 куб. м газа (стр. 110 : 020), руб. | 130 |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1161
+      },
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1162
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> По предприятию расходы и доходы отражаются в руб., в сводном отчете - в тыс. руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1163
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00012",
+      "order": 12
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Руководитель",
+          "Главный бухгалтер"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Руководитель | Главный бухгалтер",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 1166
+      },
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0005_b_00013",
+      "order": 13
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0004",
+    "nextArticleId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0006"
+  }
+}

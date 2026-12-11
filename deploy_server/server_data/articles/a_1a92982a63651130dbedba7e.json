@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "bmc_r_97_a_0001",
+    "documentId": "bmc_r_97",
+    "documentTitle": "БМЦ Р-97/2018 «Первое применение ФСБУ 252018»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "bmc_r_97_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2018-12-17",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "bmc_r_97_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "РЕКОМЕНДАЦИЯ Р-97/2018-КПР \"ПЕРВОЕ ПРИМЕНЕНИЕ ФСБУ 25/2018\" (ПРИНЯТА НА ЗАСЕДАНИИ КОМИТЕТА ПО РЕКОМЕНДАЦИЯМ 17.12.2018)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "РЕКОМЕНДАЦИЯ Р-97/2018-КПР \"ПЕРВОЕ ПРИМЕНЕНИЕ ФСБУ 25/2018\" (ПРИНЯТА НА ЗАСЕДАНИИ КОМИТЕТА ПО РЕКОМЕНДАЦИЯМ 17.12.2018)",
+      "style": "Normal",
+      "source": {
+        "sha256": "27292bc434cbd98b7be844728ee61365308255af970ebc370d7ab44db6d9079b",
+        "paragraph": 3
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_97_a_0001_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "bmc_r_97_a_0002"
+  }
+}

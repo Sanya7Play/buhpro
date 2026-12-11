@@ -1,0 +1,852 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015",
+    "documentId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28",
+    "documentTitle": "МР «планированию учету и калькулированию себестоимости продукции…»",
+    "number": "15",
+    "title": "Приложение № 5",
+    "versionId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 5"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СМЕТА ЗАТРАТ НА ПРОИЗВОДСТВО"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "тыс. руб."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "┌─────┬───────────────────────────────────────────────┬──────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "│ N │ Элементы затрат │ Сумма │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│ п/п │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "├─────┼───────────────────────────────────────────────┼──────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│1. │Материальные затраты │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │в том числе: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│1.1. │Сырье, основные материалы и полуфабрикаты │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ │(за вычетом стоимости возвратных отходов) │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│1.2. │Отчисления на производство минерально-сырьевой │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │базы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│1.3. │Платежи за право на пользование кадрами │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│1.4. │Вспомогательные материалы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│1.5. │Топливо со стороны │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│1.6. │Энергия всех видов со стороны │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│1.7. │Услуги производственного характера сторонних │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ │предприятий и организаций │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│2. │Затраты на оплату труда │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│3. │Отчисления на социальные нужды: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│3.1. │Отчисления в Фонд социального страхования │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│3.2. │Отчисления в Пенсионный фонд │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│3.3. │Отчисления на обязательное медицинское │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ │страхование │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│3.4. │Отчисления в фонд занятости населения │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "│4. │Амортизация на полное восстановление основных │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│ │фондов │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│5. │Прочие затраты │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "│ │Итого затрат на производство │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│6. │Исключаются затраты, не включаемые в товарную │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│ │продукцию │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "│ │в том числе: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│ │а) относимые на непроизводственные расходы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│ │б) услуги на сторону непроизводственного │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│ │характера │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│ 7. │Изменение остатков: │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│ │а) незавершенного производства │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│ │б) расходов будущих периодов │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│ │в) полуфабрикатов │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│ │г) резерва предстоящих расходов │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│ 8. │Производственная себестоимость товарной │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ │продукции │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│ 9. │Коммерческие расходы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│10. │Полная себестоимость товарной продукции │ │"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "└─────┴───────────────────────────────────────────────┴──────────┘"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 5",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СМЕТА ЗАТРАТ НА ПРОИЗВОДСТВО",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "тыс. руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "┌─────┬───────────────────────────────────────────────┬──────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "│ N │ Элементы затрат │ Сумма │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│ п/п │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1689
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────┼───────────────────────────────────────────────┼──────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1690
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│1. │Материальные затраты │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1691
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │в том числе: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1692
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.1. │Сырье, основные материалы и полуфабрикаты │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1693
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │(за вычетом стоимости возвратных отходов) │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1694
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.2. │Отчисления на производство минерально-сырьевой │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1695
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │базы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1696
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.3. │Платежи за право на пользование кадрами │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1697
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.4. │Вспомогательные материалы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1698
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.5. │Топливо со стороны │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1699
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.6. │Энергия всех видов со стороны │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1700
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│1.7. │Услуги производственного характера сторонних │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1701
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │предприятий и организаций │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1702
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│2. │Затраты на оплату труда │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1703
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│3. │Отчисления на социальные нужды: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1704
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│3.1. │Отчисления в Фонд социального страхования │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1705
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│3.2. │Отчисления в Пенсионный фонд │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1706
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│3.3. │Отчисления на обязательное медицинское │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1707
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │страхование │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1708
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│3.4. │Отчисления в фонд занятости населения │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1709
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "│4. │Амортизация на полное восстановление основных │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1710
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │фондов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1711
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│5. │Прочие затраты │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1712
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │Итого затрат на производство │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1713
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│6. │Исключаются затраты, не включаемые в товарную │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1714
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукцию │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1715
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │в том числе: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1716
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │а) относимые на непроизводственные расходы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1717
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │б) услуги на сторону непроизводственного │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1718
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │характера │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1719
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 7. │Изменение остатков: │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1720
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │а) незавершенного производства │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1721
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │б) расходов будущих периодов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1722
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │в) полуфабрикатов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1723
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │г) резерва предстоящих расходов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1724
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 8. │Производственная себестоимость товарной │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1725
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукции │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1726
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 9. │Коммерческие расходы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1727
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│10. │Полная себестоимость товарной продукции │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1728
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "└─────┴───────────────────────────────────────────────┴──────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1729
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0015_b_00046",
+      "order": 46
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0014",
+    "nextArticleId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0016"
+  }
+}

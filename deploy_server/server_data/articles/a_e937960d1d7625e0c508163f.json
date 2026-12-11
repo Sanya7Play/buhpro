@@ -1,0 +1,3762 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "9",
+    "title": "VIII. УЧЕТ РЕАЛИЗАЦИИ ХЛЕБОПРОДУКТОВ (РАБОТ, УСЛУГ)",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "VIII. УЧЕТ РЕАЛИЗАЦИИ ХЛЕБОПРОДУКТОВ (РАБОТ, УСЛУГ)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "8.1. Порядок учета реализации продукции"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Правильный и своевременный учет реализации товаров, продукции и оказанных услуг - обязательное условие успешной деятельности. Немаловажным является оформление реализации соответствующими документами. Основными первичными документами при расчетах с покупателями служат: счет-фактура, накладная на отгрузку, платежное требование, выписка банка, платежное поручение к ним."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Для синтетического учета расчетов с покупателями используются бухгалтерские счета:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": ".75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "N счета | Название счета | Актив/ пассив | Рекомендуемая аналитика\n62 | Расчеты с покупателями и заказчиками | Активно-пассивный | По каждому покупателю в разрезе каждого предъявленного счета\n76 | Расчеты с разными дебиторами и кредиторами | Активно-пассивный | По каждому покупателю, ставке НДС\n90 | Продажи | Активно-пассивный | По каждому виду проданных товаров, выполненных работ, оказанных услуг"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Учет расчетов с покупателями ведут на счете 62 \"Расчеты с покупателями и заказчиками\". Счет 62 \"Расчеты с покупателями и заказчиками\" предназначен для обобщения информации о расчетах с покупателями и заказчиками."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Счет 62 \"Расчеты с покупателями и заказчиками\" дебетуется в корреспонденции со счетами 90 \"Продажи\", 91 \"Прочие доходы и расходы\" на суммы, на которые предъявлены расчетные документы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Счет 62 \"Расчеты с покупателями и заказчиками\" кредитуется в корреспонденции со счетами учета денежных средств, расчетов на суммы поступивших платежей (включая суммы полученных авансов) и т.п. При этом суммы полученных авансов и предварительной оплаты учитываются обособленно."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Если по полученному векселю, обеспечивающему задолженность покупателя (заказчика), предусмотрен процент, то по мере погашения этой задолженности делается запись по дебету счета 51 \"Расчетный счет\" или 52 \"Валютный счет\" и кредиту счета 62 \"Расчеты с покупателями и заказчиками\" (на сумму погашения задолженности) и 91 \"Прочие доходы и расходы\" (на величину процента)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Аналитический учет по счету 62 \"Расчеты с покупателями и заказчиками\" ведется по каждому предъявленному покупателям (заказчикам) счету, а при расчетах плановыми платежами - по каждому покупателю и заказчику. При этом построение аналитического учета по счету 62 должно обеспечивать возможность получения необходимых данных по:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "- покупателям и заказчикам по расчетным документам, срок оплаты которых не наступил;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "- покупателям и заказчикам по не оплаченным в срок расчетным документам;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "- авансам полученным;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "- векселям, срок поступления денежных средств по которым не наступил;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "- векселям, дисконтированным (учтенным) в банках;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "- векселям, по которым денежные средства не поступили в срок."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Учет расчетов с покупателями и заказчиками в рамках группы взаимосвязанных организаций, о деятельности которой составляется сводная бухгалтерская отчетность, ведется на счете 62 \"Расчеты с покупателями и заказчиками\" обособленно."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": ".75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Первичный документ | Содержание операции | Корреспондирующие счета | \n |  | Д | К\nНакладная | Отгружены ТМЦ, оказаны услуги | 62 | 90-1\nБухгалтерская справка | Списана себестоимость отгруженной продукции | 90-2 | 41, 43\nСчет-фактура | Начислен налог на добавленную стоимость к уплате в бюджет | 90-3 | 68\nВыписка банка | Покупателями оплачены отгруженные ТМЦ, оказанные услуги | 51 | 62\nБухгалтерская справка | Отражен финансовый результат от продаж (в конце месяца) | 90-9 | 99"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Расчетные документы считаются предъявленными покупателю (заказчику) с момента сдачи их в учреждение банка, если расчеты осуществляются через инкассо или другим путем с участием учреждения банка, либо передачи их этому покупателю (заказчику) способом, предусмотренным договором, если расчеты осуществляются без участия банка. Если по условиям договора продукция принимается покупателем (заказчиком) непосредственно на предприятии-продавце, то такая продукция считается реализованной после сдачи ее покупателю (заказчику), оформления документами, предусмотренными договором, и предъявления расчетных документов покупателю (заказчику) - его представителю."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Выручка (общий доход) от реализации продукции (работ, услуг) определяется по договорным продажным ценам. Из стоимости продукции вычитаются и в выручку (общий доход) от реализации не включаются суммы налога на добавленную стоимость или другого налога такого рода."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Для учета операций по реализации продукции, товаров, работ и услуг применяется операционный счет 90 \"Продажи\". На этом счете отражается выручка (общий доход) и расходы по продукции, работам и услугам, реализованным за отчетный период."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "По дебету и кредиту счета 90 \"Продажи\" отражаются доходы и расходы на один и тот же объем реализации. Поэтому соизмерение дебетовых и кредитовых оборотов по этому счету позволяет выявить конечный результат сбытовых операций. Если дебетовый оборот по счету 90 \"Продажи\" превышает кредитовый, сумма превышения означает потери от реализации (убыток). Его переносят на счет 99 \"Прибыли и убытки\" бухгалтерской проводкой по дебету счета 99 и кредиту счета 90."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Превышение кредитового оборота по счету 90 над дебетовым означает превышение доходов над расходами по реализованной продукции, то есть прибыль от реализации. Ее переносят на прибыли бухгалтерской проводкой по дебету счета 90 и кредиту счета 99."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Учет выручки от реализации по кредиту счета 90 \"Продажи\" осуществляется в корреспонденции со счетом 51 \"Расчетный счет\" или 62 \"Расчеты с покупателями и заказчиками\" за продукцию, отгруженную или выданную покупателям, за работы и услуги, переданные заказчикам по продажным ценам, за вычетом скидок, предоставленных покупателям. Налог на добавленную стоимость на реализованную продукцию уменьшает выручку от реализации и учитывается отдельно по дебету счета 90 \"Продажи\" и кредиту счета 68 \"Расчеты с бюджетом\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Реализованная сумма торговой наценки отражается по дебету счета 42 \"Торговая наценка\" и кредиту счета 90 \"Продажи\" (такая проводка составляется в случае, когда предприятие учитывает продукцию по продажной цене с включением в нее торговой наценки)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Издержки предприятия на реализованную продукцию (работы и услуги) отражаются по дебету счета 90 в корреспонденции со счетами 43 \"Готовая продукция\" - по себестоимости реализованной готовой продукции; 41 \"Товары\" - по учетным ценам; 45 \"Товары отгруженные\" - по учетной, производственной себестоимости реализованной продукции, которая числилась как товары отгруженные."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Счет 62 \"Расчеты с покупателями и заказчиками\""
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "корреспондирует со счетами:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": ".5.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "N счета | Содержание хозяйственной операции\nПо дебету: | \n46 | Списание стоимости выполненных работ по окончании всех этапов работ, полностью оплаченных заказчиком (в организациях, выполняющих работы долгосрочного характера)\n50 | Оплата наличными или возврат из кассы денежных средств по перерасчетам с покупателями и заказчиками\n51 | Перечисление или возврат с расчетного счета денежных средств по перерасчетам с покупателями и заказчиками\n52 | Перечисление или возврат с валютного счета денежных средств по перерасчетам с покупателями и заказчиками\n55 | Перечисление или возврат со специальных счетов в банке денежных средств по перерасчетам с покупателями и заказчиками\n57 | Оплата покупателям и заказчикам, еще не поступившая в их кассу или на их счета, подтверждаемая платежными документами организации\n60 | Зачет задолженности поставщикам и подрядчикам задолженностью покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n62 | Зачет задолженности одних покупателей и заказчиков задолженностью других покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n76 | Зачет задолженности прочим организациям задолженностью покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n79 | Оплата счетов покупателей и заказчиков под поставку продукции, выполнение работ, оказание услуг подразделению организации, выделенному на самостоятельный баланс, расчеты с которыми построены по принципу внутрибалансовых расчетов\n90 | Выписаны расчетные документы покупателям или заказчикам за отгруженную продукцию, выполненные работы и оказанные услуги"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "91"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "1. Задолженность покупателя или заказчика на величину процента по векселю, обеспечивающему задолженность покупателя или заказчика;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "2. Прибыль от не востребованной в установленные сроки кредиторской задолженности;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "3. Прибыль прошлых лет, учтенная в отчетном периоде | \nПо кредиту: | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "50"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "1. Поступление в кассу наличных денежных средств от покупателей и заказчиков;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "2. Получение денежных средств в кассу в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "51"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "1. Поступление на расчетный счет платежей от покупателей и заказчиков;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "2. Получение денежных средств на расчетный счет в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "52"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "1. Поступление на валютный счет платежей от покупателей и заказчиков;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "2. Получение денежных средств на валютный счет в иностранной валюте в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "55"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "1. Поступление на специальные счета в банке платежей от покупателей и заказчиков;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "2. Получение денежных средств на специальные счета организации в банке в счет оплаты векселя (запись в хозяйственных операциях векселедержателя) | \n57 | Платежи от покупателей и заказчиков, еще не поступившие в кассу или на счета организации, подтверждаемые платежными документами\n60 | Зачет задолженности покупателей и заказчиков задолженностью поставщиков и подрядчиков (в организациях со смежным характером хозяйственных связей)\n62 | Зачет задолженности перед одними покупателями и заказчиками задолженностью других покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n63 | Списание невостребованных долгов, признанных организацией сомнительными, за счет резерва по сомнительным долгам\n66 | Погашение дебиторской задолженности по операциям учета краткосрочного векселя\n67 | Погашение дебиторской задолженности по операциям учета долгосрочного векселя\n76 | Зачет задолженности сторонним организациям задолженностью покупателей и заказчиков\nПо кредиту: | \n79 | Оплата счетов покупателей и заказчиков под поставку продукции, выполнение работ, оказание услуг подразделением организации, выделенному на самостоятельный баланс, расчеты с которыми построены по принципу внутрибалансовых расчетов\n91 | Списание из прибыли разницы между суммой фактически полученных денежных средств и суммой, которую организация должна получить по векселю"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "8.2. Отражение реализованной продукции на счетах"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "Процесс реализации представляет собой двойственную процедуру: с одной стороны - это материально-вещественный процесс передачи продукции, выполнение работы (услуг). С другой стороны - это процесс оплаты продукции (работ, услуг). Эти процессы не совпадают во времени. Они отличаются по характеру осуществляемых хозяйственных операций. Методика бухгалтерского учета предполагает два счета для отражения процесса реализации: один активный счет \"Товары отгруженные\" - для учета материально-вещественного процесса передачи продукции (работ, услуг); второй пассивный счет 90 \"Продажи\" - для учета оплаты продукции."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "По этой методике акт реализации признается завершенным, когда прошли операции материально-вещественной передачи продукции и ее оплаты. Наличие только одной из операций не позволяет считать реализацию завершенной. Отсюда необходимо поступившие в счет будущей реализации средства учитывать как кредиторскую задолженность на счете 62 \"Расчеты с покупателями и заказчиками\" так же, как товары отгруженные (выполненные работы и услуги) до их оплаты являются, по сути, дебиторской задолженностью."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Учет отгруженной или отпущенной потребителям продукции (до ее оплаты) осуществляется на счете 45 \"Товары отгруженные\". Это активный счет, на котором ведут аналитический учет по каждой отгрузке, а вернее - по каждому счету, предъявленному покупателю и сданному в банк на инкассо. В синтетическом учете на счете 45 \"Товары отгруженные\" продукция отражается по учетной стоимости (производственной себестоимости в промышленности)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Оплата реализованной продукции по продажным ценам отражается по кредиту счета 90 \"Продажи\", а производственная (учетная) себестоимость отгруженной продукции одновременно с поступлением денежных средств в ее оплату перечисляется на дебет счета 90 \"Продажи\" с кредита счета 45 \"Товары отгруженные\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Отдельные предприятия осуществляют реализацию продукции (работ, услуг) по мере отгрузки и сдачи ее покупателям и заказчикам. На таких предприятиях моментом реализации считается дата предъявления счета в банк на инкассо. Счет 45 \"Товары отгруженные\" на этих предприятиях не используется, а на сумму выставленных счетов по продажной стоимости дебетуется счет 62 \"Расчеты с покупателями и заказчиками\" и кредитуется счет 90 \"Продажи\", то есть образуют дебиторскую задолженность на стоимость реализованной продукции. Одновременно производственную (учетную) себестоимость отгруженной продукции отражают по дебету счета 90 \"Продажи\" с кредита счетов 43 \"Готовая продукция\", 41 \"Товары\" и других счетов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "Аналитический учет по счету 90 \"Продажи\" ведется по каждому виду реализуемой продукции (товаров), выполняемых работ и оказываемых услуг."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Для организации учета товаров отгруженных и реализованных предлагается вести Журнал учета отгрузки и реализации хлебопродуктов (табл. 8.1)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Журнал открывается на каждый месяц. Счета, оставшиеся к концу месяца неоплаченными, переносятся в журнал следующего месяца."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "Пример:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "1. Рязанский элеватор отгрузил вагон ржи (60 тонн) мелькомбинату N 1, г. Москва."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Договорная цена 1000 руб. за тонну. За отгрузку уплачен тариф 260 руб. НДС 20% к сумме тарифа - 52 руб. Учетная цена ржи 700 руб. за тонну. Издержки обращения на тонну 200 руб."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "На отгруженную продукцию предъявлен счет N 185 от 25.08."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "на сумму 66312 руб."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "в том числе рожь 60 x 1000 = 60000"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "НДС 10% 6000"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "Тариф 260"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "НДС 20% 52"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "2. Хлебоприемное предприятие, занимающееся предпринимательской деятельностью, отпустило столовой 5 тонн муки высшего сорта по продажной цене 3450 рублей за тонну (в том числе покупная стоимость 3000 рублей). Мешки 1 категории 100 шт. по 11 рублей каждый. НДС на мешки 20% - 220 руб. Издержки обращения на одну тонну 300 рублей."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "На отпущенную муку предъявлен счет от 20.08. N 170"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "на сумму 20295 руб."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "в том числе мука 5 x 3450 = 17250"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "НДС 10% 1725"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "Тара 100 х 1100 1100"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "НДС 20% 220"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "Таблица 8.1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "ЖУРНАЛ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "учета отгрузки и реализации хлебопродуктов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "за _________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": ".1818181818181.3636363636363.5454545454545.7272727272725.9090909090905.090909090909.272727272727.454545454545.636363636363.818181818181.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "N позиции | N п/п | Дата платежного документа | Номер платежного документа | Наименование покупателя | Культуры |  |  |  |  | \n |  |  |  |  | рожь | мука высшего сорта |  |  |  | \n |  |  |  |  | к-во (тонн) | сумма (т. р.) | к-во (тонн) | сумма (т. р.) |  | \n | 1 | 2 | 3 | 4 | 5 | 5 | 5 | 5 | 5 | 5\n1 | 1 | 25.08 | 185 | Мелькомбинат N 1 | 60,0 | 42,0 |  |  |  | \n2 | 2 | 20.08 | 170 | Столовая |  |  | 5,0 | 15,0 |  | \n3 |  | Итого |  | 60,0 | 42,0 | 5,0 | 15,0 |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": ".7.4.1000000000004.8.5.200000000001.900000000001.6.3.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": " | Тара |  |  |  |  |  |  |  | \n |  | мешки 1 категории |  |  |  |  |  |  | \nк-во (тонн) | сумма (т. р.) | к-во (тонн) | сумма (т. р.) | к-во (штук) | сумма (т. р.) |  |  |  | \n5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6\n |  | 60,0 | 42,0 |  |  |  |  |  | \n |  | 5,0 | 15,0 | 100 | 1,1 |  |  |  | \n |  |  | 57,0 | 100 | 1,1 |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": ".1818181818181.3636363636363.5454545454545.7272727272725.9090909090905.090909090909.272727272727.454545454545.636363636363.818181818181.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": " | Отклонение от учетных цен или издержек обращения | Ж/д тариф с учетом НДС | Сумма по учетным ценам гр. 5 + 6 + 8 | Сумма, предъявленная к оплате покупателем | В том числе | Дата оплаты | Сумма оплаты | Разница |  | \n |  |  |  |  | НДС |  |  |  | недоплата | переплата\n7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17\n | 12,0 | 0,312 | 54,0 | 66,312 | 6,0 |  |  |  |  | \n | 1,5 |  | 17,6 | 20,295 | 1,945 |  | 25.07 | 20,295 |  | \n | 13,5 | 0,312 | 71,6 | 86,607 | 7,945 |  |  | 20,295 |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "Журнал заполняется на основании выписанных и предъявленных к оплате платежных требований покупателям."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "В графы 2, 3, 4, 5, 6, 9, 11, 12, 13 переносятся данные из платежных требований, предъявленных к оплате. Предприятия, занимающиеся предпринимательской деятельностью и реализующие продукцию по продажным ценам, графы 11 и 12 заполняют по расчету, исходя из сумм налога на добавленную стоимость и торговой наценки."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "В графе 8 указывается сумма издержек обращения, подлежащая списанию с кредита счета 44/2 \"Издержки обращения\" на количество отгруженных (реализованных) хлебопродуктов. Зерноперерабатывающие предприятия по графе 8 указывают сумму отклонений от учетных цен, учтенную на счете 16 \"Отклонения от учетных цен\" на количество отгруженного (реализованного) зерна. Порядок определения сумм списания издержек обращения и отклонений от учетных цен освещен в соответствующих разделах Методических рекомендаций."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "В графах 14 и 15 делаются отметки из выписок банка о движении средств по расчетному счету предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "Сводка бухгалтерских проводок по учету реализации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "продукции, работ, услуг"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "(руб.).75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "Содержимое операции | Д-т | К-т | Сумма\n1 | 2 | 3 | 4"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "1-й вариант"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "Ордер N 1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "Отгружены, отпущены хлебопродукты по учетным ценам (графа 5 журнала)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Тара (графа 6)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "Издержки обращения, списанные на количество отгруженных хлебопродуктов (графа 8)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Железнодорожный тариф с учетом НДС (графа 9)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "45"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "45"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "45"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "45"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "41-1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "41-3"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "44"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "76"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "57000"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "1100"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "13500"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "312 |  |  | \nИтого |  |  | 71912"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "После оплаты счетов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "Ордер N 1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "Поступили средства в оплату отгруженных хлебопродуктов (графа 15) | 51 | 90 | 20295"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "Ордер N 2"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "Списываются на реализацию оплаченные хлебопродукты и тара (графа 10)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "Начислен НДС (графа 12)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "Закрыть счет реализации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "45"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "68"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "99"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "17600"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "1945"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "750 |  |  | \nИтого |  |  | 20295"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "2-й вариант"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "Ордер N 1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "Стоимость отгруженных хлебопродуктов по продажным ценам (сумма счета гр. 11 минус гр. 9)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "Тариф и налоги к тарифу (графа 9)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "62"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "62"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "76"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "86295"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "312 |  |  | \nИтого |  |  | 86607"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "Ордер N 2"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "Списать на реализацию отгруженные (отпущенные) хлебопродукты (графа 5)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "Списать издержки обращения на реализованные хлебопродукты"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "Списать на реализацию тару (графа 6)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "Начислить НДС (графа 12)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "Закрыть счет реализации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "41"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "44 41-3 68"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "99"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "57000"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "13500"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "1100 7945 6750 |  |  | \nИтого |  |  | 86295"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "8.3. Реализация работ, услуг"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "Предприятия в своей деятельности оказывают услуги сторонним организациям (принимают зерно на временное хранение, сушат и очищают его и т.д.)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "Оказание услуг осуществляется на основании заключенных договоров. Расчеты за оказываемые услуги производятся, как правило, перечислением средств на расчетный счет предприятия, а в отдельных случаях и натурой, т.е. зерном. Поступающие средства на расчетный счет оформляются бухгалтерской проводкой по дебету счета 51 \"Расчетный счет\" и кредиту счета 62 \"Расчеты с покупателями и заказчиками\", а при расчетах за оказываемые услуги зерном - по дебету счета 41-1 \"Товары\" и, соответственно, по кредиту счета 62 \"Расчеты с покупателями и заказчиками\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "Расходы, связанные с оказанием услуг, учитываются на счете 44 \"Издержки обращения\", а на промышленных предприятиях на счете 23 \"Вспомогательное производство\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "На объем выполненных работ, услуг за отчетный период полученные на эти цели средства перечисляются в кредит счета 90 \"Продажи\" с дебета счета 62 \"Расчеты с покупателями и заказчиками\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "Одновременно с этим в дебет счета 90 \"Продажи\" списывается сумма расходов на оказанные услуги с кредита счета 44 \"Издержки обращения\" или 23 \"Вспомогательные производства\" на промышленных предприятиях. На объем выполненных работ начисляется налог на добавленную стоимость, а результаты от операций по оказанию услуг переносятся на счет 99 \"Прибыли и убытки\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "При сушке и очистке зерна федерального, регионального фондов и зерна коммерческих ресурсов средства в покрытие этих расходов, удержанные с поставщиков зерна и зачисленные на счет 86 \"Целевое финансирование\", списываются в кредит счета 90 \"Продажи\" с дебета счета 86 \"Целевое финансирование\" в доле, причитающейся на фактический объем выполненных работ (исходя из норм, действующих при исчислении их во время расчетов с хлебосдатчиками)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "На суммы, зачисленные в кредит счета 90, начисляется налог на добавленную стоимость."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "Фактические расходы на объем выполненных работ по сушке и очистке списываются в дебет счета 90 с кредита счета 44. Счет 90 закрывается на счет 99 \"Прибыли и убытки\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "8.4. Отражение на счетах бухгалтерского учета"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "недостач и излишков хлебопродуктов, выявленных"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "в процессе их отгрузки"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "В практике имеют место случаи, когда при отгрузке хлебопродуктов получателем грузов при их приемке выявляются недостачи и излишки."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "Получатель, как правило, на выявленную недостачу заявляет поставщику претензию (в случае его вины)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "При получении претензии поставщик груза проверяет ее соответствие и в случае признания обязан восстановить по учету количество недогруженных хлебопродуктов на склад и вернуть получателю груза стоимость недостачи, заявленной в претензии."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "В этом случае составляются красными чернилами сторнировочные проводки (в примере приведена недостача при отправке, указанная в разделе \"Учет товаров\" (пример 2)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "(руб.).75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "Ордер N 1 |  |  | \n1. Сторно на сумму заявленной претензии как несостоявшаяся реализация | 60 | 90 | 3880,8\nОрдер N 2 |  |  | \n1. Сторнировать начисленный НДС на сумму несостоявшейся реализации | 90 | 68 | 352,8\n2. Сторно списанного количества зерна на реализацию, но в действительности не отгруженного 2940 кг | 90 | 41 | 2646,0\n3. Сторно излишне списанные на реализацию издержки обращения (на количество 2940 кг из расчета 200 рублей на тонну) | 90 | 44 | 558,0\n4. Сторно суммы неполученной прибыли | 90 | 99 | 294\nИтого |  |  | 3880,8"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "Излишки хлебопродуктов, выявленные в процессе приемки груза и признанные покупателем, поставщик списывает со склада на реализацию и составляет бухгалтерские проводки аналогично проводкам, составленным при реализации хлебопродуктов."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "VIII. УЧЕТ РЕАЛИЗАЦИИ ХЛЕБОПРОДУКТОВ (РАБОТ, УСЛУГ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9569
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "8.1. Порядок учета реализации продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9571
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Правильный и своевременный учет реализации товаров, продукции и оказанных услуг - обязательное условие успешной деятельности. Немаловажным является оформление реализации соответствующими документами. Основными первичными документами при расчетах с покупателями служат: счет-фактура, накладная на отгрузку, платежное требование, выписка банка, платежное поручение к ним.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9573
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Для синтетического учета расчетов с покупателями используются бухгалтерские счета:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9574
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": ".75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9575
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N счета",
+          "Название счета",
+          "Актив/ пассив",
+          "Рекомендуемая аналитика"
+        ],
+        [
+          "62",
+          "Расчеты с покупателями и заказчиками",
+          "Активно-пассивный",
+          "По каждому покупателю в разрезе каждого предъявленного счета"
+        ],
+        [
+          "76",
+          "Расчеты с разными дебиторами и кредиторами",
+          "Активно-пассивный",
+          "По каждому покупателю, ставке НДС"
+        ],
+        [
+          "90",
+          "Продажи",
+          "Активно-пассивный",
+          "По каждому виду проданных товаров, выполненных работ, оказанных услуг"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N счета | Название счета | Актив/ пассив | Рекомендуемая аналитика\n62 | Расчеты с покупателями и заказчиками | Активно-пассивный | По каждому покупателю в разрезе каждого предъявленного счета\n76 | Расчеты с разными дебиторами и кредиторами | Активно-пассивный | По каждому покупателю, ставке НДС\n90 | Продажи | Активно-пассивный | По каждому виду проданных товаров, выполненных работ, оказанных услуг",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9606
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет расчетов с покупателями ведут на счете 62 \"Расчеты с покупателями и заказчиками\". Счет 62 \"Расчеты с покупателями и заказчиками\" предназначен для обобщения информации о расчетах с покупателями и заказчиками.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9609
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет 62 \"Расчеты с покупателями и заказчиками\" дебетуется в корреспонденции со счетами 90 \"Продажи\", 91 \"Прочие доходы и расходы\" на суммы, на которые предъявлены расчетные документы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9610
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет 62 \"Расчеты с покупателями и заказчиками\" кредитуется в корреспонденции со счетами учета денежных средств, расчетов на суммы поступивших платежей (включая суммы полученных авансов) и т.п. При этом суммы полученных авансов и предварительной оплаты учитываются обособленно.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Если по полученному векселю, обеспечивающему задолженность покупателя (заказчика), предусмотрен процент, то по мере погашения этой задолженности делается запись по дебету счета 51 \"Расчетный счет\" или 52 \"Валютный счет\" и кредиту счета 62 \"Расчеты с покупателями и заказчиками\" (на сумму погашения задолженности) и 91 \"Прочие доходы и расходы\" (на величину процента).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9612
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналитический учет по счету 62 \"Расчеты с покупателями и заказчиками\" ведется по каждому предъявленному покупателям (заказчикам) счету, а при расчетах плановыми платежами - по каждому покупателю и заказчику. При этом построение аналитического учета по счету 62 должно обеспечивать возможность получения необходимых данных по:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9613
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "- покупателям и заказчикам по расчетным документам, срок оплаты которых не наступил;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9614
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "- покупателям и заказчикам по не оплаченным в срок расчетным документам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9615
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "- авансам полученным;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9616
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "- векселям, срок поступления денежных средств по которым не наступил;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9617
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "- векселям, дисконтированным (учтенным) в банках;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9618
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "- векселям, по которым денежные средства не поступили в срок.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9619
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет расчетов с покупателями и заказчиками в рамках группы взаимосвязанных организаций, о деятельности которой составляется сводная бухгалтерская отчетность, ведется на счете 62 \"Расчеты с покупателями и заказчиками\" обособленно.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9620
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": ".75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9621
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00019",
+      "order": 19
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Первичный документ",
+          "Содержание операции",
+          "Корреспондирующие счета",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Д",
+          "К"
+        ],
+        [
+          "Накладная",
+          "Отгружены ТМЦ, оказаны услуги",
+          "62",
+          "90-1"
+        ],
+        [
+          "Бухгалтерская справка",
+          "Списана себестоимость отгруженной продукции",
+          "90-2",
+          "41, 43"
+        ],
+        [
+          "Счет-фактура",
+          "Начислен налог на добавленную стоимость к уплате в бюджет",
+          "90-3",
+          "68"
+        ],
+        [
+          "Выписка банка",
+          "Покупателями оплачены отгруженные ТМЦ, оказанные услуги",
+          "51",
+          "62"
+        ],
+        [
+          "Бухгалтерская справка",
+          "Отражен финансовый результат от продаж (в конце месяца)",
+          "90-9",
+          "99"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Первичный документ | Содержание операции | Корреспондирующие счета | \n |  | Д | К\nНакладная | Отгружены ТМЦ, оказаны услуги | 62 | 90-1\nБухгалтерская справка | Списана себестоимость отгруженной продукции | 90-2 | 41, 43\nСчет-фактура | Начислен налог на добавленную стоимость к уплате в бюджет | 90-3 | 68\nВыписка банка | Покупателями оплачены отгруженные ТМЦ, оказанные услуги | 51 | 62\nБухгалтерская справка | Отражен финансовый результат от продаж (в конце месяца) | 90-9 | 99",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9675
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчетные документы считаются предъявленными покупателю (заказчику) с момента сдачи их в учреждение банка, если расчеты осуществляются через инкассо или другим путем с участием учреждения банка, либо передачи их этому покупателю (заказчику) способом, предусмотренным договором, если расчеты осуществляются без участия банка. Если по условиям договора продукция принимается покупателем (заказчиком) непосредственно на предприятии-продавце, то такая продукция считается реализованной после сдачи ее покупателю (заказчику), оформления документами, предусмотренными договором, и предъявления расчетных документов покупателю (заказчику) - его представителю.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Выручка (общий доход) от реализации продукции (работ, услуг) определяется по договорным продажным ценам. Из стоимости продукции вычитаются и в выручку (общий доход) от реализации не включаются суммы налога на добавленную стоимость или другого налога такого рода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Для учета операций по реализации продукции, товаров, работ и услуг применяется операционный счет 90 \"Продажи\". На этом счете отражается выручка (общий доход) и расходы по продукции, работам и услугам, реализованным за отчетный период.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9680
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "По дебету и кредиту счета 90 \"Продажи\" отражаются доходы и расходы на один и тот же объем реализации. Поэтому соизмерение дебетовых и кредитовых оборотов по этому счету позволяет выявить конечный результат сбытовых операций. Если дебетовый оборот по счету 90 \"Продажи\" превышает кредитовый, сумма превышения означает потери от реализации (убыток). Его переносят на счет 99 \"Прибыли и убытки\" бухгалтерской проводкой по дебету счета 99 и кредиту счета 90.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Превышение кредитового оборота по счету 90 над дебетовым означает превышение доходов над расходами по реализованной продукции, то есть прибыль от реализации. Ее переносят на прибыли бухгалтерской проводкой по дебету счета 90 и кредиту счета 99.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет выручки от реализации по кредиту счета 90 \"Продажи\" осуществляется в корреспонденции со счетом 51 \"Расчетный счет\" или 62 \"Расчеты с покупателями и заказчиками\" за продукцию, отгруженную или выданную покупателям, за работы и услуги, переданные заказчикам по продажным ценам, за вычетом скидок, предоставленных покупателям. Налог на добавленную стоимость на реализованную продукцию уменьшает выручку от реализации и учитывается отдельно по дебету счета 90 \"Продажи\" и кредиту счета 68 \"Расчеты с бюджетом\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9683
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Реализованная сумма торговой наценки отражается по дебету счета 42 \"Торговая наценка\" и кредиту счета 90 \"Продажи\" (такая проводка составляется в случае, когда предприятие учитывает продукцию по продажной цене с включением в нее торговой наценки).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Издержки предприятия на реализованную продукцию (работы и услуги) отражаются по дебету счета 90 в корреспонденции со счетами 43 \"Готовая продукция\" - по себестоимости реализованной готовой продукции; 41 \"Товары\" - по учетным ценам; 45 \"Товары отгруженные\" - по учетной, производственной себестоимости реализованной продукции, которая числилась как товары отгруженные.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9685
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет 62 \"Расчеты с покупателями и заказчиками\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "корреспондирует со счетами:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9689
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00031",
+      "order": 31
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N счета",
+          "Содержание хозяйственной операции"
+        ],
+        [
+          "По дебету:",
+          ""
+        ],
+        [
+          "46",
+          "Списание стоимости выполненных работ по окончании всех этапов работ, полностью оплаченных заказчиком (в организациях, выполняющих работы долгосрочного характера)"
+        ],
+        [
+          "50",
+          "Оплата наличными или возврат из кассы денежных средств по перерасчетам с покупателями и заказчиками"
+        ],
+        [
+          "51",
+          "Перечисление или возврат с расчетного счета денежных средств по перерасчетам с покупателями и заказчиками"
+        ],
+        [
+          "52",
+          "Перечисление или возврат с валютного счета денежных средств по перерасчетам с покупателями и заказчиками"
+        ],
+        [
+          "55",
+          "Перечисление или возврат со специальных счетов в банке денежных средств по перерасчетам с покупателями и заказчиками"
+        ],
+        [
+          "57",
+          "Оплата покупателям и заказчикам, еще не поступившая в их кассу или на их счета, подтверждаемая платежными документами организации"
+        ],
+        [
+          "60",
+          "Зачет задолженности поставщикам и подрядчикам задолженностью покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)"
+        ],
+        [
+          "62",
+          "Зачет задолженности одних покупателей и заказчиков задолженностью других покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)"
+        ],
+        [
+          "76",
+          "Зачет задолженности прочим организациям задолженностью покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)"
+        ],
+        [
+          "79",
+          "Оплата счетов покупателей и заказчиков под поставку продукции, выполнение работ, оказание услуг подразделению организации, выделенному на самостоятельный баланс, расчеты с которыми построены по принципу внутрибалансовых расчетов"
+        ],
+        [
+          "90",
+          "Выписаны расчетные документы покупателям или заказчикам за отгруженную продукцию, выполненные работы и оказанные услуги"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N счета | Содержание хозяйственной операции\nПо дебету: | \n46 | Списание стоимости выполненных работ по окончании всех этапов работ, полностью оплаченных заказчиком (в организациях, выполняющих работы долгосрочного характера)\n50 | Оплата наличными или возврат из кассы денежных средств по перерасчетам с покупателями и заказчиками\n51 | Перечисление или возврат с расчетного счета денежных средств по перерасчетам с покупателями и заказчиками\n52 | Перечисление или возврат с валютного счета денежных средств по перерасчетам с покупателями и заказчиками\n55 | Перечисление или возврат со специальных счетов в банке денежных средств по перерасчетам с покупателями и заказчиками\n57 | Оплата покупателям и заказчикам, еще не поступившая в их кассу или на их счета, подтверждаемая платежными документами организации\n60 | Зачет задолженности поставщикам и подрядчикам задолженностью покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n62 | Зачет задолженности одних покупателей и заказчиков задолженностью других покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n76 | Зачет задолженности прочим организациям задолженностью покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n79 | Оплата счетов покупателей и заказчиков под поставку продукции, выполнение работ, оказание услуг подразделению организации, выделенному на самостоятельный баланс, расчеты с которыми построены по принципу внутрибалансовых расчетов\n90 | Выписаны расчетные документы покупателям или заказчикам за отгруженную продукцию, выполненные работы и оказанные услуги",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9739
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "91",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9741
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Задолженность покупателя или заказчика на величину процента по векселю, обеспечивающему задолженность покупателя или заказчика;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9743
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прибыль от не востребованной в установленные сроки кредиторской задолженности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9744
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00035",
+      "order": 35
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Прибыль прошлых лет, учтенная в отчетном периоде",
+          ""
+        ],
+        [
+          "По кредиту:",
+          ""
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Прибыль прошлых лет, учтенная в отчетном периоде | \nПо кредиту: | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9748
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "50",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9750
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Поступление в кассу наличных денежных средств от покупателей и заказчиков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9752
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00038",
+      "order": 38
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Получение денежных средств в кассу в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "2. Получение денежных средств в кассу в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9753
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "51",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9755
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Поступление на расчетный счет платежей от покупателей и заказчиков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9757
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00041",
+      "order": 41
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Получение денежных средств на расчетный счет в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "2. Получение денежных средств на расчетный счет в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9758
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "52",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9760
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Поступление на валютный счет платежей от покупателей и заказчиков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9762
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00044",
+      "order": 44
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Получение денежных средств на валютный счет в иностранной валюте в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "2. Получение денежных средств на валютный счет в иностранной валюте в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9763
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "55",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9765
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Поступление на специальные счета в банке платежей от покупателей и заказчиков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9767
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00047",
+      "order": 47
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Получение денежных средств на специальные счета организации в банке в счет оплаты векселя (запись в хозяйственных операциях векселедержателя)",
+          ""
+        ],
+        [
+          "57",
+          "Платежи от покупателей и заказчиков, еще не поступившие в кассу или на счета организации, подтверждаемые платежными документами"
+        ],
+        [
+          "60",
+          "Зачет задолженности покупателей и заказчиков задолженностью поставщиков и подрядчиков (в организациях со смежным характером хозяйственных связей)"
+        ],
+        [
+          "62",
+          "Зачет задолженности перед одними покупателями и заказчиками задолженностью других покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)"
+        ],
+        [
+          "63",
+          "Списание невостребованных долгов, признанных организацией сомнительными, за счет резерва по сомнительным долгам"
+        ],
+        [
+          "66",
+          "Погашение дебиторской задолженности по операциям учета краткосрочного векселя"
+        ],
+        [
+          "67",
+          "Погашение дебиторской задолженности по операциям учета долгосрочного векселя"
+        ],
+        [
+          "76",
+          "Зачет задолженности сторонним организациям задолженностью покупателей и заказчиков"
+        ],
+        [
+          "По кредиту:",
+          ""
+        ],
+        [
+          "79",
+          "Оплата счетов покупателей и заказчиков под поставку продукции, выполнение работ, оказание услуг подразделением организации, выделенному на самостоятельный баланс, расчеты с которыми построены по принципу внутрибалансовых расчетов"
+        ],
+        [
+          "91",
+          "Списание из прибыли разницы между суммой фактически полученных денежных средств и суммой, которую организация должна получить по векселю"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Получение денежных средств на специальные счета организации в банке в счет оплаты векселя (запись в хозяйственных операциях векселедержателя) | \n57 | Платежи от покупателей и заказчиков, еще не поступившие в кассу или на счета организации, подтверждаемые платежными документами\n60 | Зачет задолженности покупателей и заказчиков задолженностью поставщиков и подрядчиков (в организациях со смежным характером хозяйственных связей)\n62 | Зачет задолженности перед одними покупателями и заказчиками задолженностью других покупателей и заказчиков (в организациях со смежным характером хозяйственных связей)\n63 | Списание невостребованных долгов, признанных организацией сомнительными, за счет резерва по сомнительным долгам\n66 | Погашение дебиторской задолженности по операциям учета краткосрочного векселя\n67 | Погашение дебиторской задолженности по операциям учета долгосрочного векселя\n76 | Зачет задолженности сторонним организациям задолженностью покупателей и заказчиков\nПо кредиту: | \n79 | Оплата счетов покупателей и заказчиков под поставку продукции, выполнение работ, оказание услуг подразделением организации, выделенному на самостоятельный баланс, расчеты с которыми построены по принципу внутрибалансовых расчетов\n91 | Списание из прибыли разницы между суммой фактически полученных денежных средств и суммой, которую организация должна получить по векселю",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9807
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "8.2. Отражение реализованной продукции на счетах",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9810
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "Процесс реализации представляет собой двойственную процедуру: с одной стороны - это материально-вещественный процесс передачи продукции, выполнение работы (услуг). С другой стороны - это процесс оплаты продукции (работ, услуг). Эти процессы не совпадают во времени. Они отличаются по характеру осуществляемых хозяйственных операций. Методика бухгалтерского учета предполагает два счета для отражения процесса реализации: один активный счет \"Товары отгруженные\" - для учета материально-вещественного процесса передачи продукции (работ, услуг); второй пассивный счет 90 \"Продажи\" - для учета оплаты продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9812
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "По этой методике акт реализации признается завершенным, когда прошли операции материально-вещественной передачи продукции и ее оплаты. Наличие только одной из операций не позволяет считать реализацию завершенной. Отсюда необходимо поступившие в счет будущей реализации средства учитывать как кредиторскую задолженность на счете 62 \"Расчеты с покупателями и заказчиками\" так же, как товары отгруженные (выполненные работы и услуги) до их оплаты являются, по сути, дебиторской задолженностью.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9813
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет отгруженной или отпущенной потребителям продукции (до ее оплаты) осуществляется на счете 45 \"Товары отгруженные\". Это активный счет, на котором ведут аналитический учет по каждой отгрузке, а вернее - по каждому счету, предъявленному покупателю и сданному в банк на инкассо. В синтетическом учете на счете 45 \"Товары отгруженные\" продукция отражается по учетной стоимости (производственной себестоимости в промышленности).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9814
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Оплата реализованной продукции по продажным ценам отражается по кредиту счета 90 \"Продажи\", а производственная (учетная) себестоимость отгруженной продукции одновременно с поступлением денежных средств в ее оплату перечисляется на дебет счета 90 \"Продажи\" с кредита счета 45 \"Товары отгруженные\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9815
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Отдельные предприятия осуществляют реализацию продукции (работ, услуг) по мере отгрузки и сдачи ее покупателям и заказчикам. На таких предприятиях моментом реализации считается дата предъявления счета в банк на инкассо. Счет 45 \"Товары отгруженные\" на этих предприятиях не используется, а на сумму выставленных счетов по продажной стоимости дебетуется счет 62 \"Расчеты с покупателями и заказчиками\" и кредитуется счет 90 \"Продажи\", то есть образуют дебиторскую задолженность на стоимость реализованной продукции. Одновременно производственную (учетную) себестоимость отгруженной продукции отражают по дебету счета 90 \"Продажи\" с кредита счетов 43 \"Готовая продукция\", 41 \"Товары\" и других счетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9816
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналитический учет по счету 90 \"Продажи\" ведется по каждому виду реализуемой продукции (товаров), выполняемых работ и оказываемых услуг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9817
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Для организации учета товаров отгруженных и реализованных предлагается вести Журнал учета отгрузки и реализации хлебопродуктов (табл. 8.1).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9818
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Журнал открывается на каждый месяц. Счета, оставшиеся к концу месяца неоплаченными, переносятся в журнал следующего месяца.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9819
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "Пример:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9821
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Рязанский элеватор отгрузил вагон ржи (60 тонн) мелькомбинату N 1, г. Москва.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9822
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Договорная цена 1000 руб. за тонну. За отгрузку уплачен тариф 260 руб. НДС 20% к сумме тарифа - 52 руб. Учетная цена ржи 700 руб. за тонну. Издержки обращения на тонну 200 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9823
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "На отгруженную продукцию предъявлен счет N 185 от 25.08.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9824
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "на сумму 66312 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9826
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "в том числе рожь 60 x 1000 = 60000",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9827
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "НДС 10% 6000",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9828
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "Тариф 260",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9829
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "НДС 20% 52",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9830
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Хлебоприемное предприятие, занимающееся предпринимательской деятельностью, отпустило столовой 5 тонн муки высшего сорта по продажной цене 3450 рублей за тонну (в том числе покупная стоимость 3000 рублей). Мешки 1 категории 100 шт. по 11 рублей каждый. НДС на мешки 20% - 220 руб. Издержки обращения на одну тонну 300 рублей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9832
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "На отпущенную муку предъявлен счет от 20.08. N 170",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9833
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "на сумму 20295 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9835
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "в том числе мука 5 x 3450 = 17250",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9836
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "НДС 10% 1725",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9837
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "Тара 100 х 1100 1100",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9838
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "НДС 20% 220",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9839
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 8.1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9841
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "ЖУРНАЛ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9843
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "учета отгрузки и реализации хлебопродуктов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9844
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "за _________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9845
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": ".1818181818181.3636363636363.5454545454545.7272727272725.9090909090905.090909090909.272727272727.454545454545.636363636363.818181818181.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9846
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00078",
+      "order": 78
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N позиции",
+          "N п/п",
+          "Дата платежного документа",
+          "Номер платежного документа",
+          "Наименование покупателя",
+          "Культуры",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "рожь",
+          "мука высшего сорта",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "к-во (тонн)",
+          "сумма (т. р.)",
+          "к-во (тонн)",
+          "сумма (т. р.)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5",
+          "5"
+        ],
+        [
+          "1",
+          "1",
+          "25.08",
+          "185",
+          "Мелькомбинат N 1",
+          "60,0",
+          "42,0",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "2",
+          "20.08",
+          "170",
+          "Столовая",
+          "",
+          "",
+          "5,0",
+          "15,0",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "Итого",
+          "",
+          "60,0",
+          "42,0",
+          "5,0",
+          "15,0",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 11,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N позиции | N п/п | Дата платежного документа | Номер платежного документа | Наименование покупателя | Культуры |  |  |  |  | \n |  |  |  |  | рожь | мука высшего сорта |  |  |  | \n |  |  |  |  | к-во (тонн) | сумма (т. р.) | к-во (тонн) | сумма (т. р.) |  | \n | 1 | 2 | 3 | 4 | 5 | 5 | 5 | 5 | 5 | 5\n1 | 1 | 25.08 | 185 | Мелькомбинат N 1 | 60,0 | 42,0 |  |  |  | \n2 | 2 | 20.08 | 170 | Столовая |  |  | 5,0 | 15,0 |  | \n3 |  | Итого |  | 60,0 | 42,0 | 5,0 | 15,0 |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9990
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": ".7.4.1000000000004.8.5.200000000001.900000000001.6.3.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9992
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00080",
+      "order": 80
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Тара",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "мешки 1 категории",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "к-во (тонн)",
+          "сумма (т. р.)",
+          "к-во (тонн)",
+          "сумма (т. р.)",
+          "к-во (штук)",
+          "сумма (т. р.)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5",
+          "5",
+          "5",
+          "5",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6",
+          "6"
+        ],
+        [
+          "",
+          "",
+          "60,0",
+          "42,0",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "5,0",
+          "15,0",
+          "100",
+          "1,1",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "57,0",
+          "100",
+          "1,1",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Тара |  |  |  |  |  |  |  | \n |  | мешки 1 категории |  |  |  |  |  |  | \nк-во (тонн) | сумма (т. р.) | к-во (тонн) | сумма (т. р.) | к-во (штук) | сумма (т. р.) |  |  |  | \n5 | 5 | 5 | 5 | 6 | 6 | 6 | 6 | 6 | 6\n |  | 60,0 | 42,0 |  |  |  |  |  | \n |  | 5,0 | 15,0 | 100 | 1,1 |  |  |  | \n |  |  | 57,0 | 100 | 1,1 |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10118
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": ".1818181818181.3636363636363.5454545454545.7272727272725.9090909090905.090909090909.272727272727.454545454545.636363636363.818181818181.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10120
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00082",
+      "order": 82
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Отклонение от учетных цен или издержек обращения",
+          "Ж/д тариф с учетом НДС",
+          "Сумма по учетным ценам гр. 5 + 6 + 8",
+          "Сумма, предъявленная к оплате покупателем",
+          "В том числе",
+          "Дата оплаты",
+          "Сумма оплаты",
+          "Разница",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "НДС",
+          "",
+          "",
+          "",
+          "недоплата",
+          "переплата"
+        ],
+        [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17"
+        ],
+        [
+          "",
+          "12,0",
+          "0,312",
+          "54,0",
+          "66,312",
+          "6,0",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "1,5",
+          "",
+          "17,6",
+          "20,295",
+          "1,945",
+          "",
+          "25.07",
+          "20,295",
+          "",
+          ""
+        ],
+        [
+          "",
+          "13,5",
+          "0,312",
+          "71,6",
+          "86,607",
+          "7,945",
+          "",
+          "",
+          "20,295",
+          "",
+          ""
+        ]
+      ],
+      "columns": 11,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Отклонение от учетных цен или издержек обращения | Ж/д тариф с учетом НДС | Сумма по учетным ценам гр. 5 + 6 + 8 | Сумма, предъявленная к оплате покупателем | В том числе | Дата оплаты | Сумма оплаты | Разница |  | \n |  |  |  |  | НДС |  |  |  | недоплата | переплата\n7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17\n | 12,0 | 0,312 | 54,0 | 66,312 | 6,0 |  |  |  |  | \n | 1,5 |  | 17,6 | 20,295 | 1,945 |  | 25.07 | 20,295 |  | \n | 13,5 | 0,312 | 71,6 | 86,607 | 7,945 |  |  | 20,295 |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10249
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "Журнал заполняется на основании выписанных и предъявленных к оплате платежных требований покупателям.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "В графы 2, 3, 4, 5, 6, 9, 11, 12, 13 переносятся данные из платежных требований, предъявленных к оплате. Предприятия, занимающиеся предпринимательской деятельностью и реализующие продукцию по продажным ценам, графы 11 и 12 заполняют по расчету, исходя из сумм налога на добавленную стоимость и торговой наценки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "В графе 8 указывается сумма издержек обращения, подлежащая списанию с кредита счета 44/2 \"Издержки обращения\" на количество отгруженных (реализованных) хлебопродуктов. Зерноперерабатывающие предприятия по графе 8 указывают сумму отклонений от учетных цен, учтенную на счете 16 \"Отклонения от учетных цен\" на количество отгруженного (реализованного) зерна. Порядок определения сумм списания издержек обращения и отклонений от учетных цен освещен в соответствующих разделах Методических рекомендаций.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "В графах 14 и 15 делаются отметки из выписок банка о движении средств по расчетному счету предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "Сводка бухгалтерских проводок по учету реализации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "продукции, работ, услуг",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "(руб.).75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10260
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00090",
+      "order": 90
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Содержимое операции",
+          "Д-т",
+          "К-т",
+          "Сумма"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Содержимое операции | Д-т | К-т | Сумма\n1 | 2 | 3 | 4",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10275
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "1-й вариант",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10277
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "Ордер N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10279
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "Отгружены, отпущены хлебопродукты по учетным ценам (графа 5 журнала)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10280
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "Тара (графа 6)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10281
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "Издержки обращения, списанные на количество отгруженных хлебопродуктов (графа 8)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10282
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Железнодорожный тариф с учетом НДС (графа 9)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10283
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "45",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10286
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "45",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10288
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "45",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10290
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "45",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10291
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "41-1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10294
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "41-3",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10296
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "44",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10298
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "76",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10299
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "57000",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10302
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "1100",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10304
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "13500",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10306
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00108",
+      "order": 108
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "312",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "71912"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": "312 |  |  | \nИтого |  |  | 71912",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10315
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "После оплаты счетов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10317
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "Ордер N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00111",
+      "order": 111
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Поступили средства в оплату отгруженных хлебопродуктов (графа 15)",
+          "51",
+          "90",
+          "20295"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Поступили средства в оплату отгруженных хлебопродуктов (графа 15) | 51 | 90 | 20295",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10325
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "Ордер N 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10327
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "Списываются на реализацию оплаченные хлебопродукты и тара (графа 10)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10328
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "Начислен НДС (графа 12)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10329
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "Закрыть счет реализации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10330
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10333
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10334
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10335
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "45",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "68",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10339
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "99",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10340
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "17600",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10343
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "1945",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10344
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00124",
+      "order": 124
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "750",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "20295"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": "750 |  |  | \nИтого |  |  | 20295",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10353
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "2-й вариант",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10355
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "Ордер N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10357
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость отгруженных хлебопродуктов по продажным ценам (сумма счета гр. 11 минус гр. 9)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10358
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "Тариф и налоги к тарифу (графа 9)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "62",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10362
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "62",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10363
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10366
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "76",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10367
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "86295",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10370
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00134",
+      "order": 134
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "312",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "86607"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": "312 |  |  | \nИтого |  |  | 86607",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10379
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "Ордер N 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10381
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "Списать на реализацию отгруженные (отпущенные) хлебопродукты (графа 5)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10382
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "Списать издержки обращения на реализованные хлебопродукты",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10383
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "Списать на реализацию тару (графа 6)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10384
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "Начислить НДС (графа 12)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10385
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "Закрыть счет реализации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10386
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10389
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10390
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10391
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10392
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10393
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "41",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10396
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "44 41-3 68",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10397
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "99",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10398
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "57000",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10401
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "13500",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10402
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00151",
+      "order": 151
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "1100 7945 6750",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "86295"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": "1100 7945 6750 |  |  | \nИтого |  |  | 86295",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10411
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "8.3. Реализация работ, услуг",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10414
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "Предприятия в своей деятельности оказывают услуги сторонним организациям (принимают зерно на временное хранение, сушат и очищают его и т.д.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10416
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "Оказание услуг осуществляется на основании заключенных договоров. Расчеты за оказываемые услуги производятся, как правило, перечислением средств на расчетный счет предприятия, а в отдельных случаях и натурой, т.е. зерном. Поступающие средства на расчетный счет оформляются бухгалтерской проводкой по дебету счета 51 \"Расчетный счет\" и кредиту счета 62 \"Расчеты с покупателями и заказчиками\", а при расчетах за оказываемые услуги зерном - по дебету счета 41-1 \"Товары\" и, соответственно, по кредиту счета 62 \"Расчеты с покупателями и заказчиками\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10417
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы, связанные с оказанием услуг, учитываются на счете 44 \"Издержки обращения\", а на промышленных предприятиях на счете 23 \"Вспомогательное производство\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10418
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "На объем выполненных работ, услуг за отчетный период полученные на эти цели средства перечисляются в кредит счета 90 \"Продажи\" с дебета счета 62 \"Расчеты с покупателями и заказчиками\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10419
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "Одновременно с этим в дебет счета 90 \"Продажи\" списывается сумма расходов на оказанные услуги с кредита счета 44 \"Издержки обращения\" или 23 \"Вспомогательные производства\" на промышленных предприятиях. На объем выполненных работ начисляется налог на добавленную стоимость, а результаты от операций по оказанию услуг переносятся на счет 99 \"Прибыли и убытки\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10420
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "При сушке и очистке зерна федерального, регионального фондов и зерна коммерческих ресурсов средства в покрытие этих расходов, удержанные с поставщиков зерна и зачисленные на счет 86 \"Целевое финансирование\", списываются в кредит счета 90 \"Продажи\" с дебета счета 86 \"Целевое финансирование\" в доле, причитающейся на фактический объем выполненных работ (исходя из норм, действующих при исчислении их во время расчетов с хлебосдатчиками).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10421
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "На суммы, зачисленные в кредит счета 90, начисляется налог на добавленную стоимость.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10422
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "Фактические расходы на объем выполненных работ по сушке и очистке списываются в дебет счета 90 с кредита счета 44. Счет 90 закрывается на счет 99 \"Прибыли и убытки\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10423
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "8.4. Отражение на счетах бухгалтерского учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10425
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "недостач и излишков хлебопродуктов, выявленных",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10426
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "в процессе их отгрузки",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10427
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "В практике имеют место случаи, когда при отгрузке хлебопродуктов получателем грузов при их приемке выявляются недостачи и излишки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10429
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "Получатель, как правило, на выявленную недостачу заявляет поставщику претензию (в случае его вины).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10430
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "При получении претензии поставщик груза проверяет ее соответствие и в случае признания обязан восстановить по учету количество недогруженных хлебопродуктов на склад и вернуть получателю груза стоимость недостачи, заявленной в претензии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10431
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "В этом случае составляются красными чернилами сторнировочные проводки (в примере приведена недостача при отправке, указанная в разделе \"Учет товаров\" (пример 2).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10432
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "(руб.).75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10434
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00169",
+      "order": 169
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Ордер N 1",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. Сторно на сумму заявленной претензии как несостоявшаяся реализация",
+          "60",
+          "90",
+          "3880,8"
+        ],
+        [
+          "Ордер N 2",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1. Сторнировать начисленный НДС на сумму несостоявшейся реализации",
+          "90",
+          "68",
+          "352,8"
+        ],
+        [
+          "2. Сторно списанного количества зерна на реализацию, но в действительности не отгруженного 2940 кг",
+          "90",
+          "41",
+          "2646,0"
+        ],
+        [
+          "3. Сторно излишне списанные на реализацию издержки обращения (на количество 2940 кг из расчета 200 рублей на тонну)",
+          "90",
+          "44",
+          "558,0"
+        ],
+        [
+          "4. Сторно суммы неполученной прибыли",
+          "90",
+          "99",
+          "294"
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "3880,8"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Ордер N 1 |  |  | \n1. Сторно на сумму заявленной претензии как несостоявшаяся реализация | 60 | 90 | 3880,8\nОрдер N 2 |  |  | \n1. Сторнировать начисленный НДС на сумму несостоявшейся реализации | 90 | 68 | 352,8\n2. Сторно списанного количества зерна на реализацию, но в действительности не отгруженного 2940 кг | 90 | 41 | 2646,0\n3. Сторно излишне списанные на реализацию издержки обращения (на количество 2940 кг из расчета 200 рублей на тонну) | 90 | 44 | 558,0\n4. Сторно суммы неполученной прибыли | 90 | 99 | 294\nИтого |  |  | 3880,8",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10497
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "Излишки хлебопродуктов, выявленные в процессе приемки груза и признанные покупателем, поставщик списывает со склада на реализацию и составляет бухгалтерские проводки аналогично проводкам, составленным при реализации хлебопродуктов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10500
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0009_b_00171",
+      "order": 171
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0008",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0010"
+  }
+}

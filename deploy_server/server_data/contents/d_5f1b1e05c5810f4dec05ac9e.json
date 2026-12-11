@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "treasury_letter_2020_06_05_08_01_0111228",
+    "title": "Письмо Казначейство №08-01-0111228",
+    "shortTitle": "О документах учетной политики",
+    "fullTitle": "О ДОКУМЕНТАХ УЧЕТНОЙ ПОЛИТИКИ",
+    "currentVersionId": "treasury_letter_2020_06_05_08_01_0111228_v1"
+  },
+  "contents": [
+    {
+      "id": "treasury_letter_2020_06_05_08_01_0111228_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "treasury_letter_2020_06_05_08_01_0111228_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

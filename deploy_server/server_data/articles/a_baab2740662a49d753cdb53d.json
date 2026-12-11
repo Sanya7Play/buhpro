@@ -1,0 +1,238 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "22",
+    "title": "Приложение № 21",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 21"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РАСХОДНЫЙ ЛИСТ ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Хозяйство _________________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Воздушное судно ___________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Командир __________________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Материально ответственное"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "лицо ______________________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "(должность, ф.и.о.)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": ".375.75.125.5.875.25.625.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Дата | Наименование ГСМ | Заправлено | Номер и дата паспорта на ГСМ | Кто отпустил (подпись) | Кто получил (подпись) |  | \n |  | объем, дм3 | плотность, г/см3 | масса, кг |  |  | \n |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 21",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4330
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РАСХОДНЫЙ ЛИСТ ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4332
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Хозяйство _________________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4334
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Воздушное судно ___________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4335
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Командир __________________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4336
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Материально ответственное",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4337
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "лицо ______________________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "(должность, ф.и.о.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4339
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": ".375.75.125.5.875.25.625.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4340
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Дата",
+          "Наименование ГСМ",
+          "Заправлено",
+          "Номер и дата паспорта на ГСМ",
+          "Кто отпустил (подпись)",
+          "Кто получил (подпись)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "объем, дм3",
+          "плотность, г/см3",
+          "масса, кг",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Дата | Наименование ГСМ | Заправлено | Номер и дата паспорта на ГСМ | Кто отпустил (подпись) | Кто получил (подпись) |  | \n |  | объем, дм3 | плотность, г/см3 | масса, кг |  |  | \n |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4385
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0023"
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "article": {
+    "id": "bmc_r_15_a_0001",
+    "documentId": "bmc_r_15",
+    "documentTitle": "БМЦ Р-15/2011 «МОНТАЖ ОБОРУДОВАНИЯ ДЛЯ…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "bmc_r_15_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2011-02-25",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "bmc_r_15_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Разработана"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Некоммерческой организацией"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ФОНД «НРБУ «БМЦ»"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Принята Комитетом по рекомендациям 2011-02-25"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "РЕКОМЕНДАЦИЯ Р-15/2011 КпР"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "«МОНТАЖ ОБОРУДОВАНИЯ ДЛЯ ВЫСТАВКИ»"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ОПИСАНИЕ ПРОБЛЕМЫ"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Для проведения выставок в рекламных целях организация использует оборудование: несущие конструкции, стенды, плазменные панели, проекторы и др. Для проведения каждой выставки осуществляется монтаж указанного оборудования."
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Как учитывать затраты на монтаж в случае их существенности?"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "РЕШЕНИЕ"
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "1. Затраты на монтаж в целях проведения отдельной выставки не включаются в стоимость соответствующих основных средств, так как эти затраты обеспечивают использование основного средства только в одном мероприятии, а не в течение его срока использования."
+    },
+    {
+      "id": "bmc_r_15_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "2. Указанные затраты признаются расходами того периода, в котором были осуществлены."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Разработана",
+      "style": "afb",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Некоммерческой организацией",
+      "style": "afb",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ФОНД «НРБУ «БМЦ»",
+      "style": "",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Принята Комитетом по рекомендациям 2011-02-25",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕКОМЕНДАЦИЯ Р-15/2011 КпР",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "«МОНТАЖ ОБОРУДОВАНИЯ ДЛЯ ВЫСТАВКИ»",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ОПИСАНИЕ ПРОБЛЕМЫ",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Для проведения выставок в рекламных целях организация использует оборудование: несущие конструкции, стенды, плазменные панели, проекторы и др. Для проведения каждой выставки осуществляется монтаж указанного оборудования.",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Как учитывать затраты на монтаж в случае их существенности?",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕШЕНИЕ",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "bmc_r_15_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Затраты на монтаж в целях проведения отдельной выставки не включаются в стоимость соответствующих основных средств, так как эти затраты обеспечивают использование основного средства только в одном мероприятии, а не в течение его срока использования.",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 21
+      },
+      "numberingPrefix": "1.",
+      "id": "bmc_r_15_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Указанные затраты признаются расходами того периода, в котором были осуществлены.",
+      "style": "af9",
+      "source": {
+        "sha256": "1cc43ebf9b9eb86b81b5cf7cfefefc40dd061b75bc885cbdfa749941cc9bb2d0",
+        "paragraph": 23
+      },
+      "numberingPrefix": "2.",
+      "id": "bmc_r_15_a_0001_b_00012",
+      "order": 12
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": ""
+  }
+}

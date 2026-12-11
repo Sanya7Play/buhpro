@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "informaciya_minfina_formirovanii_dokumenta_soderzhaschego_2015_12_28",
+    "title": "Информация ЦБ «Бухотчётность»",
+    "shortTitle": "О формировании документа, содержащего бухгалтерскую (финансовую) отчетность",
+    "fullTitle": "О ФОРМИРОВАНИИ ДОКУМЕНТА, СОДЕРЖАЩЕГО БУХГАЛТЕРСКУЮ (ФИНАНСОВУЮ) ОТЧЕТНОСТЬ",
+    "currentVersionId": "informaciya_minfina_formirovanii_dokumenta_soderzhaschego_2015_12_28_v1"
+  },
+  "contents": [
+    {
+      "id": "informaciya_minfina_formirovanii_dokumenta_soderzhaschego_2015_12_28_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "informaciya_minfina_formirovanii_dokumenta_soderzhaschego_2015_12_28_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

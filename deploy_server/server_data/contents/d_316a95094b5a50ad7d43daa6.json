@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "is_uchet_58",
+    "title": "Минфин ИС-учет-58",
+    "shortTitle": "Определен порядок доступа к аудиторским заключениям",
+    "fullTitle": "IS uchet-58",
+    "currentVersionId": "is_uchet_58_v1"
+  },
+  "contents": [
+    {
+      "id": "is_uchet_58_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "is_uchet_58_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

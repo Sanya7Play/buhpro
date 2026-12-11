@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_116",
+    "title": "БМЦ Р-116/2020 «ДОЛГОСРОЧНЫЕ АКТИВЫ К…»",
+    "shortTitle": "ДОЛГОСРОЧНЫЕ АКТИВЫ К ПРОДАЖЕ – ОПРЕДЕЛЕНИЕ",
+    "fullTitle": "Р-116-ДАП определение",
+    "currentVersionId": "bmc_r_116_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_116_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_116_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

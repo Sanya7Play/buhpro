@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "minfin_order_2020_223n_a_0006",
+    "documentId": "minfin_order_2020_223n",
+    "documentTitle": "СГС «Отчетность по сегментам»",
+    "number": "5",
+    "title": "IV. Переходные положения Стандарта при его первом применении",
+    "versionId": "minfin_order_2020_223n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2020-09-29",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "16"
+  },
+  "content": [
+    {
+      "id": "minfin_order_2020_223n_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "IV. Переходные положения Стандарта при его первом применении"
+    },
+    {
+      "id": "minfin_order_2020_223n_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "16. При первоначальном признании сведений о показателях бухгалтерской (финансовой) отчетности по сегментам данные о показателях по каждому сегменту отчетности раскрываются за отчетный год, исключая данные за предыдущий период."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "IV. Переходные положения Стандарта при его первом применении",
+      "style": "Normal",
+      "source": {
+        "sha256": "16ecfaac82af94d23fc78af4f39a8491897a3b8374bec3f372dee751b19133e3",
+        "paragraph": 114
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_223n_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "16. При первоначальном признании сведений о показателях бухгалтерской (финансовой) отчетности по сегментам данные о показателях по каждому сегменту отчетности раскрываются за отчетный год, исключая данные за предыдущий период.",
+      "style": "Normal",
+      "source": {
+        "sha256": "16ecfaac82af94d23fc78af4f39a8491897a3b8374bec3f372dee751b19133e3",
+        "paragraph": 115
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2020_223n_a_0006_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2020_223n_a_0005",
+    "nextArticleId": ""
+  }
+}

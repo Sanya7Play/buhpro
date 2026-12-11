@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "minfin_order_2016_03_01_15n",
+    "title": "Приказ Минфин №15н",
+    "shortTitle": "Об утверждении дополнительных форм годовой и квартальной бюджетной отчетности об исполнении федерального бюджета и инструкции о порядке их составления и представления",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ДОПОЛНИТЕЛЬНЫХ ФОРМ ГОДОВОЙ И КВАРТАЛЬНОЙ БЮДЖЕТНОЙ ОТЧЕТНОСТИ ОБ ИСПОЛНЕНИИ ФЕДЕРАЛЬНОГО БЮДЖЕТА И ИНСТРУКЦИИ О ПОРЯДКЕ ИХ СОСТАВЛЕНИЯ И ПРЕДСТАВЛЕНИЯ",
+    "currentVersionId": "minfin_order_2016_03_01_15n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2016_03_01_15n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2016_03_01_15n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_03_01_15n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_03_01_15n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

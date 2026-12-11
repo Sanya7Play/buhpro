@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_104",
+    "title": "БМЦ Р-104/2019 «КУРСОВЫЕ РАЗНИЦЫ ПО…»",
+    "shortTitle": "КУРСОВЫЕ РАЗНИЦЫ ПО ИНВЕСТИЦИИ В АРЕНДУ",
+    "fullTitle": "Р-104-Курсовые разницы по инвестиции в аренду",
+    "currentVersionId": "bmc_r_104_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_104_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_104_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

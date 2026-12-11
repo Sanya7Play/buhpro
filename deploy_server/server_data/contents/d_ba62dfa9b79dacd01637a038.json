@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "minfin_order_2008_10_06_106n",
+    "title": "План счетов (Минфин №106н)",
+    "shortTitle": "Об утверждении положений по бухгалтерскому учету",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЙ ПО БУХГАЛТЕРСКОМУ УЧЕТУ",
+    "currentVersionId": "minfin_order_2008_10_06_106n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2008_10_06_106n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2008_10_06_106n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2008_10_06_106n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2008_10_06_106n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

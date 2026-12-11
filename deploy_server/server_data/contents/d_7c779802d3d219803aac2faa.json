@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_29_2020_11_03_is_uchet_29",
+    "title": "Минфин ИС-учет-29",
+    "shortTitle": "Новый порядок учета основных средств",
+    "fullTitle": "Информационное сообщение Минфина РФ от 03.11.2020 N ИС УЧЕТ-29 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_29_2020_11_03_is_uchet_29_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_29_2020_11_03_is_uchet_29_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_29_2020_11_03_is_uchet_29_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

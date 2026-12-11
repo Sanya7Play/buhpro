@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "cbr_methodology_unknown_informaciya_cb_rf_razyasnenie_o_poryad_9aa2a8",
+    "title": "МР «Информация ЦБ РФ Разъяснение о порядке отражения в бухгалтерс…»",
+    "shortTitle": "Информация ЦБ РФ Разъяснение о порядке отражения в бухгалтерском учете кредитными организациями",
+    "fullTitle": "Информация ЦБ РФ Разъяснение о порядке отражения в бухгалтерском учете кредитными организациями",
+    "currentVersionId": "cbr_methodology_unknown_informaciya_cb_rf_razyasnenie_o_poryad_9aa2a8_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_methodology_unknown_informaciya_cb_rf_razyasnenie_o_poryad_9aa2a8_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_methodology_unknown_informaciya_cb_rf_razyasnenie_o_poryad_9aa2a8_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

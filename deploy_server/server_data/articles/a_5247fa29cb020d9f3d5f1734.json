@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002",
+    "documentId": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b",
+    "documentTitle": "МР «Типовые методические рекомендации по планированию, учету и ка…»",
+    "number": "2",
+    "title": "I. Общие положения",
+    "versionId": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "I. Общие положения"
+    },
+    {
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1. Настоящие Типовые методические рекомендации разработаны в соответствии с постановлением Правительства Российской Федерации от 5 августа 1992 г. N 552 и имеют целью обеспечить единообразие принципов планирования, учета и калькулирования себестоимости научно-технической продукции."
+    },
+    {
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "2. Типовые методические рекомендации распространяются на предприятия, являющиеся юридическими лицами по Закону РСФСР \"О предприятиях и предпринимательской деятельности\" и осуществляющие свою деятельность по отрасли \"Наука и научное обслуживание\", независимо от организационно-правовых форм и ведомственной принадлежности <*>. В случае выполнения работ по созданию научно-технической продукции предприятиями других отраслей народного хозяйства, применяются настоящие Типовые методические рекомендации."
+    },
+    {
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "--------------------"
+    },
+    {
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "<*> В дальнейшем именуемые - научные организации."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "I. Общие положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "ab612b5b8560cacbee25d3b3a1264bcccfe731af3b3a5f25887300038e6f1f64",
+        "paragraph": 27
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Настоящие Типовые методические рекомендации разработаны в соответствии с постановлением Правительства Российской Федерации от 5 августа 1992 г. N 552 и имеют целью обеспечить единообразие принципов планирования, учета и калькулирования себестоимости научно-технической продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "ab612b5b8560cacbee25d3b3a1264bcccfe731af3b3a5f25887300038e6f1f64",
+        "paragraph": 28
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Типовые методические рекомендации распространяются на предприятия, являющиеся юридическими лицами по Закону РСФСР \"О предприятиях и предпринимательской деятельности\" и осуществляющие свою деятельность по отрасли \"Наука и научное обслуживание\", независимо от организационно-правовых форм и ведомственной принадлежности <*>. В случае выполнения работ по созданию научно-технической продукции предприятиями других отраслей народного хозяйства, применяются настоящие Типовые методические рекомендации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "ab612b5b8560cacbee25d3b3a1264bcccfe731af3b3a5f25887300038e6f1f64",
+        "paragraph": 29
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "ab612b5b8560cacbee25d3b3a1264bcccfe731af3b3a5f25887300038e6f1f64",
+        "paragraph": 30
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> В дальнейшем именуемые - научные организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "ab612b5b8560cacbee25d3b3a1264bcccfe731af3b3a5f25887300038e6f1f64",
+        "paragraph": 31
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0001",
+    "nextArticleId": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0003"
+  }
+}

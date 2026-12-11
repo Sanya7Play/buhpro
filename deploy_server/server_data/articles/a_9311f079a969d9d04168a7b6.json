@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "minagri_order_2004_12_14_537_a_0001",
+    "documentId": "minagri_order_2004_12_14_537",
+    "documentTitle": "Приказ Минсельхоз №537",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minagri_order_2004_12_14_537_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2004-12-14",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО УЧЕТУ ЗАТРАТ НА ПРОИЗВОДСТВО И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ МАСЛОЖИРОВОЙ ПРОДУКЦИИ"
+    },
+    {
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "В целях совершенствования бухгалтерского учета в агропромышленном комплексе приказываю:"
+    },
+    {
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "утвердить Методические рекомендации по учету затрат на производство и калькулированию себестоимости масложировой продукции (далее - Методические рекомендации) согласно Приложению."
+    },
+    {
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Министр"
+    },
+    {
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "А.В.ГОРДЕЕВ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО УЧЕТУ ЗАТРАТ НА ПРОИЗВОДСТВО И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ МАСЛОЖИРОВОЙ ПРОДУКЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "730b82108583ec3b7537f60270dd3d542150bdff1a116241eb34db9bc5c5ad27",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "В целях совершенствования бухгалтерского учета в агропромышленном комплексе приказываю:",
+      "style": "Normal",
+      "source": {
+        "sha256": "730b82108583ec3b7537f60270dd3d542150bdff1a116241eb34db9bc5c5ad27",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "утвердить Методические рекомендации по учету затрат на производство и калькулированию себестоимости масложировой продукции (далее - Методические рекомендации) согласно Приложению.",
+      "style": "Normal",
+      "source": {
+        "sha256": "730b82108583ec3b7537f60270dd3d542150bdff1a116241eb34db9bc5c5ad27",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Министр",
+      "style": "Normal",
+      "source": {
+        "sha256": "730b82108583ec3b7537f60270dd3d542150bdff1a116241eb34db9bc5c5ad27",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "А.В.ГОРДЕЕВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "730b82108583ec3b7537f60270dd3d542150bdff1a116241eb34db9bc5c5ad27",
+        "paragraph": 13
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_12_14_537_a_0001_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minagri_order_2004_12_14_537_a_0002"
+  }
+}

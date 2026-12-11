@@ -1,0 +1,163 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "17",
+    "title": "Приложение № 16",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 16"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РЕГИСТР-РАСЧЕТ ЦЕНЫ МАТЕРИАЛЬНО-ПРОИЗВОДСТВЕННЫХ ЗАПАСОВ"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "N п/п | Наименование материала | Приход |  | Расход |  | Остаток | \n |  | количество | сумма | количество | сумма | количество | сумма\n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 16",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1648
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕГИСТР-РАСЧЕТ ЦЕНЫ МАТЕРИАЛЬНО-ПРОИЗВОДСТВЕННЫХ ЗАПАСОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1650
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Наименование материала",
+          "Приход",
+          "",
+          "Расход",
+          "",
+          "Остаток",
+          ""
+        ],
+        [
+          "",
+          "",
+          "количество",
+          "сумма",
+          "количество",
+          "сумма",
+          "количество",
+          "сумма"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "N п/п | Наименование материала | Приход |  | Расход |  | Остаток | \n |  | количество | сумма | количество | сумма | количество | сумма\n |  |  |  |  |  |  | \n |  |  |  |  |  |  | \n |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1689
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0017_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0016",
+    "nextArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0018"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "cbr_regulation_2022_11_24_809_p_a_0001",
+    "documentId": "cbr_regulation_2022_11_24_809_p",
+    "documentTitle": "План счетов (ЦБ №809-П)",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "cbr_regulation_2022_11_24_809_p_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2022-11-24",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "О ПЛАНЕ СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ КРЕДИТНЫХ ОРГАНИЗАЦИЙ И ПОРЯДКЕ ЕГО ПРИМЕНЕНИЯ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "О ПЛАНЕ СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ КРЕДИТНЫХ ОРГАНИЗАЦИЙ И ПОРЯДКЕ ЕГО ПРИМЕНЕНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f9b425cf3b13918ebfe91c3ccee4d624d9a6493319044b86e8afd50b72014aeb",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2022_11_24_809_p_a_0001_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "cbr_regulation_2022_11_24_809_p_a_0002"
+  }
+}

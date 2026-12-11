@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "minfin_letter_0127_16_62_ab_a_0006",
+    "documentId": "minfin_letter_0127_16_62_ab",
+    "documentTitle": "Письмо Минфин №АБ",
+    "number": "6",
+    "title": "Приложение № 1",
+    "versionId": "minfin_letter_0127_16_62_ab_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "0127-16-62",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 1"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "НОМЕНКЛАТУРА"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "СТАТЕЙ РАСХОДОВ НА ПОДГОТОВКУ И ОСВОЕНИЕ ПРОИЗВОДСТВА НОВЫХ"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ВИДОВ ПРОДУКЦИИ И НОВЫХ ТЕХНОЛОГИЧЕСКИХ ПРОЦЕССОВ"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2038
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2040
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "СТАТЕЙ РАСХОДОВ НА ПОДГОТОВКУ И ОСВОЕНИЕ ПРОИЗВОДСТВА НОВЫХ",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2041
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ВИДОВ ПРОДУКЦИИ И НОВЫХ ТЕХНОЛОГИЧЕСКИХ ПРОЦЕССОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2042
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2044
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0006_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_letter_0127_16_62_ab_a_0005",
+    "nextArticleId": "minfin_letter_0127_16_62_ab_a_0007"
+  }
+}

@@ -1,0 +1,1680 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "25",
+    "title": "Приложение № 7",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 7"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "МЕТОДИЧЕСКИЕ ПОЛОЖЕНИЯ"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ПО РАЗРАБОТКЕ КОЭФФИЦИЕНТОВ СОРТНОСТИ НА ПИЛОМАТЕРИАЛЫ"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "И ТЕХНОЛОГИЧЕСКУЮ ЩЕПУ"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Особенности процесса лесопиления обусловили необходимость калькулирования себестоимости обезличенных пиломатериалов, т.е. пиломатериалов без подразделения по сортам, толщинам, породам, длинам, ширинам и назначениям. Себестоимость отдельных видов пиломатериалов определяется с помощью условных единиц - коэффициентов сортности. Расчет расходов по коэффициентам сортности дает возможность определить себестоимость пиломатериалов по каждой качественной группе. Сущность определения себестоимости по коэффициентам сортности состоит в следующем."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Каждому сортименту и сорту в зависимости от породы древесины и назначения присваивается коэффициент, который учитывает расходы на его производство исходя из соотношений цен реализации этих сортиментов (сортов)."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Определяется сумма кубокоэффициентов валового выпуска пиломатериалов и пиломатериалов внутризаводского потребления."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Определяется себестоимость одного кубокоэффицнента пиломатериалов валового выпуска."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "По сумме кубокоэффициентов и себестоимости одного кубокоэффициента определяется себестоимость валового и товарного выпуска пиломатериалов, а также пиломатериалов внутризаводского оборота."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Сумма кубокоэффициентов валового выпуска пиломатериалов определяется по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "где , ... - коэффициенты сортности отдельных сортиментов и сортов пиломатериалов;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": ", ... - валовый объем производства отдельных сортиментов и сортов пиломатериалов."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Сумма кубокоэффициентов пиломатериалов внутризаводского оборота равна:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Сумма кубокоэффициентов товарного выпуска пиломатериалов равна:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Себестоимость одного кубокоэффициента определяется по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "где - себестоимость обезличенных пиломатериалов валового выпуска."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Себестоимость пиломатериалов товарного выпуска равна:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Себестоимость отдельных видов пиломатериалов определяется по следующим формулам:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "себестоимость экспортных пиломатериалов ():"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "где - сумма кубокоэффициентов экспортных пиломатериалов;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "себестоимость пиломатериалов внутреннего назначения ():"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "где - сумма кубокоэффициентов пиломатериалов внутреннего назначения;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "себестоимость обрезных пиломатериалов внутреннего назначения ():"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "где - сумма кубокоэффициентов обрезных пиломатериалов внутреннего назначения;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "себестоимость лиственных пиломатериалов внутреннего назначения ():"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "где - сумма кубокоэффициентов лиственных пиломатериалов внутреннего назначения."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Аналогичным образом определяется себестоимость других сортиментов пиломатериалов."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Себестоимость отдельных видов технологической щепы определяется по изложенной выше методике - определяется сумма кубокоэффициентов, себестоимость одного кубокоэффициента, себестоимость отдельных видов щепы."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Себестоимость единицы пиломатериалов (технологической щепы) определяется делением полученной себестоимости на соответствующий выпуск пиломатериалов (технологической щепы)."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Рассмотрим порядок определения коэффициентов сортности пиломатериалов и технологической щепы."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Пиломатериалы. Как отмечалось ранее, коэффициент сортности представляет собой отношение цен реализации отдельных видов продукции. При этом один из видов продукции, имеющий наибольший удельный вес в объеме реализации, принимается в качестве базисного, которому присваивается коэффициент, равный единице. Остальные коэффициенты определяются отношением соответствующих цен сортиментов к цене базисного размера."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "При определении коэффициентов сортности на пиломатериалы в качестве базисного сорторазмера приняты пиломатериалы внутреннего назначения хвойных пород, обрезные, третьего сорта, длиной 4,0 - 6,5 м, шириной 75 - 150 мм, толщиной 25 мм."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Средние коэффициенты обычных пиломатериалов внутреннего назначения определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "где - цена реализации пиломатериалов соответствующего сорта и длины толщиной 25 мм."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "Средние коэффициенты сортности на пиломатериалы для сельхозмашиностроения определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "где - коэффициент сортности на пиломатериалы для сельхозмашиностроения."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "Средние коэффициенты сортности на пиломатериалы для вагоно-, мосто-, обозо-, судо-, автостроения определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "где - коэффициент сортности на пиломатериалы для вагоно-, авто-, судостроения;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "1,15; 1,1 - коэффициенты, учитывающие повышение затрат на пиломатериалы для сельхозмашиностроения и вагоно-, авто-, судостроения соответственно."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Коэффициенты сортности на бруски соответствующего сорта определяются отношением цен реализации толщиной 40 - 75 мм к цене реализации базисного размера пиломатериалов."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Коэффициенты сортности на брусья определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "где - средневзвешенная цена реализации на брусья толщиной 100 - 125 и 150 мм и более."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Коэффициенты на вышечные брусья определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "где - коэффициенты сортности на обрезные брусья;"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "1,15 - коэффициент, учитывающий повышение затрат."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Аналогичным образом определяются коэффициенты сортности на пиломатериалы лиственничные, березовые и мягких лиственных пород."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "Коэффициенты сортности на пиломатериалы твердых лиственных пород определяются из выражения:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "где - цены реализации пиломатериалов твердых лиственных пород соответствующего сорта и длины толщиной 25 мм."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "Экспортные пиломатериалы. При определении коэффициентов сортности на экспортные пиломатериалы оптовые цены реализации делятся на цену реализации пиломатериалов базисного размера внутреннего назначения."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "Экспортные пиломатериалы вырабатываются по трем ГОСТам: ГОСТ 26002-83Э, ГОСТ 9302-83Э, ГОСТ 8486-86."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "Экспортные пиломатериалы ГОСТ 26002-83Э. Экспортные пиломатериалы, вырабатываемые по этому ГОСТу, подразделяются на доски, дилены, багеты и брусья японского стандарта различных сортов и пород."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Коэффициенты сортности на доски определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "где - цена реализации пиломатериалов толщиной 50 мм, шириной 175 мм, длиной 2,7 - 6,3 м соответствующего сорта и породы."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Коэффициенты сортности на дилены определяются из выражения:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "где - цена реализации дилен толщиной 16 - 75 мм, шириной 100 мм и более соответствующего сорта и породы."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Коэффициенты сортности на багеты определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "где - цена реализации багета толщиной 25 мм, длиной 2,7 - 6,3 м и толщиной 16 - 25 мм, длиной 1,5 - 2,4 м соответствующего сорта и породы."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "Коэффициенты сортности на брусья, поставляемые в Японию, определяются по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "где - оптовые цены отправления досок толщиной 100 мм соответствующего сорта и породы,"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "1,3 - коэффициент, учитывающий дополнительные затраты, связанные с прирезкой и подбором продукции."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Экспортные пиломатериалы ГОСТ 9302-83Э. Экспортные пиломатериалы по этому ГОСТу подразделяются на соттомизуру, нормале, кортаме, морали, полуморали, мадриери различных сортов и пород."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "Коэффициент сортности на соттомизуру и нормале определяется по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "где - цена реализации соттомизуры и нормале толщиной 24 мм соответствующей длины, породы и сорта."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "Коэффициенты сортности на кортаме определяются для толщины пиломатериалов 24 мм с учетом удельного веса ширин. Расчет ведется по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "где - цена реализации кортаме соответствующего сорта, длины и породы."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "Коэффициент сортности на морали и полуморали определяется по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "где - цена реализации на полуморали толщиной 48 мм, шириной 76 мм соответствующего сорта и длины."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Коэффициенты сортности на мадриери определяются на основе средневзвешенных оптовых цен по ширинам при толщине 70 мм по формуле:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": ","
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "где - средневзвешенная цена реализации по ширинам при толщине 70 мм соответствующего сорта, длины и породы."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18057
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "МЕТОДИЧЕСКИЕ ПОЛОЖЕНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18059
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО РАЗРАБОТКЕ КОЭФФИЦИЕНТОВ СОРТНОСТИ НА ПИЛОМАТЕРИАЛЫ",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18060
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "И ТЕХНОЛОГИЧЕСКУЮ ЩЕПУ",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18061
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Особенности процесса лесопиления обусловили необходимость калькулирования себестоимости обезличенных пиломатериалов, т.е. пиломатериалов без подразделения по сортам, толщинам, породам, длинам, ширинам и назначениям. Себестоимость отдельных видов пиломатериалов определяется с помощью условных единиц - коэффициентов сортности. Расчет расходов по коэффициентам сортности дает возможность определить себестоимость пиломатериалов по каждой качественной группе. Сущность определения себестоимости по коэффициентам сортности состоит в следующем.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18063
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Каждому сортименту и сорту в зависимости от породы древесины и назначения присваивается коэффициент, который учитывает расходы на его производство исходя из соотношений цен реализации этих сортиментов (сортов).",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18064
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Определяется сумма кубокоэффициентов валового выпуска пиломатериалов и пиломатериалов внутризаводского потребления.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18065
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Определяется себестоимость одного кубокоэффицнента пиломатериалов валового выпуска.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18066
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "По сумме кубокоэффициентов и себестоимости одного кубокоэффициента определяется себестоимость валового и товарного выпуска пиломатериалов, а также пиломатериалов внутризаводского оборота.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18067
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма кубокоэффициентов валового выпуска пиломатериалов определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18068
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18070
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "где , ... - коэффициенты сортности отдельных сортиментов и сортов пиломатериалов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18072
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": ", ... - валовый объем производства отдельных сортиментов и сортов пиломатериалов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18073
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма кубокоэффициентов пиломатериалов внутризаводского оборота равна:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18074
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": ".",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18076
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма кубокоэффициентов товарного выпуска пиломатериалов равна:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18078
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": ".",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18080
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость одного кубокоэффициента определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18082
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18084
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "где - себестоимость обезличенных пиломатериалов валового выпуска.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18086
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость пиломатериалов товарного выпуска равна:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18087
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": ".",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18089
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость отдельных видов пиломатериалов определяется по следующим формулам:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18091
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "себестоимость экспортных пиломатериалов ():",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18092
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18094
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "где - сумма кубокоэффициентов экспортных пиломатериалов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18096
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "себестоимость пиломатериалов внутреннего назначения ():",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18097
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18099
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "где - сумма кубокоэффициентов пиломатериалов внутреннего назначения;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18101
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "себестоимость обрезных пиломатериалов внутреннего назначения ():",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18102
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18104
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "где - сумма кубокоэффициентов обрезных пиломатериалов внутреннего назначения;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18106
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "себестоимость лиственных пиломатериалов внутреннего назначения ():",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18107
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18109
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "где - сумма кубокоэффициентов лиственных пиломатериалов внутреннего назначения.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18111
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналогичным образом определяется себестоимость других сортиментов пиломатериалов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18112
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость отдельных видов технологической щепы определяется по изложенной выше методике - определяется сумма кубокоэффициентов, себестоимость одного кубокоэффициента, себестоимость отдельных видов щепы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18113
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Себестоимость единицы пиломатериалов (технологической щепы) определяется делением полученной себестоимости на соответствующий выпуск пиломатериалов (технологической щепы).",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18114
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Рассмотрим порядок определения коэффициентов сортности пиломатериалов и технологической щепы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18115
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Пиломатериалы. Как отмечалось ранее, коэффициент сортности представляет собой отношение цен реализации отдельных видов продукции. При этом один из видов продукции, имеющий наибольший удельный вес в объеме реализации, принимается в качестве базисного, которому присваивается коэффициент, равный единице. Остальные коэффициенты определяются отношением соответствующих цен сортиментов к цене базисного размера.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18116
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "При определении коэффициентов сортности на пиломатериалы в качестве базисного сорторазмера приняты пиломатериалы внутреннего назначения хвойных пород, обрезные, третьего сорта, длиной 4,0 - 6,5 м, шириной 75 - 150 мм, толщиной 25 мм.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18117
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Средние коэффициенты обычных пиломатериалов внутреннего назначения определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18118
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18120
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации пиломатериалов соответствующего сорта и длины толщиной 25 мм.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18122
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "Средние коэффициенты сортности на пиломатериалы для сельхозмашиностроения определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18123
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18125
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "где - коэффициент сортности на пиломатериалы для сельхозмашиностроения.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18127
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "Средние коэффициенты сортности на пиломатериалы для вагоно-, мосто-, обозо-, судо-, автостроения определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18128
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18130
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "где - коэффициент сортности на пиломатериалы для вагоно-, авто-, судостроения;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18132
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "1,15; 1,1 - коэффициенты, учитывающие повышение затрат на пиломатериалы для сельхозмашиностроения и вагоно-, авто-, судостроения соответственно.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18133
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на бруски соответствующего сорта определяются отношением цен реализации толщиной 40 - 75 мм к цене реализации базисного размера пиломатериалов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18134
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на брусья определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18135
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18137
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "где - средневзвешенная цена реализации на брусья толщиной 100 - 125 и 150 мм и более.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18139
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты на вышечные брусья определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18140
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18142
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "где - коэффициенты сортности на обрезные брусья;",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18144
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "1,15 - коэффициент, учитывающий повышение затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18145
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналогичным образом определяются коэффициенты сортности на пиломатериалы лиственничные, березовые и мягких лиственных пород.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18146
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на пиломатериалы твердых лиственных пород определяются из выражения:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18147
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18149
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цены реализации пиломатериалов твердых лиственных пород соответствующего сорта и длины толщиной 25 мм.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18151
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "Экспортные пиломатериалы. При определении коэффициентов сортности на экспортные пиломатериалы оптовые цены реализации делятся на цену реализации пиломатериалов базисного размера внутреннего назначения.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18153
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "Экспортные пиломатериалы вырабатываются по трем ГОСТам: ГОСТ 26002-83Э, ГОСТ 9302-83Э, ГОСТ 8486-86.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18154
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "Экспортные пиломатериалы ГОСТ 26002-83Э. Экспортные пиломатериалы, вырабатываемые по этому ГОСТу, подразделяются на доски, дилены, багеты и брусья японского стандарта различных сортов и пород.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18155
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на доски определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18156
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18158
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации пиломатериалов толщиной 50 мм, шириной 175 мм, длиной 2,7 - 6,3 м соответствующего сорта и породы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18160
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на дилены определяются из выражения:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18161
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18163
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации дилен толщиной 16 - 75 мм, шириной 100 мм и более соответствующего сорта и породы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18165
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на багеты определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18166
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18168
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации багета толщиной 25 мм, длиной 2,7 - 6,3 м и толщиной 16 - 25 мм, длиной 1,5 - 2,4 м соответствующего сорта и породы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18170
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на брусья, поставляемые в Японию, определяются по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18171
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18173
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "где - оптовые цены отправления досок толщиной 100 мм соответствующего сорта и породы,",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18175
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "1,3 - коэффициент, учитывающий дополнительные затраты, связанные с прирезкой и подбором продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18176
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Экспортные пиломатериалы ГОСТ 9302-83Э. Экспортные пиломатериалы по этому ГОСТу подразделяются на соттомизуру, нормале, кортаме, морали, полуморали, мадриери различных сортов и пород.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18178
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициент сортности на соттомизуру и нормале определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18179
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18181
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации соттомизуры и нормале толщиной 24 мм соответствующей длины, породы и сорта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18183
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на кортаме определяются для толщины пиломатериалов 24 мм с учетом удельного веса ширин. Расчет ведется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18184
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18186
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации кортаме соответствующего сорта, длины и породы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18188
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициент сортности на морали и полуморали определяется по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18189
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18191
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "где - цена реализации на полуморали толщиной 48 мм, шириной 76 мм соответствующего сорта и длины.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18193
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Коэффициенты сортности на мадриери определяются на основе средневзвешенных оптовых цен по ширинам при толщине 70 мм по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18194
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18196
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "где - средневзвешенная цена реализации по ширинам при толщине 70 мм соответствующего сорта, длины и породы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 18198
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0025_b_00092",
+      "order": 92
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0024",
+    "nextArticleId": ""
+  }
+}

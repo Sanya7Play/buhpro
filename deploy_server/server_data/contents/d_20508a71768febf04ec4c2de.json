@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_178",
+    "title": "БМЦ Р-178/2025 «Бухгалтерская (финансовая)…»",
+    "shortTitle": "Бухгалтерская (финансовая) отчетность",
+    "fullTitle": "Р-178-Прибыль от продаж",
+    "currentVersionId": "bmc_r_178_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_178_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_178_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

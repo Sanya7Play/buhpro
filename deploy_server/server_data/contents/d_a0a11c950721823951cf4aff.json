@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_58",
+    "title": "БМЦ Р-58/2015 «ОЦЕНКА ПО РЫНОЧНОЙ СТОИМОСТИ…»",
+    "shortTitle": "ОЦЕНКА ПО РЫНОЧНОЙ СТОИМОСТИ КРУПНОГО ПАКЕТА АКЦИЙ",
+    "fullTitle": "Р-58-КпР Оценка по рынку акций дочерней компании",
+    "currentVersionId": "bmc_r_58_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_58_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_58_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

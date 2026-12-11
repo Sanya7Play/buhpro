@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_2011_03_25_33n",
+    "title": "Приказ Минфин №33н",
+    "shortTitle": "Бухгалтерская отчетность бюджетных и автономных учреждений",
+    "fullTitle": "Об утверждении Инструкции о порядке составления, представления годовой, квартальной бухгалтерской отчетности государственных (муниципальных) бюджетных и автономных учреждений",
+    "currentVersionId": "minfin_order_2011_03_25_33n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2011_03_25_33n_ch_reparsed",
+      "type": "chapter",
+      "title": "Приказ, инструкция и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2011_03_25_33n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Основной текст приказа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_03_25_33n_pdf_instruction_general",
+          "type": "article",
+          "number": "2",
+          "title": "Инструкция. I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_03_25_33n_pdf_instruction_ii",
+          "type": "article",
+          "number": "3",
+          "title": "II. Порядок составления бухгалтерской отчетности",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_03_25_33n_pdf_instruction_iii",
+          "type": "article",
+          "number": "4",
+          "title": "III. Особенности формирования бухгалтерской отчетности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_03_25_33n_pdf_appendix_1",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение №1. Формы бухгалтерской отчетности",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_03_25_33n_pdf_appendix_2",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение №2",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

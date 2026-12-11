@@ -1,0 +1,368 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "16",
+    "title": "Приложение № 15",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 15"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Форма N 6-ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "К извещению N _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ВЕДОМОСТЬ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "заправки самолетов авиаотряда N _____________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "с ______________ по _____________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": ".1818181818181.3636363636363.5454545454545.7272727272725.9090909090905.090909090909.272727272727.454545454545.636363636363.818181818181.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "N требования | Самолет | Плотность, кг/дм3 | Количество, кг | Наименование горюче-смазочных материалов |  |  |  |  |  | \n |  |  |  |  |  |  |  |  |  | \n | тип | N |  |  | масса, кг |  |  |  |  | \n |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "ИТОГО:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Номенклатурный N"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Цена"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Порядковый N записи"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Начальник склада (кладовщик)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Стоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Всего по ведомости ______________________ к оплате ________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Сумма к оплате ____________________________________________________________"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 15",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3821
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма N 6-ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3823
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "К извещению N _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3825
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ВЕДОМОСТЬ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3827
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "заправки самолетов авиаотряда N _____________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3828
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "с ______________ по _____________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3829
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": ".1818181818181.3636363636363.5454545454545.7272727272725.9090909090905.090909090909.272727272727.454545454545.636363636363.818181818181.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3830
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N требования",
+          "Самолет",
+          "Плотность, кг/дм3",
+          "Количество, кг",
+          "Наименование горюче-смазочных материалов",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "тип",
+          "N",
+          "",
+          "",
+          "масса, кг",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 11,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N требования | Самолет | Плотность, кг/дм3 | Количество, кг | Наименование горюче-смазочных материалов |  |  |  |  |  | \n |  |  |  |  |  |  |  |  |  | \n | тип | N |  |  | масса, кг |  |  |  |  | \n |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3905
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "ИТОГО:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3908
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Номенклатурный N",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3910
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Цена",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3911
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Порядковый N записи",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3912
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Начальник склада (кладовщик)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3913
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3914
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего по ведомости ______________________ к оплате ________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3915
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма к оплате ____________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3916
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016_b_00016",
+      "order": 16
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0017"
+  }
+}

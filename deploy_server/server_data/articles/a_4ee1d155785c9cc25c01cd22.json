@@ -1,0 +1,150 @@
+{
+  "article": {
+    "id": "cbr_instruction_2025_10_10_7206_u_a_0003",
+    "documentId": "cbr_instruction_2025_10_10_7206_u",
+    "documentTitle": "Указание ЦБ №7206-У",
+    "number": "3",
+    "title": "Глава 2. Отражение на счетах бухгалтерского учета доходов",
+    "versionId": "cbr_instruction_2025_10_10_7206_u_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2025-10-10",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 2. Отражение на счетах бухгалтерского учета доходов"
+    },
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "2.1. В целях настоящего Указания к доходам организация должна относить, в том числе:"
+    },
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "2.1.1. Увеличение стоимости активов организации, приводящее к увеличению собственных средств (капитала) организации, в одной из следующих форм:"
+    },
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "поступление активов, за исключением поступлений, указанных в пункте 2.3 настоящего Указания;"
+    },
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "переоценка стоимости активов (за исключением переоценки основных средств, нематериальных активов, финансовых активов, оцениваемых по справедливой стоимости через прочий совокупный доход, а также переоценки требований организации к работнику по выплате вознаграждений по окончании трудовой деятельности, относимых на увеличение добавочного капитала организации);"
+    },
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "уменьшение резервов под обесценение;"
+    },
+    {
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "уменьшение резервов - оценочных обязательств;"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 2. Отражение на счетах бухгалтерского учета доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 54
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "2.1. В целях настоящего Указания к доходам организация должна относить, в том числе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 56
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "2.1.1. Увеличение стоимости активов организации, приводящее к увеличению собственных средств (капитала) организации, в одной из следующих форм:",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 57
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "поступление активов, за исключением поступлений, указанных в пункте 2.3 настоящего Указания;",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 58
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "переоценка стоимости активов (за исключением переоценки основных средств, нематериальных активов, финансовых активов, оцениваемых по справедливой стоимости через прочий совокупный доход, а также переоценки требований организации к работнику по выплате вознаграждений по окончании трудовой деятельности, относимых на увеличение добавочного капитала организации);",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 59
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "уменьшение резервов под обесценение;",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 60
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "уменьшение резервов - оценочных обязательств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "6721998dcf1bba16ccd5fbcfba1acc7de4634d9c58423bb11310d44b3cce4282",
+        "paragraph": 61
+      },
+      "numberingPrefix": "",
+      "id": "cbr_instruction_2025_10_10_7206_u_a_0003_b_00007",
+      "order": 7
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "cbr_instruction_2025_10_10_7206_u_a_0002",
+    "nextArticleId": "cbr_instruction_2025_10_10_7206_u_a_0004"
+  }
+}

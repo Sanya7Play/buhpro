@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "cbr_regulation_2024_05_21_838_p_a_0001",
+    "documentId": "cbr_regulation_2024_05_21_838_p",
+    "documentTitle": "Положение ЦБ №838-П",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "cbr_regulation_2024_05_21_838_p_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2024-05-21",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_regulation_2024_05_21_838_p_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "О ПОРЯДКЕ ОТРАЖЕНИЯ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА НЕГОСУДАРСТВЕННЫМИ ПЕНСИОННЫМИ ФОНДАМИ ДОГОВОРОВ ДОЛГОСРОЧНЫХ СБЕРЕЖЕНИЙ"
+    },
+    {
+      "id": "cbr_regulation_2024_05_21_838_p_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "(в ред. Указания Банка России от 16.06.2025 N 7075-У)"
+    },
+    {
+      "id": "cbr_regulation_2024_05_21_838_p_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Настоящее Положение на основании части 6 статьи 21 Федерального закона от 6 декабря 2011 года N 402-ФЗ \"О бухгалтерском учете\" устанавливает порядок отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров долгосрочных сбережений."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "О ПОРЯДКЕ ОТРАЖЕНИЯ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА НЕГОСУДАРСТВЕННЫМИ ПЕНСИОННЫМИ ФОНДАМИ ДОГОВОРОВ ДОЛГОСРОЧНЫХ СБЕРЕЖЕНИЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d33519ed82f9fb014d0b7ebd266a40de40f1999bc00f6ce7744210afed5e6e9b",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2024_05_21_838_p_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Указания Банка России от 16.06.2025 N 7075-У)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d33519ed82f9fb014d0b7ebd266a40de40f1999bc00f6ce7744210afed5e6e9b",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2024_05_21_838_p_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Настоящее Положение на основании части 6 статьи 21 Федерального закона от 6 декабря 2011 года N 402-ФЗ \"О бухгалтерском учете\" устанавливает порядок отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров долгосрочных сбережений.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d33519ed82f9fb014d0b7ebd266a40de40f1999bc00f6ce7744210afed5e6e9b",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2024_05_21_838_p_a_0001_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "cbr_regulation_2024_05_21_838_p_a_0002"
+  }
+}

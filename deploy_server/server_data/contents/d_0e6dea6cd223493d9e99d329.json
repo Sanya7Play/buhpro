@@ -1,0 +1,107 @@
+{
+  "document": {
+    "id": "minfin_order_2016_12_31_257n",
+    "title": "Приказ Минфин №257н",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"основные средства\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"ОСНОВНЫЕ СРЕДСТВА\"",
+    "currentVersionId": "minfin_order_2016_12_31_257n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2016_12_31_257n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Признание (принятие к бухгалтерскому учету) объектов основных средств",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Оценка объектов основных средств при их признании (принятию к бухгалтерскому учету)",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Последующая оценка объектов основных средств",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Амортизация объекта основных средств",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Обесценение объекта основных средств",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "VIII. Прекращение признания (выбытие с бухгалтерского учета) объекта основных средств",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "IX. Раскрытие информации об основных средствах (результатах операций с ними) в бухгалтерской (финансовой) отчетности",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_257n_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "X. Переходные положения Стандарта при его первом применении.",
+          "order": 11,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

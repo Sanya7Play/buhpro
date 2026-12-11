@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_145",
+    "title": "БМЦ Р-145/2022 «ИСПОЛЬЗОВАНИЕ ДАННЫХ МСФО…»",
+    "shortTitle": "ИСПОЛЬЗОВАНИЕ ДАННЫХ МСФО ПРИ ПЕРЕХОДЕ НА ФСБУ",
+    "fullTitle": "Р-145-Переход на ФСБУ при наличии данных по МСФО с изменениями от дек2023",
+    "currentVersionId": "bmc_r_145_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_145_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_145_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

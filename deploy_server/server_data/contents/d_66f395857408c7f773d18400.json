@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "informatsionnoe_soobshchenie_is_1_17_11_2014_2014_11_17",
+    "title": "Минфин ИС-учет-1",
+    "shortTitle": "Уточнен перечень экономических субъектов, которые вправе вести упрощенный учет",
+    "fullTitle": "Informatsionnoe soobshchenie IS-1 17.11.2014",
+    "currentVersionId": "informatsionnoe_soobshchenie_is_1_17_11_2014_2014_11_17_v1"
+  },
+  "contents": [
+    {
+      "id": "informatsionnoe_soobshchenie_is_1_17_11_2014_2014_11_17_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "informatsionnoe_soobshchenie_is_1_17_11_2014_2014_11_17_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

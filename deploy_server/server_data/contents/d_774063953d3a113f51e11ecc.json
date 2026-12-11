@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_53",
+    "title": "БМЦ Р-53/2014 «ПРЕДВАРИТЕЛЬНЫЕ ЗАТРАТЫ НА…»",
+    "shortTitle": "ПРЕДВАРИТЕЛЬНЫЕ ЗАТРАТЫ НА РАЗРАБОТКУ ОБЩЕРАСПОСТРАНЕННЫХ ПОЛЕЗНЫХ ИСКОПАЕМЫХ",
+    "fullTitle": "Р-53 2014-ОК Нефтегаз Предварительные затраты на разработку ОПИ",
+    "currentVersionId": "bmc_r_53_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_53_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_53_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

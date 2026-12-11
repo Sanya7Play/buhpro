@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_2025_56n",
+    "title": "ФСБУ 9/2025 «Доходы»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета фсбу 9/2025 \"доходы\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ФСБУ 9/2025 \"ДОХОДЫ\"",
+    "currentVersionId": "minfin_order_2025_56n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2025_56n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2025_56n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2025_56n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2025_56n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Выручка",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2025_56n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Доходы, отличные от выручки",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2025_56n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Раскрытие информации",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2025_56n_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "V. Изменение учетной политики",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

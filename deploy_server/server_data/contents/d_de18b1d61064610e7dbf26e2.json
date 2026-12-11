@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_86",
+    "title": "БМЦ Р-86/2017 «ДОЛГОСРОЧНАЯ РУДА И СЫРЬЕ»",
+    "shortTitle": "ДОЛГОСРОЧНАЯ РУДА И СЫРЬЕ",
+    "fullTitle": "Р-86-2017 ОК ГДП Рекомендация Долгосрочная руда и сырье",
+    "currentVersionId": "bmc_r_86_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_86_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_86_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

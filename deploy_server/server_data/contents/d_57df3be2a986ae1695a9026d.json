@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_84",
+    "title": "БМЦ Р-84/2017 «ПЕРЕКЛАССИФИКАЦИЯ ОС В…»",
+    "shortTitle": "ПЕРЕКЛАССИФИКАЦИЯ ОСНОВНЫХ СРЕДСТВ В АКТИВЫ ДЛЯ ПРОДАЖИ",
+    "fullTitle": "Р-84-2017 КпР Активы для продажи",
+    "currentVersionId": "bmc_r_84_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_84_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_84_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

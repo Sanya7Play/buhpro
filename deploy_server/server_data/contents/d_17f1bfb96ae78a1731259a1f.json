@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_51",
+    "title": "БМЦ Р-51/2014 «ЗАТРАТЫ НА КАПИТАЛЬНЫЙ…»",
+    "shortTitle": "ЗАТРАТЫ НА КАПИТАЛЬНЫЙ РЕМОНТ ОСНОВНЫХ СРЕДСТВ",
+    "fullTitle": "Р-51 2014-ОК Маш Затраты на капитальный ремонт основных средств",
+    "currentVersionId": "bmc_r_51_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_51_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_51_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

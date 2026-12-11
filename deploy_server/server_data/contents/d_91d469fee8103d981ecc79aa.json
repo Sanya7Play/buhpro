@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "uchet_os_arendy_i_nma_2020_09_17",
+    "title": "Учёт ОС, аренды и НМА",
+    "shortTitle": "учет ОС, аренды и НМА",
+    "fullTitle": "id290224-tema2ch1-uchet osnovnyh sredstv arendynematerialny aktivov",
+    "currentVersionId": "uchet_os_arendy_i_nma_2020_09_17_v1"
+  },
+  "contents": [
+    {
+      "id": "uchet_os_arendy_i_nma_2020_09_17_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "uchet_os_arendy_i_nma_2020_09_17_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "minfin_order_2008_04_29_48n_a_0001",
+    "documentId": "minfin_order_2008_04_29_48n",
+    "documentTitle": "Приказ Минфин №48н",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_order_2008_04_29_48n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2008-04-29",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2008_04_29_48n_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИНФОРМАЦИЯ О СВЯЗАННЫХ СТОРОНАХ\" (ПБУ 11/2008)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИНФОРМАЦИЯ О СВЯЗАННЫХ СТОРОНАХ\" (ПБУ 11/2008)",
+      "style": "Normal",
+      "source": {
+        "sha256": "520d3d20fb3827f0f518fae64b7f8f3d07e5874bfab4cd398ae5744e38e4036d",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2008_04_29_48n_a_0001_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_order_2008_04_29_48n_a_0002"
+  }
+}

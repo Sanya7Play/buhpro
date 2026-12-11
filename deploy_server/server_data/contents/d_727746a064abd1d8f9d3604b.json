@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "novoe_v_bukhgalterskom_zakonodatelstve_fakty_i",
+    "title": "Минфин ИС-учет-57",
+    "shortTitle": "Кредитные потребительские,",
+    "fullTitle": "Novoe v bukhgalterskom zakonodatelstve fakty i kommentarii",
+    "currentVersionId": "novoe_v_bukhgalterskom_zakonodatelstve_fakty_i_v1"
+  },
+  "contents": [
+    {
+      "id": "novoe_v_bukhgalterskom_zakonodatelstve_fakty_i_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "novoe_v_bukhgalterskom_zakonodatelstve_fakty_i_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

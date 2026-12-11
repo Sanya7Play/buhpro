@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_83",
+    "title": "БМЦ Р-83/2017 «ПЛОДОВЫЕ МНОГОЛЕТНИЕ…»",
+    "shortTitle": "ПЛОДОВЫЕ МНОГОЛЕТНИЕ НАСАЖДЕНИЯ, ПОЛЕЗАЩИТНЫЕ ЛЕСНЫЕ ПОЛОСЫ, КОРЕННОЕ УЛУЧШЕНИЕ ЗЕМЕЛЬ",
+    "fullTitle": "Р-83-2017 ОК Сельхоз Многолетние насаждения",
+    "currentVersionId": "bmc_r_83_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_83_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_83_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

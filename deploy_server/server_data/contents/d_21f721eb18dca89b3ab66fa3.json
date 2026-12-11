@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2019_10_29_02_06_0784753",
+    "title": "Письмо Минфин №02-06-0784753",
+    "shortTitle": "О Методических указаниях по первому применению",
+    "fullTitle": "О Методических указаниях по первому применению",
+    "currentVersionId": "minfin_letter_2019_10_29_02_06_0784753_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2019_10_29_02_06_0784753_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2019_10_29_02_06_0784753_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2019_10_29_02_06_0784753_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

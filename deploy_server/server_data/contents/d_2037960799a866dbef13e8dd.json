@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_92",
+    "title": "БМЦ Р-92/2018 «ПРАВО ПОЛЬЗОВАНИЯ АКТИВОМ»",
+    "shortTitle": "ПРАВО ПОЛЬЗОВАНИЯ АКТИВОМ",
+    "fullTitle": "Р-92-2018 КпР ППА",
+    "currentVersionId": "bmc_r_92_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_92_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_92_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_6",
+    "title": "БМЦ Р-6/2009 «ИЗМЕНЕНИЕ СРОКА ПОЛЕЗНОГО…»",
+    "shortTitle": "ИЗМЕНЕНИЕ СРОКА ПОЛЕЗНОГО ИСПОЛЬЗОВАНИЯ ОСНОВНЫХ СРЕДСТВ В ТЕЧЕНИЕ ЭКСПЛУАТАЦИИ",
+    "fullTitle": "Р-6 2009-КпР",
+    "currentVersionId": "bmc_r_6_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_6_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_6_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

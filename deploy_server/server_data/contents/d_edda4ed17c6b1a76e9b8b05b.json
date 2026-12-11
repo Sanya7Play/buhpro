@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_order_1998_11_25_56n",
+    "title": "Приказ Минфин №56н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"события после отчетной даты\" (пбу 7/98)",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"СОБЫТИЯ ПОСЛЕ ОТЧЕТНОЙ ДАТЫ\" (ПБУ 7/98)",
+    "currentVersionId": "minfin_order_1998_11_25_56n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_1998_11_25_56n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_1998_11_25_56n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_11_25_56n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

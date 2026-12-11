@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0453",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "368.",
+    "title": "Статья 368. Налоговый период",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "368."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0453_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 368. Налоговый период"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0453_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Налоговым периодом признается календарный месяц."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 368. Налоговый период",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17440
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0453_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Налоговым периодом признается календарный месяц.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17441
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0453_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0452",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0454"
+  }
+}

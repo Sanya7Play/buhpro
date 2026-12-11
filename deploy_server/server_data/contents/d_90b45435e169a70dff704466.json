@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "other_instruction_2025_06_30_7115",
+    "title": "Указание №7115",
+    "shortTitle": "У",
+    "fullTitle": "У",
+    "currentVersionId": "other_instruction_2025_06_30_7115_v1"
+  },
+  "contents": [
+    {
+      "id": "other_instruction_2025_06_30_7115_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Отражение на счетах бухгалтерского учета долговых обязательств при первоначальном признании",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Отражение на счетах бухгалтерского учета затрат по заимствованиям, связанных с долговыми обязательствами",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Отражение на счетах бухгалтерского учета долговых обязательств, оцениваемых по амортизированной стоимости, после первоначального признания",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Отражение на счетах бухгалтерского учета долговых обязательств, оцениваемых по справедливой стоимости через прибыль или убыток, после первоначального признания",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Глава 6. Отражение на счетах бухгалтерского учета прекращения признания долговых обязательств",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_instruction_2025_06_30_7115_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Глава 7. Заключительные положения",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

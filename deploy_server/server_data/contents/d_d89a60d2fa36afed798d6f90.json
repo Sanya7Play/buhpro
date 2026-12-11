@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_8",
+    "title": "БМЦ Р-8/2010 «ФИНАНСОВЫЕ ВЛОЖЕНИЯ…»",
+    "shortTitle": "ФИНАНСОВЫЕ ВЛОЖЕНИЯ , ОПЛАЧЕННЫЕ НЕДЕНЕЖНЫМИ СРЕДСТВАМИ",
+    "fullTitle": "Р-8 2010-КпР",
+    "currentVersionId": "bmc_r_8_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_8_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_8_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

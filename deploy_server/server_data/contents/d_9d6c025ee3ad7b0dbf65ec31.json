@@ -1,0 +1,115 @@
+{
+  "document": {
+    "id": "minfin_order_1998_12_21_64n",
+    "title": "План счетов (Минфин №64н)",
+    "shortTitle": "О типовых рекомендациях по организации бухгалтерского учета для субъектов малого предпринимательства",
+    "fullTitle": "О ТИПОВЫХ РЕКОМЕНДАЦИЯХ ПО ОРГАНИЗАЦИИ БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ СУБЪЕКТОВ МАЛОГО ПРЕДПРИНИМАТЕЛЬСТВА",
+    "currentVersionId": "minfin_order_1998_12_21_64n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_1998_12_21_64n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 3",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 4",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 5",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 6",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 7",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 8",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 9",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 10",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1998_12_21_64n_a_0012",
+          "type": "article",
+          "number": "12",
+          "title": "Приложение № 11",
+          "order": 12,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

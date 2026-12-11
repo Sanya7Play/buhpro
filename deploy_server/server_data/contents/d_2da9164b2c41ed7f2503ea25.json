@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_21_2019_12_25_is_uchet_21",
+    "title": "Минфин ИС-учет-21",
+    "shortTitle": "В соответствии с Федеральным законом \"О бухгалтерском учете\" <1> ФНС России утвердила:",
+    "fullTitle": "Информационное сообщение Минфина РФ от 25.12.2019 N ИС УЧЕТ-21 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_21_2019_12_25_is_uchet_21_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_21_2019_12_25_is_uchet_21_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_21_2019_12_25_is_uchet_21_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

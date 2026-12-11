@@ -1,0 +1,132 @@
+{
+  "groups": [
+    {
+      "id": "new_documents",
+      "title": "Новые документы",
+      "icon": "clock",
+      "description": "Документы с наиболее поздней датой в исходных файлах",
+      "items": [
+        {
+          "documentId": "other_other_2026_04_29_pismo_minfina_rossii_ot_29_04_2026_n_0_bc1ca5",
+          "documentTitle": "Pismo Minfina Rossii ot 29.04.2026 N 02-07-08 36315",
+          "articleId": "other_other_2026_04_29_pismo_minfina_rossii_ot_29_04_2026_n_0_bc1ca5_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_is_uchet_64_2026_04_13_is_uchet_64",
+          "documentTitle": "Минфин ИС-учет-64",
+          "articleId": "minfin_is_uchet_64_2026_04_13_is_uchet_64_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_order_2026_03_17_29n",
+          "documentTitle": "Приказ Минфин №29н",
+          "articleId": "minfin_order_2026_03_17_29n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_is_uchet_63_2026_02_24_is_uchet_63",
+          "documentTitle": "Минфин ИС-учет-63",
+          "articleId": "minfin_is_uchet_63_2026_02_24_is_uchet_63_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_is_uchet_62_2026_02_24_is_uchet_62",
+          "documentTitle": "Минфин ИС-учет-62",
+          "articleId": "minfin_is_uchet_62_2026_02_24_is_uchet_62_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_order_2025_12_25_193n",
+          "documentTitle": "СГС «План счетов бюджетного учета»",
+          "articleId": "minfin_order_2025_12_25_193n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_letter_2025_12_22_02_07_09_124784",
+          "documentTitle": "СГС «План счетов бюджетного учета»",
+          "articleId": "minfin_letter_2025_12_22_02_07_09_124784_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_letter_2025_12_22_02_07_09_124784_d5b17a",
+          "documentTitle": "СГС «План счетов бюджетного учета»",
+          "articleId": "minfin_letter_2025_12_22_02_07_09_124784_d5b17a_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "17_dekabrya_2025_g_n_is_uchet_61",
+          "documentTitle": "Минфин ИС-учет-61",
+          "articleId": "17_dekabrya_2025_g_n_is_uchet_61_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_letter_2025_12_01_02_06_06_116334",
+          "documentTitle": "Письмо Минфин №02-06-06_116334",
+          "articleId": "minfin_letter_2025_12_01_02_06_06_116334_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "cbr_instruction_2025_10_10_7210_u",
+          "documentTitle": "Указание ЦБ №7210-У",
+          "articleId": "cbr_instruction_2025_10_10_7210_u_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        }
+      ]
+    },
+    {
+      "id": "key_standards",
+      "title": "Основные стандарты",
+      "icon": "book",
+      "description": "Планы счетов и стандарты отчетности из первой загрузки",
+      "items": [
+        {
+          "documentId": "minfin_order_2024_179n",
+          "documentTitle": "СГС «Бюджетная отчетность»",
+          "articleId": "minfin_order_2024_179n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_order_2024_180n",
+          "documentTitle": "СГС «Отчетность БУ и АУ»",
+          "articleId": "minfin_order_2024_180n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_order_2024_132n",
+          "documentTitle": "СГС «План счетов бюджетного учета»",
+          "articleId": "minfin_order_2024_132n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_order_2024_121n",
+          "documentTitle": "СГС «Единый план счетов»",
+          "articleId": "minfin_order_2024_121n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        },
+        {
+          "documentId": "minfin_order_unknown_133n",
+          "documentTitle": "СГС «План счетов БУ и АУ»",
+          "articleId": "minfin_order_unknown_133n_a_0001",
+          "articleNumber": "1",
+          "articleTitle": "Текст документа"
+        }
+      ]
+    }
+  ]
+}

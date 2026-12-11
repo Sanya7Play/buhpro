@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_94",
+    "title": "БМЦ Р-94/2018 «НАЛОГ НА ДОПОЛНИТЕЛЬНЫЙ ДОХОД»",
+    "shortTitle": "НАЛОГ НА ДОПОЛНИТЕЛЬНЫЙ ДОХОД",
+    "fullTitle": "Р-94-2018 ОК Нефтегаз Налог на дополнительный доход",
+    "currentVersionId": "bmc_r_94_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_94_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_94_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

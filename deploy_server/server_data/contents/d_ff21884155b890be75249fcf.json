@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2020_11_30_02_07_07104383",
+    "title": "СГС «Финансовые инструменты»",
+    "shortTitle": "Финансовые инструменты",
+    "fullTitle": "Финансовые инструменты",
+    "currentVersionId": "minfin_letter_2020_11_30_02_07_07104383_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2020_11_30_02_07_07104383_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2020_11_30_02_07_07104383_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2020_11_30_02_07_07104383_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

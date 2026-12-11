@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "bmc_r_23",
+    "title": "БМЦ Р-23/2011 «ОЦЕНОЧНЫЕ ОБЯЗАТЕЛЬСТВА ПО…»",
+    "shortTitle": "ОЦЕНОЧНЫЕ ОБЯЗАТЕЛЬСТВА ПО РАСЧЕТАМ С РАБОТНИКАМИ",
+    "fullTitle": "Р-23 2011-КпР",
+    "currentVersionId": "bmc_r_23_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_23_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_23_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_23_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_23_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Денежная оценка оценочных обязательств по оплате отпусков работников",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_23_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Оценочные обязательства по оплате вознаграждений по итогам работы за год",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_23_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Определение величины расходов отчетного периода",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_23_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Расчет величины обязательств по оплате отпусков работников и вознаграждений по итогам года на промежуточные отчетные даты",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_23_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Порядок бухгалтерских записей",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

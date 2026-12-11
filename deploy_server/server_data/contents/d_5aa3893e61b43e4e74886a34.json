@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_52_2024_10_10_is_uchet_52",
+    "title": "Минфин ИС-учет-52",
+    "shortTitle": "Обязанность организаций с государственным участием представлять консолидированную финансовую отчетность",
+    "fullTitle": "Информационное сообщение Минфина РФ от 10.10.2024 N ИС УЧЕТ-52 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_52_2024_10_10_is_uchet_52_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_52_2024_10_10_is_uchet_52_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_52_2024_10_10_is_uchet_52_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

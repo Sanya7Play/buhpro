@@ -1,0 +1,253 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "9",
+    "title": "Приложение № 8",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 8"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "АКТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "на остаток ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "в резервуаре N __________ склада ГСМ __________ ОАО"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "от ________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ".7142857142858.4285714285716.1428571428573.857142857143.571428571429.285714285715.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Наименование ГСМ | Высота налива | Плотность, г/см3 | Температура, °C | Фактическое наличие ГСМ | Дата оформления и номер паспорта на ГСМ | \n | см |  |  | л | кг | \n |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Председатель комиссии ___________________ _______________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "(подпись) (фамилия, И., О.)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Члены комиссии: ___________________ _______________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "(подпись) (фамилия, И., О.)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 8",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3146
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "АКТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3148
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "на остаток ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3149
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "в резервуаре N __________ склада ГСМ __________ ОАО",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3150
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "от ________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3151
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ".7142857142858.4285714285716.1428571428573.857142857143.571428571429.285714285715.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3152
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование ГСМ",
+          "Высота налива",
+          "Плотность, г/см3",
+          "Температура, °C",
+          "Фактическое наличие ГСМ",
+          "Дата оформления и номер паспорта на ГСМ",
+          ""
+        ],
+        [
+          "",
+          "см",
+          "",
+          "",
+          "л",
+          "кг",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 7,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование ГСМ | Высота налива | Плотность, г/см3 | Температура, °C | Фактическое наличие ГСМ | Дата оформления и номер паспорта на ГСМ | \n | см |  |  | л | кг | \n |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3192
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Председатель комиссии ___________________ _______________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3195
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (фамилия, И., О.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3196
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Члены комиссии: ___________________ _______________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3198
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (фамилия, И., О.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3199
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0009_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0008",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0010"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_ii_be3761",
+    "title": "II",
+    "shortTitle": "II",
+    "fullTitle": "II",
+    "currentVersionId": "other_other_unknown_ii_be3761_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_ii_be3761_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_ii_be3761_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "II. Финансовые активы",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

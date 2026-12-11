@@ -1,0 +1,258 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001",
+    "documentId": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c",
+    "documentTitle": "МР «Банка России по отражению на счетах бухгалтерского учета него…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "30 сентября 2024 г. N 15-МР"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "БАНКА РОССИИ ПО ОТРАЖЕНИЮ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "НЕГОСУДАРСТВЕННЫМИ ПЕНСИОННЫМИ ФОНДАМИ ДОГОВОРОВ"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "ОБ ОБЯЗАТЕЛЬНОМ ПЕНСИОННОМ СТРАХОВАНИИ, ДОГОВОРОВ"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "НЕГОСУДАРСТВЕННОГО ПЕНСИОННОГО ОБЕСПЕЧЕНИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "И ДОГОВОРОВ ДОЛГОСРОЧНЫХ СБЕРЕЖЕНИЙ"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Настоящие Методические рекомендации Банка России разработаны в целях обеспечения единства подходов по отражению на счетах бухгалтерского учета негосударственными пенсионными фондами (далее - фонд) договоров об обязательном пенсионном страховании (далее - ОПС), порядок отражения на счетах бухгалтерского учета которых установлен Положением Банка России от 23 сентября 2021 года N 773-П \"О порядке отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров об обязательном пенсионном страховании\" (далее - Положение Банка России N 773-П), договоров негосударственного пенсионного обеспечения (далее - НПО), порядок отражения на счетах бухгалтерского учета которых установлен Положением Банка России от 23 сентября 2021 года N 776-П \"О порядке отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров негосударственного пенсионного обеспечения\" (далее - Положение Банка России N 776-П), и договоров долгосрочных сбережений (далее - ДС), порядок отражения на счетах бухгалтерского учета которых установлен Положением Банка России от 21 мая 2024 года N 838-П \"О порядке отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров долгосрочных сбережений\" (далее - Положение Банка России N 838-П)."
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Термины и определения применяются в настоящих Методических рекомендациях Банка России в значениях, определенных в законодательных актах Российской Федерации и нормативных актах Банка России."
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Примеры, приведенные в настоящих Методических рекомендациях Банка России, являются условными."
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Настоящие Методические рекомендации Банка России подлежат опубликованию в \"Вестнике Банка России\", размещению на официальном сайте Банка России в информационно-телекоммуникационной сети \"Интернет\" и применяются с 1 января 2025 года."
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Заместитель Председателя Банка России"
+    },
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "А.В.КРУЖАЛОВ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "30 сентября 2024 г. N 15-МР",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "БАНКА РОССИИ ПО ОТРАЖЕНИЮ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "НЕГОСУДАРСТВЕННЫМИ ПЕНСИОННЫМИ ФОНДАМИ ДОГОВОРОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "ОБ ОБЯЗАТЕЛЬНОМ ПЕНСИОННОМ СТРАХОВАНИИ, ДОГОВОРОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "НЕГОСУДАРСТВЕННОГО ПЕНСИОННОГО ОБЕСПЕЧЕНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "И ДОГОВОРОВ ДОЛГОСРОЧНЫХ СБЕРЕЖЕНИЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Настоящие Методические рекомендации Банка России разработаны в целях обеспечения единства подходов по отражению на счетах бухгалтерского учета негосударственными пенсионными фондами (далее - фонд) договоров об обязательном пенсионном страховании (далее - ОПС), порядок отражения на счетах бухгалтерского учета которых установлен Положением Банка России от 23 сентября 2021 года N 773-П \"О порядке отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров об обязательном пенсионном страховании\" (далее - Положение Банка России N 773-П), договоров негосударственного пенсионного обеспечения (далее - НПО), порядок отражения на счетах бухгалтерского учета которых установлен Положением Банка России от 23 сентября 2021 года N 776-П \"О порядке отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров негосударственного пенсионного обеспечения\" (далее - Положение Банка России N 776-П), и договоров долгосрочных сбережений (далее - ДС), порядок отражения на счетах бухгалтерского учета которых установлен Положением Банка России от 21 мая 2024 года N 838-П \"О порядке отражения на счетах бухгалтерского учета негосударственными пенсионными фондами договоров долгосрочных сбережений\" (далее - Положение Банка России N 838-П).",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Термины и определения применяются в настоящих Методических рекомендациях Банка России в значениях, определенных в законодательных актах Российской Федерации и нормативных актах Банка России.",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Примеры, приведенные в настоящих Методических рекомендациях Банка России, являются условными.",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Настоящие Методические рекомендации Банка России подлежат опубликованию в \"Вестнике Банка России\", размещению на официальном сайте Банка России в информационно-телекоммуникационной сети \"Интернет\" и применяются с 1 января 2025 года.",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Заместитель Председателя Банка России",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "А.В.КРУЖАЛОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "6c759cf996df496d881437d08724733372a54cf83e78cf96331eb6d0d6510b40",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0001_b_00013",
+      "order": 13
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_methodology_unknown_banka_rossii_po_otrazheniyu_na_schetah_6c759c_a_0002"
+  }
+}

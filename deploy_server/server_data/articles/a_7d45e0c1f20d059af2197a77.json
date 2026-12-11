@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "minfin_order_2006_11_27_154n_a_0001",
+    "documentId": "minfin_order_2006_11_27_154n",
+    "documentTitle": "ПБУ 3/2006 «Валютные активы»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_order_2006_11_27_154n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2006-11-27",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2006_11_27_154n_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ АКТИВОВ И ОБЯЗАТЕЛЬСТВ, СТОИМОСТЬ КОТОРЫХ ВЫРАЖЕНА В ИНОСТРАННОЙ ВАЛЮТЕ\" (ПБУ 3/2006)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ АКТИВОВ И ОБЯЗАТЕЛЬСТВ, СТОИМОСТЬ КОТОРЫХ ВЫРАЖЕНА В ИНОСТРАННОЙ ВАЛЮТЕ\" (ПБУ 3/2006)",
+      "style": "Normal",
+      "source": {
+        "sha256": "32f38883798b28e855d7108979c9a23c61feb624f4be205299a9e9d08b9599f6",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2006_11_27_154n_a_0001_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_order_2006_11_27_154n_a_0002"
+  }
+}

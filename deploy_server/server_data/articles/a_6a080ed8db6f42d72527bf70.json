@@ -1,0 +1,100 @@
+{
+  "article": {
+    "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002",
+    "documentId": "razyasneniya_minfina_fsbu_92025_dohody",
+    "documentTitle": "Минфин ИС-учет-59",
+    "number": "2",
+    "title": "Приложение № 1",
+    "versionId": "razyasneniya_minfina_fsbu_92025_dohody_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2025-09-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к ИС-учет-59"
+    },
+    {
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "БЛОК-СХЕМА ВЫБОРА ПОРЯДКА УЧЕТА ВЫРУЧКИ"
+    },
+    {
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "[Иллюстрация из исходного документа]"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "032c6dbd83db2390d15205f391291aa9a89bc63a41931e4061aea5d242b67d2a",
+        "paragraph": 564
+      },
+      "numberingPrefix": "",
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к ИС-учет-59",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "032c6dbd83db2390d15205f391291aa9a89bc63a41931e4061aea5d242b67d2a",
+        "paragraph": 565
+      },
+      "numberingPrefix": "",
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "БЛОК-СХЕМА ВЫБОРА ПОРЯДКА УЧЕТА ВЫРУЧКИ",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "032c6dbd83db2390d15205f391291aa9a89bc63a41931e4061aea5d242b67d2a",
+        "paragraph": 567
+      },
+      "numberingPrefix": "",
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "image",
+      "assetPath": "assets/images/reparsed/2f9df8ec0aab50009a6f4642f7249c89779f48666c3f62d3bb83d4b1608916ac.png",
+      "src": "/api/client/files/assets/images/reparsed/2f9df8ec0aab50009a6f4642f7249c89779f48666c3f62d3bb83d4b1608916ac.png",
+      "mimeType": "image/png",
+      "width": 1654,
+      "height": 1430,
+      "alt": "Иллюстрация из исходного документа",
+      "caption": "",
+      "source": {
+        "sha256": "032c6dbd83db2390d15205f391291aa9a89bc63a41931e4061aea5d242b67d2a",
+        "paragraph": 569
+      },
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002_b_00004",
+      "order": 4
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "razyasneniya_minfina_fsbu_92025_dohody_a_0001",
+    "nextArticleId": "razyasneniya_minfina_fsbu_92025_dohody_a_0003"
+  }
+}

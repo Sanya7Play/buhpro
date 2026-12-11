@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_1999_05_06_32n",
+    "title": "Приказ Минфин №32н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"доходы организации\" пбу 9/99",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ДОХОДЫ ОРГАНИЗАЦИИ\" ПБУ 9/99",
+    "currentVersionId": "minfin_order_1999_05_06_32n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_1999_05_06_32n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_1999_05_06_32n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_32n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_32n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Доходы от обычных видов деятельности",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_32n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Прочие поступления",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_32n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Признание доходов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_32n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в бухгалтерской отчетности",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

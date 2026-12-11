@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "releases": {
+    "windows-x64": {
+      "version": "1.4.2",
+      "platform": "windows-x64",
+      "notes": "",
+      "publishedAt": "2026-11-11T17:09:11+00:00",
+      "fileName": "ProSpace-Setup-1.4.2-windows-x64.exe",
+      "sha256": "be500ebb15366998cce58960b2816f8ffc3e675553ea53fcbdbaa6fcc994253e",
+      "size": 38231124,
+      "kind": "installer"
+    }
+  }
+}

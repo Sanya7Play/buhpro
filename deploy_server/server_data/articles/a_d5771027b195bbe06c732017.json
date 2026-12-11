@@ -1,0 +1,348 @@
+{
+  "article": {
+    "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005",
+    "documentId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16",
+    "documentTitle": "о порядке бухгалтерского учета производных финансовых инструментов (утв. ЦБ Р…",
+    "number": "5",
+    "title": "Глава 4. Бухгалтерский учет изменения справедливой стоимости производных финансовых инструментов",
+    "versionId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2011-07-04",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 4. Бухгалтерский учет изменения справедливой стоимости производных финансовых инструментов"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "4.1. После первоначального признания кредитная организация учитывает производный финансовый инструмент по справедливой стоимости и отражает в бухгалтерском учете изменение справедливой стоимости производного финансового инструмента."
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Оценка справедливой стоимости производного финансового инструмента и отражение в бухгалтерском учете ее изменений осуществляется в последний рабочий день месяца, на дату прекращения признания производного финансового инструмента, а также на дату возникновения требований и (или) обязательств по уплате в соответствии с договором промежуточных платежей по производному финансовому инструменту, осуществляемых в течение срока действия договора в счет исполнения обязательств по нему."
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Кредитная организация вправе предусмотреть проведение дополнительных оценок справедливой стоимости производного финансового инструмента в течение месяца. Периодичность проведения указанных оценок устанавливается в учетной политике."
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "4.2. Оценка справедливой стоимости производного финансового инструмента и бухгалтерский учет ее изменений осуществляется в валюте Российской Федерации."
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "4.3. Изменение справедливой стоимости производного финансового инструмента по состоянию на текущую дату по сравнению с состоянием на дату предыдущей оценки кредитная организация отражает следующими бухгалтерскими записями:"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "при изменении справедливой стоимости, которое приводит к уменьшению производного финансового инструмента, представляющего собой актив:"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Дебет счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\""
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Кредит счета N 52601 \"Производные финансовые инструменты, от которых ожидается получение экономических выгод\";"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "при изменении справедливой стоимости, которое приводит к увеличению производного финансового инструмента, представляющего собой обязательство:"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Дебет счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\""
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Кредит счета N 52602 \"Производные финансовые инструменты, по которым ожидается уменьшение экономических выгод\";"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "при изменении справедливой стоимости, которое приводит к увеличению производного финансового инструмента, представляющего собой актив:"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Дебет счета N 52601 \"Производные финансовые инструменты, от которых ожидается получение экономических выгод\""
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Кредит счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\";"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "при изменении справедливой стоимости, которое приводит к уменьшению производного финансового инструмента, представляющего собой обязательство:"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Дебет счета N 52602 \"Производные финансовые инструменты, по которым ожидается уменьшение экономических выгод\""
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Кредит счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\"."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 4. Бухгалтерский учет изменения справедливой стоимости производных финансовых инструментов",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 59
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "4.1. После первоначального признания кредитная организация учитывает производный финансовый инструмент по справедливой стоимости и отражает в бухгалтерском учете изменение справедливой стоимости производного финансового инструмента.",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 60
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Оценка справедливой стоимости производного финансового инструмента и отражение в бухгалтерском учете ее изменений осуществляется в последний рабочий день месяца, на дату прекращения признания производного финансового инструмента, а также на дату возникновения требований и (или) обязательств по уплате в соответствии с договором промежуточных платежей по производному финансовому инструменту, осуществляемых в течение срока действия договора в счет исполнения обязательств по нему.",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 61
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Кредитная организация вправе предусмотреть проведение дополнительных оценок справедливой стоимости производного финансового инструмента в течение месяца. Периодичность проведения указанных оценок устанавливается в учетной политике.",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 62
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "4.2. Оценка справедливой стоимости производного финансового инструмента и бухгалтерский учет ее изменений осуществляется в валюте Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 63
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "4.3. Изменение справедливой стоимости производного финансового инструмента по состоянию на текущую дату по сравнению с состоянием на дату предыдущей оценки кредитная организация отражает следующими бухгалтерскими записями:",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 64
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "при изменении справедливой стоимости, которое приводит к уменьшению производного финансового инструмента, представляющего собой актив:",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 65
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Дебет счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 66
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Кредит счета N 52601 \"Производные финансовые инструменты, от которых ожидается получение экономических выгод\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 67
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "при изменении справедливой стоимости, которое приводит к увеличению производного финансового инструмента, представляющего собой обязательство:",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 68
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Дебет счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 69
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Кредит счета N 52602 \"Производные финансовые инструменты, по которым ожидается уменьшение экономических выгод\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 70
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "при изменении справедливой стоимости, которое приводит к увеличению производного финансового инструмента, представляющего собой актив:",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 71
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Дебет счета N 52601 \"Производные финансовые инструменты, от которых ожидается получение экономических выгод\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 72
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Кредит счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 73
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "при изменении справедливой стоимости, которое приводит к уменьшению производного финансового инструмента, представляющего собой обязательство:",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 74
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Дебет счета N 52602 \"Производные финансовые инструменты, по которым ожидается уменьшение экономических выгод\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 75
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Кредит счета N 70613 \"Доходы от производных финансовых инструментов\" или счета N 70614 \"Расходы по производным финансовым инструментам\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 76
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0005_b_00018",
+      "order": 18
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0004",
+    "nextArticleId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0006"
+  }
+}

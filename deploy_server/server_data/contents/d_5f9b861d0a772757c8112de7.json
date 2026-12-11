@@ -1,0 +1,59 @@
+{
+  "document": {
+    "id": "minfin_order_2020_223n",
+    "title": "СГС «Отчетность по сегментам»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов \"сведения о показателях бухгалтерской (финансовой) отчетности по сегментам\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ \"СВЕДЕНИЯ О ПОКАЗАТЕЛЯХ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ ПО СЕГМЕНТАМ\"",
+    "currentVersionId": "minfin_order_2020_223n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2020_223n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2020_223n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_223n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_223n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Выделение сегментов",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_223n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Раскрытие сведений о показателях по сегментам",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_223n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Переходные положения Стандарта при его первом применении",
+          "order": 5,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

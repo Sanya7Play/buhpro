@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37",
+    "title": "Prikaz MFRF 278n 30122017",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"отчет о движении денежных средств\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"ОТЧЕТ О ДВИЖЕНИИ ДЕНЕЖНЫХ СРЕДСТВ\"",
+    "currentVersionId": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Классификация денежных потоков",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Раскрытие информации в Отчете о движении",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_prikaz_mfrf_278n_30122017_e7de37_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в Пояснениях к бухгалтерской",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

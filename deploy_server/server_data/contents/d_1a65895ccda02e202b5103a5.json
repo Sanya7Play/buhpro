@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "other_other_unknown_dohody_3c4cdb",
+    "title": "ФСБУ 9/2025 «ДОХОДЫ»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета фсбу 9/2025 \"доходы\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ФСБУ 9/2025 \"ДОХОДЫ\"",
+    "currentVersionId": "other_other_unknown_dohody_3c4cdb_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_dohody_3c4cdb_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_dohody_3c4cdb_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_dohody_3c4cdb_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_dohody_3c4cdb_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Выручка",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_dohody_3c4cdb_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Доходы, отличные от выручки",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_dohody_3c4cdb_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Раскрытие информации",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_dohody_3c4cdb_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Изменение учетной политики",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "30",
+    "title": "Приложение № 29",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 29"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к акту снятия остатков"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ВЕДОМОСТЬ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "замеров на складе ГСМ N 3 а/п \"ВЗЛЕТ\""
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "по состоянию на 01.10.1990"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ".0.0.0.0.0.0.0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Наименование ГСМ | Номер и тип резервуара, ТЗ, МЗ, трубопровода, тары | Уровень ГСМ, см | Объем ГСМ в резервуаре, ТЗ, МЗ, трубопроводе, таре, л | Плотность ГСМ, кг/м3 | Температура, °C | Масса, кг | Процент допуст. погрешн. измер. | Допустимая погрешность измерения массы, кг\nТС-1 | РВС N 1 | 40 | 59 095 | 0,794 | 8 | 46921 | 0,8 | 375\n | N 2 | 60 | 92 545 | 0,794 | 8 | 73481 | 0,8 | 587\n | N 3 | 84,5 | 134 958 | 795 | 9 | 106815 | 0,5 | 534\n | N 4 | 135 | 217 985 | 792 | 8 | 172644 | 0,5 | 863\n | N 5 | 211,5 | 346 636 | 795 | 9 | 275576 | 0,5 | 1377\n | РГС N 11 | 86 | 8 000 | 795 | 9 | 6360 | 0,8 | 50\n | N 12 | 148 | 34 891 | 794 | 9 | 27703 | 0,8 | 221\n | N 13 | 177 | 43 34 | 794 | 9 | 34412 | 0,8 | 275\n | N 14 | 100 | 20 567 | 794 | 9 | 16330 | 0,8 | 130\n | РВС N 21 | 45 | 124 840 | 796 | 5 | 99373 | 0,8 | 794\n | N 22 | 613 | 1729 230 | 796 | 6 | 13764677 | 0,5 | 6882\n | N 23 | 130 | 362 322 | 796 | 6 | 288408 | 0,5 | 1442"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 29",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5333
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к акту снятия остатков",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5334
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ВЕДОМОСТЬ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5336
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "замеров на складе ГСМ N 3 а/п \"ВЗЛЕТ\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5337
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "по состоянию на 01.10.1990",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0.0.0.0.0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5339
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование ГСМ",
+          "Номер и тип резервуара, ТЗ, МЗ, трубопровода, тары",
+          "Уровень ГСМ, см",
+          "Объем ГСМ в резервуаре, ТЗ, МЗ, трубопроводе, таре, л",
+          "Плотность ГСМ, кг/м3",
+          "Температура, °C",
+          "Масса, кг",
+          "Процент допуст. погрешн. измер.",
+          "Допустимая погрешность измерения массы, кг"
+        ],
+        [
+          "ТС-1",
+          "РВС N 1",
+          "40",
+          "59 095",
+          "0,794",
+          "8",
+          "46921",
+          "0,8",
+          "375"
+        ],
+        [
+          "",
+          "N 2",
+          "60",
+          "92 545",
+          "0,794",
+          "8",
+          "73481",
+          "0,8",
+          "587"
+        ],
+        [
+          "",
+          "N 3",
+          "84,5",
+          "134 958",
+          "795",
+          "9",
+          "106815",
+          "0,5",
+          "534"
+        ],
+        [
+          "",
+          "N 4",
+          "135",
+          "217 985",
+          "792",
+          "8",
+          "172644",
+          "0,5",
+          "863"
+        ],
+        [
+          "",
+          "N 5",
+          "211,5",
+          "346 636",
+          "795",
+          "9",
+          "275576",
+          "0,5",
+          "1377"
+        ],
+        [
+          "",
+          "РГС N 11",
+          "86",
+          "8 000",
+          "795",
+          "9",
+          "6360",
+          "0,8",
+          "50"
+        ],
+        [
+          "",
+          "N 12",
+          "148",
+          "34 891",
+          "794",
+          "9",
+          "27703",
+          "0,8",
+          "221"
+        ],
+        [
+          "",
+          "N 13",
+          "177",
+          "43 34",
+          "794",
+          "9",
+          "34412",
+          "0,8",
+          "275"
+        ],
+        [
+          "",
+          "N 14",
+          "100",
+          "20 567",
+          "794",
+          "9",
+          "16330",
+          "0,8",
+          "130"
+        ],
+        [
+          "",
+          "РВС N 21",
+          "45",
+          "124 840",
+          "796",
+          "5",
+          "99373",
+          "0,8",
+          "794"
+        ],
+        [
+          "",
+          "N 22",
+          "613",
+          "1729 230",
+          "796",
+          "6",
+          "13764677",
+          "0,5",
+          "6882"
+        ],
+        [
+          "",
+          "N 23",
+          "130",
+          "362 322",
+          "796",
+          "6",
+          "288408",
+          "0,5",
+          "1442"
+        ]
+      ],
+      "columns": 9,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование ГСМ | Номер и тип резервуара, ТЗ, МЗ, трубопровода, тары | Уровень ГСМ, см | Объем ГСМ в резервуаре, ТЗ, МЗ, трубопроводе, таре, л | Плотность ГСМ, кг/м3 | Температура, °C | Масса, кг | Процент допуст. погрешн. измер. | Допустимая погрешность измерения массы, кг\nТС-1 | РВС N 1 | 40 | 59 095 | 0,794 | 8 | 46921 | 0,8 | 375\n | N 2 | 60 | 92 545 | 0,794 | 8 | 73481 | 0,8 | 587\n | N 3 | 84,5 | 134 958 | 795 | 9 | 106815 | 0,5 | 534\n | N 4 | 135 | 217 985 | 792 | 8 | 172644 | 0,5 | 863\n | N 5 | 211,5 | 346 636 | 795 | 9 | 275576 | 0,5 | 1377\n | РГС N 11 | 86 | 8 000 | 795 | 9 | 6360 | 0,8 | 50\n | N 12 | 148 | 34 891 | 794 | 9 | 27703 | 0,8 | 221\n | N 13 | 177 | 43 34 | 794 | 9 | 34412 | 0,8 | 275\n | N 14 | 100 | 20 567 | 794 | 9 | 16330 | 0,8 | 130\n | РВС N 21 | 45 | 124 840 | 796 | 5 | 99373 | 0,8 | 794\n | N 22 | 613 | 1729 230 | 796 | 6 | 13764677 | 0,5 | 6882\n | N 23 | 130 | 362 322 | 796 | 6 | 288408 | 0,5 | 1442",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5572
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0030_b_00007",
+      "order": 7
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0029",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0031"
+  }
+}

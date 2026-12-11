@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_110",
+    "title": "БМЦ Р-110/2019 «ПЕРЕХОД НА НОВЫЙ ПОРЯДОК…»",
+    "shortTitle": "ПЕРЕХОД НА НОВЫЙ ПОРЯДОК УЧЕТА НАЛОГА НА ПРИ- БЫЛЬ С 2020 ГОДА",
+    "fullTitle": "Р-110-Переход на новую редакцию ПБУ-18",
+    "currentVersionId": "bmc_r_110_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_110_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_110_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

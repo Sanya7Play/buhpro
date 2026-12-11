@@ -1,0 +1,204 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0498",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "401.",
+    "title": "Статья 401. Объект налогообложения",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "401."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 401. Объект налогообложения"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1. Объектом налогообложения признается расположенное в пределах муниципального образования (города федерального значения Москвы, Санкт-Петербурга или Севастополя, федеральной территории \"Сириус\") следующее имущество: (в ред. Федерального закона от 11.06.2021 N 199-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "1) жилой дом;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "2) квартира, комната; (в ред. Федерального закона от 30.09.2017 N 286-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "3) гараж, машино-место;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "4) единый недвижимый комплекс;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "5) объект незавершенного строительства;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "6) иные здание, строение, сооружение, помещение."
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "2. В целях настоящей главы дома (в том числе многоквартирные дома, наемные дома, садовые дома) и жилые строения относятся к жилым домам. (в ред. Федеральных законов от 30.11.2016 N 401-ФЗ, от 29.09.2019 N 321-ФЗ, от 31.07.2023 N 389-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "3. Не признается объектом налогообложения имущество, входящее в состав общего имущества многоквартирного дома."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 401. Объект налогообложения",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18026
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Объектом налогообложения признается расположенное в пределах муниципального образования (города федерального значения Москвы, Санкт-Петербурга или Севастополя, федеральной территории \"Сириус\") следующее имущество: (в ред. Федерального закона от 11.06.2021 N 199-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18027
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "1) жилой дом;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18028
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "2) квартира, комната; (в ред. Федерального закона от 30.09.2017 N 286-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18029
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "3) гараж, машино-место;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18030
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "4) единый недвижимый комплекс;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18031
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "5) объект незавершенного строительства;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18032
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "6) иные здание, строение, сооружение, помещение.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18033
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "2. В целях настоящей главы дома (в том числе многоквартирные дома, наемные дома, садовые дома) и жилые строения относятся к жилым домам. (в ред. Федеральных законов от 30.11.2016 N 401-ФЗ, от 29.09.2019 N 321-ФЗ, от 31.07.2023 N 389-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18034
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Не признается объектом налогообложения имущество, входящее в состав общего имущества многоквартирного дома.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 18035
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0498_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0497",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0499"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0144",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "233.",
+    "title": "Статья 233. Утратила силу. (в ред. Федерального закона от 19.07.2009 N 202-ФЗ (ред. от 27.12.2009))",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "233."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0144_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 233 - Утратила силу. (в ред. Федерального закона от 19.07.2009 N 202-ФЗ (ред. от 27.12.2009))"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 233 - Утратила силу. (в ред. Федерального закона от 19.07.2009 N 202-ФЗ (ред. от 27.12.2009))",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 6054
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0144_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0143",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0145"
+  }
+}

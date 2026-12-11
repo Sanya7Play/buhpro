@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_letter_2024_08_14_02_06_0976274",
+    "title": "Письмо Минфин №02-06-0976274",
+    "shortTitle": "О применении кода вида финансового обеспечения",
+    "fullTitle": "О применении кода вида финансового обеспечения",
+    "currentVersionId": "minfin_letter_2024_08_14_02_06_0976274_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2024_08_14_02_06_0976274_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2024_08_14_02_06_0976274_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

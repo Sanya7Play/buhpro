@@ -1,0 +1,587 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "documentTitle": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "number": "6",
+    "title": "Приложение № 5",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 5"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "\n(наименование предприятия, организации)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": " | Отчет N |  | \nо движении горюче-смазочных материалов |  |  | \nза \"__\" _________ 200_ г. |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Материально ответственное лицо | \n | (фамилия, имя, отчество)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "N п/п | Наименование нефтепродуктов | Единица изм. | Остаток на начало отчетного периода | Поступило за отчетный период |  |  | Расход за отчетный период | Остаток на конец отчетного периода | Показание счетчика на | \n |  |  |  | от нефтебазы |  | возвращено водителями |  |  | начало отчетного периода | конец отчетного периода\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11\n1 | Автобензин - всего |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n2 | Талоны на бензин - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n3 | Дизтопливо - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n4 | Талоны на дизтопливо - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n5 | Масла моторные - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Приложение документов |  | шт.\n | (прописью) | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Материально ответственное лицо | \n | (подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Отчет проверил | \n | (должность и подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Примечание. В отчете в размере марок и сортов указывается движение только тех нефтепродуктов, которые реально используются в организации."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 5",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 803
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование предприятия, организации)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование предприятия, организации)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 808
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Отчет N",
+          "",
+          ""
+        ],
+        [
+          "о движении горюче-смазочных материалов",
+          "",
+          "",
+          ""
+        ],
+        [
+          "за \"__\" _________ 200_ г.",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 1,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": " | Отчет N |  | \nо движении горюче-смазочных материалов |  |  | \nза \"__\" _________ 200_ г. |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 816
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00003",
+      "order": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Материально ответственное лицо",
+          ""
+        ],
+        [
+          "",
+          "(фамилия, имя, отчество)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Материально ответственное лицо | \n | (фамилия, имя, отчество)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 822
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Наименование нефтепродуктов",
+          "Единица изм.",
+          "Остаток на начало отчетного периода",
+          "Поступило за отчетный период",
+          "",
+          "",
+          "Расход за отчетный период",
+          "Остаток на конец отчетного периода",
+          "Показание счетчика на",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "от нефтебазы",
+          "",
+          "возвращено водителями",
+          "",
+          "",
+          "начало отчетного периода",
+          "конец отчетного периода"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        [
+          "1",
+          "Автобензин - всего",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "в том числе:",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "Талоны на бензин - всего ......",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "в том числе:",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3",
+          "Дизтопливо - всего ......",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "в том числе:",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "Талоны на дизтопливо - всего ......",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "в том числе:",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5",
+          "Масла моторные - всего ......",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "в том числе:",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 11,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 9,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 10,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 7,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 9,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 11,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "N п/п | Наименование нефтепродуктов | Единица изм. | Остаток на начало отчетного периода | Поступило за отчетный период |  |  | Расход за отчетный период | Остаток на конец отчетного периода | Показание счетчика на | \n |  |  |  | от нефтебазы |  | возвращено водителями |  |  | начало отчетного периода | конец отчетного периода\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11\n1 | Автобензин - всего |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n2 | Талоны на бензин - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n3 | Дизтопливо - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n4 | Талоны на дизтопливо - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | \n5 | Масла моторные - всего ...... |  |  |  |  |  |  |  |  | \n | в том числе: |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 964
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Приложение документов",
+          "",
+          "шт."
+        ],
+        [
+          "",
+          "(прописью)",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Приложение документов |  | шт.\n | (прописью) | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 972
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Материально ответственное лицо",
+          ""
+        ],
+        [
+          "",
+          "(подпись)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Материально ответственное лицо | \n | (подпись)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 978
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Отчет проверил",
+          ""
+        ],
+        [
+          "",
+          "(должность и подпись)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Отчет проверил | \n | (должность и подпись)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 984
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Примечание. В отчете в размере марок и сортов указывается движение только тех нефтепродуктов, которые реально используются в организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 985
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006_b_00009",
+      "order": 9
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0005",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007"
+  }
+}

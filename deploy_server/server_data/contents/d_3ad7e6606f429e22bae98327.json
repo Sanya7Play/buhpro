@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2011_12_22_02_06_075236",
+    "title": "Письмо Минфин №02-06-075236",
+    "shortTitle": "Методических рекомендаций по порядку",
+    "fullTitle": "Методических рекомендаций по порядку",
+    "currentVersionId": "minfin_letter_2011_12_22_02_06_075236_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2011_12_22_02_06_075236_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2011_12_22_02_06_075236_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2011_12_22_02_06_075236_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "document": {
+    "id": "minfin_order_2018_37n",
+    "title": "СГС «Бюджетная информация в отчетности»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"бюджетная информация в бухгалтерской (финансовой) отчетности\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"БЮДЖЕТНАЯ ИНФОРМАЦИЯ В БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ\"",
+    "currentVersionId": "minfin_order_2018_37n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2018_37n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2018_37n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0005",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0006",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0007",
+          "type": "article",
+          "number": "4",
+          "title": "III. Общие требования к раскрытию бюджетной информации в бухгалтерской (финансовой) отчетности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0008",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Отчеты в составе бухгалтерской (финансовой) отчетности, раскрывающие бюджетную информацию",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0009",
+          "type": "article",
+          "number": "6",
+          "title": "V. Отчет об исполнении бюджета ГРБС",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0010",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Отчет об исполнении бюджета",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0011",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Отчет об исполнении консолидированного бюджета",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0012",
+          "type": "article",
+          "number": "9",
+          "title": "VIII. Отчет о бюджетных обязательствах",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0013",
+          "type": "article",
+          "number": "10",
+          "title": "IX. Отчет о бюджетных и денежных обязательствах, формируемый органом казначейства",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0014",
+          "type": "article",
+          "number": "11",
+          "title": "X. Отчет об исполнении плана ФХД",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0015",
+          "type": "article",
+          "number": "12",
+          "title": "XI. Отчет об обязательствах учреждения",
+          "order": 12,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0016",
+          "type": "article",
+          "number": "13",
+          "title": "XII. Пояснительная записка",
+          "order": 13,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0017",
+          "type": "article",
+          "number": "14",
+          "title": "XIII. Пояснительная записка к Отчету об исполнении консолидированного бюджета",
+          "order": 14,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_37n_a_0018",
+          "type": "article",
+          "number": "15",
+          "title": "XIV. Пояснительная записка к Балансу учреждения",
+          "order": 15,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

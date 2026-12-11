@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0031",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "31",
+    "title": "Приложение № 20",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0031_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 20"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 20",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13343
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0031_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0030",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0032"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_50_2024_03_26_is_uchet_50",
+    "title": "Минфин ИС-учет-50",
+    "shortTitle": "НОВЫЙ ПОРЯДОК БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ",
+    "fullTitle": "Информационное сообщение Минфина РФ от 26.03.2024 N ИС УЧЕТ-50 Новый порядок бухгалтерской",
+    "currentVersionId": "minfin_is_uchet_50_2024_03_26_is_uchet_50_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_50_2024_03_26_is_uchet_50_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_50_2024_03_26_is_uchet_50_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

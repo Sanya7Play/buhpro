@@ -1,0 +1,384 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001",
+    "documentId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6",
+    "documentTitle": "МР «Отраслевая Инструкция по составу затрат и калькуляции себесто…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "УТВЕРЖДАЮ"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Заместитель Министра транспорта"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "В.Г.АРТЮХОВ"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "8 марта 1993 г. N ВА-6/152"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "ОТРАСЛЕВАЯ ИНСТРУКЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ПО СОСТАВУ ЗАТРАТ И КАЛЬКУЛЯЦИИ СЕБЕСТОИМОСТИ РАБОТ И УСЛУГ ПРЕДПРИЯТИЙ ОСНОВНОЙ ДЕЯТЕЛЬНОСТИ РЕЧНОГО ТРАНСПОРТА"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Общие положения"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "1. Настоящая отраслевая инструкция разработана на базе Положения о составе затрат по производству и реализации продукции (работ, услуг), включаемых в себестоимость продукции (работ, услуг), и о порядке формирования финансовых результатов, учитываемых при налогообложении прибыли, утвержденного Постановлением Правительства Российской Федерации от 5 августа 1992 г. N 552, с учетом специфики работы предприятий речного транспорта."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "С вводом в действие настоящей отраслевой инструкции утрачивают силу Методические рекомендации по планированию, учету и калькуляции затрат в основной эксплуатационной деятельности речного транспорта, утвержденные Российским государственным концерном речного флота \"Росречфлот\" 6 февраля 1991 года, и все дополнения и изменения к ним."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "2. Целью инструкции по составу затрат и калькуляции себестоимости работ и услуг предприятий основной деятельности речного транспорта является обеспечение единого методического подхода к формированию себестоимости транспортной продукции (работ, услуг), определению состава затрат и финансовых результатов по видам продукции (работ, услуг)."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Настоящая инструкция применяется во всех предприятиях основной деятельности речного транспорта независимо от их организационно - правовых форм (государственные предприятия, их обособленные подразделения; акционерные общества открытого типа, их филиалы, отделения, представительства, обособленные подразделения, дочерние предприятия)."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "К основной деятельности речного транспорта относятся перевозки пассажиров и грузов (включая перевозки речными судами в смешанном река - море и заграничном сообщениях), перегрузочные работы, в том числе поставка добываемых техническими средствами речного транспорта нерудных строительных материалов (НСМ), а также связанные с ними вспомогательные производства, работы и услуги судам, пассажирам и грузовладельцам."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "3. Учет затрат и калькуляция себестоимости должны обеспечить:"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "- своевременное, полное и достоверное определение затрат, связанных с перевозками, перегрузочными работами, вспомогательными производствами;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "- правильное исчисление и калькулирование фактических затрат на рубль доходов отдельных видов перевозок, работ и услуг;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "- формирование финансовых результатов и налогооблагаемой прибыли в соответствии с действующим законодательством."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "4. Данные учета затрат используются для оценки и анализа эффективности и работы предприятий и их подразделений, определения эффективности организационно - технических мероприятий, выявления резервов по сокращению затрат."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Отчетные данные предприятий используются также для определения сводных показателей доходов, себестоимости и рентабельности работы речного транспорта Российской Федерации."
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "5. Учет и калькулирование затрат производятся по форме N Б-3 \"Отчет о доходах и себестоимости работ в основной деятельности речного транспорта\" (приложение 1), состоящей из четырех разделов:"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "УТВЕРЖДАЮ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 2
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Заместитель Министра транспорта",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 3
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 4
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "В.Г.АРТЮХОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "8 марта 1993 г. N ВА-6/152",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТРАСЛЕВАЯ ИНСТРУКЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО СОСТАВУ ЗАТРАТ И КАЛЬКУЛЯЦИИ СЕБЕСТОИМОСТИ РАБОТ И УСЛУГ ПРЕДПРИЯТИЙ ОСНОВНОЙ ДЕЯТЕЛЬНОСТИ РЕЧНОГО ТРАНСПОРТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Общие положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Настоящая отраслевая инструкция разработана на базе Положения о составе затрат по производству и реализации продукции (работ, услуг), включаемых в себестоимость продукции (работ, услуг), и о порядке формирования финансовых результатов, учитываемых при налогообложении прибыли, утвержденного Постановлением Правительства Российской Федерации от 5 августа 1992 г. N 552, с учетом специфики работы предприятий речного транспорта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 13
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "С вводом в действие настоящей отраслевой инструкции утрачивают силу Методические рекомендации по планированию, учету и калькуляции затрат в основной эксплуатационной деятельности речного транспорта, утвержденные Российским государственным концерном речного флота \"Росречфлот\" 6 февраля 1991 года, и все дополнения и изменения к ним.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Целью инструкции по составу затрат и калькуляции себестоимости работ и услуг предприятий основной деятельности речного транспорта является обеспечение единого методического подхода к формированию себестоимости транспортной продукции (работ, услуг), определению состава затрат и финансовых результатов по видам продукции (работ, услуг).",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Настоящая инструкция применяется во всех предприятиях основной деятельности речного транспорта независимо от их организационно - правовых форм (государственные предприятия, их обособленные подразделения; акционерные общества открытого типа, их филиалы, отделения, представительства, обособленные подразделения, дочерние предприятия).",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "К основной деятельности речного транспорта относятся перевозки пассажиров и грузов (включая перевозки речными судами в смешанном река - море и заграничном сообщениях), перегрузочные работы, в том числе поставка добываемых техническими средствами речного транспорта нерудных строительных материалов (НСМ), а также связанные с ними вспомогательные производства, работы и услуги судам, пассажирам и грузовладельцам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Учет затрат и калькуляция себестоимости должны обеспечить:",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 18
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "- своевременное, полное и достоверное определение затрат, связанных с перевозками, перегрузочными работами, вспомогательными производствами;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "- правильное исчисление и калькулирование фактических затрат на рубль доходов отдельных видов перевозок, работ и услуг;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "- формирование финансовых результатов и налогооблагаемой прибыли в соответствии с действующим законодательством.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 21
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Данные учета затрат используются для оценки и анализа эффективности и работы предприятий и их подразделений, определения эффективности организационно - технических мероприятий, выявления резервов по сокращению затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 22
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Отчетные данные предприятий используются также для определения сводных показателей доходов, себестоимости и рентабельности работы речного транспорта Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 23
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Учет и калькулирование затрат производятся по форме N Б-3 \"Отчет о доходах и себестоимости работ в основной деятельности речного транспорта\" (приложение 1), состоящей из четырех разделов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 24
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0001_b_00020",
+      "order": 20
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0002"
+  }
+}

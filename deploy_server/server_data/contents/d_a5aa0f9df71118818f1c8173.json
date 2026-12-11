@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_36_2022_01_13_is_uchet_36",
+    "title": "Минфин ИС-учет-36",
+    "shortTitle": "Уточнен порядок формирования ГИРБО и предоставления доступа к нему",
+    "fullTitle": "Информационное сообщение Минфина РФ от 13.01.2022 N ИС УЧЕТ-36 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_36_2022_01_13_is_uchet_36_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_36_2022_01_13_is_uchet_36_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_36_2022_01_13_is_uchet_36_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

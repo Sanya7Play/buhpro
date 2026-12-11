@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "8",
+    "title": "Приложение № 7",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 7"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "БЮДЖЕТ ПРОЧИХ РАСХОДОВ"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Прочие расходы | Бюджет прочих расходов на месяц |  | \n | план | факт | отклонение (+, -)\nКомандировочные расходы |  |  | \nТранспортные расходы |  |  | \nИ т.д. |  |  | \nИтого |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 827
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "БЮДЖЕТ ПРОЧИХ РАСХОДОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 829
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Прочие расходы",
+          "Бюджет прочих расходов на месяц",
+          "",
+          ""
+        ],
+        [
+          "",
+          "план",
+          "факт",
+          "отклонение (+, -)"
+        ],
+        [
+          "Командировочные расходы",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Транспортные расходы",
+          "",
+          "",
+          ""
+        ],
+        [
+          "И т.д.",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Прочие расходы | Бюджет прочих расходов на месяц |  | \n | план | факт | отклонение (+, -)\nКомандировочные расходы |  |  | \nТранспортные расходы |  |  | \nИ т.д. |  |  | \nИтого |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 853
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0008_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0007",
+    "nextArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0009"
+  }
+}

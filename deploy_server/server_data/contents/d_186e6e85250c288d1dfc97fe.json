@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_iv_66545a",
+    "title": "IV",
+    "shortTitle": "IV",
+    "fullTitle": "IV",
+    "currentVersionId": "other_other_unknown_iv_66545a_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_iv_66545a_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_iv_66545a_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "IV. Финансовый результат",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

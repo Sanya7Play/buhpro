@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_vi_6bffde",
+    "title": "VI",
+    "shortTitle": "VI",
+    "fullTitle": "VI",
+    "currentVersionId": "other_other_unknown_vi_6bffde_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_vi_6bffde_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_vi_6bffde_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "VI. Факты хозяйственной жизни, отражаемые на забалансовых счетах",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

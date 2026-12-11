@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_2021_04_16_62n",
+    "title": "ФСБУ 27/2021 «ДОКУМЕНТЫ И ДОКУМЕНТООБОРОТ В БУХГАЛТЕРСКОМ…»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета фсбу 27/2021 \"документы и документооборот в бухгалтерском учете\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ФСБУ 27/2021 \"ДОКУМЕНТЫ И ДОКУМЕНТООБОРОТ В БУХГАЛТЕРСКОМ УЧЕТЕ\"",
+    "currentVersionId": "minfin_order_2021_04_16_62n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2021_04_16_62n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2021_04_16_62n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_04_16_62n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_04_16_62n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Требования к документам бухгалтерского учета",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_04_16_62n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Исправление документов бухгалтерского учета",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_04_16_62n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Хранение документов бухгалтерского учета",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2021_04_16_62n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Документооборот в бухгалтерском учете",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

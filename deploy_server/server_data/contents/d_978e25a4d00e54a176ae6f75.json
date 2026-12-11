@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_141",
+    "title": "БМЦ Р-141 «Оценочные значения в условиях…»",
+    "shortTitle": "Оценочные значения в условиях значительной неопределенности",
+    "fullTitle": "Р-141-Оценочные значения в условиях значительной неопределенности",
+    "currentVersionId": "bmc_r_141_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_141_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_141_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

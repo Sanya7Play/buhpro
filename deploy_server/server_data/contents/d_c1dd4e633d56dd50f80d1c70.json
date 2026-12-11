@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_letter_2013_03_25_02_06_079374",
+    "title": "Письмо Минфин №02-06-079374",
+    "shortTitle": "О порядке отражения в бухгалтерском учете бюджетного",
+    "fullTitle": "О порядке отражения в бухгалтерском учете бюджетного",
+    "currentVersionId": "minfin_letter_2013_03_25_02_06_079374_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2013_03_25_02_06_079374_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2013_03_25_02_06_079374_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

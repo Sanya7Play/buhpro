@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "treasury_letter_2018_02_09_07_04_0508_2108",
+    "title": "Письмо Казначейство №07-04-0508-2108",
+    "shortTitle": "О разъяснении методических вопросов по формированию бюджетной (бухгалтерской) отчетности",
+    "fullTitle": "О РАЗЪЯСНЕНИИ МЕТОДИЧЕСКИХ ВОПРОСОВ ПО ФОРМИРОВАНИЮ БЮДЖЕТНОЙ (БУХГАЛТЕРСКОЙ) ОТЧЕТНОСТИ",
+    "currentVersionId": "treasury_letter_2018_02_09_07_04_0508_2108_v1"
+  },
+  "contents": [
+    {
+      "id": "treasury_letter_2018_02_09_07_04_0508_2108_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "treasury_letter_2018_02_09_07_04_0508_2108_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "treasury_letter_2018_02_09_07_04_0508_2108_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

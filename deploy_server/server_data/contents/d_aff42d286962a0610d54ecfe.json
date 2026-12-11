@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_114",
+    "title": "БМЦ Р-114/2020 «ОТЧЕТНОСТЬ В ЭЛЕКТРОННОМ ВИДЕ»",
+    "shortTitle": "ОТЧЕТНОСТЬ В ЭЛЕКТРОННОМ ВИДЕ",
+    "fullTitle": "Р-114-Электронная отчетность",
+    "currentVersionId": "bmc_r_114_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_114_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_114_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "minfin_order_unknown_133n_a_0005",
+    "documentId": "minfin_order_unknown_133n",
+    "documentTitle": "СГС «План счетов БУ и АУ»",
+    "number": "5",
+    "title": "Приложение № 1",
+    "versionId": "minfin_order_unknown_133n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_unknown_133n_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение № 1"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение № 1",
+      "style": "",
+      "source": {
+        "sha256": "bd47799aa2cf22b7a93123cbfbbf83b92015fe2731db85cfcc1764112abfdf9d",
+        "paragraph": 1
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_unknown_133n_a_0005_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_unknown_133n_a_0004",
+    "nextArticleId": "minfin_order_unknown_133n_a_0006"
+  }
+}

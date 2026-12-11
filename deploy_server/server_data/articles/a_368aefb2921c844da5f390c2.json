@@ -1,0 +1,564 @@
+{
+  "article": {
+    "id": "minfin_order_2002_11_19_114n_a_0007",
+    "documentId": "minfin_order_2002_11_19_114n",
+    "documentTitle": "Приказ Минфин №114н",
+    "number": "7",
+    "title": "Приложение",
+    "versionId": "minfin_order_2002_11_19_114n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-11-19",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Положению по бухгалтерскому учету"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "\"Учет расчетов по налогу"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "на прибыль организаций\""
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "ПБУ 18/02, утвержденному приказом"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Министерства финансов"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "ПРАКТИЧЕСКИЙ ПРИМЕР ОПРЕДЕЛЕНИЯ РАСХОДА (ДОХОДА) ПО НАЛОГУ НА ПРИБЫЛЬ И СВЯЗАННЫХ С НИМ ПОКАЗАТЕЛЕЙ"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "(в ред. Приказа Минфина РФ от 20.11.2018 N 236н)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Базовые данные"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "При составлении бухгалтерской отчетности за отчетный год организацией \"А\" в отчете о финансовых результатах отражена прибыль до налогообложения (бухгалтерская прибыль) в размере 150 000 руб. Налоговая база по налогу на прибыль за этот же период составила 280 000 руб. Ставка налога на прибыль составила 20 процентов."
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "На конец отчетного года балансовая стоимость активов организации суммарно была меньше их стоимости, принимаемой для целей налогообложения на 50 000 руб., а балансовая стоимость обязательств организации превышала их стоимость, принимаемую для целей налогообложения, на 15 000 руб."
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "На конец предыдущего года балансовая стоимость активов организации превышала их стоимость, принимаемую для целей налогообложения на 70 000 руб., а балансовая стоимость обязательств организации превышала их стоимость, принимаемую для целей налогообложения, на 10 000 руб."
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "1. Отложенное налоговое обязательство на начало отчетного периода (конец предыдущего периода)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Налогооблагаемые временные разницы - 70 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Вычитаемые временные разницы - 10 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Налогооблагаемые временные разницы = 70 000 (руб.) - 10 000 (руб.) = 60 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Отложенное налоговое обязательство = 60 000 (руб.) х 20 / 100 = 12 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "2. Отложенный налоговый актив на конец отчетного периода"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Вычитаемые временные разницы = 50 000 (руб.) + 15 000 (руб.) = 65 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Отложенный налоговый актив = 65 000 (руб.) х 20 / 100 = 13 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "3. Отложенный налог на прибыль за отчетный период = 13 000 (руб.) - (-) 12 000 (руб.) = 25 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "4. Текущий налог на прибыль = 280 000 (руб.) х 20 /100 = 56 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "5. Расход по налогу на прибыль за отчетный период = 25 000 (руб.) - 56 000 (руб.) = (-) 31 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "6. Условный расход по налогу на прибыль = 150 000 (руб.) х 20 / 100 = (-) 30 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "7. Постоянный налоговый расход = (-) 31 000 (руб.) - (-) 30 000 (руб.) = (-) 1 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "8. Чистая прибыль"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "150 000 (руб.) + (-) 31 000 (руб.) = 119 000 (руб.)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "или"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "150 000 (руб.) + (-) 30 000 (руб.) + (-) 1 000 (руб.) = 119 000 (руб.)."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 197
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Положению по бухгалтерскому учету",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 198
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Учет расчетов по налогу",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 199
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "на прибыль организаций\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 200
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "ПБУ 18/02, утвержденному приказом",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 201
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Министерства финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 202
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 203
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРАКТИЧЕСКИЙ ПРИМЕР ОПРЕДЕЛЕНИЯ РАСХОДА (ДОХОДА) ПО НАЛОГУ НА ПРИБЫЛЬ И СВЯЗАННЫХ С НИМ ПОКАЗАТЕЛЕЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 206
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Приказа Минфина РФ от 20.11.2018 N 236н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 207
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Базовые данные",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 210
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "При составлении бухгалтерской отчетности за отчетный год организацией \"А\" в отчете о финансовых результатах отражена прибыль до налогообложения (бухгалтерская прибыль) в размере 150 000 руб. Налоговая база по налогу на прибыль за этот же период составила 280 000 руб. Ставка налога на прибыль составила 20 процентов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 211
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "На конец отчетного года балансовая стоимость активов организации суммарно была меньше их стоимости, принимаемой для целей налогообложения на 50 000 руб., а балансовая стоимость обязательств организации превышала их стоимость, принимаемую для целей налогообложения, на 15 000 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 212
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "На конец предыдущего года балансовая стоимость активов организации превышала их стоимость, принимаемую для целей налогообложения на 70 000 руб., а балансовая стоимость обязательств организации превышала их стоимость, принимаемую для целей налогообложения, на 10 000 руб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 213
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Отложенное налоговое обязательство на начало отчетного периода (конец предыдущего периода)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 214
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Налогооблагаемые временные разницы - 70 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 215
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Вычитаемые временные разницы - 10 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 216
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Налогооблагаемые временные разницы = 70 000 (руб.) - 10 000 (руб.) = 60 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 217
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Отложенное налоговое обязательство = 60 000 (руб.) х 20 / 100 = 12 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 218
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Отложенный налоговый актив на конец отчетного периода",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 219
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Вычитаемые временные разницы = 50 000 (руб.) + 15 000 (руб.) = 65 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 220
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Отложенный налоговый актив = 65 000 (руб.) х 20 / 100 = 13 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 221
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Отложенный налог на прибыль за отчетный период = 13 000 (руб.) - (-) 12 000 (руб.) = 25 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 222
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Текущий налог на прибыль = 280 000 (руб.) х 20 /100 = 56 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 223
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Расход по налогу на прибыль за отчетный период = 25 000 (руб.) - 56 000 (руб.) = (-) 31 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 224
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Условный расход по налогу на прибыль = 150 000 (руб.) х 20 / 100 = (-) 30 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 225
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Постоянный налоговый расход = (-) 31 000 (руб.) - (-) 30 000 (руб.) = (-) 1 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 226
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Чистая прибыль",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 227
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "150 000 (руб.) + (-) 31 000 (руб.) = 119 000 (руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 228
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "или",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 229
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "150 000 (руб.) + (-) 30 000 (руб.) + (-) 1 000 (руб.) = 119 000 (руб.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 230
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0007_b_00030",
+      "order": 30
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2002_11_19_114n_a_0006",
+    "nextArticleId": ""
+  }
+}

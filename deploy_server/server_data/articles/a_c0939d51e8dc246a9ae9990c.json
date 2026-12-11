@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "minfin_order_2024_121n_a_0006",
+    "documentId": "minfin_order_2024_121n",
+    "documentTitle": "СГС «Единый план счетов»",
+    "number": "5",
+    "title": "Приложение № 1",
+    "versionId": "minfin_order_2024_121n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2024-08-30",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2024_121n_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение № 1"
+    },
+    {
+      "id": "minfin_order_2024_121n_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к федеральному стандарту бухгалтерского учета государственных финансов"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение № 1",
+      "style": "",
+      "source": {
+        "sha256": "ff5fb230edfc5fb1296bce34a3a702f24e4740c7e771b6c04e77c6a46cd6ee5d",
+        "paragraph": 1
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2024_121n_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к федеральному стандарту бухгалтерского учета государственных финансов",
+      "style": "",
+      "source": {
+        "sha256": "ff5fb230edfc5fb1296bce34a3a702f24e4740c7e771b6c04e77c6a46cd6ee5d",
+        "paragraph": 2
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2024_121n_a_0006_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2024_121n_a_0005",
+    "nextArticleId": "minfin_order_2024_121n_a_0007"
+  }
+}

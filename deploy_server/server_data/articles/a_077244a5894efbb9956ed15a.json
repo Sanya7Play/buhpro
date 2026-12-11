@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "minfin_order_2019_184n_a_0006",
+    "documentId": "minfin_order_2019_184n",
+    "documentTitle": "СГС «Выплаты персоналу»",
+    "number": "5",
+    "title": "IV. Последующая оценка объектов учета выплат персоналу",
+    "versionId": "minfin_order_2019_184n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2019-11-15",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "11"
+  },
+  "content": [
+    {
+      "id": "minfin_order_2019_184n_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "IV. Последующая оценка объектов учета выплат персоналу"
+    },
+    {
+      "id": "minfin_order_2019_184n_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "11. Стоимостная оценка объектов учета текущих выплат персоналу после первоначального признания не подлежит изменению."
+    },
+    {
+      "id": "minfin_order_2019_184n_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "12. Не реже чем на годовую отчетную дату стоимостная оценка объектов учета отложенных выплат персоналу подлежит пересмотру и при необходимости корректировке до величины, определенной в соответствии с пунктом 10 Стандарта."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "IV. Последующая оценка объектов учета выплат персоналу",
+      "style": "Normal",
+      "source": {
+        "sha256": "af9d1928623f05f7892cd4f43f45c230d04c68ef64734eb0eed92a63c5063baf",
+        "paragraph": 65
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2019_184n_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Стоимостная оценка объектов учета текущих выплат персоналу после первоначального признания не подлежит изменению.",
+      "style": "Normal",
+      "source": {
+        "sha256": "af9d1928623f05f7892cd4f43f45c230d04c68ef64734eb0eed92a63c5063baf",
+        "paragraph": 66
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2019_184n_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "12. Не реже чем на годовую отчетную дату стоимостная оценка объектов учета отложенных выплат персоналу подлежит пересмотру и при необходимости корректировке до величины, определенной в соответствии с пунктом 10 Стандарта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "af9d1928623f05f7892cd4f43f45c230d04c68ef64734eb0eed92a63c5063baf",
+        "paragraph": 67
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2019_184n_a_0006_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2019_184n_a_0005",
+    "nextArticleId": "minfin_order_2019_184n_a_0007"
+  }
+}

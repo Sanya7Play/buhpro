@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_43",
+    "title": "БМЦ Р-43/2013 «ЗАТРАТЫ НА ЗАРЕЗКУ БОКОВЫХ…»",
+    "shortTitle": "ЗАТРАТЫ НА ЗАРЕЗКУ БОКОВЫХ (ВТОРЫХ) СТВОЛОВ",
+    "fullTitle": "Р-43-2013-ОК Нефтегаз Затраты на зарезку боковых стволов",
+    "currentVersionId": "bmc_r_43_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_43_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_43_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

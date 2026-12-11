@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_4",
+    "title": "БМЦ Р-4/2008 «ИЗМЕНЕНИЕ СТАВКИ ПО НАЛОГУ…»",
+    "shortTitle": "ИЗМЕНЕНИЕ СТАВКИ ПО НАЛОГУ НА ПРИБЫЛЬ",
+    "fullTitle": "Р-4 2008-КпР",
+    "currentVersionId": "bmc_r_4_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_4_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_4_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

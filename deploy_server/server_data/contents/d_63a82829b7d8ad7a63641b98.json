@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_2_2015_05_19_is_uchet_2",
+    "title": "Минфин ИС-учет-2",
+    "shortTitle": "--------------------",
+    "fullTitle": "Информационное сообщение Минфина РФ от 19.05.2015 N ИС УЧЕТ-2 Об изменениях в нормативных правовых",
+    "currentVersionId": "minfin_is_uchet_2_2015_05_19_is_uchet_2_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_2_2015_05_19_is_uchet_2_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_2_2015_05_19_is_uchet_2_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

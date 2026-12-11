@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002",
+    "documentId": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce",
+    "documentTitle": "prikaz minfina rossii ot 27.08.2019 n 134n red. ot 10.02.20",
+    "number": "2",
+    "title": "I. Общие положения",
+    "versionId": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2019-08-27",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "I. Общие положения"
+    },
+    {
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1. Совет по стандартам бухгалтерского учета государственных финансов (далее - Совет) создается в соответствии со статьей 25.1 Федерального закона от 6 декабря 2011 г. N 402-ФЗ \"О бухгалтерском учете\" (Собрание законодательства Российской Федерации, 2011, N 50, ст. 7344; 2019, N 30, ст. 4149) (далее - Федеральный закон N 402-ФЗ) в целях проведения экспертизы проектов федеральных и отраслевых стандартов бухгалтерского учета государственных финансов (далее - проекты стандартов)."
+    },
+    {
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "2. Совет создается при Министерстве финансов Российской Федерации."
+    },
+    {
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "3. Совет в своей деятельности руководствуется Конституцией Российской Федерации, федеральными конституционными законами, федеральными законами и иными нормативными правовыми актами Российской Федерации, а также настоящим Положением."
+    },
+    {
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "4. Совет осуществляет свою деятельность на безвозмездной основе."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "I. Общие положения",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "e6dcce564f3c953e8e1af2cf702731b55478e6d7abb769f544f488da88778627",
+        "paragraph": 53
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Совет по стандартам бухгалтерского учета государственных финансов (далее - Совет) создается в соответствии со статьей 25.1 Федерального закона от 6 декабря 2011 г. N 402-ФЗ \"О бухгалтерском учете\" (Собрание законодательства Российской Федерации, 2011, N 50, ст. 7344; 2019, N 30, ст. 4149) (далее - Федеральный закон N 402-ФЗ) в целях проведения экспертизы проектов федеральных и отраслевых стандартов бухгалтерского учета государственных финансов (далее - проекты стандартов).",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "e6dcce564f3c953e8e1af2cf702731b55478e6d7abb769f544f488da88778627",
+        "paragraph": 55
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Совет создается при Министерстве финансов Российской Федерации.",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "e6dcce564f3c953e8e1af2cf702731b55478e6d7abb769f544f488da88778627",
+        "paragraph": 56
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Совет в своей деятельности руководствуется Конституцией Российской Федерации, федеральными конституционными законами, федеральными законами и иными нормативными правовыми актами Российской Федерации, а также настоящим Положением.",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "e6dcce564f3c953e8e1af2cf702731b55478e6d7abb769f544f488da88778627",
+        "paragraph": 57
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Совет осуществляет свою деятельность на безвозмездной основе.",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "e6dcce564f3c953e8e1af2cf702731b55478e6d7abb769f544f488da88778627",
+        "paragraph": 58
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0002_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0001",
+    "nextArticleId": "other_other_2019_08_27_prikaz_minfina_rossii_ot_27_08_2019_n__e6dcce_a_0003"
+  }
+}

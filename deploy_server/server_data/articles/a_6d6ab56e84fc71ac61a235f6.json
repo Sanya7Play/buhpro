@@ -1,0 +1,3701 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "2",
+    "title": "I. УЧЕТНАЯ ПОЛИТИКА ПРЕДПРИЯТИЯ",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "I. УЧЕТНАЯ ПОЛИТИКА ПРЕДПРИЯТИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1.1. Методологические основы организации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "бухгалтерского учета"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Основная цель международных стандартов финансовой отчетности заключается в выработке единого понимания основных принципов и понятий бухгалтерского учета, в достижении единообразного содержания его терминологии, общем подходе к построению форм и толкованию показателей финансовой отчетности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Российская система учета близка к европейской модели, для которой обязательно удовлетворение потребностей налоговых органов, четкое следование утвержденным принципам отражения операций, обязательность применения Плана счетов, утвержденного государством, и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Вместе с тем разработанные в конце прошлого века стандарты бухгалтерского (финансового) учета, известные у нас под названием GAAP (Generally Accepted Accounting Principles - общепринятые учетные принципы), стали наиболее распространенной системой в России. Это связано с тем, что на долю США приходится наибольший объем западных инвестиций в экономику нашей страны, с необходимостью обеспечения потенциальных партнеров достоверной финансовой информацией в привычной для них форме, а также с тем, что в мировой практике сложилась тенденция, по которой отчетность крупных европейских корпораций пересчитывается в соответствии с GAAP."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "В России переход на применение международных стандартов бухгалтерского учета начался в 1992 году. Основным моментом реформирования бухгалтерского учета и финансовой отчетности в соответствии с международными стандартами стала разработка новых и уточнение ранее утвержденных положений (стандартов) по бухгалтерскому учету и внедрение их в практику."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "В процессе реформирования обеспечивается:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "- непротиворечивость российской системы бухгалтерского учета общепризнанным в мире подходам к его ведению;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "- формирование модели сосуществования и взаимодействия системы налогообложения и системы бухгалтерского учета;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "- ведение процедуры корректировки бухгалтерской отчетности в связи с инфляцией;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "- пересмотр допустимых способов оценки имущества и обязательств;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "- создание механизма обеспечения открытости (публичности) бухгалтерской отчетности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Законодательство России о бухгалтерском учете устанавливает единые правовые и методологические основы организации и ведения бухгалтерского учета в стране."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Федеральная система нормативного регулирования бухгалтерского учета в России состоит из документов четырех уровней."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "К первой группе документов относятся: федеральные законы, указы Президента Российской Федерации и постановления Правительства Российской Федерации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Основные принципы ведения бухгалтерского учета в Российской Федерации сформулированы в Федеральном законе от 21.11.96 N 129-ФЗ \"О бухгалтерском учете\" и в Положении по ведению бухгалтерского учета и бухгалтерской отчетности в Российской Федерации, утвержденном Приказом Минфина России от 29.07.98 N 34н."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Ко второй группе документов, устанавливающих базовые правила ведения бухгалтерского учета по отдельным разделам, относятся положения (стандарты) бухгалтерского учета. В настоящее время в России действует целый ряд учетных стандартов, в том числе такие как:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Положение по бухгалтерскому учету \"Учетная политика организации\" (ПБУ 1/98), утвержденное Приказом Минфина России от 09.12.98 N 60н;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Положение по бухгалтерскому учету \"Бухгалтерская отчетность организации\" (ПБУ 4/99), утвержденное Приказом Минфина России от 06.07.99 N 43н;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Положение по бухгалтерскому учету \"Учет материально-производственных запасов\" (ПБУ 5/01), утвержденное Приказом Минфина России от 09.06.2001 N 44н;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Положение по бухгалтерскому учету \"Учет основных средств\" (ПБУ 6/01), утвержденное Приказом Минфина России от 30.03.2001 N 26н, с изменениями, утвержденными Приказом Минфина РФ от 18.05.2002 N 45н \"О внесении дополнений и изменений в Положение по бухгалтерскому учету \"Учет основных средств\" ПБУ 6/01\";"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Положение по бухгалтерскому учету \"Доходы организации\" (ПБУ 9/99), утвержденное Приказом Минфина России от 06.05.99 N 32н;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Положение по бухгалтерскому учету \"Расходы организации\" (ПБУ 10/99), утвержденное Приказом Минфина России от 06.05.99 N 33н, и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Стандарты обеспечивают единое содержание основных принципов и понятий бухгалтерского учета, терминологии бухгалтерского учета, толкование показателей финансовой отчетности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "К третьей группе документов нормативного регулирования бухгалтерского учета относятся методические указания, инструкции, рекомендации и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Четвертую группу составляют рабочие документы, формирующие учетную политику предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Бухгалтерский учет представляет собой упорядоченную систему сбора, регистрации и обобщения информации в денежном выражении об имуществе, обязательствах организаций и их движении путем сплошного, непрерывного и документального учета всех хозяйственных операций."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "На предприятиях наряду с бухгалтерским учетом в соответствии с требованиями современной практики хозяйствования ведут оперативный учет и статистику."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Оперативный учет осуществляется на местах производства работ, выполнения различных хозяйственных функций (отдел, склад), и поэтому его сведения ограничиваются в рамках предприятия. Данные оперативного учета используются для повседневного текущего руководства и управления предприятием (явки на работу, учета реализации, наличия товарных запасов) и могут быть получены по телефону, телетайпу, в устной беседе. Он непостоянен во времени, т.е. надобность в нем возникает по мере необходимости."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Статистический учет на предприятии изучает явления, носящие массовый характер в области экономики, культуры, образования, здравоохранения, науки и пр. На основе статистического учета готовится и собирается информация о состоянии экономики, маркетинга, товарной массы, складывающихся ценах и т.д. Статистика широко применяет выборочный метод наблюдения и регистрации, проводит единовременный учет, использует данные оперативного и бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Бухгалтерский учет - сплошное, непрерывное, взаимосвязанное отражение деятельности предприятия на основании документов в различных измерителях."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Под сплошным отражением хозяйственной деятельности подразумевается обязательный учет всего имущества, всех видов производственных запасов, затрат продукции, денежных средств, фондов, задолженности предприятия и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Непрерывность (во времени) требует постоянного наблюдения и записи в документах совершающихся на предприятии фактов о движении материальных ценностей, денежных средств, расчетов, фондов, кредитов и т.д."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Каждый совершившийся факт, оформленный документом, называется в бухгалтерском учете хозяйственной операцией."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Взаимосвязанность отражения хозяйственной деятельности в бухгалтерском учете вызвана зависимостью совершающихся между собой фактов. Так, после выплаты (выдачи наличными) из кассы заработной платы работникам уменьшится не только задолженность предприятия перед ними, но и наличие денежных средств в кассе."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Эти качества отличают бухгалтерский учет от оперативного и статистического и повышают его роль и значение в общей системе учета. Совокупность применения всех трех видов учета, их своевременность, полнота и объективность позволяют коллективу предприятия вести хозяйство экономно, расчетливо, не допуская непроизводительных затрат."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Бухгалтерская отчетность организации является завершающим этапом учетного процесса. В ней отражается нарастающим итогом имущественное и финансовое положение организации, результаты хозяйственной деятельности за отчетный период (месяц, квартал, год)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Хозяйственные средства предприятий можно рассматривать с двух сторон. С одной стороны - состав имущества, из каких видов состоят средства (активный капитал), с другой - за счет каких источников это имущество приобреталось и сформировалось (пассивный капитал)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "В Приложении 2 дана классификация объектов бухучета и характеристика их состава и функциональной роли."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Содержащаяся в принятых к учету первичных документах информация, необходимая для отражения в бухгалтерском учете, накапливается и систематизируется в учетных регистрах, рекомендуемых Министерством финансов Российской Федерации или разработанных отраслевыми структурами при соблюдении общих методологических принципов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Информация о хозяйственных операциях, произведенных предприятием за определенный период времени, из учетных регистров переносится в сгруппированном виде в бухгалтерскую отчетность."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Первичные документы, учетные регистры, бухгалтерская отчетность подлежат обязательному хранению в соответствии с установленными порядком и сроками. Ответственность за обеспечение сохранности в период работы с ними и своевременную передачу их в архив несет главный бухгалтер."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "В Приложении 3 приведен порядок хранения бухгалтерских документов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "1.2. План счетов бухгалтерского учета и его характеристика"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "Производственная деятельность любого предприятия находит свое отражение в показателях движения средств этой организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "Получение сведений о движении средств осуществляется с помощью бухгалтерских счетов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "Счет представляет собой способ группировки и текущего отражения изменений, происходящих в средствах предприятия. Отражение операций на счетах ведется в денежном измерителе."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "Графически счет представляет собой таблицу Т-образной формы, левая сторона которой называется дебет <*> и обозначается буквой \"Д\", а правая - кредит <**> и обозначается буквой \"К\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "<*> Дебет (лат.) - \"он должен\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "<**> Кредит (лат.) - \"ссуда, долг\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Открыть счет - это значит дать ему название и на соответствующей стороне записать начальное состояние учитываемого объекта, которое называется сальдо <*> начальное и обозначается на счетах как Сн. Остатки, увеличение и уменьшение учитываемых объектов отражаются на разных сторонах счета в зависимости от того, что учитывается на счете - средства или источники."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "<*> Сальдо (лат.) - \"расчет, остаток\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Состояние учитываемого объекта на конец месяца называется сальдо конечное и обозначается на счетах как Ск."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Сумма всех записей, сделанных за период (месяц) по дебету и по кредиту счета, называется соответственно дебетовым и кредитовым оборотами и обозначается на счетах соответственно Доб и Коб."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "В соответствии с делением бухгалтерского баланса на актив и пассив различают активные и пассивные счета бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "На активных счетах отражается учет хозяйственных средств предприятия (основные средства, производственные запасы, готовая продукция, денежные средства в кассе и др.) - это то, во что предприятие вложило средства."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Активный счет расположен в активе баланса и отличается тем, что суммы операций, соответствующие приходу средств по этому счету, регистрируются в дебете счета, а сумма расходных операций - в кредите. Сальдо активного счета расположено в дебете."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "Структура активного счета:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": ".5.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "Д | К"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "1. Остаток на начало периода"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "2. Операции, вызывающие увеличение (+)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "4. Остаток на конец периода (дебетовое сальдо) (1 + 2 - 3)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "3. Операции, вызывающие уменьшение (-)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Сальдо конечное активного счета всегда дебетовое и рассчитывается как:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Ск (активного счета) = Сн + Доб - Коб"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "На пассивных счетах отражается движение источников хозяйственных средств предприятия (уставный капитал, прибыль, ссуда банка и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "Пассивный счет расположен в пассиве баланса. Суммы операций, соответствующие приходу средств по этому счету, регистрируются в кредите счета, а суммы расходных операций - в дебете. Сальдо пассивного счета расположено в кредите."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "Структура пассивного счета:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": ".5.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "Д | К"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "3. Операции, вызывающие уменьшение (-)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "1. Остаток на начало периода (кредитовое сальдо)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "2. Операции, вызывающие увеличение (+)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "4. Остаток на конец периода (1 + 2 - 3)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "Сальдо конечное пассивного счета всегда кредитовое и рассчитывается как:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Ск (пассивного счета) = Сн + Коб - Доб"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "Кроме счетов для учета имущества организации (активных счетов) и источников его формирования (пассивных счетов), в бухгалтерском учете существуют счета, на которых отражается одновременно и имущество организации, и источники его формирования. Они носят название активно-пассивных счетов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "Необходимость в этих счетах возникает тогда, когда во взаимоотношениях данного предприятия с другими предприятиями, организациями и лицами может меняться их экономический характер. Например, дебиторы в прошлом периоде становятся кредиторами в текущем и наоборот. На активно-пассивном счете одновременно учитываются два объекта. При этом сальдо на начало и конец месяца отражается в активно-пассивном счете развернуто - по дебету и по кредиту счета. При составлении баланса дебетовые остатки по активно-пассивным счетам отражают в активе, кредитовые - в пассиве."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "Активно-пассивные счета бывают двух видов:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "с односторонним сальдо - дебетовое либо кредитовое сальдо (например, счет 99 \"Прибыли и убытки\");"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "с двусторонним сальдо - дебетовое и кредитовое сальдо одновременно (например, счет 76 \"Расчеты с разными дебиторами и кредиторами\")."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "Пример структуры активно-пассивного счета:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "Счет \"Расчеты с разными дебиторами и кредиторами\""
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": ".5.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "Д | К"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "1. Сальдо - задолженность дебиторов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "3. Погашение задолженности кредиторам, увеличение задолженности дебиторов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "Сальдо - задолженность кредиторов (если 3 > 2 + 4); задолженность дебиторов (если 4 < 1 + 3)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "2. Сальдо - задолженность задолженность кредиторам"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "4. Увеличение задолженности кредиторам, уменьшение задолженности дебиторов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Сальдо - задолженность кредиторам (если 2 + 4 > 3); задолженность дебиторам (если 4 > 1 + 3)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "Важнейшим правилом ведения учета при помощи счетов является метод двойной записи."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Метод двойной записи состоит в том, что всякая хозяйственная операция затрагивает два счета (две статьи баланса) и поэтому должна записываться дважды: в дебет одного счета и в кредит другого. Причем записи на счетах производятся таким образом, что дебет одного счета может быть взаимосвязан с кредитом одного или нескольких счетов, а кредит одного счета с дебетом одного или нескольких счетов в одинаковых суммах."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "Благодаря методу двойной записи объекты бухгалтерского учета получают отражение на счетах во взаимной связи, что имеет важное значение для контроля."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "Процедура определения счетов, затрагиваемых данной хозяйственной операцией, и последующего отражения в этих счетах суммы произведенной операции называется бухгалтерской проводкой - сумма операции как бы проводится от счета к счету."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "Бухгалтерская проводка составляется только на основании финансовых документов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "Для составления бухгалтерской проводки по какой-либо хозяйственной операции необходимо:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "- определить сущность происходящих в результате операции изменений в хозяйственных средствах предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "- по \"Плану счетов\" выбрать счета, по дебету и кредиту которых должна быть записана сумма данной хозяйственной операции."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "Процедура определения номеров счетов, дебет и кредит которых затрагиваются данной операцией, называется корреспонденцией счетов. Такие счета называются корреспондирующими."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "Балансовые счета - счета, предназначенные для учета хозяйственных средств и источников их формирования, принадлежащих предприятию, а также привлеченных им в оборот. Балансовые счета отражаются в бухгалтерском балансе и имеют двухзначный шифр в плане счетов бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "Предприятия и организации могут пользоваться арендованными средствами, т.е. средствами, не принадлежащими предприятию. Для отражения и контроля за этими средствами применяются забалансовые счета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "Забалансовые счета - счета, предназначенные для учета хозяйственных средств, не принадлежащих предприятию, но находящихся у него в ограниченном пользовании, а также средств, взятых предприятием на ответственное хранение. Средства, учитываемые на забалансовых счетах, в итоги баланса не включаются и отражаются за балансом. Забалансовые счета имеют трехзначный шифр."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "Активные и пассивные счета бухгалтерского учета по способу группировки и обобщения учетных данных делятся на синтетические и аналитические."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "Синтетические счета - счета бухгалтерского учета, предназначенные для учета наличия и движения экономически однородных групп средств предприятия и их источников, а также совершаемых процессов в обобщенном виде. Синтетические счета - счета первого порядка."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "Синтетические счета ведутся только в денежном выражении. Его данные используются при заполнении форм бухгалтерской отчетности и прежде всего баланса, а значит, для анализа финансово-хозяйственной деятельности предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "Отражение хозяйственных средств и процессов в обобщенном виде на синтетических счетах называется синтетическим учетом. Содержание синтетических счетов раскрывают данные аналитических счетов. Данные аналитического учета должны соответствовать оборотам и остаткам по счетам синтетического учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "К счетам синтетического учета, имеющим несколько групп аналитических счетов, открывают субсчета. Субсчета необходимы для получения укрупненных показателей для анализа и составления баланса. Субсчет - это счет второго порядка, который является промежуточным звеном между синтетическим и открытыми к нему аналитическими счетами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "Например, на синтетическом счете 10 \"Материалы\" предусмотрено иметь девять субсчетов (см. глава \"Учет сырья и материалов\")."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "На каждом из этих субсчетов будут объединены данные на основе аналитических счетов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "Синтетические счета, не требующие ведения аналитического учета, называются простыми (\"Касса\", \"Расчетный счет\" и др.). Счета, которые требуют ведения аналитического учета, называются сложными (\"Материалы\", \"Вложения во внеоборотные активы\", \"Товары\" и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "Аналитические счета - счета бухгалтерского учета, предназначенные для детализации, конкретизации информации о наличии, состоянии и движении средств и их источников, содержащейся в синтетических счетах. Они открываются в развитие определенного синтетического счета в разрезе его видов, частей, статей и, где это требуется, с оценкой информации в натуральном, трудовом и денежном выражении. Различают аналитические счета, открытые к активным и пассивным синтетическим счетам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "Отражение хозяйственных средств и процессов в детализированном виде на аналитических счетах называется аналитическим учетом. Аналитический учет организуется на карточках или в книгах."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "Связь между синтетическими и аналитическими счетами можно выразить следующими равенствами:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "- остаток синтетического счета = сумме остатков аналитических счетов по данному синтетическому счету;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "- обороты по дебету синтетического счета = сумме оборотов по дебету аналитических счетов данного синтетического счета;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "- обороты по кредиту синтетического счета = сумме оборотов по кредиту аналитических счетов данного синтетического счета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "Осуществление принципа тождества данных аналитического учета оборотам и остаткам по счетам синтетического учета на первое число каждого месяца реализуется посредством составления оборотных ведомостей по счетам синтетического и аналитического учета. На практике оборотные ведомости позволяют проверить правильность и взаимоувязку хронологических и систематических записей синтетического и аналитического учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "Учетная информация, поступающая в течение месяца, оказывается разобщенной по многим счетам синтетического и аналитического учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "Для удобства контроля за счетами, проверки правильности записей на них и обобщения учетной информации используют оборотные ведомости."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "Оборотная ведомость представляет собой таблицу, в которую записывают наименования и номера счетов, суммы начального сальдо по каждому счету (дебетового или кредитового), суммы оборотов по дебету и кредиту, и выводится конечное сальдо (дебетовое или кредитовое). Оборотная ведомость составляется в конце месяца и регистрирует обороты и остатки по всем работающим счетам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "Существуют оборотные ведомости по счетам синтетического и аналитического учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "Оборотная ведомость по счетам синтетического учета имеет форму:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": ".375.75.125.5.875.25.625.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "Код счета | Наименование счетов | Сальдо на начало месяца (тыс. руб.) | Оборот за месяц (тыс. руб.) | Сальдо на конец месяца (тыс. руб.) |  |  | \n |  | Д | К | Д | К | Д | К\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\n10 | Материалы |  |  |  |  |  | \n50 | Касса |  |  |  |  |  | \n51 | Расчетный счет |  |  |  |  |  | \n60 | Расчеты с поставщиками |  |  |  |  |  | \n70 | Расчеты по оплате труда |  |  |  |  |  | \n80 | Уставный капитал |  |  |  |  |  | \n | Итого |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "В оборотной ведомости по синтетическим счетам по итогу должно быть три пары равенства:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "1. остатки на начало отчетного периода по дебету и кредиту;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "2. обороты по дебету и кредиту;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "3. остатки на конец отчетного периода по дебету и кредиту."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "Первое равенство показывает, что итоговая сумма всех средств предприятия на начало периода равна итоговой сумме источников этих средств. Эти цифры отражают баланс предприятия на начало периода."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "Второе равенство вытекает из принципа двойной записи, при котором каждая хозяйственная операция отражается в одинаковой сумме по дебету и кредиту разных счетов, и если суммы не совпадают, то это свидетельствует об ошибках при записях по счетам бухгалтерского учета либо в подсчетах."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "Третье равенство, так же как и первое, вытекает из равенства итогов средств и их источников и показывает баланс на конец отчетного периода."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "В оборотной ведомости по синтетическим счетам содержатся обобщенные сведения о состоянии, изменении и остатках имущества и обязательств организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "Оборотные ведомости по счетам аналитического учета составляют раздельно к каждому синтетическому счету, по которому ведется аналитический учет. Они имеют различную форму в зависимости от особенностей объектов аналитического учета. По счетам аналитического учета применяют три формы оборотных ведомостей:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "- при ведении натурально-стоимостного учета;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "- при ведении учета только в денежном выражении;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "- при ведении учета по счетам расчетов с разными дебиторами и кредиторами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "Если объект учета отражается на аналитических счетах только в стоимостном выражении, то оборотные ведомости по этим счетам составляются по такой же форме, что и оборотные ведомости по счетам синтетического учета. Если объект учета отражается на аналитических счетах не только в стоимостном, но и в натуральном или трудовом выражении, то показатели оборотных ведомостей по этим счетам приводятся также в стоимостном, натуральном или трудовом выражении."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "Оборотные ведомости по счетам аналитического учета - свод оборотов и сальдо по всем счетам аналитического учета, открытым к данному синтетическому счету."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "Итоги оборотных ведомостей по счетам аналитического учета сверяются с данными соответствующего синтетического счета в оборотных ведомостях по счетам синтетического учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "Все счета бухгалтерского учета в зависимости от назначения и структуры делятся на пять групп:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "1. основные;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "2. регулирующие;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "3. распределительные;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "4. калькуляционные;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "5. сопоставляющие."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "В Приложении 4 приведена классификация счетов и их характеристика."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "Единый подход в части содержания экономической информации о хозяйственных средствах, источниках, процессах обеспечивает План счетов бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "В соответствии с программой реформирования бухгалтерского учета и приведением ее к международным стандартам финансовой отчетности в настоящее время используется новый План счетов. Новый План счетов бухгалтерского учета утвержден Приказом Министерства финансов РФ от 31.10.2000 N 94н и действует на предприятиях всех видов деятельности, форм собственности и организационно-правовых форм, ведущих учет методом двойной записи."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "План счетов бухгалтерского учета с их активно-пассивной характеристикой приведен в Приложении 1."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "1.3. Организация учетной политики предприятия"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "В Российской Федерации термин \"учетная политика предприятия\" <*> впервые был закреплен в 1992 году в Положении о бухгалтерском учете и отчетности в РФ, а широкое применение получил после выхода первого стандарта по бухгалтерскому учету \"Учетная политика предприятия\" ПБУ 1/94 (28.07.94 N 100)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "<*> Вариант перевода с английского словосочетания \"accountig policies\", применяемого в документах, издаваемых Комитетом по международным стандартам бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "Учетная политика организации - принятая организацией совокупность способов ведения бухгалтерского учета, включающих первичное наблюдение, стоимостное измерение, текущую группировку и итоговое обобщение фактов хозяйственной деятельности. Существенными признаются способы ведения бухгалтерского учета, без знания о применении которых заинтересованными пользователями бухгалтерской отчетности невозможна достоверная оценка финансового положения, движения денежных средств или финансовых результатов деятельности организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "Учетная политика должна обеспечивать:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "- полноту отражения в бухгалтерском учете всех факторов хозяйственной деятельности (требование полноты);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "- своевременное отражение фактов хозяйственной деятельности (требование своевременности);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "- большую готовность к признанию в бухгалтерском учете расходов и обязательств, чем возможных доходов и активов, не допуская создания скрытых резервов (требование осмотрительности);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "- отражение в бухгалтерском учете факторов хозяйственной деятельности исходя не столько из их правовой формы, сколько из экономического содержания фактов и условий хозяйствования (требование приоритета содержания перед формой);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "- тождество данных аналитического учета оборотам и остаткам по счетам синтетического учета на последний календарный день каждого месяца (требование непротиворечивости);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "- рациональное ведение бухгалтерского учета, исходя из условий хозяйственной деятельности и величины организации (требование рациональности)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "К способам ведения бухгалтерского учета, принятым при формировании учетной политики организации и подлежащим раскрытию в бухгалтерской отчетности, относятся способы амортизации основных средств, нематериальных и иных активов, оценки производственных запасов, товаров, незавершенного производства и готовой продукции, признания прибыли от продажи продукции, товаров, работ, услуг и другие способы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "Состав и содержание подлежащей раскрытию в бухгалтерской отчетности информации об учетной политике организации по конкретным вопросам бухгалтерского учета устанавливаются соответствующими положениями по бухгалтерскому учету."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "Существенные способы ведения бухгалтерского учета подлежат раскрытию в пояснительной записке, входящей в состав бухгалтерской отчетности организации за отчетный год. Промежуточная бухгалтерская отчетность может не содержать информацию об учетной политике организации, если в последней не произошли изменения со времени составления годовой бухгалтерской отчетности за предшествующий год, раскрывшей учетную политику."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "Учетная политика организации формируется главным бухгалтером и утверждается руководителем организации. При этом утверждается:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "- рабочий план счетов бухгалтерского учета;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00172",
+      "type": "paragraph",
+      "order": 172,
+      "text": "- формы первичных учетных документов, применяемых для оформления фактов хозяйственной деятельности, по которым не предусмотрены типовые формы первичных учетных документов, а также формы документов для внутренней бухгалтерской отчетности;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00173",
+      "type": "paragraph",
+      "order": 173,
+      "text": "- порядок проведения инвентаризации активов и обязательств организации;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00174",
+      "type": "paragraph",
+      "order": 174,
+      "text": "- методы оценки активов и обязательств;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00175",
+      "type": "paragraph",
+      "order": 175,
+      "text": "- правила документооборота;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00176",
+      "type": "paragraph",
+      "order": 176,
+      "text": "- порядок контроля за хозяйственными операциями."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00177",
+      "type": "paragraph",
+      "order": 177,
+      "text": "При формировании учетной политики организации по конкретному направлению ведения и организации бухгалтерского учета осуществляется выбор одного способа из нескольких, допускаемых законодательством и нормативными актами по бухгалтерскому учету. Если по конкретному вопросу в нормативных документах не установлены способы ведения бухгалтерского учета, то при формировании учетной политики осуществляется разработка организацией соответствующего способа, исходя из настоящего и иных положений по бухгалтерскому учету."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00178",
+      "type": "paragraph",
+      "order": 178,
+      "text": "Например, налогоплательщики признают расходы для целей налогообложения либо по методу начисления, либо по кассовому методу. Порядок признания расходов необходимо закрепить в учетной политике для целей налогообложения прибыли. В случае если налогоплательщик не утвердил в учетной политике для целей налогообложения метод признания доходов и расходов, должен применяться общеустановленный метод - метод начисления. Один из методов признания доходов и расходов, принятый налогоплательщиками, применяется как к доходам, так и к расходам организации. Также необходимо иметь в виду, что кассовый метод могут применять не все налогоплательщики. Порядок и условия применения данных методов признания доходов и расходов установлен ст. 271 - 273 Налогового кодекса РФ (Приложения 5 и 6)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00179",
+      "type": "paragraph",
+      "order": 179,
+      "text": "Для обеспечения достоверности данных бухгалтерского учета и бухгалтерской отчетности организации обязаны не реже одного раза в три года проводить инвентаризацию имущества и обязательств, в ходе которой проверяются и документально подтверждаются их наличие, состояние и оценка. Инвентаризации подлежит все имущество организации (основные средства, нематериальные активы, финансовые вложения, производственные запасы, готовая продукция, товары, прочие запасы, денежные средства и прочие финансовые активы) независимо от его местонахождения и все виды финансовых обязательств."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00180",
+      "type": "paragraph",
+      "order": 180,
+      "text": "Кроме того, инвентаризации подлежат производственные запасы и другие виды имущества, не принадлежащие организации, но числящиеся в бухгалтерском учете (находящиеся на ответственном хранении, арендованные, полученные для переработки), а также имущество, не учтенное по каким-либо причинам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00181",
+      "type": "paragraph",
+      "order": 181,
+      "text": "Инвентаризация имущества производится по его местонахождению и материально-ответственному лицу."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00182",
+      "type": "paragraph",
+      "order": 182,
+      "text": "Периодичность проведения инвентаризации определяется руководителем организации, за исключением случаев обязательной инвентаризации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00183",
+      "type": "paragraph",
+      "order": 183,
+      "text": "Проведение инвентаризации обязательно:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00184",
+      "type": "paragraph",
+      "order": 184,
+      "text": "- при смене материально-ответственных лиц;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00185",
+      "type": "paragraph",
+      "order": 185,
+      "text": "- при выявлении фактов хищения, злоупотребления или порчи;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00186",
+      "type": "paragraph",
+      "order": 186,
+      "text": "- в случае стихийного бедствия, пожара или других чрезвычайных ситуаций, вызванных экстремальными условиями;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00187",
+      "type": "paragraph",
+      "order": 187,
+      "text": "- в других случаях, предусмотренных законодательством Российской Федерации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00188",
+      "type": "paragraph",
+      "order": 188,
+      "text": "Выявленные в результате инвентаризации излишки приходуются, а неоправданные недостачи возмещаются в установленном порядке виновными лицами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00189",
+      "type": "paragraph",
+      "order": 189,
+      "text": "В Приложении 7 приведен общий порядок проведения инвентаризации на предприятии."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00190",
+      "type": "paragraph",
+      "order": 190,
+      "text": "Принятая организацией учетная политика подлежит оформлению соответствующей организационно-распорядительной документацией (приказами, распоряжениями и т.п.) организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00191",
+      "type": "paragraph",
+      "order": 191,
+      "text": "Изменение учетной политики должно быть обоснованным и оформляться в соответствующем порядке. Изменение учетной политики организации может производиться в случаях:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00192",
+      "type": "paragraph",
+      "order": 192,
+      "text": "- изменения законодательства Российской Федерации или нормативных актов по бухгалтерскому учету;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00193",
+      "type": "paragraph",
+      "order": 193,
+      "text": "- разработки организацией новых способов ведения бухгалтерского учета. Применение нового способа ведения бухгалтерского учета предполагает более достоверное представление фактов хозяйственной деятельности в учете и отчетности организации или меньшую трудоемкость учетного процесса без снижения степени достоверности информации;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00194",
+      "type": "paragraph",
+      "order": 194,
+      "text": "- существенного изменения условий деятельности. Существенное изменение условий деятельности организации может быть связано с реорганизацией, сменой собственников, изменением видов деятельности и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00195",
+      "type": "paragraph",
+      "order": 195,
+      "text": "Изменения учетной политики, оказавшие или способные оказать существенное влияние на финансовое положение, движение денежных средств или финансовые результаты деятельности организации, подлежат обособленному раскрытию в бухгалтерской отчетности. Информация о них должна, как минимум, включать: причину изменения учетной политики; оценку последствий изменений в денежном выражении; указание на то, что включенные в бухгалтерскую отчетность за отчетный год соответствующие данные периодов, предшествующих отчетному, скорректированы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00196",
+      "type": "paragraph",
+      "order": 196,
+      "text": "Содержание приказа об учетной политике предприятия, а также требования и критерии ее формирования приведены в Приложении 8."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "I. УЧЕТНАЯ ПОЛИТИКА ПРЕДПРИЯТИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 34
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1.1. Методологические основы организации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 36
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "бухгалтерского учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 37
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Основная цель международных стандартов финансовой отчетности заключается в выработке единого понимания основных принципов и понятий бухгалтерского учета, в достижении единообразного содержания его терминологии, общем подходе к построению форм и толкованию показателей финансовой отчетности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 39
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Российская система учета близка к европейской модели, для которой обязательно удовлетворение потребностей налоговых органов, четкое следование утвержденным принципам отражения операций, обязательность применения Плана счетов, утвержденного государством, и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 40
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Вместе с тем разработанные в конце прошлого века стандарты бухгалтерского (финансового) учета, известные у нас под названием GAAP (Generally Accepted Accounting Principles - общепринятые учетные принципы), стали наиболее распространенной системой в России. Это связано с тем, что на долю США приходится наибольший объем западных инвестиций в экономику нашей страны, с необходимостью обеспечения потенциальных партнеров достоверной финансовой информацией в привычной для них форме, а также с тем, что в мировой практике сложилась тенденция, по которой отчетность крупных европейских корпораций пересчитывается в соответствии с GAAP.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 41
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "В России переход на применение международных стандартов бухгалтерского учета начался в 1992 году. Основным моментом реформирования бухгалтерского учета и финансовой отчетности в соответствии с международными стандартами стала разработка новых и уточнение ранее утвержденных положений (стандартов) по бухгалтерскому учету и внедрение их в практику.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 42
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "В процессе реформирования обеспечивается:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 43
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "- непротиворечивость российской системы бухгалтерского учета общепризнанным в мире подходам к его ведению;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 44
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "- формирование модели сосуществования и взаимодействия системы налогообложения и системы бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 45
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "- ведение процедуры корректировки бухгалтерской отчетности в связи с инфляцией;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 46
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "- пересмотр допустимых способов оценки имущества и обязательств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 47
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "- создание механизма обеспечения открытости (публичности) бухгалтерской отчетности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 48
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Законодательство России о бухгалтерском учете устанавливает единые правовые и методологические основы организации и ведения бухгалтерского учета в стране.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 49
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Федеральная система нормативного регулирования бухгалтерского учета в России состоит из документов четырех уровней.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 50
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "К первой группе документов относятся: федеральные законы, указы Президента Российской Федерации и постановления Правительства Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 51
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные принципы ведения бухгалтерского учета в Российской Федерации сформулированы в Федеральном законе от 21.11.96 N 129-ФЗ \"О бухгалтерском учете\" и в Положении по ведению бухгалтерского учета и бухгалтерской отчетности в Российской Федерации, утвержденном Приказом Минфина России от 29.07.98 N 34н.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 52
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Ко второй группе документов, устанавливающих базовые правила ведения бухгалтерского учета по отдельным разделам, относятся положения (стандарты) бухгалтерского учета. В настоящее время в России действует целый ряд учетных стандартов, в том числе такие как:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 53
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Положение по бухгалтерскому учету \"Учетная политика организации\" (ПБУ 1/98), утвержденное Приказом Минфина России от 09.12.98 N 60н;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 54
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Положение по бухгалтерскому учету \"Бухгалтерская отчетность организации\" (ПБУ 4/99), утвержденное Приказом Минфина России от 06.07.99 N 43н;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 55
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Положение по бухгалтерскому учету \"Учет материально-производственных запасов\" (ПБУ 5/01), утвержденное Приказом Минфина России от 09.06.2001 N 44н;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 56
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Положение по бухгалтерскому учету \"Учет основных средств\" (ПБУ 6/01), утвержденное Приказом Минфина России от 30.03.2001 N 26н, с изменениями, утвержденными Приказом Минфина РФ от 18.05.2002 N 45н \"О внесении дополнений и изменений в Положение по бухгалтерскому учету \"Учет основных средств\" ПБУ 6/01\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 57
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Положение по бухгалтерскому учету \"Доходы организации\" (ПБУ 9/99), утвержденное Приказом Минфина России от 06.05.99 N 32н;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 58
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Положение по бухгалтерскому учету \"Расходы организации\" (ПБУ 10/99), утвержденное Приказом Минфина России от 06.05.99 N 33н, и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 59
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Стандарты обеспечивают единое содержание основных принципов и понятий бухгалтерского учета, терминологии бухгалтерского учета, толкование показателей финансовой отчетности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 60
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "К третьей группе документов нормативного регулирования бухгалтерского учета относятся методические указания, инструкции, рекомендации и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 61
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Четвертую группу составляют рабочие документы, формирующие учетную политику предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 62
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерский учет представляет собой упорядоченную систему сбора, регистрации и обобщения информации в денежном выражении об имуществе, обязательствах организаций и их движении путем сплошного, непрерывного и документального учета всех хозяйственных операций.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 63
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "На предприятиях наряду с бухгалтерским учетом в соответствии с требованиями современной практики хозяйствования ведут оперативный учет и статистику.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 64
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Оперативный учет осуществляется на местах производства работ, выполнения различных хозяйственных функций (отдел, склад), и поэтому его сведения ограничиваются в рамках предприятия. Данные оперативного учета используются для повседневного текущего руководства и управления предприятием (явки на работу, учета реализации, наличия товарных запасов) и могут быть получены по телефону, телетайпу, в устной беседе. Он непостоянен во времени, т.е. надобность в нем возникает по мере необходимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 65
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Статистический учет на предприятии изучает явления, носящие массовый характер в области экономики, культуры, образования, здравоохранения, науки и пр. На основе статистического учета готовится и собирается информация о состоянии экономики, маркетинга, товарной массы, складывающихся ценах и т.д. Статистика широко применяет выборочный метод наблюдения и регистрации, проводит единовременный учет, использует данные оперативного и бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 66
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерский учет - сплошное, непрерывное, взаимосвязанное отражение деятельности предприятия на основании документов в различных измерителях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 67
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Под сплошным отражением хозяйственной деятельности подразумевается обязательный учет всего имущества, всех видов производственных запасов, затрат продукции, денежных средств, фондов, задолженности предприятия и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 68
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Непрерывность (во времени) требует постоянного наблюдения и записи в документах совершающихся на предприятии фактов о движении материальных ценностей, денежных средств, расчетов, фондов, кредитов и т.д.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 69
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Каждый совершившийся факт, оформленный документом, называется в бухгалтерском учете хозяйственной операцией.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 70
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Взаимосвязанность отражения хозяйственной деятельности в бухгалтерском учете вызвана зависимостью совершающихся между собой фактов. Так, после выплаты (выдачи наличными) из кассы заработной платы работникам уменьшится не только задолженность предприятия перед ними, но и наличие денежных средств в кассе.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 71
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Эти качества отличают бухгалтерский учет от оперативного и статистического и повышают его роль и значение в общей системе учета. Совокупность применения всех трех видов учета, их своевременность, полнота и объективность позволяют коллективу предприятия вести хозяйство экономно, расчетливо, не допуская непроизводительных затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 72
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерская отчетность организации является завершающим этапом учетного процесса. В ней отражается нарастающим итогом имущественное и финансовое положение организации, результаты хозяйственной деятельности за отчетный период (месяц, квартал, год).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 73
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Хозяйственные средства предприятий можно рассматривать с двух сторон. С одной стороны - состав имущества, из каких видов состоят средства (активный капитал), с другой - за счет каких источников это имущество приобреталось и сформировалось (пассивный капитал).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 74
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "В Приложении 2 дана классификация объектов бухучета и характеристика их состава и функциональной роли.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 75
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Содержащаяся в принятых к учету первичных документах информация, необходимая для отражения в бухгалтерском учете, накапливается и систематизируется в учетных регистрах, рекомендуемых Министерством финансов Российской Федерации или разработанных отраслевыми структурами при соблюдении общих методологических принципов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 76
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Информация о хозяйственных операциях, произведенных предприятием за определенный период времени, из учетных регистров переносится в сгруппированном виде в бухгалтерскую отчетность.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 77
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Первичные документы, учетные регистры, бухгалтерская отчетность подлежат обязательному хранению в соответствии с установленными порядком и сроками. Ответственность за обеспечение сохранности в период работы с ними и своевременную передачу их в архив несет главный бухгалтер.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 78
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "В Приложении 3 приведен порядок хранения бухгалтерских документов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 79
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "1.2. План счетов бухгалтерского учета и его характеристика",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 81
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственная деятельность любого предприятия находит свое отражение в показателях движения средств этой организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 83
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "Получение сведений о движении средств осуществляется с помощью бухгалтерских счетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 84
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет представляет собой способ группировки и текущего отражения изменений, происходящих в средствах предприятия. Отражение операций на счетах ведется в денежном измерителе.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 85
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "Графически счет представляет собой таблицу Т-образной формы, левая сторона которой называется дебет <*> и обозначается буквой \"Д\", а правая - кредит <**> и обозначается буквой \"К\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 86
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 87
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Дебет (лат.) - \"он должен\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 88
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "<**> Кредит (лат.) - \"ссуда, долг\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 89
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Открыть счет - это значит дать ему название и на соответствующей стороне записать начальное состояние учитываемого объекта, которое называется сальдо <*> начальное и обозначается на счетах как Сн. Остатки, увеличение и уменьшение учитываемых объектов отражаются на разных сторонах счета в зависимости от того, что учитывается на счете - средства или источники.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 91
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 92
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Сальдо (лат.) - \"расчет, остаток\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 93
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Состояние учитываемого объекта на конец месяца называется сальдо конечное и обозначается на счетах как Ск.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 95
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма всех записей, сделанных за период (месяц) по дебету и по кредиту счета, называется соответственно дебетовым и кредитовым оборотами и обозначается на счетах соответственно Доб и Коб.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 96
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с делением бухгалтерского баланса на актив и пассив различают активные и пассивные счета бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 97
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "На активных счетах отражается учет хозяйственных средств предприятия (основные средства, производственные запасы, готовая продукция, денежные средства в кассе и др.) - это то, во что предприятие вложило средства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 98
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Активный счет расположен в активе баланса и отличается тем, что суммы операций, соответствующие приходу средств по этому счету, регистрируются в дебете счета, а сумма расходных операций - в кредите. Сальдо активного счета расположено в дебете.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 99
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "Структура активного счета:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 101
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 102
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00062",
+      "order": 62
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Д",
+          "К"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Д | К",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 105
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Остаток на начало периода",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 107
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Операции, вызывающие увеличение (+)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 108
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Остаток на конец периода (дебетовое сальдо) (1 + 2 - 3)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 109
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00066",
+      "order": 66
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Операции, вызывающие уменьшение (-)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Операции, вызывающие уменьшение (-)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 112
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "Сальдо конечное активного счета всегда дебетовое и рассчитывается как:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 115
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Ск (активного счета) = Сн + Доб - Коб",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 117
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "На пассивных счетах отражается движение источников хозяйственных средств предприятия (уставный капитал, прибыль, ссуда банка и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 119
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "Пассивный счет расположен в пассиве баланса. Суммы операций, соответствующие приходу средств по этому счету, регистрируются в кредите счета, а суммы расходных операций - в дебете. Сальдо пассивного счета расположено в кредите.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 120
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "Структура пассивного счета:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 122
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 123
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00073",
+      "order": 73
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Д",
+          "К"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Д | К",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 126
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Операции, вызывающие уменьшение (-)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 129
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Остаток на начало периода (кредитовое сальдо)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 131
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Операции, вызывающие увеличение (+)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 132
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00077",
+      "order": 77
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Остаток на конец периода (1 + 2 - 3)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "4. Остаток на конец периода (1 + 2 - 3)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 133
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "Сальдо конечное пассивного счета всегда кредитовое и рассчитывается как:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 136
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Ск (пассивного счета) = Сн + Коб - Доб",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 138
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "Кроме счетов для учета имущества организации (активных счетов) и источников его формирования (пассивных счетов), в бухгалтерском учете существуют счета, на которых отражается одновременно и имущество организации, и источники его формирования. Они носят название активно-пассивных счетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 140
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "Необходимость в этих счетах возникает тогда, когда во взаимоотношениях данного предприятия с другими предприятиями, организациями и лицами может меняться их экономический характер. Например, дебиторы в прошлом периоде становятся кредиторами в текущем и наоборот. На активно-пассивном счете одновременно учитываются два объекта. При этом сальдо на начало и конец месяца отражается в активно-пассивном счете развернуто - по дебету и по кредиту счета. При составлении баланса дебетовые остатки по активно-пассивным счетам отражают в активе, кредитовые - в пассиве.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 141
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "Активно-пассивные счета бывают двух видов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 142
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "с односторонним сальдо - дебетовое либо кредитовое сальдо (например, счет 99 \"Прибыли и убытки\");",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 143
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "с двусторонним сальдо - дебетовое и кредитовое сальдо одновременно (например, счет 76 \"Расчеты с разными дебиторами и кредиторами\").",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 144
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "Пример структуры активно-пассивного счета:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 145
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет \"Расчеты с разными дебиторами и кредиторами\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 147
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 148
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00088",
+      "order": 88
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Д",
+          "К"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Д | К",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 151
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Сальдо - задолженность дебиторов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 153
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Погашение задолженности кредиторам, увеличение задолженности дебиторов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 154
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "Сальдо - задолженность кредиторов (если 3 > 2 + 4); задолженность дебиторов (если 4 < 1 + 3)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 155
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Сальдо - задолженность задолженность кредиторам",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 157
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Увеличение задолженности кредиторам, уменьшение задолженности дебиторов",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 158
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00094",
+      "order": 94
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Сальдо - задолженность кредиторам (если 2 + 4 > 3); задолженность дебиторам (если 4 > 1 + 3)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Сальдо - задолженность кредиторам (если 2 + 4 > 3); задолженность дебиторам (если 4 > 1 + 3)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 159
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "Важнейшим правилом ведения учета при помощи счетов является метод двойной записи.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 162
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Метод двойной записи состоит в том, что всякая хозяйственная операция затрагивает два счета (две статьи баланса) и поэтому должна записываться дважды: в дебет одного счета и в кредит другого. Причем записи на счетах производятся таким образом, что дебет одного счета может быть взаимосвязан с кредитом одного или нескольких счетов, а кредит одного счета с дебетом одного или нескольких счетов в одинаковых суммах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 163
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "Благодаря методу двойной записи объекты бухгалтерского учета получают отражение на счетах во взаимной связи, что имеет важное значение для контроля.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 164
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "Процедура определения счетов, затрагиваемых данной хозяйственной операцией, и последующего отражения в этих счетах суммы произведенной операции называется бухгалтерской проводкой - сумма операции как бы проводится от счета к счету.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 165
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерская проводка составляется только на основании финансовых документов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 166
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "Для составления бухгалтерской проводки по какой-либо хозяйственной операции необходимо:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 167
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "- определить сущность происходящих в результате операции изменений в хозяйственных средствах предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 168
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "- по \"Плану счетов\" выбрать счета, по дебету и кредиту которых должна быть записана сумма данной хозяйственной операции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 169
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "Процедура определения номеров счетов, дебет и кредит которых затрагиваются данной операцией, называется корреспонденцией счетов. Такие счета называются корреспондирующими.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 170
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "Балансовые счета - счета, предназначенные для учета хозяйственных средств и источников их формирования, принадлежащих предприятию, а также привлеченных им в оборот. Балансовые счета отражаются в бухгалтерском балансе и имеют двухзначный шифр в плане счетов бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 171
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "Предприятия и организации могут пользоваться арендованными средствами, т.е. средствами, не принадлежащими предприятию. Для отражения и контроля за этими средствами применяются забалансовые счета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 172
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "Забалансовые счета - счета, предназначенные для учета хозяйственных средств, не принадлежащих предприятию, но находящихся у него в ограниченном пользовании, а также средств, взятых предприятием на ответственное хранение. Средства, учитываемые на забалансовых счетах, в итоги баланса не включаются и отражаются за балансом. Забалансовые счета имеют трехзначный шифр.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 173
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "Активные и пассивные счета бухгалтерского учета по способу группировки и обобщения учетных данных делятся на синтетические и аналитические.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 174
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "Синтетические счета - счета бухгалтерского учета, предназначенные для учета наличия и движения экономически однородных групп средств предприятия и их источников, а также совершаемых процессов в обобщенном виде. Синтетические счета - счета первого порядка.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 175
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "Синтетические счета ведутся только в денежном выражении. Его данные используются при заполнении форм бухгалтерской отчетности и прежде всего баланса, а значит, для анализа финансово-хозяйственной деятельности предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 176
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "Отражение хозяйственных средств и процессов в обобщенном виде на синтетических счетах называется синтетическим учетом. Содержание синтетических счетов раскрывают данные аналитических счетов. Данные аналитического учета должны соответствовать оборотам и остаткам по счетам синтетического учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 177
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "К счетам синтетического учета, имеющим несколько групп аналитических счетов, открывают субсчета. Субсчета необходимы для получения укрупненных показателей для анализа и составления баланса. Субсчет - это счет второго порядка, который является промежуточным звеном между синтетическим и открытыми к нему аналитическими счетами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 178
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "Например, на синтетическом счете 10 \"Материалы\" предусмотрено иметь девять субсчетов (см. глава \"Учет сырья и материалов\").",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 179
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "На каждом из этих субсчетов будут объединены данные на основе аналитических счетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 180
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "Синтетические счета, не требующие ведения аналитического учета, называются простыми (\"Касса\", \"Расчетный счет\" и др.). Счета, которые требуют ведения аналитического учета, называются сложными (\"Материалы\", \"Вложения во внеоборотные активы\", \"Товары\" и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 181
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналитические счета - счета бухгалтерского учета, предназначенные для детализации, конкретизации информации о наличии, состоянии и движении средств и их источников, содержащейся в синтетических счетах. Они открываются в развитие определенного синтетического счета в разрезе его видов, частей, статей и, где это требуется, с оценкой информации в натуральном, трудовом и денежном выражении. Различают аналитические счета, открытые к активным и пассивным синтетическим счетам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 182
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "Отражение хозяйственных средств и процессов в детализированном виде на аналитических счетах называется аналитическим учетом. Аналитический учет организуется на карточках или в книгах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 183
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "Связь между синтетическими и аналитическими счетами можно выразить следующими равенствами:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 184
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "- остаток синтетического счета = сумме остатков аналитических счетов по данному синтетическому счету;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 185
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "- обороты по дебету синтетического счета = сумме оборотов по дебету аналитических счетов данного синтетического счета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 186
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "- обороты по кредиту синтетического счета = сумме оборотов по кредиту аналитических счетов данного синтетического счета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 187
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "Осуществление принципа тождества данных аналитического учета оборотам и остаткам по счетам синтетического учета на первое число каждого месяца реализуется посредством составления оборотных ведомостей по счетам синтетического и аналитического учета. На практике оборотные ведомости позволяют проверить правильность и взаимоувязку хронологических и систематических записей синтетического и аналитического учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 188
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетная информация, поступающая в течение месяца, оказывается разобщенной по многим счетам синтетического и аналитического учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 189
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "Для удобства контроля за счетами, проверки правильности записей на них и обобщения учетной информации используют оборотные ведомости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 190
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "Оборотная ведомость представляет собой таблицу, в которую записывают наименования и номера счетов, суммы начального сальдо по каждому счету (дебетового или кредитового), суммы оборотов по дебету и кредиту, и выводится конечное сальдо (дебетовое или кредитовое). Оборотная ведомость составляется в конце месяца и регистрирует обороты и остатки по всем работающим счетам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 191
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "Существуют оборотные ведомости по счетам синтетического и аналитического учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 192
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "Оборотная ведомость по счетам синтетического учета имеет форму:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 193
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": ".375.75.125.5.875.25.625.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 194
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00128",
+      "order": 128
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Код счета",
+          "Наименование счетов",
+          "Сальдо на начало месяца (тыс. руб.)",
+          "Оборот за месяц (тыс. руб.)",
+          "Сальдо на конец месяца (тыс. руб.)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "Д",
+          "К",
+          "Д",
+          "К",
+          "Д",
+          "К"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        [
+          "10",
+          "Материалы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "50",
+          "Касса",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "51",
+          "Расчетный счет",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "60",
+          "Расчеты с поставщиками",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "70",
+          "Расчеты по оплате труда",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "80",
+          "Уставный капитал",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Итого",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Код счета | Наименование счетов | Сальдо на начало месяца (тыс. руб.) | Оборот за месяц (тыс. руб.) | Сальдо на конец месяца (тыс. руб.) |  |  | \n |  | Д | К | Д | К | Д | К\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8\n10 | Материалы |  |  |  |  |  | \n50 | Касса |  |  |  |  |  | \n51 | Расчетный счет |  |  |  |  |  | \n60 | Расчеты с поставщиками |  |  |  |  |  | \n70 | Расчеты по оплате труда |  |  |  |  |  | \n80 | Уставный капитал |  |  |  |  |  | \n | Итого |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 350
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "В оборотной ведомости по синтетическим счетам по итогу должно быть три пары равенства:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 353
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "1. остатки на начало отчетного периода по дебету и кредиту;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 354
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "2. обороты по дебету и кредиту;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 355
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "3. остатки на конец отчетного периода по дебету и кредиту.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 356
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "Первое равенство показывает, что итоговая сумма всех средств предприятия на начало периода равна итоговой сумме источников этих средств. Эти цифры отражают баланс предприятия на начало периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 357
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "Второе равенство вытекает из принципа двойной записи, при котором каждая хозяйственная операция отражается в одинаковой сумме по дебету и кредиту разных счетов, и если суммы не совпадают, то это свидетельствует об ошибках при записях по счетам бухгалтерского учета либо в подсчетах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 358
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "Третье равенство, так же как и первое, вытекает из равенства итогов средств и их источников и показывает баланс на конец отчетного периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "В оборотной ведомости по синтетическим счетам содержатся обобщенные сведения о состоянии, изменении и остатках имущества и обязательств организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 360
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "Оборотные ведомости по счетам аналитического учета составляют раздельно к каждому синтетическому счету, по которому ведется аналитический учет. Они имеют различную форму в зависимости от особенностей объектов аналитического учета. По счетам аналитического учета применяют три формы оборотных ведомостей:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 361
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "- при ведении натурально-стоимостного учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 362
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "- при ведении учета только в денежном выражении;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 363
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "- при ведении учета по счетам расчетов с разными дебиторами и кредиторами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 364
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "Если объект учета отражается на аналитических счетах только в стоимостном выражении, то оборотные ведомости по этим счетам составляются по такой же форме, что и оборотные ведомости по счетам синтетического учета. Если объект учета отражается на аналитических счетах не только в стоимостном, но и в натуральном или трудовом выражении, то показатели оборотных ведомостей по этим счетам приводятся также в стоимостном, натуральном или трудовом выражении.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 365
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "Оборотные ведомости по счетам аналитического учета - свод оборотов и сальдо по всем счетам аналитического учета, открытым к данному синтетическому счету.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 366
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "Итоги оборотных ведомостей по счетам аналитического учета сверяются с данными соответствующего синтетического счета в оборотных ведомостях по счетам синтетического учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 367
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "Все счета бухгалтерского учета в зависимости от назначения и структуры делятся на пять групп:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 368
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "1. основные;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 369
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "2. регулирующие;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 370
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "3. распределительные;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 371
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "4. калькуляционные;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 372
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "5. сопоставляющие.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 373
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "В Приложении 4 приведена классификация счетов и их характеристика.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 374
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "Единый подход в части содержания экономической информации о хозяйственных средствах, источниках, процессах обеспечивает План счетов бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 375
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с программой реформирования бухгалтерского учета и приведением ее к международным стандартам финансовой отчетности в настоящее время используется новый План счетов. Новый План счетов бухгалтерского учета утвержден Приказом Министерства финансов РФ от 31.10.2000 N 94н и действует на предприятиях всех видов деятельности, форм собственности и организационно-правовых форм, ведущих учет методом двойной записи.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 376
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "План счетов бухгалтерского учета с их активно-пассивной характеристикой приведен в Приложении 1.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 377
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "1.3. Организация учетной политики предприятия",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 379
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "В Российской Федерации термин \"учетная политика предприятия\" <*> впервые был закреплен в 1992 году в Положении о бухгалтерском учете и отчетности в РФ, а широкое применение получил после выхода первого стандарта по бухгалтерскому учету \"Учетная политика предприятия\" ПБУ 1/94 (28.07.94 N 100).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 381
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 382
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Вариант перевода с английского словосочетания \"accountig policies\", применяемого в документах, издаваемых Комитетом по международным стандартам бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 383
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетная политика организации - принятая организацией совокупность способов ведения бухгалтерского учета, включающих первичное наблюдение, стоимостное измерение, текущую группировку и итоговое обобщение фактов хозяйственной деятельности. Существенными признаются способы ведения бухгалтерского учета, без знания о применении которых заинтересованными пользователями бухгалтерской отчетности невозможна достоверная оценка финансового положения, движения денежных средств или финансовых результатов деятельности организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 385
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетная политика должна обеспечивать:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 386
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "- полноту отражения в бухгалтерском учете всех факторов хозяйственной деятельности (требование полноты);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 387
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "- своевременное отражение фактов хозяйственной деятельности (требование своевременности);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 388
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "- большую готовность к признанию в бухгалтерском учете расходов и обязательств, чем возможных доходов и активов, не допуская создания скрытых резервов (требование осмотрительности);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 389
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "- отражение в бухгалтерском учете факторов хозяйственной деятельности исходя не столько из их правовой формы, сколько из экономического содержания фактов и условий хозяйствования (требование приоритета содержания перед формой);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 390
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "- тождество данных аналитического учета оборотам и остаткам по счетам синтетического учета на последний календарный день каждого месяца (требование непротиворечивости);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 391
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "- рациональное ведение бухгалтерского учета, исходя из условий хозяйственной деятельности и величины организации (требование рациональности).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 392
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "К способам ведения бухгалтерского учета, принятым при формировании учетной политики организации и подлежащим раскрытию в бухгалтерской отчетности, относятся способы амортизации основных средств, нематериальных и иных активов, оценки производственных запасов, товаров, незавершенного производства и готовой продукции, признания прибыли от продажи продукции, товаров, работ, услуг и другие способы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 393
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "Состав и содержание подлежащей раскрытию в бухгалтерской отчетности информации об учетной политике организации по конкретным вопросам бухгалтерского учета устанавливаются соответствующими положениями по бухгалтерскому учету.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 394
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "Существенные способы ведения бухгалтерского учета подлежат раскрытию в пояснительной записке, входящей в состав бухгалтерской отчетности организации за отчетный год. Промежуточная бухгалтерская отчетность может не содержать информацию об учетной политике организации, если в последней не произошли изменения со времени составления годовой бухгалтерской отчетности за предшествующий год, раскрывшей учетную политику.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 395
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетная политика организации формируется главным бухгалтером и утверждается руководителем организации. При этом утверждается:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 396
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "- рабочий план счетов бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 397
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00171",
+      "order": 171
+    },
+    {
+      "type": "paragraph",
+      "text": "- формы первичных учетных документов, применяемых для оформления фактов хозяйственной деятельности, по которым не предусмотрены типовые формы первичных учетных документов, а также формы документов для внутренней бухгалтерской отчетности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 398
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00172",
+      "order": 172
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок проведения инвентаризации активов и обязательств организации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 399
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00173",
+      "order": 173
+    },
+    {
+      "type": "paragraph",
+      "text": "- методы оценки активов и обязательств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 400
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00174",
+      "order": 174
+    },
+    {
+      "type": "paragraph",
+      "text": "- правила документооборота;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 401
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00175",
+      "order": 175
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок контроля за хозяйственными операциями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 402
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00176",
+      "order": 176
+    },
+    {
+      "type": "paragraph",
+      "text": "При формировании учетной политики организации по конкретному направлению ведения и организации бухгалтерского учета осуществляется выбор одного способа из нескольких, допускаемых законодательством и нормативными актами по бухгалтерскому учету. Если по конкретному вопросу в нормативных документах не установлены способы ведения бухгалтерского учета, то при формировании учетной политики осуществляется разработка организацией соответствующего способа, исходя из настоящего и иных положений по бухгалтерскому учету.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 403
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00177",
+      "order": 177
+    },
+    {
+      "type": "paragraph",
+      "text": "Например, налогоплательщики признают расходы для целей налогообложения либо по методу начисления, либо по кассовому методу. Порядок признания расходов необходимо закрепить в учетной политике для целей налогообложения прибыли. В случае если налогоплательщик не утвердил в учетной политике для целей налогообложения метод признания доходов и расходов, должен применяться общеустановленный метод - метод начисления. Один из методов признания доходов и расходов, принятый налогоплательщиками, применяется как к доходам, так и к расходам организации. Также необходимо иметь в виду, что кассовый метод могут применять не все налогоплательщики. Порядок и условия применения данных методов признания доходов и расходов установлен ст. 271 - 273 Налогового кодекса РФ (Приложения 5 и 6).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 404
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00178",
+      "order": 178
+    },
+    {
+      "type": "paragraph",
+      "text": "Для обеспечения достоверности данных бухгалтерского учета и бухгалтерской отчетности организации обязаны не реже одного раза в три года проводить инвентаризацию имущества и обязательств, в ходе которой проверяются и документально подтверждаются их наличие, состояние и оценка. Инвентаризации подлежит все имущество организации (основные средства, нематериальные активы, финансовые вложения, производственные запасы, готовая продукция, товары, прочие запасы, денежные средства и прочие финансовые активы) независимо от его местонахождения и все виды финансовых обязательств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 405
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00179",
+      "order": 179
+    },
+    {
+      "type": "paragraph",
+      "text": "Кроме того, инвентаризации подлежат производственные запасы и другие виды имущества, не принадлежащие организации, но числящиеся в бухгалтерском учете (находящиеся на ответственном хранении, арендованные, полученные для переработки), а также имущество, не учтенное по каким-либо причинам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 406
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00180",
+      "order": 180
+    },
+    {
+      "type": "paragraph",
+      "text": "Инвентаризация имущества производится по его местонахождению и материально-ответственному лицу.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 407
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00181",
+      "order": 181
+    },
+    {
+      "type": "paragraph",
+      "text": "Периодичность проведения инвентаризации определяется руководителем организации, за исключением случаев обязательной инвентаризации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 408
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00182",
+      "order": 182
+    },
+    {
+      "type": "paragraph",
+      "text": "Проведение инвентаризации обязательно:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 409
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00183",
+      "order": 183
+    },
+    {
+      "type": "paragraph",
+      "text": "- при смене материально-ответственных лиц;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 410
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00184",
+      "order": 184
+    },
+    {
+      "type": "paragraph",
+      "text": "- при выявлении фактов хищения, злоупотребления или порчи;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 411
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00185",
+      "order": 185
+    },
+    {
+      "type": "paragraph",
+      "text": "- в случае стихийного бедствия, пожара или других чрезвычайных ситуаций, вызванных экстремальными условиями;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 412
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00186",
+      "order": 186
+    },
+    {
+      "type": "paragraph",
+      "text": "- в других случаях, предусмотренных законодательством Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 413
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00187",
+      "order": 187
+    },
+    {
+      "type": "paragraph",
+      "text": "Выявленные в результате инвентаризации излишки приходуются, а неоправданные недостачи возмещаются в установленном порядке виновными лицами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 414
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00188",
+      "order": 188
+    },
+    {
+      "type": "paragraph",
+      "text": "В Приложении 7 приведен общий порядок проведения инвентаризации на предприятии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 415
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00189",
+      "order": 189
+    },
+    {
+      "type": "paragraph",
+      "text": "Принятая организацией учетная политика подлежит оформлению соответствующей организационно-распорядительной документацией (приказами, распоряжениями и т.п.) организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 416
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00190",
+      "order": 190
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменение учетной политики должно быть обоснованным и оформляться в соответствующем порядке. Изменение учетной политики организации может производиться в случаях:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 417
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00191",
+      "order": 191
+    },
+    {
+      "type": "paragraph",
+      "text": "- изменения законодательства Российской Федерации или нормативных актов по бухгалтерскому учету;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 418
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00192",
+      "order": 192
+    },
+    {
+      "type": "paragraph",
+      "text": "- разработки организацией новых способов ведения бухгалтерского учета. Применение нового способа ведения бухгалтерского учета предполагает более достоверное представление фактов хозяйственной деятельности в учете и отчетности организации или меньшую трудоемкость учетного процесса без снижения степени достоверности информации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 419
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00193",
+      "order": 193
+    },
+    {
+      "type": "paragraph",
+      "text": "- существенного изменения условий деятельности. Существенное изменение условий деятельности организации может быть связано с реорганизацией, сменой собственников, изменением видов деятельности и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 420
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00194",
+      "order": 194
+    },
+    {
+      "type": "paragraph",
+      "text": "Изменения учетной политики, оказавшие или способные оказать существенное влияние на финансовое положение, движение денежных средств или финансовые результаты деятельности организации, подлежат обособленному раскрытию в бухгалтерской отчетности. Информация о них должна, как минимум, включать: причину изменения учетной политики; оценку последствий изменений в денежном выражении; указание на то, что включенные в бухгалтерскую отчетность за отчетный год соответствующие данные периодов, предшествующих отчетному, скорректированы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 421
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00195",
+      "order": 195
+    },
+    {
+      "type": "paragraph",
+      "text": "Содержание приказа об учетной политике предприятия, а также требования и критерии ее формирования приведены в Приложении 8.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 422
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002_b_00196",
+      "order": 196
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0003"
+  }
+}

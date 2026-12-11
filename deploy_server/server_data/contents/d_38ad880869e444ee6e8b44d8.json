@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_182",
+    "title": "БМЦ Р-182/2026 «Бухгалтерский учет аренды»",
+    "shortTitle": "Бухгалтерский учет аренды",
+    "fullTitle": "Р-182-Инвестиции в аренду в балансе",
+    "currentVersionId": "bmc_r_182_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_182_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_182_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

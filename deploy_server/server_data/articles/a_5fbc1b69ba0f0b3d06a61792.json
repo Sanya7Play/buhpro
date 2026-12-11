@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0437",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "437",
+    "title": "Глава 27. - Утратила силу. (в ред. Федерального закона от 27.11.2001 N 148-ФЗ)",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0437_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 27. - Утратила силу. (в ред. Федерального закона от 27.11.2001 N 148-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0437_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Глава 28. ТРАНСПОРТНЫЙ НАЛОГ (в ред. Федерального закона от 24.07.2002 N 110-ФЗ (ред. 31.12.2002))"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 27. - Утратила силу. (в ред. Федерального закона от 27.11.2001 N 148-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17149
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0437_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Глава 28. ТРАНСПОРТНЫЙ НАЛОГ (в ред. Федерального закона от 24.07.2002 N 110-ФЗ (ред. 31.12.2002))",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17151
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0437_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0436",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0438"
+  }
+}

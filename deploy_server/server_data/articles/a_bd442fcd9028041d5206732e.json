@@ -1,0 +1,168 @@
+{
+  "article": {
+    "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006",
+    "documentId": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77",
+    "documentTitle": "polozhenie banka rossii ot 21.11.2017 n 617-p o poryadke otra",
+    "number": "6",
+    "title": "Глава 5. Заключительные положения",
+    "versionId": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2017-11-21",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 5. Заключительные положения"
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "5.1. При применении настоящего Положения кредитные организации руководствуются Международными стандартами финансовой отчетности и Разъяснениями Международных стандартов финансовой отчетности, принимаемыми Фондом Международных стандартов финансовой отчетности, введенными в действие на территории Российской Федерации."
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "5.2. Настоящее Положение подлежит официальному опубликованию <*> и в соответствии с решением Совета директоров Банка России (протокол заседания Совета директоров Банка России от 10 ноября 2017 года N 29) вступает в силу с 1 января 2019 года."
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "<*> Официально опубликовано на сайте Банка России 25.01.2018."
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Председатель Центрального банка"
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Э.С.НАБИУЛЛИНА"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 5. Заключительные положения",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 143
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "5.1. При применении настоящего Положения кредитные организации руководствуются Международными стандартами финансовой отчетности и Разъяснениями Международных стандартов финансовой отчетности, принимаемыми Фондом Международных стандартов финансовой отчетности, введенными в действие на территории Российской Федерации.",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 145
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "5.2. Настоящее Положение подлежит официальному опубликованию <*> и в соответствии с решением Совета директоров Банка России (протокол заседания Совета директоров Банка России от 10 ноября 2017 года N 29) вступает в силу с 1 января 2019 года.",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 146
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 147
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Официально опубликовано на сайте Банка России 25.01.2018.",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 148
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Председатель Центрального банка",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 150
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 151
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Э.С.НАБИУЛЛИНА",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "6c8a777f2be589ec1404f8356af5ffe31636939ce896ef6df18e1a3cd5e96920",
+        "paragraph": 152
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0006_b_00008",
+      "order": 8
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2017_11_21_polozhenie_banka_rossii_ot_21_11_2017__6c8a77_a_0005",
+    "nextArticleId": ""
+  }
+}

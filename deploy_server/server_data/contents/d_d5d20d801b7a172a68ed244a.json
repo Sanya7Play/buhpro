@@ -1,0 +1,91 @@
+{
+  "document": {
+    "id": "minfin_order_2018_124n",
+    "title": "СГС «Резервы и условные обязательства»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"резервы. раскрытие информации об условных обязательствах и условных активах\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"РЕЗЕРВЫ. РАСКРЫТИЕ ИНФОРМАЦИИ ОБ УСЛОВНЫХ ОБЯЗАТЕЛЬСТВАХ И УСЛОВНЫХ АКТИВАХ\"",
+    "currentVersionId": "minfin_order_2018_124n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2018_124n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2018_124n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0005",
+          "type": "article",
+          "number": "2",
+          "title": "I. общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0006",
+          "type": "article",
+          "number": "3",
+          "title": "Ii. термины и определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0007",
+          "type": "article",
+          "number": "4",
+          "title": "Iii. признание резервов",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0008",
+          "type": "article",
+          "number": "5",
+          "title": "Iv. оценка резервов при признании",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0009",
+          "type": "article",
+          "number": "6",
+          "title": "V. последующая оценка резервов",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0010",
+          "type": "article",
+          "number": "7",
+          "title": "Vi. раскрытие информации о резервах",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0011",
+          "type": "article",
+          "number": "8",
+          "title": "Vii. раскрытие информации об условных обязательствах и условных активах в бухгалтерской (финансовой) отчетности",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_124n_a_0012",
+          "type": "article",
+          "number": "9",
+          "title": "Viii. переходные положения стандарта при его первом применении",
+          "order": 9,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

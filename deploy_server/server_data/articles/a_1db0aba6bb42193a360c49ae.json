@@ -1,0 +1,384 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2",
+    "documentTitle": "МР «бухгалтерскому учету затрат и выхода продукции в растениеводс…»",
+    "number": "8",
+    "title": "I. Расчет затрат, относимых на калькулируемую продукцию",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "I. Расчет затрат, относимых на калькулируемую продукцию"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "┌─────────────────────────────────────────────┬───────────┬───────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "│ Показатели │Количество │ Сумма, руб. │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "│Затраты текущего года по выращиванию, уборке │ - │ 762650 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│яблок и уходу за садом после сбора урожая │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│Стоимость побочной продукции │ 50 │ 7500 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ падалицы (50 ц x 150 руб.) │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ испорченных нестандартных яблок (18 ц x │ 18 │ 2700 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│150 руб.) │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│Стоимость сопряженной продукции (черенков) по│ 3 │ 15000 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│продажным ценам (3,0 тыс. шт. x 5000 руб.) │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│Затраты, относимые на калькулируемую │ - │ 737450 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│продукцию (762650 - 7500 - 2700 - 15000), │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│руб. │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "└─────────────────────────────────────────────┴───────────┴───────────────┘"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "I. Расчет затрат, относимых на калькулируемую продукцию",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1908
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "┌─────────────────────────────────────────────┬───────────┬───────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1910
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Показатели │Количество │ Сумма, руб. │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1911
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1912
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "│Затраты текущего года по выращиванию, уборке │ - │ 762650 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1913
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│яблок и уходу за садом после сбора урожая │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1914
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1915
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│Стоимость побочной продукции │ 50 │ 7500 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1916
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ падалицы (50 ц x 150 руб.) │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1917
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1918
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ испорченных нестандартных яблок (18 ц x │ 18 │ 2700 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1919
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│150 руб.) │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1920
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1921
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│Стоимость сопряженной продукции (черенков) по│ 3 │ 15000 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1922
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│продажным ценам (3,0 тыс. шт. x 5000 руб.) │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1923
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────────────────┼───────────┼───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1924
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│Затраты, относимые на калькулируемую │ - │ 737450 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1925
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│продукцию (762650 - 7500 - 2700 - 15000), │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1926
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│руб. │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1927
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "└─────────────────────────────────────────────┴───────────┴───────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 1928
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0008_b_00020",
+      "order": 20
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0007",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0009"
+  }
+}

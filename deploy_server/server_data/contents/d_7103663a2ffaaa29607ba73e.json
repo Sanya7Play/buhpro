@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_82",
+    "title": "БМЦ Р-82/2017 «ЕДИНИЦЫ УЧЕТА ОС В СОСТАВЕ…»",
+    "shortTitle": "ЕДИНИЦЫ УЧЕТА ОСНОВНЫХ СРЕДСТВ В СОСТАВЕ КОМПЛЕКСНЫХ ОБЪЕКТОВ",
+    "fullTitle": "Р-82-2017 КпР Единицы учета основных средств в составе комплексных объектов",
+    "currentVersionId": "bmc_r_82_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_82_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_82_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

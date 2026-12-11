@@ -1,0 +1,2472 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008",
+    "documentId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28",
+    "documentTitle": "МР «планированию учету и калькулированию себестоимости продукции…»",
+    "number": "8",
+    "title": "VII. Учет затрат на производство и готовой продукции",
+    "versionId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "VII. Учет затрат на производство и готовой продукции"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "7.1. Основные принципы и организация учета затрат"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "137. Целью учета производственных затрат является:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "определение фактических затрат на производство продукции (работ, услуг) и исчисление фактической себестоимости каждого вида продукции;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "соизмерение затрат и результатов работы структурных подразделений предприятий для анализа, оценки и стимулирования их производственной деятельности;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "получение информации для финансовой отчетности о результатах работы предприятий и о пропорциях общественного воспроизводства."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Важнейшей задачей учета производственных затрат является их оптимизация путем оперативной информации и контроля за затратами, анализа и устранения отклонений от нормальных условий производственного процесса."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "138. Для реализации указанных целей и задач в учете затрат предприятий обеспечивается:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "разграничение затрат, включаемых в соответствии с настоящими Методическими указаниями в себестоимость продукции, и других затрат, возмещаемых из прибыли;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "организация учета затрат по структурным подразделениям и другим звеньям производства, возглавляемым должностными лицами, ответственными за решение производственных задач с минимальными затратами;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "методическая согласованность планирования и учета затрат, а также выявление величины и уровня отклонения фактических затрат от норм и плановых размеров;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "возможность выявления эффективности осуществляемых изменений в структуре, технике и организации производства путем ведения аналитического учета затрат по принятым в данной отрасли классификационным признакам."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "139. Учет производственных затрат организуется по производственным комплексам, цехам, участкам и другим структурно обособленным подразделениям предприятия, которым определяются планы производства или функции его обслуживания, лимиты затрат или плановая себестоимость."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Учет прямых затрат ведется по изделиям и видам работ с подразделением прямых затрат по элементам, а косвенных затрат - по статьям с предварительной группировкой их по элементам, обеспечивающей возможность выявления элементного состава затрат по предприятию в целом."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "В сложных комбинированных производствах учет производственных затрат ведется по видам или процессам работ (переделам)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Затраты соотносятся с объемом произведенной в каждом отчетном периоде готовой продукции, для чего выявляется величина или доля этих затрат, относящаяся к производству в будущем времени, к незаконченному (незавершенному) производству и к выпуску готовой продукции."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Учет затрат организуется с подразделением их величины в пределах оперативных (текущих) норм и сверхнормативных затрат."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Особо организуется учет непроизводительных расходов и потерь внутрипроизводственного характера и обусловленных внешними причинами."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "При организации учета производственных затрат обеспечивается возможность контроля за соблюдением законов и нормативных актов, в частности Закона \"О налоге на прибыль предприятий и организаций\", для чего из всей совокупности затрат (как включаемых в себестоимость, так и производимых за счет прибыли) выделяется та их часть, в отношении которой предоставляются льготы по налогу на прибыль, а также выделяются суммарные затраты на потребление, облагаемые специальным налогом."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "140. Учет затрат на производство основывается на составляемой в установленном порядке первичной документации, которой оформляются все операции по производству и выпуску продукции, работ, услуг, а также по расходованию средств на оплату труда, денежных средств и материальных затрат."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "В первичных документах затраты на производство фиксируются по цехам, а в пределах цеха, в зависимости от характера производства и условий хозяйственного расчета, они детализируются по агрегатам, участникам, видам продукции, заказам, статьям расходов и т.д."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "При бесцеховой структуре управления затраты фиксируются по участкам, видам продукции и статьям расходов."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Относимые на цех или участок расходы должны быть обязательно подтверждены начальником цеха (руководителем участка) или уполномоченными им на то лицами."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "141. Бухгалтерский учет затрат на производство определяет фактическую себестоимость продукции в каждом отчетном периоде."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "В связи с этим затраты, связанные с производством в данном отчетном периоде, полностью включаются в себестоимость продукции, изготовленной в этот период независимо от того, когда эти затраты фактически произведены (предварительно до отчетного периода или будут произведены в последующие периоды)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Затраты, относящиеся к нескольким последующим отчетным периодам, равномерно распределяются между ними и в соответствующей части ежемесячно включаются в себестоимость продукции."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Затраты, оплачиваемые в последующем, но относящиеся к данному отчетному периоду (оплата отпусков, оплата вознаграждения за выслугу лет, производимая в конце года) включаются в себестоимость продукции ежемесячно (1/12 часть) со счета резерва предстоящих расходов и платежей."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "142. Полнота и достоверность данных, приводимых в первичных документах и в аналитическом учете затрат на производство, должны систематически проверяться."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "При выявлении неправильного или несвоевременного отнесения затрат на себестоимость продукции или выявлении в результате инвентаризации или проверки недостач (за минусом излишков) сырья, материалов, топлива, сменного оборудования, незавершенного производства, полуфабрикатов и готовых изделий в цехах предприятия, если их стоимость не может быть взыскана с виновных, а также в случае выявления ошибок в учете затрат, относящихся к предыдущим периодам, все необходимые исправления вносятся в себестоимость продукции отчетного месяца, в котором выявлены указанные ошибки и недостачи (излишки)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "В этих случаях в калькуляциях и в отчетности по себестоимости продукции указываются размеры и причины исправлений."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "В случаях недостачи продукции, выявленной потребителем (разница между весом продукции, фактически полученным потребителем, и весом ее по счету поставщика) и признанной предприятием - поставщиком, количество недостающей продукции (до выявления причины недостачи) восстанавливается в учете как наличие продукции на складе поставщика (восстановление продукции на складе оформляется актом)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Если продукция в наличии на складе не окажется, то она исключается из отгруженной и выпущенной цехом - сдатчиком продукции в месяце признания претензии потребителя."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Методы и порядок проверки устанавливаются предприятиями с учетом особенностей отдельных цехов и их оснащенности измерительными приборами и аппаратурой и объявляются распоряжением директора предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "7.2. Методы учета затрат на производство"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "143. Планирование и учет затрат на производство ведутся по передельному методу, при котором себестоимость продукции каждого последующего цеха слагается из произведенных им затрат и себестоимости полуфабрикатов с выявлением в калькуляции отклонений (экономии - перерасхода) от норм и цен по сырью, основным и главнейшим вспомогательным материалам, топливу и энергии по номенклатуре, установленной подотраслевыми указаниями."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "При попередельном методе учета производственные затраты цехов должны учитываться по номенклатуре калькуляционных статей расходов в разрезе видов или калькуляционных групп продукции и переделов производственного процесса. Объединение отдельных видов продукции в калькуляционные группы производится по признаку однородности продукции и расходуемых на ее производство сырья и материалов, сложности обработки и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Сводный учет затрат осуществляется по полуфабрикатному варианту, при котором полуфабрикаты при передаче из цеха в цех проводятся по счету \"Полуфабрикаты собственного производства\" и показываются в калькуляции цеха - получателя по статье того же наименования."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "При полуфабрикатном варианте учета затрат на производство стоимость руды, концентратов и других полуфабрикатов собственного производства в плановых и отчетных калькуляциях, а также в отчете о выполнении плана по себестоимости товарной продукции не распределяется по отдельным статьям расходов, а показывается комплексно."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Планирование и учет затрат на машиностроительных заводах, ремонтных предприятиях и в ремонтных цехах осуществляются по заказам."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "7.3. Порядок оценки незавершенного производства"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "и полуфабрикатов на предприятиях цветной металлургии"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "144. В статье \"Незавершенное производство\" на начало и конец месяца (квартала) показывается стоимость не законченной обработкой продукции и полуфабрикатов, подлежащих доработке в цехе, изготовляющем их, а также продукции и полуфабрикатов, хотя и законченных обработкой, но не принятых отделом технического контроля (ведомственной инспекцией) или не сданных на склад."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "На рудниках в состав незавершенного производства входят затраты на остаток невзорванных буровых скважин, включая остаток взрывчатых веществ в них и остаток отбитой руды и блоках (магазинах)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "Незавершенное производство оценивается:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "а) металл в чушках и слитках во время остывания и проведения анализа и другая продукция, не принятая ОТК и не сданная на склад (на всех металлургических заводах), а также кондиционный концентрат, не принятый ОТК из-за отсутствия лабораторных анализов (на обогатительных фабриках) - по производственной себестоимости за вычетом потерь от брака;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "б) руда в магазинах, не выданная на поверхность, - по годовой плановой себестоимости, установленной из затрат, необходимых для проведения буровых и взрывных работ по отбойке руды."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "Плановая себестоимость 1 т руды, входящей в состав незавершенного производства, определяется по совокупности следующих статей расходов, исчисляемых по действующим техническим нормам и расценкам;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "вспомогательные материалы на технологические цели (сталь буровая, твердые сплавы, взрывчатые вещества, средства взрывания и др.);"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "энергия на технологические цели;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "оплата труда производственных рабочих на обуривание, обрушение и взрывные работы;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "отчисления на социальные нужды (отчисления в Фонд социального страхования, отчисления в Пенсионный фонд, отчисления на обязательное медицинское страхование, отчисления в Фонд занятости населения);"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "амортизационные отчисления на полное восстановление и отчисления в ремонтный фонд по буровой технике."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Плановая себестоимость руды для оценки в незавершенном производстве определяется в годовом плане и является постоянной для отчетного года;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "в) в электролизных цехах алюминиевых заводов, где оплата труда рабочим начисляется только за вылитый из ванн металл, - по стоимости металла на тонну незавершенного производства плюс электроэнергия на технологические цели, а в цехах электролиза меди, никеля и др., кроме того, плюс доля серной кислоты, приходящейся на незавершенное производство: в плане - по плановой, в учете - по фактической себестоимости;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "г) в остальных производствах незавершенное производство оценивается в плане по плановой, в учете по фактической цеховой себестоимости металла в сырье и полуфабрикатах, израсходованных на 1 т выпущенной продукции."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Остальные затраты ввиду незначительной их доли в себестоимости продукции полностью относятся на выпуск готовой продукции."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Полуфабрикаты собственного производства, потребляемые на своем предприятии, учитываются и передаются в дальнейшую переработку по цеховой себестоимости, которая определяется с учетом незавершенного производства и попутной продукции, относящихся к калькулируемым полуфабрикатам, с добавлением общехозяйственных расходов (см. п. 105), если это не предусмотрено иначе подотраслевыми Методическими указаниями."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "В случае учета затрат в целом по цеху себестоимость полуфабрикатов на отдельных переделах цеха при оценке незавершенного производства определяется расчетом."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "Состав и порядок оценки незавершенного производства устанавливаются подотраслевыми Методическими указаниями."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "7.4. Учет затрат вспомогательных производств"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "145. Планирование и учет затрат вспомогательных производств ведется по следующей типовой номенклатуре статей расходов:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "01. Основные и вспомогательные материалы"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "02. Покупные комплектующие изделия и полуфабрикаты, услуги производственного характера сторонних предприятий и организаций"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "03. Топливо на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "04. Энергия на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "05. Расходы на оплату труда производственных рабочих"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "06. Отчисления в Фонд социального страхования"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "07. Отчисления в Пенсионный фонд"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "08. Отчисления на обязательное медицинское страхование"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "09. Отчисления в Фонд занятости населения"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "10. Расходы на содержание и эксплуатацию оборудования"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "11. Цеховые расходы"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "12. Цеховая себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "13. Общехозяйственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "14. Незавершенное производство:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "14.1. На начало периода (+)"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "14.2. На конец периода (-)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "15. Производственная себестоимость."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "146. Во вспомогательных производствах (цехах) расходы на содержание и эксплуатацию оборудования и цеховые расходы учитываются в счетах того же наименования и распределяются между отдельными видами продукции, работ и услуг в порядке, установленном для основного производства."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "147. Услуги на сторону, непромышленным хозяйствам, капитальному строительству и другим потребителям (кроме цехов вспомогательного производства) оцениваются по фактической себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "Доля общехозяйственных расходов, приходящихся на стоимость работ и услуг, выполненных цехами вспомогательных производств на сторону, своему капитальному строительству и для непромышленных хозяйств, распределяется между ними в порядке, установленном для основного производства."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "148. Оценка услуг ремонтно-механических цехов по отдельным заказам может производиться также по плановой себестоимости. В этом случае фактические затраты указанных цехов учитываются по статьям сметы расходов на содержание цеха и на отдельные заказы не распределяются. Незавершенное производство по незаконченным заказам оценивается по плановой себестоимости и проценту готовности каждого отдельного заказа. Разница между плановой себестоимостью и фактически сложившимися затратами по этим услугам с учетом незавершенного производства распределяется в конце месяца как отклонение от плана пропорционально плановой себестоимости услуг, оказанных основных производственным цехам по отдельным заказам."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "149. Услуги вспомогательных цехов (пар, вода, электроэнергия, природный газ, сжатый воздух, транспорт всех видов) списываются на счет основного производства по фактической себестоимости отчетного периода и включаются в калькуляцию комплексными статьями, самостоятельными или в составе расходов по содержанию и эксплуатации оборудования, цеховых и общехозяйственных расходов."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "Распределение на соответствующие счета услуг энергетических цехов (пара, воды, электроэнергии, сжатого воздуха, природного газа) производится на основании показателей соответствующих измерительных приборов."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "Потери тепловой и электрической энергии в магистральных трубопроводах и в сети (разность между показаниями счетчиков энергоснабжающих цехов и распределительных счетчиков цехов - потребителей) распределяются в цехах - потребителях энергии пропорционально ее расходу по местам списания на затраты."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "150. Себестоимость продукции, работ и услуг небольших вспомогательных производств, потребляемых полностью внутри предприятия, отдельно не калькулируется, а затраты на них непосредственно включаются в соответствующие статьи расходов потребителей."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "7.5. Учет концентратов и готовой продукции"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "на предприятиях цветной металлургии"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "151. Обогатительными фабриками при переработке комплексной полиметаллической руды выпускаются концентраты с различным содержанием основного металла. В зависимости от процента его содержания на однородные концентраты, являющиеся готовой продукцией, устанавливаются цены, по которым производятся расчеты с покупателями."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Кроме основного металла, концентраты содержат также отдельно оплачиваемые цветные, редкие и драгоценные металлы, например:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "а) в свинцовых концентратах, кроме свинца, оплачиваются драгоценные металлы (золото, серебро) и висмут;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "б) в цинковых концентратах, кроме цинка, оплачиваются золото и кадмий;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "в) в медных концентратах, кроме меди, оплачиваются золото и серебро;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "г) в сурьмяных концентратах, кроме сурьмы, оплачивается ртуть и т.д."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Это вызывает необходимость вести учет концентратов в следующих измерителях;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "- в сухой массе концентрата;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "- в условной массе, определяемой путем перерасчета сухой массы по установленному стандарту содержания основного металла в данном концентрате;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "по количеству отдельных металлов, содержащихся в концентрате."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "152. Под сухой массой концентрата понимается его масса, определяемая путем исключения влаги из натуральной массы по проценту влажности, установленному лабораторным анализом. Так, при натуральной массе концентрата 100 т и влажности 5% сухая масса концентрата составит:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "100 x (100 - 5)"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "---------------- = 95 т"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "100"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "Перевод сухой массы концентрата в условную (условный концентрат) и определение массы металла в концентрате производится следующим расчетом."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "Пример. Содержание основного металла в концентратах по установленному планом стандарту составляет в свинцовом концентрате 50 %, в цинковом концентрате - 45%."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "Выпущено из производства концентрата в сухой массе:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "свинцового - 1500 т с содержанием в нем свинца, по данным лабораторного анализа, 48%;"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "цинкового - 1000 т с содержанием в нем цинка, по данным лабораторного анализа, 50%."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "Количество выпущенных концентратов в переводе на условную массу (условный концентрат) и массу металла в них составят:"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "свинцового концентрата - (1500 x 48) : 50 = 1440 т с содержанием свинца в нем (1500 x 48) : 100 = 720 т,"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "цинкового концентрата (1000 x 50) : 45 = 1112 т с содержанием цинка в нем (1000 x 50) : 100 = 500 т."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "153. В аналитическом учете выпущенный концентрат по счету \"Готовая продукция\" учитывается на карточках специализированной формы в сухой и условной массе по фактической производственной себестоимости за тонну условного концентрата и по количеству содержащегося в концентрате основного металла."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "Данные об условной массе концентрата и содержащихся в нем отдельных металлов по количеству используются в оперативно - статистическом учете и отчетности в целях сопоставления с планом, который составляется путем пересчета выпуска концентрата из сухой массы в условную с указанием заданного количества металла в концентрате. Эти данные используются также в технической отчетности при составлении баланса металлов."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "154. При отгрузке концентрата покупателям по каждой партии отгруженного концентрата наряду с сухой массой концентрата лабораторным анализом определяется процент содержания в нем основного металла и количество попутных металлов, оплачиваемых покупателем. На основании данных этого анализа определяется условная масса концентрата и количество металла в нем для списания его со склада готовой продукции, устанавливаются марка (сорт) и цена на концентрат для выписки счета покупателю."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "Аналогично этому ведется учет и других видов полуфабрикатов (шлама, пыли и т.п.)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "Вся выпущенная готовая продукция независимо от ее дальнейшего использования и назначения отражается по счету \"Готовая продукция\"."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "Готовая продукция, отпущенная для дополнительной переработки, списывается на счет \"Основное производство\" по производственной себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "При калькуляции себестоимости готовой продукции, полученной от дополнительной переработки, общехозяйственные и другие расходы, начисляемые на производственную себестоимость, распределяются по этой продукции только на расходы по переделу (во избежание двойного начисления)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "7.6. Составные плановые и отчетных балансов производства"
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "155. Вырабатываемая цехами предприятий годная продукция в зависимости от ее законченности относится к полуфабрикатам и готовым изделиям, согласно подотраслевым Методическим указаниям."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "В цветной металлургии к полуфабрикатам относится законченная обработкой годная продукция одних цехов, предназначенная для переработки в других цехах или в том же цехе предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "К готовым изделиям относятся законченная обработкой годная продукция, не подлежащая дальнейшей переработке на данном предприятии и предназначенная для отпуска на сторону, а также своему капитальному строительству и непромышленным хозяйствам."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "Продукция горнорудных, агломерационных, обжига окатышей, коксохимических, огнеупорных, литейных и других цехов, вырабатываемая для потребления в цехах своего же предприятия, в состав готовой продукции не включается, а относится соответственно к сырью, основным материалам, сменному оборудованию, запасным частям."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "156. В случае получения при переработке сырья нескольких различных продуктов продукт, являющийся целью данного производства, считается основным, а остальные продукты - попутными."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "Продукция, произведенная не по назначению, но полностью отвечающая стандарту или техническим условиям другого вида продукции, также называется \"попутной\" и включается в годную продукцию на общих основаниях."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "Некоторые виды продукции, получаемые на промежуточных переделах, частично передаются для переработки в другие цеха своего завода и частично отправляются на сторону. В этом случае продукция, передаваемая в переработку на своем заводе, планируется и учитывается как полуфабрикат, а продукция, предназначенная для отправки на сторону, - как готовые изделия."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "157. В выпуск годной продукции за отчетный период включается продукция, законченная производством, принятая и оформленная отделом технического контроля до 8 часов 1 числа месяца, следующего за отчетным."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "Продукция считается готовой только после сдачи ее на склад, находящийся в составе цеха или в ведении отдела сбыта предприятия (или отгруженные потребителю, если объемы производства определяются по отгрузке)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "158. Если продукция при сдаче на склад не взвешивается и вес ее определяется расчетным путем, то исходные данные, принимаемые для таких расчетов, проверяются путем контрольных взвешиваний некоторого количества продукции не реже двух раз в месяц (в начале и конце месяца)."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "Установленные контрольными взвешиваниями исходные данные (например, вес штуки, вес погонного метра изделия и т.п.) применяются по следующей контрольной перевеске."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "Контрольные взвешивания производятся членами комиссий, назначаемыми руководителем предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "По горно-добывающей промышленности выпуск продукции контролируется ежемесячными маркшейдерскими замерами."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "Правильность определенного расчетным путем количества выпущенной готовой продукции, кроме того, проверяется ежеквартально по данным об остатках ее на складе на начало и конец отчетного периода, устанавливаемым инвентаризациями, и по данным об отгрузке."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "159. До приема службами технического контроля (в некоторых случаях представителем заказчика) законченных производством готовых изделий и полуфабрикатов и оформления их сдачи накладными, они числятся как незавершенное производство. К незавершенному производству относится и продукция цеха, прошедшая одну или несколько операций, но подлежащая дальнейшей обработке в том же цехе, независимо от того, что после каждой операции годность ее для дальнейшего передела проверялась органами технического контроля."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "Остается в составе незавершенного производства также продукция, принятая органами контроля, но не сданная на склад или сданная, но не оформленная документами до 8 часов 1 числа месяца, следующего за отчетным, или не отгруженная потребителю."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "Исключаются из состава незавершенного производства бракованная продукция; продукция, выпущенная без заказов; затраты по законченным заказам, а также не подвергшиеся обработке сырье, основные и другие материалы."
+    },
+    {
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "160. Учет выпуска продукции в натуре и товарной продукции рекомендуется вести в специальной таблице, именуемой \"Баланс производства\". Форма баланса производства проведена в Приложении 7. По такой же форме в плане рассчитывается выпуск товарной продукции."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "VII. Учет затрат на производство и готовой продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1177
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "7.1. Основные принципы и организация учета затрат",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1179
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "137. Целью учета производственных затрат является:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1181
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "определение фактических затрат на производство продукции (работ, услуг) и исчисление фактической себестоимости каждого вида продукции;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1182
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "соизмерение затрат и результатов работы структурных подразделений предприятий для анализа, оценки и стимулирования их производственной деятельности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1183
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "получение информации для финансовой отчетности о результатах работы предприятий и о пропорциях общественного воспроизводства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1184
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Важнейшей задачей учета производственных затрат является их оптимизация путем оперативной информации и контроля за затратами, анализа и устранения отклонений от нормальных условий производственного процесса.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1185
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "138. Для реализации указанных целей и задач в учете затрат предприятий обеспечивается:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1186
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "разграничение затрат, включаемых в соответствии с настоящими Методическими указаниями в себестоимость продукции, и других затрат, возмещаемых из прибыли;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1187
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "организация учета затрат по структурным подразделениям и другим звеньям производства, возглавляемым должностными лицами, ответственными за решение производственных задач с минимальными затратами;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1188
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "методическая согласованность планирования и учета затрат, а также выявление величины и уровня отклонения фактических затрат от норм и плановых размеров;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1189
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "возможность выявления эффективности осуществляемых изменений в структуре, технике и организации производства путем ведения аналитического учета затрат по принятым в данной отрасли классификационным признакам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1190
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "139. Учет производственных затрат организуется по производственным комплексам, цехам, участкам и другим структурно обособленным подразделениям предприятия, которым определяются планы производства или функции его обслуживания, лимиты затрат или плановая себестоимость.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1191
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет прямых затрат ведется по изделиям и видам работ с подразделением прямых затрат по элементам, а косвенных затрат - по статьям с предварительной группировкой их по элементам, обеспечивающей возможность выявления элементного состава затрат по предприятию в целом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1192
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "В сложных комбинированных производствах учет производственных затрат ведется по видам или процессам работ (переделам).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1193
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты соотносятся с объемом произведенной в каждом отчетном периоде готовой продукции, для чего выявляется величина или доля этих затрат, относящаяся к производству в будущем времени, к незаконченному (незавершенному) производству и к выпуску готовой продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1194
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет затрат организуется с подразделением их величины в пределах оперативных (текущих) норм и сверхнормативных затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1195
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Особо организуется учет непроизводительных расходов и потерь внутрипроизводственного характера и обусловленных внешними причинами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1196
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "При организации учета производственных затрат обеспечивается возможность контроля за соблюдением законов и нормативных актов, в частности Закона \"О налоге на прибыль предприятий и организаций\", для чего из всей совокупности затрат (как включаемых в себестоимость, так и производимых за счет прибыли) выделяется та их часть, в отношении которой предоставляются льготы по налогу на прибыль, а также выделяются суммарные затраты на потребление, облагаемые специальным налогом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1197
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "140. Учет затрат на производство основывается на составляемой в установленном порядке первичной документации, которой оформляются все операции по производству и выпуску продукции, работ, услуг, а также по расходованию средств на оплату труда, денежных средств и материальных затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1198
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "В первичных документах затраты на производство фиксируются по цехам, а в пределах цеха, в зависимости от характера производства и условий хозяйственного расчета, они детализируются по агрегатам, участникам, видам продукции, заказам, статьям расходов и т.д.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1199
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "При бесцеховой структуре управления затраты фиксируются по участкам, видам продукции и статьям расходов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1200
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Относимые на цех или участок расходы должны быть обязательно подтверждены начальником цеха (руководителем участка) или уполномоченными им на то лицами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1201
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "141. Бухгалтерский учет затрат на производство определяет фактическую себестоимость продукции в каждом отчетном периоде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1202
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "В связи с этим затраты, связанные с производством в данном отчетном периоде, полностью включаются в себестоимость продукции, изготовленной в этот период независимо от того, когда эти затраты фактически произведены (предварительно до отчетного периода или будут произведены в последующие периоды).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1203
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты, относящиеся к нескольким последующим отчетным периодам, равномерно распределяются между ними и в соответствующей части ежемесячно включаются в себестоимость продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1204
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты, оплачиваемые в последующем, но относящиеся к данному отчетному периоду (оплата отпусков, оплата вознаграждения за выслугу лет, производимая в конце года) включаются в себестоимость продукции ежемесячно (1/12 часть) со счета резерва предстоящих расходов и платежей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1205
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "142. Полнота и достоверность данных, приводимых в первичных документах и в аналитическом учете затрат на производство, должны систематически проверяться.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1206
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "При выявлении неправильного или несвоевременного отнесения затрат на себестоимость продукции или выявлении в результате инвентаризации или проверки недостач (за минусом излишков) сырья, материалов, топлива, сменного оборудования, незавершенного производства, полуфабрикатов и готовых изделий в цехах предприятия, если их стоимость не может быть взыскана с виновных, а также в случае выявления ошибок в учете затрат, относящихся к предыдущим периодам, все необходимые исправления вносятся в себестоимость продукции отчетного месяца, в котором выявлены указанные ошибки и недостачи (излишки).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1207
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "В этих случаях в калькуляциях и в отчетности по себестоимости продукции указываются размеры и причины исправлений.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1208
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "В случаях недостачи продукции, выявленной потребителем (разница между весом продукции, фактически полученным потребителем, и весом ее по счету поставщика) и признанной предприятием - поставщиком, количество недостающей продукции (до выявления причины недостачи) восстанавливается в учете как наличие продукции на складе поставщика (восстановление продукции на складе оформляется актом).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1209
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Если продукция в наличии на складе не окажется, то она исключается из отгруженной и выпущенной цехом - сдатчиком продукции в месяце признания претензии потребителя.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1210
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Методы и порядок проверки устанавливаются предприятиями с учетом особенностей отдельных цехов и их оснащенности измерительными приборами и аппаратурой и объявляются распоряжением директора предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1211
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "7.2. Методы учета затрат на производство",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1213
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "143. Планирование и учет затрат на производство ведутся по передельному методу, при котором себестоимость продукции каждого последующего цеха слагается из произведенных им затрат и себестоимости полуфабрикатов с выявлением в калькуляции отклонений (экономии - перерасхода) от норм и цен по сырью, основным и главнейшим вспомогательным материалам, топливу и энергии по номенклатуре, установленной подотраслевыми указаниями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1215
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "При попередельном методе учета производственные затраты цехов должны учитываться по номенклатуре калькуляционных статей расходов в разрезе видов или калькуляционных групп продукции и переделов производственного процесса. Объединение отдельных видов продукции в калькуляционные группы производится по признаку однородности продукции и расходуемых на ее производство сырья и материалов, сложности обработки и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1216
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Сводный учет затрат осуществляется по полуфабрикатному варианту, при котором полуфабрикаты при передаче из цеха в цех проводятся по счету \"Полуфабрикаты собственного производства\" и показываются в калькуляции цеха - получателя по статье того же наименования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1217
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "При полуфабрикатном варианте учета затрат на производство стоимость руды, концентратов и других полуфабрикатов собственного производства в плановых и отчетных калькуляциях, а также в отчете о выполнении плана по себестоимости товарной продукции не распределяется по отдельным статьям расходов, а показывается комплексно.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1218
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Планирование и учет затрат на машиностроительных заводах, ремонтных предприятиях и в ремонтных цехах осуществляются по заказам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1219
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "7.3. Порядок оценки незавершенного производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1221
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "и полуфабрикатов на предприятиях цветной металлургии",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1222
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "144. В статье \"Незавершенное производство\" на начало и конец месяца (квартала) показывается стоимость не законченной обработкой продукции и полуфабрикатов, подлежащих доработке в цехе, изготовляющем их, а также продукции и полуфабрикатов, хотя и законченных обработкой, но не принятых отделом технического контроля (ведомственной инспекцией) или не сданных на склад.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1224
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "На рудниках в состав незавершенного производства входят затраты на остаток невзорванных буровых скважин, включая остаток взрывчатых веществ в них и остаток отбитой руды и блоках (магазинах).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1225
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "Незавершенное производство оценивается:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1226
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "а) металл в чушках и слитках во время остывания и проведения анализа и другая продукция, не принятая ОТК и не сданная на склад (на всех металлургических заводах), а также кондиционный концентрат, не принятый ОТК из-за отсутствия лабораторных анализов (на обогатительных фабриках) - по производственной себестоимости за вычетом потерь от брака;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1227
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "б) руда в магазинах, не выданная на поверхность, - по годовой плановой себестоимости, установленной из затрат, необходимых для проведения буровых и взрывных работ по отбойке руды.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1228
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "Плановая себестоимость 1 т руды, входящей в состав незавершенного производства, определяется по совокупности следующих статей расходов, исчисляемых по действующим техническим нормам и расценкам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1229
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "вспомогательные материалы на технологические цели (сталь буровая, твердые сплавы, взрывчатые вещества, средства взрывания и др.);",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1230
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "энергия на технологические цели;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1231
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "оплата труда производственных рабочих на обуривание, обрушение и взрывные работы;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1232
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "отчисления на социальные нужды (отчисления в Фонд социального страхования, отчисления в Пенсионный фонд, отчисления на обязательное медицинское страхование, отчисления в Фонд занятости населения);",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1233
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизационные отчисления на полное восстановление и отчисления в ремонтный фонд по буровой технике.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1234
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Плановая себестоимость руды для оценки в незавершенном производстве определяется в годовом плане и является постоянной для отчетного года;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1235
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "в) в электролизных цехах алюминиевых заводов, где оплата труда рабочим начисляется только за вылитый из ванн металл, - по стоимости металла на тонну незавершенного производства плюс электроэнергия на технологические цели, а в цехах электролиза меди, никеля и др., кроме того, плюс доля серной кислоты, приходящейся на незавершенное производство: в плане - по плановой, в учете - по фактической себестоимости;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1236
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "г) в остальных производствах незавершенное производство оценивается в плане по плановой, в учете по фактической цеховой себестоимости металла в сырье и полуфабрикатах, израсходованных на 1 т выпущенной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1237
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Остальные затраты ввиду незначительной их доли в себестоимости продукции полностью относятся на выпуск готовой продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1238
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Полуфабрикаты собственного производства, потребляемые на своем предприятии, учитываются и передаются в дальнейшую переработку по цеховой себестоимости, которая определяется с учетом незавершенного производства и попутной продукции, относящихся к калькулируемым полуфабрикатам, с добавлением общехозяйственных расходов (см. п. 105), если это не предусмотрено иначе подотраслевыми Методическими указаниями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1239
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "В случае учета затрат в целом по цеху себестоимость полуфабрикатов на отдельных переделах цеха при оценке незавершенного производства определяется расчетом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1240
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "Состав и порядок оценки незавершенного производства устанавливаются подотраслевыми Методическими указаниями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1241
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "7.4. Учет затрат вспомогательных производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1243
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "145. Планирование и учет затрат вспомогательных производств ведется по следующей типовой номенклатуре статей расходов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1245
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "01. Основные и вспомогательные материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1246
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "02. Покупные комплектующие изделия и полуфабрикаты, услуги производственного характера сторонних предприятий и организаций",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1247
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "03. Топливо на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1248
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "04. Энергия на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1249
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "05. Расходы на оплату труда производственных рабочих",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "06. Отчисления в Фонд социального страхования",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1251
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "07. Отчисления в Пенсионный фонд",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "08. Отчисления на обязательное медицинское страхование",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "09. Отчисления в Фонд занятости населения",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Расходы на содержание и эксплуатацию оборудования",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Цеховые расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1256
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "12. Цеховая себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "13. Общехозяйственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "14. Незавершенное производство:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1259
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "14.1. На начало периода (+)",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1260
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "14.2. На конец периода (-).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1261
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "15. Производственная себестоимость.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1262
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "146. Во вспомогательных производствах (цехах) расходы на содержание и эксплуатацию оборудования и цеховые расходы учитываются в счетах того же наименования и распределяются между отдельными видами продукции, работ и услуг в порядке, установленном для основного производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1263
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "147. Услуги на сторону, непромышленным хозяйствам, капитальному строительству и другим потребителям (кроме цехов вспомогательного производства) оцениваются по фактической себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1264
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "Доля общехозяйственных расходов, приходящихся на стоимость работ и услуг, выполненных цехами вспомогательных производств на сторону, своему капитальному строительству и для непромышленных хозяйств, распределяется между ними в порядке, установленном для основного производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1265
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "148. Оценка услуг ремонтно-механических цехов по отдельным заказам может производиться также по плановой себестоимости. В этом случае фактические затраты указанных цехов учитываются по статьям сметы расходов на содержание цеха и на отдельные заказы не распределяются. Незавершенное производство по незаконченным заказам оценивается по плановой себестоимости и проценту готовности каждого отдельного заказа. Разница между плановой себестоимостью и фактически сложившимися затратами по этим услугам с учетом незавершенного производства распределяется в конце месяца как отклонение от плана пропорционально плановой себестоимости услуг, оказанных основных производственным цехам по отдельным заказам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1266
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "149. Услуги вспомогательных цехов (пар, вода, электроэнергия, природный газ, сжатый воздух, транспорт всех видов) списываются на счет основного производства по фактической себестоимости отчетного периода и включаются в калькуляцию комплексными статьями, самостоятельными или в составе расходов по содержанию и эксплуатации оборудования, цеховых и общехозяйственных расходов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1267
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение на соответствующие счета услуг энергетических цехов (пара, воды, электроэнергии, сжатого воздуха, природного газа) производится на основании показателей соответствующих измерительных приборов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1268
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "Потери тепловой и электрической энергии в магистральных трубопроводах и в сети (разность между показаниями счетчиков энергоснабжающих цехов и распределительных счетчиков цехов - потребителей) распределяются в цехах - потребителях энергии пропорционально ее расходу по местам списания на затраты.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1269
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "150. Себестоимость продукции, работ и услуг небольших вспомогательных производств, потребляемых полностью внутри предприятия, отдельно не калькулируется, а затраты на них непосредственно включаются в соответствующие статьи расходов потребителей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1270
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "7.5. Учет концентратов и готовой продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1272
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "на предприятиях цветной металлургии",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1273
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "151. Обогатительными фабриками при переработке комплексной полиметаллической руды выпускаются концентраты с различным содержанием основного металла. В зависимости от процента его содержания на однородные концентраты, являющиеся готовой продукцией, устанавливаются цены, по которым производятся расчеты с покупателями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1275
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Кроме основного металла, концентраты содержат также отдельно оплачиваемые цветные, редкие и драгоценные металлы, например:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1276
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "а) в свинцовых концентратах, кроме свинца, оплачиваются драгоценные металлы (золото, серебро) и висмут;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1277
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "б) в цинковых концентратах, кроме цинка, оплачиваются золото и кадмий;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1278
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "в) в медных концентратах, кроме меди, оплачиваются золото и серебро;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1279
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "г) в сурьмяных концентратах, кроме сурьмы, оплачивается ртуть и т.д.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1280
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "Это вызывает необходимость вести учет концентратов в следующих измерителях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1281
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "- в сухой массе концентрата;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1282
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "- в условной массе, определяемой путем перерасчета сухой массы по установленному стандарту содержания основного металла в данном концентрате;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1283
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "по количеству отдельных металлов, содержащихся в концентрате.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1284
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "152. Под сухой массой концентрата понимается его масса, определяемая путем исключения влаги из натуральной массы по проценту влажности, установленному лабораторным анализом. Так, при натуральной массе концентрата 100 т и влажности 5% сухая масса концентрата составит:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1285
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "100 x (100 - 5)",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1287
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "---------------- = 95 т",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1288
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "100",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1289
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "Перевод сухой массы концентрата в условную (условный концентрат) и определение массы металла в концентрате производится следующим расчетом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1291
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "Пример. Содержание основного металла в концентратах по установленному планом стандарту составляет в свинцовом концентрате 50 %, в цинковом концентрате - 45%.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1292
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "Выпущено из производства концентрата в сухой массе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1293
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "свинцового - 1500 т с содержанием в нем свинца, по данным лабораторного анализа, 48%;",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1294
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "цинкового - 1000 т с содержанием в нем цинка, по данным лабораторного анализа, 50%.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1295
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "Количество выпущенных концентратов в переводе на условную массу (условный концентрат) и массу металла в них составят:",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1296
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "свинцового концентрата - (1500 x 48) : 50 = 1440 т с содержанием свинца в нем (1500 x 48) : 100 = 720 т,",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1297
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "цинкового концентрата (1000 x 50) : 45 = 1112 т с содержанием цинка в нем (1000 x 50) : 100 = 500 т.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1298
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "153. В аналитическом учете выпущенный концентрат по счету \"Готовая продукция\" учитывается на карточках специализированной формы в сухой и условной массе по фактической производственной себестоимости за тонну условного концентрата и по количеству содержащегося в концентрате основного металла.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1299
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "Данные об условной массе концентрата и содержащихся в нем отдельных металлов по количеству используются в оперативно - статистическом учете и отчетности в целях сопоставления с планом, который составляется путем пересчета выпуска концентрата из сухой массы в условную с указанием заданного количества металла в концентрате. Эти данные используются также в технической отчетности при составлении баланса металлов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1300
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "154. При отгрузке концентрата покупателям по каждой партии отгруженного концентрата наряду с сухой массой концентрата лабораторным анализом определяется процент содержания в нем основного металла и количество попутных металлов, оплачиваемых покупателем. На основании данных этого анализа определяется условная масса концентрата и количество металла в нем для списания его со склада готовой продукции, устанавливаются марка (сорт) и цена на концентрат для выписки счета покупателю.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1301
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналогично этому ведется учет и других видов полуфабрикатов (шлама, пыли и т.п.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1302
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "Вся выпущенная готовая продукция независимо от ее дальнейшего использования и назначения отражается по счету \"Готовая продукция\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1303
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "Готовая продукция, отпущенная для дополнительной переработки, списывается на счет \"Основное производство\" по производственной себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1304
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "При калькуляции себестоимости готовой продукции, полученной от дополнительной переработки, общехозяйственные и другие расходы, начисляемые на производственную себестоимость, распределяются по этой продукции только на расходы по переделу (во избежание двойного начисления).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1305
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "7.6. Составные плановые и отчетных балансов производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1307
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "155. Вырабатываемая цехами предприятий годная продукция в зависимости от ее законченности относится к полуфабрикатам и готовым изделиям, согласно подотраслевым Методическим указаниям.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1309
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "В цветной металлургии к полуфабрикатам относится законченная обработкой годная продукция одних цехов, предназначенная для переработки в других цехах или в том же цехе предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1310
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "К готовым изделиям относятся законченная обработкой годная продукция, не подлежащая дальнейшей переработке на данном предприятии и предназначенная для отпуска на сторону, а также своему капитальному строительству и непромышленным хозяйствам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1311
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "Продукция горнорудных, агломерационных, обжига окатышей, коксохимических, огнеупорных, литейных и других цехов, вырабатываемая для потребления в цехах своего же предприятия, в состав готовой продукции не включается, а относится соответственно к сырью, основным материалам, сменному оборудованию, запасным частям.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1312
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "156. В случае получения при переработке сырья нескольких различных продуктов продукт, являющийся целью данного производства, считается основным, а остальные продукты - попутными.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1313
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "Продукция, произведенная не по назначению, но полностью отвечающая стандарту или техническим условиям другого вида продукции, также называется \"попутной\" и включается в годную продукцию на общих основаниях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1314
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "Некоторые виды продукции, получаемые на промежуточных переделах, частично передаются для переработки в другие цеха своего завода и частично отправляются на сторону. В этом случае продукция, передаваемая в переработку на своем заводе, планируется и учитывается как полуфабрикат, а продукция, предназначенная для отправки на сторону, - как готовые изделия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1315
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "157. В выпуск годной продукции за отчетный период включается продукция, законченная производством, принятая и оформленная отделом технического контроля до 8 часов 1 числа месяца, следующего за отчетным.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1316
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "Продукция считается готовой только после сдачи ее на склад, находящийся в составе цеха или в ведении отдела сбыта предприятия (или отгруженные потребителю, если объемы производства определяются по отгрузке).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1317
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "158. Если продукция при сдаче на склад не взвешивается и вес ее определяется расчетным путем, то исходные данные, принимаемые для таких расчетов, проверяются путем контрольных взвешиваний некоторого количества продукции не реже двух раз в месяц (в начале и конце месяца).",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "Установленные контрольными взвешиваниями исходные данные (например, вес штуки, вес погонного метра изделия и т.п.) применяются по следующей контрольной перевеске.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1319
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "Контрольные взвешивания производятся членами комиссий, назначаемыми руководителем предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1320
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "По горно-добывающей промышленности выпуск продукции контролируется ежемесячными маркшейдерскими замерами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1321
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "Правильность определенного расчетным путем количества выпущенной готовой продукции, кроме того, проверяется ежеквартально по данным об остатках ее на складе на начало и конец отчетного периода, устанавливаемым инвентаризациями, и по данным об отгрузке.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1322
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "159. До приема службами технического контроля (в некоторых случаях представителем заказчика) законченных производством готовых изделий и полуфабрикатов и оформления их сдачи накладными, они числятся как незавершенное производство. К незавершенному производству относится и продукция цеха, прошедшая одну или несколько операций, но подлежащая дальнейшей обработке в том же цехе, независимо от того, что после каждой операции годность ее для дальнейшего передела проверялась органами технического контроля.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1323
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "Остается в составе незавершенного производства также продукция, принятая органами контроля, но не сданная на склад или сданная, но не оформленная документами до 8 часов 1 числа месяца, следующего за отчетным, или не отгруженная потребителю.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1324
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "Исключаются из состава незавершенного производства бракованная продукция; продукция, выпущенная без заказов; затраты по законченным заказам, а также не подвергшиеся обработке сырье, основные и другие материалы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1325
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "160. Учет выпуска продукции в натуре и товарной продукции рекомендуется вести в специальной таблице, именуемой \"Баланс производства\". Форма баланса производства проведена в Приложении 7. По такой же форме в плане рассчитывается выпуск товарной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "525c28a9814959cdcb961f127c7eaaa5d8ddd0db8fa7993f55cf688cd4d19b04",
+        "paragraph": 1326
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0008_b_00136",
+      "order": 136
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0007",
+    "nextArticleId": "other_methodology_unknown_planirovaniyu_uchetu_i_kalkulirovaniyu_525c28_a_0009"
+  }
+}

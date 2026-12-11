@@ -1,0 +1,278 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "15",
+    "title": "Приложение № 14",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 14"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Форма N 5-ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ВЕДОМОСТЬ N ________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "учета __________________, выданного в ТЗ (МЗ) N _________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "(наименование ГСМ)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ".25.5.75.0.25.5.75.0.25.5.75.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "N N п/п | Дата | Фамилия водителя ТЗ | Показания литромеров | Выдано водителю | Сдано водителем | Подпись кладовщика |  |  |  |  | \n |  |  | левого | правого | количество, л | подпись в получении | номер требования | количество литров, выданных по требованию | остаток в ТЗ (МЗ), л |  | \n |  |  |  |  | по счету | с учетом остатка в ТЗ (МЗ) |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12\n |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Выдано со склада ГСМ за смену _______________ л"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "_______________ л"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "_______________ л"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 14",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3694
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма N 5-ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3696
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ВЕДОМОСТЬ N ________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3698
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "учета __________________, выданного в ТЗ (МЗ) N _________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3699
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование ГСМ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3700
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ".25.5.75.0.25.5.75.0.25.5.75.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3701
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N N п/п",
+          "Дата",
+          "Фамилия водителя ТЗ",
+          "Показания литромеров",
+          "Выдано водителю",
+          "Сдано водителем",
+          "Подпись кладовщика",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "левого",
+          "правого",
+          "количество, л",
+          "подпись в получении",
+          "номер требования",
+          "количество литров, выданных по требованию",
+          "остаток в ТЗ (МЗ), л",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "по счету",
+          "с учетом остатка в ТЗ (МЗ)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 12,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N N п/п | Дата | Фамилия водителя ТЗ | Показания литромеров | Выдано водителю | Сдано водителем | Подпись кладовщика |  |  |  |  | \n |  |  | левого | правого | количество, л | подпись в получении | номер требования | количество литров, выданных по требованию | остаток в ТЗ (МЗ), л |  | \n |  |  |  |  | по счету | с учетом остатка в ТЗ (МЗ) |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12\n |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3814
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Выдано со склада ГСМ за смену _______________ л",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3817
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "_______________ л",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3818
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "_______________ л",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 3819
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0015_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0014",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0016"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108",
+    "title": "о порядке бухгалтерского учета отложенных налоговых обязательств и отложенных…",
+    "shortTitle": "О порядке бухгалтерского учета отложенных налоговых обязательств и отложенных налоговых активов",
+    "fullTitle": "О ПОРЯДКЕ БУХГАЛТЕРСКОГО УЧЕТА ОТЛОЖЕННЫХ НАЛОГОВЫХ ОБЯЗАТЕЛЬСТВ И ОТЛОЖЕННЫХ НАЛОГОВЫХ АКТИВОВ",
+    "currentVersionId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_v1"
+  },
+  "contents": [
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Отражение в бухгалтерском учете отложенных налоговых обязательств",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Отражение в бухгалтерском учете отложенных налоговых активов",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Периодичность отражения в бухгалтерском учете отложенных налоговых обязательств и отложенных налоговых активов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Заключительные положения",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

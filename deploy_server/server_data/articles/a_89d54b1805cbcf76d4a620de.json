@@ -1,0 +1,834 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "13",
+    "title": "Приложение № 3",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 3"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ПОРЯДОК"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ХРАНЕНИЯ БУХГАЛТЕРСКИХ ДОКУМЕНТОВ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Содержащаяся в принятых к учету первичных документах информация, необходимая для отражения в бухгалтерском учете, накапливается и систематизируется в учетных регистрах, рекомендуемых Министерством финансов Российской Федерации или разработанных отраслевыми структурами при соблюдении общих методологических принципов. Информация о хозяйственных операциях, произведенных предприятием за определенный период времени, из учетных регистров переносится в сгруппированном виде в бухгалтерскую отчетность."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Первичные документы, учетные регистры, бухгалтерская отчетность подлежат обязательному хранению в соответствии с установленными порядком и сроками. Ответственность за обеспечение сохранности в период работы с ними и своевременную передачу их в архив несет главный бухгалтер."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Сроки хранения документов в архиве предприятия определяются в соответствии с \"Перечнем типовых управленческих документов, образующихся в деятельности организаций, с указанием сроков хранения\", утвержденным Росархивом 06.10.2000:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "бухгалтерские отчеты, балансы предприятий и пояснительные записки к ним, протоколы заседаний комиссий по рассмотрению и утверждению отчетов и балансов: годовые - 10 лет, квартальные - 3 года;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "передаточные, разделительные, ликвидационные балансы и приложения, пояснительные записки к ним - 10 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "первичные документы и приложения к ним, фиксирующие факт совершения хозяйственной операции и явившиеся основанием для бухгалтерских записей (кассовые, банковские документы, извещения банков и переводные требования, выписки банков, наряды на работу, табели, акты о приемке, сдаче и списании имущества и материалов, квитанции и накладные по учету товарно-материальных ценностей, авансовые отчеты и другие) - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "инвентарные карточки и книги учета основных средств - 3 года после их ликвидации;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "доверенности (корешки доверенностей) на получение денежных сумм и товарно-материальных ценностей (в том числе аннулированные доверенности) - 3 года;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "учетные регистры (Главная книга, журналы-ордера, разработанные таблицы и другие) - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "вспомогательные и контрольные книги, журналы, картотеки, кассовые книги, оборотные ведомости - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "расчетные (расчетно-платежные) ведомости на выплату заработной платы, книги по учету депонированной заработной платы, журналы регистрации исполнительных листов - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "журналы, книги регистрации счетов, кассовых ордеров, платежных поручений и др. - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "документы по инвентаризации - 3 года;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "сведения об учете фондов, лимитов заработной платы и контроле за их распределением, о расчетах по перерасходу и задолженности по заработной плате, об удержании из заработной платы, о выплате отпускных и выходных пособий и др. - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "документы по выплате пособий, пенсий, листков нетрудоспособности по государственному социальному страхованию (копии отчетов, выписки из протоколов, заключения) - до минования надобности, но не менее 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "исполнительные листы - до минования надобности, но не менее 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "справки, представляемые в бухгалтерию на оплату учебных отпусков, получение льгот по налогам и др. - до минования надобности, но не менее 3 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "документы по дебиторской задолженности, недостачах, растрате, хищениях (справки, акты, обязательства, переписка) - до минования надобности, но не менее 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "акты документальных ревизий финансово-хозяйственной деятельности организаций, документы (справки, информации, докладные записки) к ним - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "акты проверки кассы, правильности взимания налогов и другие - 5 лет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "паспорта зданий, сооружений (кроме памятников архитектуры, находящихся под охраной государства) и оборудования - 3 года после ликвидации основных средств;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "договоры, соглашения (хозяйственные, операционные, трудовые и другие) - 5 лет после истечения срока действия договора, соглашения;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "реестры договоров - 3 года;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "договоры о материальной ответственности - 5 лет после увольнения материально-ответственного лица;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "образцы подписей материально-ответственных лиц - до минования надобности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Особое значение имеет хранение документов, связанных с начислением заработной платы работникам предприятия. Срок хранения лицевых счетов рабочих и служащих определяется по формуле: 75 - В (лет), где В - возраст лиц на момент прекращения ведения лицевого счета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Расчетные (расчетно-платежные) ведомости на выдачу заработной платы должны храниться в течение 5 лет, но при отсутствии лицевых счетов - 75 лет."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Лицевые счета получателей пенсий и государственных пособий хранятся в течение 5 лет после прекращения выплаты пособий и пенсий, для единовременных пособий - 1 год."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "В случае прекращения деятельности организации документы, связанные с начислением и выплатой заработной платы работникам, подлежат сдаче в государственные архивы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Для сдачи в архив документы подбираются в хронологическом порядке, комплектуются, подшиваются в папки и переплетаются. Сдача документов в архив сопровождается справкой."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Меры, которые необходимо предпринять в связи с утерей (пропажей или гибелью) первичных бухгалтерских документов, указаны в следующих документах:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "в Положении \"О документах и документообороте в бухгалтерском учете\", утвержденном Минфином СССР от 29.07.83 N 105;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "в Инструкции \"О порядке изъятия должностным лицом государственной налоговой инспекции документов, свидетельствующих о сокрытии (занижении) прибыли (дохода) или сокрытии иных объектов от налогообложения, у предприятий, учреждений, организаций и граждан\", утвержденной Письмом Минфина РСФСР от 26.07.91 N 16/176."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "В случае пропажи или гибели первичных документов руководитель предприятия, учреждения назначает приказом комиссию по расследованию причин пропажи, гибели."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "В необходимых случаях для участия в работе комиссии приглашаются представители следственных органов, охраны и государственного пожарного надзора."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Результаты работы комиссии оформляются актом, который утверждается руководителем предприятия, учреждения. Копия акта направляется вышестоящей организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Первичные учетные документы могут быть изъяты только органами дознания, предварительного следствия и прокуратуры, судами, налоговыми инспекциями и налоговой полицией на основании их постановлений в соответствии с законодательством Российской Федерации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Порядок проведения налоговых проверок изложен в Налоговом кодексе (часть первая) главе 14 \"Налоговый контроль\". Выемка документов производится в соответствии со статьей 94 НК РФ и с требованиями, изложенными в Инструкции Министерства финансов РСФСР от 26 июля 1991 г. N 16/176 \"О порядке изъятия должностным лицом Государственной налоговой инспекции документов, свидетельствующих о сокрытии (занижении) прибыли (дохода) или сокрытии иных объектов от налогообложения, у предприятий, учреждений, организаций и граждан\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Первичные и сводные учетные документы могут составляться на бумажных и машинных носителях информации. В последнем случае организация обязана изготовлять за свой счет копии таких документов на бумажных носителях для других участников хозяйственных операций, а также по требованию органов, осуществляющих контроль в соответствии с законодательством Российской Федерации, суда и прокуратуры."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Руководителю предприятия должностным лицом Государственной налоговой инспекции предъявляется постановление о производстве изъятия документов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "При изъятии документов оформляется протокол и одновременно составляется специальная опись изъятых документов и производится фиксация их содержания, а в необходимых случаях оформляются копии изъятых документов, о чем указывается в Протоколе изъятия. Копия описи изъятых документов вручается должностным лицам предприятия под роспись."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "Главный бухгалтер или другое должностное лицо организации вправе с разрешения и в присутствии представителей органов, проводящих изъятие документов, снять с них копии с указанием основания и даты изъятия."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10790
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ПОРЯДОК",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10792
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ХРАНЕНИЯ БУХГАЛТЕРСКИХ ДОКУМЕНТОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10793
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Содержащаяся в принятых к учету первичных документах информация, необходимая для отражения в бухгалтерском учете, накапливается и систематизируется в учетных регистрах, рекомендуемых Министерством финансов Российской Федерации или разработанных отраслевыми структурами при соблюдении общих методологических принципов. Информация о хозяйственных операциях, произведенных предприятием за определенный период времени, из учетных регистров переносится в сгруппированном виде в бухгалтерскую отчетность.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10795
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Первичные документы, учетные регистры, бухгалтерская отчетность подлежат обязательному хранению в соответствии с установленными порядком и сроками. Ответственность за обеспечение сохранности в период работы с ними и своевременную передачу их в архив несет главный бухгалтер.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10796
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Сроки хранения документов в архиве предприятия определяются в соответствии с \"Перечнем типовых управленческих документов, образующихся в деятельности организаций, с указанием сроков хранения\", утвержденным Росархивом 06.10.2000:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10797
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "бухгалтерские отчеты, балансы предприятий и пояснительные записки к ним, протоколы заседаний комиссий по рассмотрению и утверждению отчетов и балансов: годовые - 10 лет, квартальные - 3 года;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10798
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "передаточные, разделительные, ликвидационные балансы и приложения, пояснительные записки к ним - 10 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10799
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "первичные документы и приложения к ним, фиксирующие факт совершения хозяйственной операции и явившиеся основанием для бухгалтерских записей (кассовые, банковские документы, извещения банков и переводные требования, выписки банков, наряды на работу, табели, акты о приемке, сдаче и списании имущества и материалов, квитанции и накладные по учету товарно-материальных ценностей, авансовые отчеты и другие) - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10800
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "инвентарные карточки и книги учета основных средств - 3 года после их ликвидации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10801
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "доверенности (корешки доверенностей) на получение денежных сумм и товарно-материальных ценностей (в том числе аннулированные доверенности) - 3 года;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10802
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "учетные регистры (Главная книга, журналы-ордера, разработанные таблицы и другие) - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10803
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "вспомогательные и контрольные книги, журналы, картотеки, кассовые книги, оборотные ведомости - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10804
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "расчетные (расчетно-платежные) ведомости на выплату заработной платы, книги по учету депонированной заработной платы, журналы регистрации исполнительных листов - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10805
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "журналы, книги регистрации счетов, кассовых ордеров, платежных поручений и др. - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10806
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "документы по инвентаризации - 3 года;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10807
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "сведения об учете фондов, лимитов заработной платы и контроле за их распределением, о расчетах по перерасходу и задолженности по заработной плате, об удержании из заработной платы, о выплате отпускных и выходных пособий и др. - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10808
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "документы по выплате пособий, пенсий, листков нетрудоспособности по государственному социальному страхованию (копии отчетов, выписки из протоколов, заключения) - до минования надобности, но не менее 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10809
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "исполнительные листы - до минования надобности, но не менее 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10810
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "справки, представляемые в бухгалтерию на оплату учебных отпусков, получение льгот по налогам и др. - до минования надобности, но не менее 3 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10811
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "документы по дебиторской задолженности, недостачах, растрате, хищениях (справки, акты, обязательства, переписка) - до минования надобности, но не менее 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10812
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "акты документальных ревизий финансово-хозяйственной деятельности организаций, документы (справки, информации, докладные записки) к ним - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10813
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "акты проверки кассы, правильности взимания налогов и другие - 5 лет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10814
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "паспорта зданий, сооружений (кроме памятников архитектуры, находящихся под охраной государства) и оборудования - 3 года после ликвидации основных средств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10815
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "договоры, соглашения (хозяйственные, операционные, трудовые и другие) - 5 лет после истечения срока действия договора, соглашения;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10816
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "реестры договоров - 3 года;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10817
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "договоры о материальной ответственности - 5 лет после увольнения материально-ответственного лица;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10818
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "образцы подписей материально-ответственных лиц - до минования надобности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10819
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Особое значение имеет хранение документов, связанных с начислением заработной платы работникам предприятия. Срок хранения лицевых счетов рабочих и служащих определяется по формуле: 75 - В (лет), где В - возраст лиц на момент прекращения ведения лицевого счета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10820
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчетные (расчетно-платежные) ведомости на выдачу заработной платы должны храниться в течение 5 лет, но при отсутствии лицевых счетов - 75 лет.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10821
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Лицевые счета получателей пенсий и государственных пособий хранятся в течение 5 лет после прекращения выплаты пособий и пенсий, для единовременных пособий - 1 год.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10822
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "В случае прекращения деятельности организации документы, связанные с начислением и выплатой заработной платы работникам, подлежат сдаче в государственные архивы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10823
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Для сдачи в архив документы подбираются в хронологическом порядке, комплектуются, подшиваются в папки и переплетаются. Сдача документов в архив сопровождается справкой.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10824
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Меры, которые необходимо предпринять в связи с утерей (пропажей или гибелью) первичных бухгалтерских документов, указаны в следующих документах:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10825
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "в Положении \"О документах и документообороте в бухгалтерском учете\", утвержденном Минфином СССР от 29.07.83 N 105;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10826
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "в Инструкции \"О порядке изъятия должностным лицом государственной налоговой инспекции документов, свидетельствующих о сокрытии (занижении) прибыли (дохода) или сокрытии иных объектов от налогообложения, у предприятий, учреждений, организаций и граждан\", утвержденной Письмом Минфина РСФСР от 26.07.91 N 16/176.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10827
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "В случае пропажи или гибели первичных документов руководитель предприятия, учреждения назначает приказом комиссию по расследованию причин пропажи, гибели.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10828
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "В необходимых случаях для участия в работе комиссии приглашаются представители следственных органов, охраны и государственного пожарного надзора.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10829
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Результаты работы комиссии оформляются актом, который утверждается руководителем предприятия, учреждения. Копия акта направляется вышестоящей организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10830
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Первичные учетные документы могут быть изъяты только органами дознания, предварительного следствия и прокуратуры, судами, налоговыми инспекциями и налоговой полицией на основании их постановлений в соответствии с законодательством Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10831
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Порядок проведения налоговых проверок изложен в Налоговом кодексе (часть первая) главе 14 \"Налоговый контроль\". Выемка документов производится в соответствии со статьей 94 НК РФ и с требованиями, изложенными в Инструкции Министерства финансов РСФСР от 26 июля 1991 г. N 16/176 \"О порядке изъятия должностным лицом Государственной налоговой инспекции документов, свидетельствующих о сокрытии (занижении) прибыли (дохода) или сокрытии иных объектов от налогообложения, у предприятий, учреждений, организаций и граждан\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10832
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Первичные и сводные учетные документы могут составляться на бумажных и машинных носителях информации. В последнем случае организация обязана изготовлять за свой счет копии таких документов на бумажных носителях для других участников хозяйственных операций, а также по требованию органов, осуществляющих контроль в соответствии с законодательством Российской Федерации, суда и прокуратуры.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10833
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Руководителю предприятия должностным лицом Государственной налоговой инспекции предъявляется постановление о производстве изъятия документов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10834
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "При изъятии документов оформляется протокол и одновременно составляется специальная опись изъятых документов и производится фиксация их содержания, а в необходимых случаях оформляются копии изъятых документов, о чем указывается в Протоколе изъятия. Копия описи изъятых документов вручается должностным лицам предприятия под роспись.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10835
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "Главный бухгалтер или другое должностное лицо организации вправе с разрешения и в присутствии представителей органов, проводящих изъятие документов, снять с них копии с указанием основания и даты изъятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10836
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013_b_00045",
+      "order": 45
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0014"
+  }
+}

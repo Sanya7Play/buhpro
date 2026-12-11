@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d",
+    "title": "МР «Банка России по организации взаимодействия информационных сис…»",
+    "shortTitle": "Банка России по организации взаимодействия информационных систем организаций финансового рынка с инфраструктурой обеспечивающей информационно технологическое взаимодействие информационных",
+    "fullTitle": "Банка России по организации взаимодействия информационных систем организаций финансового рынка с инфраструктурой обеспечивающей информационно технологическое взаимодействие информационных",
+    "currentVersionId": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Рекомендации по организации взаимодействия информационных систем организаций финансового рынка с инфраструктурой электронного правительства в целях обеспечения санкционированного доступа к информации, содержащейся в информационных системах",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Рекомендации по организации взаимодействия информационных систем организаций финансового рынка с инфраструктурой электронного правительства в целях использования в ней сертификата ключа проверки усиленной неквалифицированной электронной подписи",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Заключительные положения",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_banka_rossii_po_organizacii_vzaimodeys_dc4e0d_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

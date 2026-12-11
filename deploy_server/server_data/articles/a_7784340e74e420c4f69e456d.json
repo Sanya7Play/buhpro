@@ -1,0 +1,5806 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_402_a_0005",
+    "documentId": "other_methodology_unknown_402",
+    "documentTitle": "МР «организации бухгалтерского учета в сельском хозяйстве в связи…»",
+    "number": "5",
+    "title": "Приложение",
+    "versionId": "other_methodology_unknown_402_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Методическим рекомендациям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "по организации бухгалтерского"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "учета в сельском хозяйстве в связи"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "с принятием Федерального закона"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "\"О бухгалтерском учете\""
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ПЛАН СЧЕТОВ"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "БУХГАЛТЕРСКОГО УЧЕТА ФИНАНСОВО-ХОЗЯЙСТВЕННОЙ ДЕЯТЕЛЬНОСТИ"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "ОРГАНИЗАЦИЙ АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА (УТВЕРЖДЕН ПРИКАЗОМ"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "МИНСЕЛЬХОЗА РОССИИ ОТ 03.01.2001 N 654 С ПОСЛЕДУЮЩИМИ"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "ИЗМЕНЕНИЯМИ И ДОПОЛНЕНИЯМИ)"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nРаздел 1. Внеоборотные активы |  | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Основные средства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "01"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "1. Произведенные основные средства основной деятельности (кроме скота, насаждений, инвентаря, земельных участков и объектов природопользования)"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "2. Прочие производственные основные средства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "3. Непроизводственные основные средства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "4. Скот рабочий и продуктивный"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "5. Многолетние насаждения"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "6. Земельные участки и объекты природопользования"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "7. Объекты неинвентарного характера"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "8. Инвентарь и хозяйственные принадлежности"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "9. Основные средства, полученные по лизингу и в аренду"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "10. Прочие объекты основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "11. Выбытие основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Амортизация основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "02"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "1. Амортизация собственных основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "2. Амортизация основных средств, полученных по лизингу и в аренду"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nДоходные вложения в материальные ценности | 03 | По видам материальных ценностей"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Нематериальные активы <1>"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "04"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "1. Нематериальные активы (по их видам)"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "2. Законченные научно-исследовательские, опытно-конструкторские и технологические работы (по их видам) |  | \nАмортизация нематериальных активов | 05 | По усмотрению хозяйствующего субъекта\n...................................... | 06 | \nОтложенные налоговые активы | 07 | По усмотрению хозяйствующего субъекта"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Вложения во внеоборотные активы <1>"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "08"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "1. Приобретения земельных участков"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "2. Приобретение объектов природопользования"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "3. Строительство объектов основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "4. Приобретение объектов основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "5. Приобретение нематериальных активов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "6. Перевод молодняка животных в основное стадо"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "7. Приобретение взрослых животных"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "8. Закладка и выращивание многолетних насаждений"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "9. Научно-исследовательские, опытно-конструкторские и технологические работы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "10. Прочие вложения |  | \nОтложенные налоговые активы <1> | 09 | По видам активов и обязательств, по которым возникли временные налоговые разницы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nРаздел 2. Производственные запасы |  | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Материалы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "10"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "1. Сырье и материалы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "2. Удобрения, средства защиты растений и животных"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "3. Попутные полуфабрикаты и комплектующие изделия, конструкции и детали"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "4. Топливо"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "5. Тары и тарные материалы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "6. Запанные части"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "7. Корма"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "8. Семена и посадочный материал"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "9. Материалы и сырье, переданные в переработку на сторону"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "10. Строительные материалы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "11. Инвентарь и хозяйственные принадлежности"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "12. Прочие материалы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Животные на выращивании и откорме"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "11"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "1. Молодняк животных"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "2. Животные на откорме"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "3. Птица"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "4. Звери"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "5. Кролики"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "6. Семьи пчел"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "7. Молодняк животных, переданный гражданам на выращивание по договору"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "8. Скот, принятый от населения для продажи"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "9. Скот, переданный в переработку на сторону |  | \n...................................... | 12 | \n...................................... | 13 | \nРезервы под снижение стоимости материальных ценностей | 14 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nЗаготовление и приобретение материальных ценностей | 15 | По усмотрению хозяйствующих субъектов\nОтклонение в стоимости материальных ценностей | 16 | По усмотрению хозяйствующих субъектов\n...................................... | 17 | \n...................................... | 18 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "Налог на добавленную стоимость по приобретенным ценностям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "19"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "1. Налог на добавленную стоимость при приобретении основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "2. Налог на добавленную стоимость по приобретенным нематериальным активам"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "3. Налог на добавленную стоимость по приобретенным материально-производственным запасам |  | \nРаздел 3. Затраты на производство |  | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "Основное производство"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "20"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "1. Растениеводство"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "2. Животноводство"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "3. Промышленные производства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "4. Прочие основные производства |  | \nПолуфабрикаты собственного производства | 21 | По усмотрению хозяйствующих субъектов\n...................................... | 22 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "Вспомогательные производства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "23"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "1. Ремонтные мастерские"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "2. Ремонт зданий и сооружений"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "3. Машинно-тракторный парк"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "4. Автомобильный транспорт"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "5. Энергетические производства (хозяйства)"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "6. Водоснабжение"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "7. Гужевой транспорт"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "8. Прочие вспомогательные производства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n...................................... | 24 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "Общепроизводственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "25"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "1. Растениеводство"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "2. Животноводство"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "3. Промышленные производства |  | \nОбщехозяйственные расходы | 26 | По усмотрению хозяйствующих субъектов\nРезультаты производственной деятельности <2> | 27 | По усмотрению хозяйствующих субъектов\nБрак в производстве | 28 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "Обслуживающие производства и хозяйства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "29"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "1. Жилищно-коммунальное хозяйство"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "2. Производства бытового обслуживания населения"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "3. Производства общественного питания"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "4. Детские дошкольные учреждения"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "5. Учреждения культурно-бытового назначения"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "6. Прочие производства и хозяйства |  | \nОстатки материальных ценностей <2> | 30 | По усмотрению хозяйствующих субъектов\nМатериальные затраты <2> | 31 | По усмотрению хозяйствующих субъектов\nЗатраты на оплату труда <2> | 32 | По усмотрению хозяйствующих субъектов\nОтчисления на социальные нужды <2> | 33 | По усмотрению хозяйствующих субъектов\nАмортизация <2> | 34 | По усмотрению хозяйствующих субъектов\nНалоги, сборы и другие платежи <2> | 35 | По усмотрению хозяйствующих субъектов\nЗатраты по страхованию <2> | 36 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n...................................... | 37 | По усмотрению хозяйствующих субъектов\nПрочие нематериальные затраты <2> | 38 | По усмотрению хозяйствующих субъектов\nЗатраты по обычной деятельности <2> | 39 | По усмотрению хозяйствующих субъектов\nРаздел 4. Готовая продукция и товары |  | \nВыпуск продукции (работ, услуг) | 40 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "Товары"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "41"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "1. Товары на складах"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "2. Товары в розничной торговле"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "3. Тара под товары и порожняя"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "4. Покупные изделия |  | \nТорговая наценка | 42 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "Готовая продукция"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "43"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "1. Растениеводства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "2. Животноводства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "3. Промышленности и подобных производств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "4. Вспомогательных, обслуживающих и других производств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "5. Принятая продукция у населения для продажи"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "Расходы на продажу"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "44"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "1. Коммерческие расходы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "2. Издержки обращения |  | \nТовары отгруженные | 45 | По усмотрению хозяйствующих субъектов\nВыполненные этапы по незавершенным работам | 46 | По усмотрению хозяйствующих субъектов\n...................................... | 47 | \n...................................... | 48 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n...................................... | 49 | \nРаздел 5. Денежные средства |  | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "Касса"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "50"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "1. Касса организации"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "2. Операционная касса"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "3. Денежные документы |  | \nРасчетные счета | 51 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "Валютные счета"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "52"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "1. Валютные счета внутри страны"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "2. Валютные счета за рубежом |  | \n...................................... | 53 | \n...................................... | 54 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "Специальные счета в банках"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "55"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "1. Аккредитивы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "2. Чековые книжки"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "3. Депозитные счета"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "4. Прочие счета |  | \n...................................... | 56 | \nПереводы в пути | 57 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "Финансовые вложения"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "58"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "1. Паи и акции"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "2. Долговые ценные бумаги"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "3. Предоставленные займы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "4. Вклады по договору простого товарищества |  | \nРезервы под обесценение вложений в ценные бумаги | 59 | По усмотрению хозяйствующих субъектов\nРаздел 6. Расчеты |  | \nРасчеты с поставщиками и подрядчиками | 60 | По усмотрению хозяйствующих субъектов\n...................................... | 61 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "Расчеты с покупателями и заказчиками"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "62"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "1. Расчеты по государственным контрактам"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "2. Расчеты с заготовительными и перерабатывающими организациями АПК"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "3. Расчеты по векселям полученным"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "4. Расчеты по авансам полученным"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "5. Расчеты по внутригрупповым взаимосвязанным организациям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00172",
+      "type": "paragraph",
+      "order": 172,
+      "text": "6. Расчеты с прочими покупателями и заказчиками |  | \nРезервы по сомнительным долгам | 63 | По усмотрению хозяйствующих субъектов\n...................................... | 64 | \n...................................... | 65 | \nРасчеты по краткосрочным кредитам и займам | 66 | По усмотрению хозяйствующих субъектов\nРасчеты по долгосрочным кредитам и займам | 67 | По усмотрению хозяйствующих субъектов\nРасчеты по налогам и сборам | 68 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00173",
+      "type": "paragraph",
+      "order": 173,
+      "text": "Расчеты по социальному страхованию и обеспечению"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00174",
+      "type": "paragraph",
+      "order": 174,
+      "text": "69"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00175",
+      "type": "paragraph",
+      "order": 175,
+      "text": "1. Расчеты по социальному страхованию"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00176",
+      "type": "paragraph",
+      "order": 176,
+      "text": "2. Расчеты по пенсионному обеспечению"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00177",
+      "type": "paragraph",
+      "order": 177,
+      "text": "3. Расчеты по обязательному медицинскому страхованию |  | \nРасчеты с персоналом по оплате труда | 70 | По усмотрению хозяйствующих субъектов\nРасчеты с подотчетными лицами | 71 | По усмотрению хозяйствующих субъектов\n...................................... | 72 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00178",
+      "type": "paragraph",
+      "order": 178,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00179",
+      "type": "paragraph",
+      "order": 179,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00180",
+      "type": "paragraph",
+      "order": 180,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00181",
+      "type": "paragraph",
+      "order": 181,
+      "text": "Расчеты с персоналом по прочим операциям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00182",
+      "type": "paragraph",
+      "order": 182,
+      "text": "73"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00183",
+      "type": "paragraph",
+      "order": 183,
+      "text": "1. Расчеты по предоставленным займам"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00184",
+      "type": "paragraph",
+      "order": 184,
+      "text": "2. Расчеты по выплате доходов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00185",
+      "type": "paragraph",
+      "order": 185,
+      "text": "3. Прочие расчеты с персоналом |  | \n...................................... | 74 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00186",
+      "type": "paragraph",
+      "order": 186,
+      "text": "Расчеты с учредителями"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00187",
+      "type": "paragraph",
+      "order": 187,
+      "text": "75"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00188",
+      "type": "paragraph",
+      "order": 188,
+      "text": "1. Расчеты по вкладам в уставный (складочный капитал)"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00189",
+      "type": "paragraph",
+      "order": 189,
+      "text": "2. Расчеты по выплате доходов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00190",
+      "type": "paragraph",
+      "order": 190,
+      "text": "3. Прочие расчеты с учредителями"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00191",
+      "type": "paragraph",
+      "order": 191,
+      "text": "Расчеты с разными дебиторами и кредиторами"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00192",
+      "type": "paragraph",
+      "order": 192,
+      "text": "76"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00193",
+      "type": "paragraph",
+      "order": 193,
+      "text": "1. Расчеты по имущественному и личному страхованию"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00194",
+      "type": "paragraph",
+      "order": 194,
+      "text": "2. Расчеты по претензиям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00195",
+      "type": "paragraph",
+      "order": 195,
+      "text": "3. Расчеты по причитающимся дивидендам и другим доходам"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00196",
+      "type": "paragraph",
+      "order": 196,
+      "text": "4. Расчеты по депонированным суммам"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00197",
+      "type": "paragraph",
+      "order": 197,
+      "text": "5. Расчеты с квартиросъемщиками"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00198",
+      "type": "paragraph",
+      "order": 198,
+      "text": "6. Расчеты с родителями за содержание их детей в детских учреждениях"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00199",
+      "type": "paragraph",
+      "order": 199,
+      "text": "7. Расчеты с гражданами за принятую у них продукцию, скот и птицу для продажи"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00200",
+      "type": "paragraph",
+      "order": 200,
+      "text": "8. Расчеты по лизинговым и арендным обязательствам"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00201",
+      "type": "paragraph",
+      "order": 201,
+      "text": "9. Расчеты по прочим операциям |  | \nОтложенные налоговые обязательства | 77 | По видам активов и обязательств, по которым возникли временные налоговые разницы\n...................................... | 78 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00202",
+      "type": "paragraph",
+      "order": 202,
+      "text": "Внутрихозяйственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00203",
+      "type": "paragraph",
+      "order": 203,
+      "text": "79"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00204",
+      "type": "paragraph",
+      "order": 204,
+      "text": "1. Расчеты по выделенному имуществу"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00205",
+      "type": "paragraph",
+      "order": 205,
+      "text": "2. Расчеты по текущим операциям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00206",
+      "type": "paragraph",
+      "order": 206,
+      "text": "3. Расчеты по договору доверительного управления имуществом |  | \nРаздел 7. Капитал |  | \nУставный капитал | 80 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00207",
+      "type": "paragraph",
+      "order": 207,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00208",
+      "type": "paragraph",
+      "order": 208,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00209",
+      "type": "paragraph",
+      "order": 209,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nСобственные акции (доли) | 81 | По усмотрению хозяйствующих субъектов\nРезервный капитал | 82 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00210",
+      "type": "paragraph",
+      "order": 210,
+      "text": "Добавочный капитал"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00211",
+      "type": "paragraph",
+      "order": 211,
+      "text": "83"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00212",
+      "type": "paragraph",
+      "order": 212,
+      "text": "1. Эмиссионный доход"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00213",
+      "type": "paragraph",
+      "order": 213,
+      "text": "2. Прирост стоимости внеоборотных активов за счет переоценки"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00214",
+      "type": "paragraph",
+      "order": 214,
+      "text": "3. Прирост стоимости внеоборотных активов за счет прибыли |  | \nНераспределенная прибыль (непокрытый убыток) | 84 | По усмотрению хозяйствующих субъектов\n...................................... | 85 | \nЦелевое финансирование | 86 | По усмотрению хозяйствующих субъектов\n...................................... | 87 | \n...................................... | 88 | \n...................................... | 89 | \nРаздел 8. Финансовые результаты |  | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00215",
+      "type": "paragraph",
+      "order": 215,
+      "text": "Продажи"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00216",
+      "type": "paragraph",
+      "order": 216,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00217",
+      "type": "paragraph",
+      "order": 217,
+      "text": "Типовой вариант"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00218",
+      "type": "paragraph",
+      "order": 218,
+      "text": "1. Выручка"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00219",
+      "type": "paragraph",
+      "order": 219,
+      "text": "2. Себестоимость продаж"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00220",
+      "type": "paragraph",
+      "order": 220,
+      "text": "3. Налог на добавочную стоимость"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00221",
+      "type": "paragraph",
+      "order": 221,
+      "text": "4. Акцизы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00222",
+      "type": "paragraph",
+      "order": 222,
+      "text": "9. Прибыль (убытки) от продаж"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00223",
+      "type": "paragraph",
+      "order": 223,
+      "text": "Отраслевой вариант"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00224",
+      "type": "paragraph",
+      "order": 224,
+      "text": "1. Продукции растениеводства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00225",
+      "type": "paragraph",
+      "order": 225,
+      "text": "2. Продукции животноводства"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00226",
+      "type": "paragraph",
+      "order": 226,
+      "text": "3. Продукции промышленности и подсобных производств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00227",
+      "type": "paragraph",
+      "order": 227,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00228",
+      "type": "paragraph",
+      "order": 228,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00229",
+      "type": "paragraph",
+      "order": 229,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00230",
+      "type": "paragraph",
+      "order": 230,
+      "text": "4. Продукции (услуг) вспомогательных, обслуживающих и других производств"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00231",
+      "type": "paragraph",
+      "order": 231,
+      "text": "5. Строительно-монтажных работ"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00232",
+      "type": "paragraph",
+      "order": 232,
+      "text": "6. Продукции и животных от населения"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00233",
+      "type": "paragraph",
+      "order": 233,
+      "text": "7. Жилых домов работникам организации"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00234",
+      "type": "paragraph",
+      "order": 234,
+      "text": "8. Прочей продукции, товаров, работ и услуг"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00235",
+      "type": "paragraph",
+      "order": 235,
+      "text": "9. Прибыль (убыток) от продаж"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00236",
+      "type": "paragraph",
+      "order": 236,
+      "text": "Прочие доходы и расходы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00237",
+      "type": "paragraph",
+      "order": 237,
+      "text": "91"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00238",
+      "type": "paragraph",
+      "order": 238,
+      "text": "1. Прочие доходы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00239",
+      "type": "paragraph",
+      "order": 239,
+      "text": "2. Прочие расходы |  | \n...................................... | 92 | \n...................................... | 93 | \nНедостачи и потери от порчи ценностей | 94 | По усмотрению хозяйствующих субъектов\n...................................... | 95 | "
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00240",
+      "type": "paragraph",
+      "order": 240,
+      "text": "Резервы предстоящих расходов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00241",
+      "type": "paragraph",
+      "order": 241,
+      "text": "96"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00242",
+      "type": "paragraph",
+      "order": 242,
+      "text": "1. Резерв на оплату отпусков"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00243",
+      "type": "paragraph",
+      "order": 243,
+      "text": "2. Резервы на выплату вознаграждений за год"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00244",
+      "type": "paragraph",
+      "order": 244,
+      "text": "3. Резервы на ремонт и гарантийное обслуживание"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00245",
+      "type": "paragraph",
+      "order": 245,
+      "text": "4. Прочие резервы |  | \n |  | \nРасходы будущих периодов | 97 | По видам расходов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00246",
+      "type": "paragraph",
+      "order": 246,
+      "text": "Доходы будущих периодов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00247",
+      "type": "paragraph",
+      "order": 247,
+      "text": "98"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00248",
+      "type": "paragraph",
+      "order": 248,
+      "text": "1. Доходы, полученные в счет будущих периодов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00249",
+      "type": "paragraph",
+      "order": 249,
+      "text": "2. Безвозмездные поступления"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00250",
+      "type": "paragraph",
+      "order": 250,
+      "text": "3. Предстоящие поступления задолженности по недостачам, выявленным за прошлые годы"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00251",
+      "type": "paragraph",
+      "order": 251,
+      "text": "4. Разница между суммой, подлежащей взысканию с виновных лиц, и балансовой стоимостью по недостачам ценностей"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00252",
+      "type": "paragraph",
+      "order": 252,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00253",
+      "type": "paragraph",
+      "order": 253,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00254",
+      "type": "paragraph",
+      "order": 254,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00255",
+      "type": "paragraph",
+      "order": 255,
+      "text": "Прибыль и убытки"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00256",
+      "type": "paragraph",
+      "order": 256,
+      "text": "99"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00257",
+      "type": "paragraph",
+      "order": 257,
+      "text": "1. Прибыли и убытки от обычных видов деятельности"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00258",
+      "type": "paragraph",
+      "order": 258,
+      "text": "2. Прибыли и убытки от прочих операций"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00259",
+      "type": "paragraph",
+      "order": 259,
+      "text": "3. Платежи по налогу на прибыль и финансовым санкциям"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00260",
+      "type": "paragraph",
+      "order": 260,
+      "text": "4. Прибыли и убытки отчетного года |  | \nЗабалансовые счета |  | \nАрендованные основные средства | 001 | По усмотрению хозяйствующих субъектов\nТоварно-материальные ценности, принятые на ответственные хранения | 002 | По усмотрению хозяйствующих субъектов\nМатериалы, принятые в переработку | 003 | По усмотрению хозяйствующих субъектов\nТовары, принятые на комиссию | 004 | По усмотрению хозяйствующих субъектов\nОборудование, принятое для монтажа | 005 | По усмотрению хозяйствующих субъектов\nБланки строгой отчетности | 006 | По усмотрению хозяйствующих субъектов\nСписанная в убыток задолженность неплатежеспособных дебиторов | 007 | По усмотрению хозяйствующих субъектов\nОбеспечения обязательств и платежей полученные | 008 | По усмотрению хозяйствующих субъектов\nОбеспечения обязательств и платежей выданные | 009 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00261",
+      "type": "paragraph",
+      "order": 261,
+      "text": "Продолжение прил."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00262",
+      "type": "paragraph",
+      "order": 262,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00263",
+      "type": "paragraph",
+      "order": 263,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nИзнос основных средств | 010 | По усмотрению хозяйствующих субъектов\nОсновные средства, сданные в аренду | 011 | По усмотрению хозяйствующих субъектов\nЗемельные угодья | 012 | По усмотрению хозяйствующих субъектов"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00264",
+      "type": "paragraph",
+      "order": 264,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00265",
+      "type": "paragraph",
+      "order": 265,
+      "text": "<1> Уточнено в связи с изменениями в системе нормативного регулирования бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_402_a_0005_b_00266",
+      "type": "paragraph",
+      "order": 266,
+      "text": "<2> Рекомендовано при раздельном ведении финансового и управленческого учета в сельскохозяйственных организациях."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 845
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Методическим рекомендациям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 846
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "по организации бухгалтерского",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 847
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "учета в сельском хозяйстве в связи",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 848
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "с принятием Федерального закона",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 849
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "\"О бухгалтерском учете\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 851
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ПЛАН СЧЕТОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 853
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "БУХГАЛТЕРСКОГО УЧЕТА ФИНАНСОВО-ХОЗЯЙСТВЕННОЙ ДЕЯТЕЛЬНОСТИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 854
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "ОРГАНИЗАЦИЙ АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА (УТВЕРЖДЕН ПРИКАЗОМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 855
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "МИНСЕЛЬХОЗА РОССИИ ОТ 03.01.2001 N 654 С ПОСЛЕДУЮЩИМИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 856
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "ИЗМЕНЕНИЯМИ И ДОПОЛНЕНИЯМИ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 857
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 858
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00012",
+      "order": 12
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "Раздел 1. Внеоборотные активы",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nРаздел 1. Внеоборотные активы |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 867
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 869
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "01",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 871
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Произведенные основные средства основной деятельности (кроме скота, насаждений, инвентаря, земельных участков и объектов природопользования)",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 873
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прочие производственные основные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 874
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Непроизводственные основные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 875
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Скот рабочий и продуктивный",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 876
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Многолетние насаждения",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 877
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Земельные участки и объекты природопользования",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 878
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Объекты неинвентарного характера",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 879
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Инвентарь и хозяйственные принадлежности",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 880
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Основные средства, полученные по лизингу и в аренду",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 881
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Прочие объекты основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 882
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00025",
+      "order": 25
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "11. Выбытие основных средств"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "11. Выбытие основных средств",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 883
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Амортизация основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 885
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "02",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 887
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Амортизация собственных основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 889
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00029",
+      "order": 29
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Амортизация основных средств, полученных по лизингу и в аренду"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "2. Амортизация основных средств, полученных по лизингу и в аренду",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 890
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 893
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 894
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00032",
+      "order": 32
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "Доходные вложения в материальные ценности",
+          "03",
+          "По видам материальных ценностей"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nДоходные вложения в материальные ценности | 03 | По видам материальных ценностей",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 905
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Нематериальные активы <1>",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 907
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "04",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 909
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Нематериальные активы (по их видам)",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 911
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00036",
+      "order": 36
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Законченные научно-исследовательские, опытно-конструкторские и технологические работы (по их видам)",
+          "",
+          ""
+        ],
+        [
+          "Амортизация нематериальных активов",
+          "05",
+          "По усмотрению хозяйствующего субъекта"
+        ],
+        [
+          "......................................",
+          "06",
+          ""
+        ],
+        [
+          "Отложенные налоговые активы",
+          "07",
+          "По усмотрению хозяйствующего субъекта"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Законченные научно-исследовательские, опытно-конструкторские и технологические работы (по их видам) |  | \nАмортизация нематериальных активов | 05 | По усмотрению хозяйствующего субъекта\n...................................... | 06 | \nОтложенные налоговые активы | 07 | По усмотрению хозяйствующего субъекта",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 930
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Вложения во внеоборотные активы <1>",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 932
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "08",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 934
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Приобретения земельных участков",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 936
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Приобретение объектов природопользования",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 937
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Строительство объектов основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 938
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Приобретение объектов основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 939
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Приобретение нематериальных активов",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 940
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Перевод молодняка животных в основное стадо",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 941
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Приобретение взрослых животных",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 942
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Закладка и выращивание многолетних насаждений",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 943
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Научно-исследовательские, опытно-конструкторские и технологические работы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 944
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00048",
+      "order": 48
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "10. Прочие вложения",
+          "",
+          ""
+        ],
+        [
+          "Отложенные налоговые активы <1>",
+          "09",
+          "По видам активов и обязательств, по которым возникли временные налоговые разницы"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "10. Прочие вложения |  | \nОтложенные налоговые активы <1> | 09 | По видам активов и обязательств, по которым возникли временные налоговые разницы",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 951
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 954
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 955
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00051",
+      "order": 51
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "Раздел 2. Производственные запасы",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nРаздел 2. Производственные запасы |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 964
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 966
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "10",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 968
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Сырье и материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 970
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Удобрения, средства защиты растений и животных",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 971
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Попутные полуфабрикаты и комплектующие изделия, конструкции и детали",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 972
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Топливо",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 973
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Тары и тарные материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 974
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Запанные части",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 975
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Корма",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 976
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Семена и посадочный материал",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 977
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Материалы и сырье, переданные в переработку на сторону",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 978
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Строительные материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 979
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Инвентарь и хозяйственные принадлежности",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 980
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00065",
+      "order": 65
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "12. Прочие материалы"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "12. Прочие материалы",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 981
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Животные на выращивании и откорме",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 983
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "11",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 985
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Молодняк животных",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 987
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животные на откорме",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 988
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Птица",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 989
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Звери",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 990
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Кролики",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 991
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Семьи пчел",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 992
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Молодняк животных, переданный гражданам на выращивание по договору",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 993
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Скот, принятый от населения для продажи",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 994
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00076",
+      "order": 76
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Скот, переданный в переработку на сторону",
+          "",
+          ""
+        ],
+        [
+          "......................................",
+          "12",
+          ""
+        ],
+        [
+          "......................................",
+          "13",
+          ""
+        ],
+        [
+          "Резервы под снижение стоимости материальных ценностей",
+          "14",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "9. Скот, переданный в переработку на сторону |  | \n...................................... | 12 | \n...................................... | 13 | \nРезервы под снижение стоимости материальных ценностей | 14 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1013
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1016
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1017
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00079",
+      "order": 79
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "Заготовление и приобретение материальных ценностей",
+          "15",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Отклонение в стоимости материальных ценностей",
+          "16",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "17",
+          ""
+        ],
+        [
+          "......................................",
+          "18",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nЗаготовление и приобретение материальных ценностей | 15 | По усмотрению хозяйствующих субъектов\nОтклонение в стоимости материальных ценностей | 16 | По усмотрению хозяйствующих субъектов\n...................................... | 17 | \n...................................... | 18 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1046
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "Налог на добавленную стоимость по приобретенным ценностям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1048
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "19",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1050
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Налог на добавленную стоимость при приобретении основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1052
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Налог на добавленную стоимость по приобретенным нематериальным активам",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1053
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00084",
+      "order": 84
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Налог на добавленную стоимость по приобретенным материально-производственным запасам",
+          "",
+          ""
+        ],
+        [
+          "Раздел 3. Затраты на производство",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Налог на добавленную стоимость по приобретенным материально-производственным запасам |  | \nРаздел 3. Затраты на производство |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1058
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "Основное производство",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1060
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "20",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1062
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Растениеводство",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1064
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животноводство",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1065
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Промышленные производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1066
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00090",
+      "order": 90
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прочие основные производства",
+          "",
+          ""
+        ],
+        [
+          "Полуфабрикаты собственного производства",
+          "21",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "22",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прочие основные производства |  | \nПолуфабрикаты собственного производства | 21 | По усмотрению хозяйствующих субъектов\n...................................... | 22 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1079
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "Вспомогательные производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1081
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "23",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1083
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Ремонтные мастерские",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1085
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Ремонт зданий и сооружений",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1086
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Машинно-тракторный парк",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1087
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Автомобильный транспорт",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1088
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Энергетические производства (хозяйства)",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1089
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Водоснабжение",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1090
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Гужевой транспорт",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1091
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00100",
+      "order": 100
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "8. Прочие вспомогательные производства"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "8. Прочие вспомогательные производства",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1092
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1095
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1096
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00103",
+      "order": 103
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "......................................",
+          "24",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n...................................... | 24 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1107
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "Общепроизводственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1109
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "25",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1111
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Растениеводство",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1113
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животноводство",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1114
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00108",
+      "order": 108
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Промышленные производства",
+          "",
+          ""
+        ],
+        [
+          "Общехозяйственные расходы",
+          "26",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Результаты производственной деятельности <2>",
+          "27",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Брак в производстве",
+          "28",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Промышленные производства |  | \nОбщехозяйственные расходы | 26 | По усмотрению хозяйствующих субъектов\nРезультаты производственной деятельности <2> | 27 | По усмотрению хозяйствующих субъектов\nБрак в производстве | 28 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1133
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "Обслуживающие производства и хозяйства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1135
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "29",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1137
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Жилищно-коммунальное хозяйство",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1139
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Производства бытового обслуживания населения",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1140
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Производства общественного питания",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1141
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Детские дошкольные учреждения",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1142
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Учреждения культурно-бытового назначения",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1143
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00116",
+      "order": 116
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "6. Прочие производства и хозяйства",
+          "",
+          ""
+        ],
+        [
+          "Остатки материальных ценностей <2>",
+          "30",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Материальные затраты <2>",
+          "31",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Затраты на оплату труда <2>",
+          "32",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Отчисления на социальные нужды <2>",
+          "33",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Амортизация <2>",
+          "34",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Налоги, сборы и другие платежи <2>",
+          "35",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Затраты по страхованию <2>",
+          "36",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "6. Прочие производства и хозяйства |  | \nОстатки материальных ценностей <2> | 30 | По усмотрению хозяйствующих субъектов\nМатериальные затраты <2> | 31 | По усмотрению хозяйствующих субъектов\nЗатраты на оплату труда <2> | 32 | По усмотрению хозяйствующих субъектов\nОтчисления на социальные нужды <2> | 33 | По усмотрению хозяйствующих субъектов\nАмортизация <2> | 34 | По усмотрению хозяйствующих субъектов\nНалоги, сборы и другие платежи <2> | 35 | По усмотрению хозяйствующих субъектов\nЗатраты по страхованию <2> | 36 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1186
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1189
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1190
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00119",
+      "order": 119
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "......................................",
+          "37",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Прочие нематериальные затраты <2>",
+          "38",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Затраты по обычной деятельности <2>",
+          "39",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Раздел 4. Готовая продукция и товары",
+          "",
+          ""
+        ],
+        [
+          "Выпуск продукции (работ, услуг)",
+          "40",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n...................................... | 37 | По усмотрению хозяйствующих субъектов\nПрочие нематериальные затраты <2> | 38 | По усмотрению хозяйствующих субъектов\nЗатраты по обычной деятельности <2> | 39 | По усмотрению хозяйствующих субъектов\nРаздел 4. Готовая продукция и товары |  | \nВыпуск продукции (работ, услуг) | 40 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1223
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "Товары",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1225
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "41",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1227
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Товары на складах",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1229
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Товары в розничной торговле",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1230
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Тара под товары и порожняя",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1231
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00125",
+      "order": 125
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Покупные изделия",
+          "",
+          ""
+        ],
+        [
+          "Торговая наценка",
+          "42",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Покупные изделия |  | \nТорговая наценка | 42 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1238
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "Готовая продукция",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1240
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "43",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1242
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Растениеводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1244
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животноводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1245
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Промышленности и подобных производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1246
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Вспомогательных, обслуживающих и других производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1247
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00132",
+      "order": 132
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "5. Принятая продукция у населения для продажи"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "5. Принятая продукция у населения для продажи",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1248
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы на продажу",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "44",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Коммерческие расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00136",
+      "order": 136
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Издержки обращения",
+          "",
+          ""
+        ],
+        [
+          "Товары отгруженные",
+          "45",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Выполненные этапы по незавершенным работам",
+          "46",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "47",
+          ""
+        ],
+        [
+          "......................................",
+          "48",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Издержки обращения |  | \nТовары отгруженные | 45 | По усмотрению хозяйствующих субъектов\nВыполненные этапы по незавершенным работам | 46 | По усмотрению хозяйствующих субъектов\n...................................... | 47 | \n...................................... | 48 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1279
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1282
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1283
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00139",
+      "order": 139
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "......................................",
+          "49",
+          ""
+        ],
+        [
+          "Раздел 5. Денежные средства",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n...................................... | 49 | \nРаздел 5. Денежные средства |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1298
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "Касса",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1300
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "50",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1302
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Касса организации",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1304
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Операционная касса",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1305
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00144",
+      "order": 144
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Денежные документы",
+          "",
+          ""
+        ],
+        [
+          "Расчетные счета",
+          "51",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Денежные документы |  | \nРасчетные счета | 51 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1312
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "Валютные счета",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1314
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "52",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1316
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Валютные счета внутри страны",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00148",
+      "order": 148
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Валютные счета за рубежом",
+          "",
+          ""
+        ],
+        [
+          "......................................",
+          "53",
+          ""
+        ],
+        [
+          "......................................",
+          "54",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Валютные счета за рубежом |  | \n...................................... | 53 | \n...................................... | 54 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1331
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "Специальные счета в банках",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1333
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "55",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1335
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Аккредитивы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1337
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Чековые книжки",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Депозитные счета",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1339
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00154",
+      "order": 154
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прочие счета",
+          "",
+          ""
+        ],
+        [
+          "......................................",
+          "56",
+          ""
+        ],
+        [
+          "Переводы в пути",
+          "57",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прочие счета |  | \n...................................... | 56 | \nПереводы в пути | 57 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1352
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "Финансовые вложения",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1354
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "58",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1356
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Паи и акции",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1358
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Долговые ценные бумаги",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Предоставленные займы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1360
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00160",
+      "order": 160
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Вклады по договору простого товарищества",
+          "",
+          ""
+        ],
+        [
+          "Резервы под обесценение вложений в ценные бумаги",
+          "59",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Раздел 6. Расчеты",
+          "",
+          ""
+        ],
+        [
+          "Расчеты с поставщиками и подрядчиками",
+          "60",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "61",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Вклады по договору простого товарищества |  | \nРезервы под обесценение вложений в ценные бумаги | 59 | По усмотрению хозяйствующих субъектов\nРаздел 6. Расчеты |  | \nРасчеты с поставщиками и подрядчиками | 60 | По усмотрению хозяйствующих субъектов\n...................................... | 61 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1383
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1386
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1387
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00163",
+      "order": 163
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1392
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с покупателями и заказчиками",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1394
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "62",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1396
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по государственным контрактам",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1398
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты с заготовительными и перерабатывающими организациями АПК",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1399
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Расчеты по векселям полученным",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1400
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Расчеты по авансам полученным",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1401
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Расчеты по внутригрупповым взаимосвязанным организациям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1402
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00171",
+      "order": 171
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "6. Расчеты с прочими покупателями и заказчиками",
+          "",
+          ""
+        ],
+        [
+          "Резервы по сомнительным долгам",
+          "63",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "64",
+          ""
+        ],
+        [
+          "......................................",
+          "65",
+          ""
+        ],
+        [
+          "Расчеты по краткосрочным кредитам и займам",
+          "66",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Расчеты по долгосрочным кредитам и займам",
+          "67",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Расчеты по налогам и сборам",
+          "68",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "6. Расчеты с прочими покупателями и заказчиками |  | \nРезервы по сомнительным долгам | 63 | По усмотрению хозяйствующих субъектов\n...................................... | 64 | \n...................................... | 65 | \nРасчеты по краткосрочным кредитам и займам | 66 | По усмотрению хозяйствующих субъектов\nРасчеты по долгосрочным кредитам и займам | 67 | По усмотрению хозяйствующих субъектов\nРасчеты по налогам и сборам | 68 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1439
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00172",
+      "order": 172
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты по социальному страхованию и обеспечению",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1441
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00173",
+      "order": 173
+    },
+    {
+      "type": "paragraph",
+      "text": "69",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1443
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00174",
+      "order": 174
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по социальному страхованию",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1445
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00175",
+      "order": 175
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по пенсионному обеспечению",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1446
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00176",
+      "order": 176
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Расчеты по обязательному медицинскому страхованию",
+          "",
+          ""
+        ],
+        [
+          "Расчеты с персоналом по оплате труда",
+          "70",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Расчеты с подотчетными лицами",
+          "71",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "72",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Расчеты по обязательному медицинскому страхованию |  | \nРасчеты с персоналом по оплате труда | 70 | По усмотрению хозяйствующих субъектов\nРасчеты с подотчетными лицами | 71 | По усмотрению хозяйствующих субъектов\n...................................... | 72 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1465
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00177",
+      "order": 177
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1468
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00178",
+      "order": 178
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1469
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00179",
+      "order": 179
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1474
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00180",
+      "order": 180
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с персоналом по прочим операциям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1476
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00181",
+      "order": 181
+    },
+    {
+      "type": "paragraph",
+      "text": "73",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1478
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00182",
+      "order": 182
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по предоставленным займам",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1480
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00183",
+      "order": 183
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по выплате доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1481
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00184",
+      "order": 184
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Прочие расчеты с персоналом",
+          "",
+          ""
+        ],
+        [
+          "......................................",
+          "74",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Прочие расчеты с персоналом |  | \n...................................... | 74 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1488
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00185",
+      "order": 185
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с учредителями",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1490
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00186",
+      "order": 186
+    },
+    {
+      "type": "paragraph",
+      "text": "75",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1492
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00187",
+      "order": 187
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по вкладам в уставный (складочный капитал)",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1494
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00188",
+      "order": 188
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по выплате доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1495
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00189",
+      "order": 189
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Прочие расчеты с учредителями"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Прочие расчеты с учредителями",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1496
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00190",
+      "order": 190
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с разными дебиторами и кредиторами",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1498
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00191",
+      "order": 191
+    },
+    {
+      "type": "paragraph",
+      "text": "76",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1500
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00192",
+      "order": 192
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по имущественному и личному страхованию",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1502
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00193",
+      "order": 193
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по претензиям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1503
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00194",
+      "order": 194
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Расчеты по причитающимся дивидендам и другим доходам",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1504
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00195",
+      "order": 195
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Расчеты по депонированным суммам",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1505
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00196",
+      "order": 196
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Расчеты с квартиросъемщиками",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1506
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00197",
+      "order": 197
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Расчеты с родителями за содержание их детей в детских учреждениях",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1507
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00198",
+      "order": 198
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Расчеты с гражданами за принятую у них продукцию, скот и птицу для продажи",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1508
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00199",
+      "order": 199
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Расчеты по лизинговым и арендным обязательствам",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1509
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00200",
+      "order": 200
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Расчеты по прочим операциям",
+          "",
+          ""
+        ],
+        [
+          "Отложенные налоговые обязательства",
+          "77",
+          "По видам активов и обязательств, по которым возникли временные налоговые разницы"
+        ],
+        [
+          "......................................",
+          "78",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "9. Расчеты по прочим операциям |  | \nОтложенные налоговые обязательства | 77 | По видам активов и обязательств, по которым возникли временные налоговые разницы\n...................................... | 78 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1522
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00201",
+      "order": 201
+    },
+    {
+      "type": "paragraph",
+      "text": "Внутрихозяйственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1524
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00202",
+      "order": 202
+    },
+    {
+      "type": "paragraph",
+      "text": "79",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1526
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00203",
+      "order": 203
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по выделенному имуществу",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1528
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00204",
+      "order": 204
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по текущим операциям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1529
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00205",
+      "order": 205
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Расчеты по договору доверительного управления имуществом",
+          "",
+          ""
+        ],
+        [
+          "Раздел 7. Капитал",
+          "",
+          ""
+        ],
+        [
+          "Уставный капитал",
+          "80",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Расчеты по договору доверительного управления имуществом |  | \nРаздел 7. Капитал |  | \nУставный капитал | 80 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1540
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00206",
+      "order": 206
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1543
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00207",
+      "order": 207
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1544
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00208",
+      "order": 208
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "Собственные акции (доли)",
+          "81",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Резервный капитал",
+          "82",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nСобственные акции (доли) | 81 | По усмотрению хозяйствующих субъектов\nРезервный капитал | 82 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1561
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00209",
+      "order": 209
+    },
+    {
+      "type": "paragraph",
+      "text": "Добавочный капитал",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1563
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00210",
+      "order": 210
+    },
+    {
+      "type": "paragraph",
+      "text": "83",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1565
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00211",
+      "order": 211
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Эмиссионный доход",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1567
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00212",
+      "order": 212
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прирост стоимости внеоборотных активов за счет переоценки",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1568
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00213",
+      "order": 213
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Прирост стоимости внеоборотных активов за счет прибыли",
+          "",
+          ""
+        ],
+        [
+          "Нераспределенная прибыль (непокрытый убыток)",
+          "84",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "85",
+          ""
+        ],
+        [
+          "Целевое финансирование",
+          "86",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "87",
+          ""
+        ],
+        [
+          "......................................",
+          "88",
+          ""
+        ],
+        [
+          "......................................",
+          "89",
+          ""
+        ],
+        [
+          "Раздел 8. Финансовые результаты",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Прирост стоимости внеоборотных активов за счет прибыли |  | \nНераспределенная прибыль (непокрытый убыток) | 84 | По усмотрению хозяйствующих субъектов\n...................................... | 85 | \nЦелевое финансирование | 86 | По усмотрению хозяйствующих субъектов\n...................................... | 87 | \n...................................... | 88 | \n...................................... | 89 | \nРаздел 8. Финансовые результаты |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1609
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00214",
+      "order": 214
+    },
+    {
+      "type": "paragraph",
+      "text": "Продажи",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00215",
+      "order": 215
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1613
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00216",
+      "order": 216
+    },
+    {
+      "type": "paragraph",
+      "text": "Типовой вариант",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1615
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00217",
+      "order": 217
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Выручка",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1616
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00218",
+      "order": 218
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Себестоимость продаж",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1617
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00219",
+      "order": 219
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Налог на добавочную стоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1618
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00220",
+      "order": 220
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Акцизы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1619
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00221",
+      "order": 221
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Прибыль (убытки) от продаж"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "9. Прибыль (убытки) от продаж",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1620
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00222",
+      "order": 222
+    },
+    {
+      "type": "paragraph",
+      "text": "Отраслевой вариант",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1626
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00223",
+      "order": 223
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Продукции растениеводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1627
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00224",
+      "order": 224
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Продукции животноводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1628
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00225",
+      "order": 225
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Продукции промышленности и подсобных производств"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Продукции промышленности и подсобных производств",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1629
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00226",
+      "order": 226
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1632
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00227",
+      "order": 227
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1633
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00228",
+      "order": 228
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1638
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00229",
+      "order": 229
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Продукции (услуг) вспомогательных, обслуживающих и других производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1644
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00230",
+      "order": 230
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Строительно-монтажных работ",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1645
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00231",
+      "order": 231
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Продукции и животных от населения",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1646
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00232",
+      "order": 232
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Жилых домов работникам организации",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1647
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00233",
+      "order": 233
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Прочей продукции, товаров, работ и услуг",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1648
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00234",
+      "order": 234
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Прибыль (убыток) от продаж"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "9. Прибыль (убыток) от продаж",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1649
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00235",
+      "order": 235
+    },
+    {
+      "type": "paragraph",
+      "text": "Прочие доходы и расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1651
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00236",
+      "order": 236
+    },
+    {
+      "type": "paragraph",
+      "text": "91",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1653
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00237",
+      "order": 237
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Прочие доходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00238",
+      "order": 238
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Прочие расходы",
+          "",
+          ""
+        ],
+        [
+          "......................................",
+          "92",
+          ""
+        ],
+        [
+          "......................................",
+          "93",
+          ""
+        ],
+        [
+          "Недостачи и потери от порчи ценностей",
+          "94",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "......................................",
+          "95",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Прочие расходы |  | \n...................................... | 92 | \n...................................... | 93 | \nНедостачи и потери от порчи ценностей | 94 | По усмотрению хозяйствующих субъектов\n...................................... | 95 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1680
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00239",
+      "order": 239
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервы предстоящих расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00240",
+      "order": 240
+    },
+    {
+      "type": "paragraph",
+      "text": "96",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00241",
+      "order": 241
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Резерв на оплату отпусков",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00242",
+      "order": 242
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Резервы на выплату вознаграждений за год",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00243",
+      "order": 243
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Резервы на ремонт и гарантийное обслуживание",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00244",
+      "order": 244
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прочие резервы",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "Расходы будущих периодов",
+          "97",
+          "По видам расходов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прочие резервы |  | \n |  | \nРасходы будущих периодов | 97 | По видам расходов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1701
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00245",
+      "order": 245
+    },
+    {
+      "type": "paragraph",
+      "text": "Доходы будущих периодов",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1703
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00246",
+      "order": 246
+    },
+    {
+      "type": "paragraph",
+      "text": "98",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1705
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00247",
+      "order": 247
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Доходы, полученные в счет будущих периодов",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1707
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00248",
+      "order": 248
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Безвозмездные поступления",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1708
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00249",
+      "order": 249
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Предстоящие поступления задолженности по недостачам, выявленным за прошлые годы",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1709
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00250",
+      "order": 250
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Разница между суммой, подлежащей взысканию с виновных лиц, и балансовой стоимостью по недостачам ценностей"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "4. Разница между суммой, подлежащей взысканию с виновных лиц, и балансовой стоимостью по недостачам ценностей",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1710
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00251",
+      "order": 251
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1713
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00252",
+      "order": 252
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1714
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00253",
+      "order": 253
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1719
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00254",
+      "order": 254
+    },
+    {
+      "type": "paragraph",
+      "text": "Прибыль и убытки",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1721
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00255",
+      "order": 255
+    },
+    {
+      "type": "paragraph",
+      "text": "99",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1723
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00256",
+      "order": 256
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Прибыли и убытки от обычных видов деятельности",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1725
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00257",
+      "order": 257
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прибыли и убытки от прочих операций",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1726
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00258",
+      "order": 258
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Платежи по налогу на прибыль и финансовым санкциям",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1727
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00259",
+      "order": 259
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прибыли и убытки отчетного года",
+          "",
+          ""
+        ],
+        [
+          "Забалансовые счета",
+          "",
+          ""
+        ],
+        [
+          "Арендованные основные средства",
+          "001",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Товарно-материальные ценности, принятые на ответственные хранения",
+          "002",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Материалы, принятые в переработку",
+          "003",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Товары, принятые на комиссию",
+          "004",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Оборудование, принятое для монтажа",
+          "005",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Бланки строгой отчетности",
+          "006",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Списанная в убыток задолженность неплатежеспособных дебиторов",
+          "007",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Обеспечения обязательств и платежей полученные",
+          "008",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Обеспечения обязательств и платежей выданные",
+          "009",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прибыли и убытки отчетного года |  | \nЗабалансовые счета |  | \nАрендованные основные средства | 001 | По усмотрению хозяйствующих субъектов\nТоварно-материальные ценности, принятые на ответственные хранения | 002 | По усмотрению хозяйствующих субъектов\nМатериалы, принятые в переработку | 003 | По усмотрению хозяйствующих субъектов\nТовары, принятые на комиссию | 004 | По усмотрению хозяйствующих субъектов\nОборудование, принятое для монтажа | 005 | По усмотрению хозяйствующих субъектов\nБланки строгой отчетности | 006 | По усмотрению хозяйствующих субъектов\nСписанная в убыток задолженность неплатежеспособных дебиторов | 007 | По усмотрению хозяйствующих субъектов\nОбеспечения обязательств и платежей полученные | 008 | По усмотрению хозяйствующих субъектов\nОбеспечения обязательств и платежей выданные | 009 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1786
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00260",
+      "order": 260
+    },
+    {
+      "type": "paragraph",
+      "text": "Продолжение прил.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1789
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00261",
+      "order": 261
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1790
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00262",
+      "order": 262
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "Износ основных средств",
+          "010",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Основные средства, сданные в аренду",
+          "011",
+          "По усмотрению хозяйствующих субъектов"
+        ],
+        [
+          "Земельные угодья",
+          "012",
+          "По усмотрению хозяйствующих субъектов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\nИзнос основных средств | 010 | По усмотрению хозяйствующих субъектов\nОсновные средства, сданные в аренду | 011 | По усмотрению хозяйствующих субъектов\nЗемельные угодья | 012 | По усмотрению хозяйствующих субъектов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1813
+      },
+      "id": "other_methodology_unknown_402_a_0005_b_00263",
+      "order": 263
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1816
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00264",
+      "order": 264
+    },
+    {
+      "type": "paragraph",
+      "text": "<1> Уточнено в связи с изменениями в системе нормативного регулирования бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1817
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00265",
+      "order": 265
+    },
+    {
+      "type": "paragraph",
+      "text": "<2> Рекомендовано при раздельном ведении финансового и управленческого учета в сельскохозяйственных организациях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "074989a800c6fbe34a6d3e4ae280492af8e8b5f0295b74f59fd369dba3a74177",
+        "paragraph": 1818
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_402_a_0005_b_00266",
+      "order": 266
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_402_a_0004",
+    "nextArticleId": ""
+  }
+}

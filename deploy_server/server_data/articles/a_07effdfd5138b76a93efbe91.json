@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0002",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "2",
+    "title": "Приложение",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ПРИЛОЖЕНИЯ К ОБЩЕЙ ЧАСТИ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ПРИЛОЖЕНИЯ К ОБЩЕЙ ЧАСТИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 1465
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0002_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0001",
+    "nextArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0003"
+  }
+}

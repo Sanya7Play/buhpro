@@ -1,0 +1,363 @@
+{
+  "article": {
+    "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005",
+    "documentId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef",
+    "documentTitle": "Методика учета сырья, товаров и производства в предприятиях массового питания…",
+    "number": "5",
+    "title": "Приложение № 4",
+    "versionId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 4"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Типовая форма N 55"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "(наименование ресторана, столовой)"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ПЛАН - МЕНЮ"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "НА ________________ 199_ Г."
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Наименование блюд | N блюд по сборнику рецептур | Количество | Краткая характеристика блюд и гарнира\nХолодные закуски |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nПервые блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nВторые блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nТретьи блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nКомплексные блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | "
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Заведующий производством | \nУтверждаю | \nДиректор предприятия | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1799
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Типовая форма N 55",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1801
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование ресторана, столовой)",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1804
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ПЛАН - МЕНЮ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1806
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "НА ________________ 199_ Г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1807
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование блюд",
+          "N блюд по сборнику рецептур",
+          "Количество",
+          "Краткая характеристика блюд и гарнира"
+        ],
+        [
+          "Холодные закуски",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Первые блюда",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Вторые блюда",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Третьи блюда",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Комплексные блюда",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 1,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 11,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 16,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 21,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Наименование блюд | N блюд по сборнику рецептур | Количество | Краткая характеристика блюд и гарнира\nХолодные закуски |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nПервые блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nВторые блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nТретьи блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \nКомплексные блюда |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | \n |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1917
+      },
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Заведующий производством",
+          ""
+        ],
+        [
+          "Утверждаю",
+          ""
+        ],
+        [
+          "Директор предприятия",
+          ""
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Заведующий производством | \nУтверждаю | \nДиректор предприятия | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1925
+      },
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0005_b_00007",
+      "order": 7
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0004",
+    "nextArticleId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0006"
+  }
+}

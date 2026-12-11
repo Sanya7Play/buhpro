@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_95",
+    "title": "БМЦ Р-95/2018 «РАЗВЕДКА ПОСЛЕ ПОДТВЕРЖДЕНИЯ…»",
+    "shortTitle": "РАЗВЕДКА ПОСЛЕ ПОДТВЕРЖДЕНИЯ КОММЕРЧЕСКОЙ ЦЕЛЕСООБРАЗНОСТИ ДОБЫЧИ",
+    "fullTitle": "Р-95-2018 ОК Нефтегаз Разведка после подтверждения КЦД",
+    "currentVersionId": "bmc_r_95_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_95_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_95_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

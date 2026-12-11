@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_pz_32024_pz_32024",
+    "title": "Минфин ПЗ-32024",
+    "shortTitle": "Об упрощенной системе бухгалтерского учета, включая бухгалтерскую (финансовую) отчетность",
+    "fullTitle": "ОБ УПРОЩЕННОЙ СИСТЕМЕ БУХГАЛТЕРСКОГО УЧЕТА, ВКЛЮЧАЯ БУХГАЛТЕРСКУЮ (ФИНАНСОВУЮ) ОТЧЕТНОСТЬ",
+    "currentVersionId": "minfin_pz_32024_pz_32024_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_pz_32024_pz_32024_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_pz_32024_pz_32024_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

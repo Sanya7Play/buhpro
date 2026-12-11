@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_52",
+    "title": "БМЦ Р-52/2014 «ЗАТРАТЫ НА ПЕРЕДИСЛОКАЦИЮ…»",
+    "shortTitle": "ЗАТРАТЫ НА ПЕРЕДИСЛОКАЦИЮ ОБОРУДОВАНИЯ В РАМКАХ КОМПАКТИЗАЦИИ ПРОИЗВОДСТВА",
+    "fullTitle": "Р-52 2014-ОК Маш Затраты на передислокацию оборудования",
+    "currentVersionId": "bmc_r_52_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_52_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_52_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

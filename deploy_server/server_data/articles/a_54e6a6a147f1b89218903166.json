@@ -1,0 +1,381 @@
+{
+  "article": {
+    "id": "minfin_order_2021_04_15_61n_a_0020",
+    "documentId": "minfin_order_2021_04_15_61n",
+    "documentTitle": "Приказ Минфин №61н",
+    "number": "20",
+    "title": "Приложение № 1",
+    "versionId": "minfin_order_2021_04_15_61n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2021-04-15",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 1"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Методическим указаниям"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "по формированию и применению"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "унифицированных форм электронных"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "документов бухгалтерского учета"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "при ведении бюджетного учета,"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "бухгалтерского учета государственных"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "(муниципальных) учреждений,"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "утвержденным приказом"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Министерства финансов"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "(в ред. Приказа Минфина РФ от 30.10.2023 N 174н)"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": " | \n | (наименование документа)\n | от ______________ г. N _________"
+    },
+    {
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": " | РАСПИСКА\nоформляется до начала инвентаризации |  |  |  |  |  | \n |  |  |  |  |  |  | \n | (содержание расписки) |  |  |  |  |  | \n |  |  |  |  |  |  | \n | (наименование подписи) |  | (должность) |  | (подпись) | (расшифровка подписи) | \n | \"__\" _________ 20__ г. |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30077
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Методическим указаниям",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30078
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "по формированию и применению",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30079
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "унифицированных форм электронных",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30080
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "документов бухгалтерского учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30081
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "при ведении бюджетного учета,",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30082
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "бухгалтерского учета государственных",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30083
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "(муниципальных) учреждений,",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30084
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "утвержденным приказом",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30085
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Министерства финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30086
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30087
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Приказа Минфина РФ от 30.10.2023 N 174н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30090
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00012",
+      "order": 12
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          "(наименование документа)"
+        ],
+        [
+          "",
+          "от ______________ г. N _________"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | \n | (наименование документа)\n | от ______________ г. N _________",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30097
+      },
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00013",
+      "order": 13
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "РАСПИСКА\nоформляется до начала инвентаризации",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(содержание расписки)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(наименование подписи)",
+          "",
+          "(должность)",
+          "",
+          "(подпись)",
+          "(расшифровка подписи)",
+          ""
+        ],
+        [
+          "",
+          "\"__\" _________ 20__ г.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 6,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "columnSpan": 6,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "columnSpan": 6,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 1,
+          "columnSpan": 6,
+          "rowSpan": 1
+        }
+      ],
+      "text": " | РАСПИСКА\nоформляется до начала инвентаризации |  |  |  |  |  | \n |  |  |  |  |  |  | \n | (содержание расписки) |  |  |  |  |  | \n |  |  |  |  |  |  | \n | (наименование подписи) |  | (должность) |  | (подпись) | (расшифровка подписи) | \n | \"__\" _________ 20__ г. |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "96bc4560d2548411d5f6aa689ad7fc18331d423105efee40990cf07205b085cc",
+        "paragraph": 30128
+      },
+      "id": "minfin_order_2021_04_15_61n_a_0020_b_00014",
+      "order": 14
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2021_04_15_61n_a_0019",
+    "nextArticleId": "minfin_order_2021_04_15_61n_a_0021"
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "article": {
+    "id": "other_order_2003_06_24_153_a_0005",
+    "documentId": "other_order_2003_06_24_153",
+    "documentTitle": "Приказ №153",
+    "number": "5",
+    "title": "IV. Операционные расходы",
+    "versionId": "other_order_2003_06_24_153_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2003-06-24",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "IV. Операционные расходы"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "96. Операционными расходами являются:"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "расходы, связанные с предоставлением за плату во временное пользование (временное владение и пользование) активов организации;"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "расходы, связанные с участием в уставных капиталах других организаций;"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "расходы, связанные с продажей, выбытием и прочим списанием основных средств и иных активов, отличных от денежных средств (кроме иностранной валюты), товаров, продукции;"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "проценты, уплачиваемые организацией за предоставление ей в пользование денежных средств (кредитов, займов);"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "расходы, связанные с оплатой услуг, оказываемых кредитными организациями (в т.ч. банками);"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "отчисления в оценочные резервы, создаваемые в соответствии с правилами бухгалтерского учета (резервы по сомнительным долгам, под обесценение вложений в ценные бумаги и др.), а также резервы, создаваемые в связи с признанием условных фактов хозяйственной деятельности;"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "расходы, связанные со списанием с бухгалтерского баланса объектов специальной оснастки и специальной одежды;"
+    },
+    {
+      "id": "other_order_2003_06_24_153_a_0005_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "прочие операционные расходы."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "IV. Операционные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 394
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "96. Операционными расходами являются:",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 395
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы, связанные с предоставлением за плату во временное пользование (временное владение и пользование) активов организации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 396
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы, связанные с участием в уставных капиталах других организаций;",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 397
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы, связанные с продажей, выбытием и прочим списанием основных средств и иных активов, отличных от денежных средств (кроме иностранной валюты), товаров, продукции;",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 398
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "проценты, уплачиваемые организацией за предоставление ей в пользование денежных средств (кредитов, займов);",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 399
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы, связанные с оплатой услуг, оказываемых кредитными организациями (в т.ч. банками);",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 400
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "отчисления в оценочные резервы, создаваемые в соответствии с правилами бухгалтерского учета (резервы по сомнительным долгам, под обесценение вложений в ценные бумаги и др.), а также резервы, создаваемые в связи с признанием условных фактов хозяйственной деятельности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 401
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы, связанные со списанием с бухгалтерского баланса объектов специальной оснастки и специальной одежды;",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 402
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "прочие операционные расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba6f47f27d9dc138d7c8a78d3ed0b5b5d9f051754a2cda73acdfc6f55f8fb5c2",
+        "paragraph": 403
+      },
+      "numberingPrefix": "",
+      "id": "other_order_2003_06_24_153_a_0005_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_order_2003_06_24_153_a_0004",
+    "nextArticleId": "other_order_2003_06_24_153_a_0006"
+  }
+}

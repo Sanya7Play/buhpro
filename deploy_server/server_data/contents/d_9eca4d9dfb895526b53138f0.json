@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_pz_32016_2016_06_29_pz_32016",
+    "title": "Минфин ПЗ-32016",
+    "shortTitle": "Об упрощенной системе бухгалтерского учета и бухгалтерской отчетности",
+    "fullTitle": "ОБ УПРОЩЕННОЙ СИСТЕМЕ БУХГАЛТЕРСКОГО УЧЕТА И БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ",
+    "currentVersionId": "minfin_pz_32016_2016_06_29_pz_32016_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_pz_32016_2016_06_29_pz_32016_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_pz_32016_2016_06_29_pz_32016_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

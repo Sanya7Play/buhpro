@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_44_2023_04_12_is_uchet_44",
+    "title": "Минфин ИС-учет-44",
+    "shortTitle": "Новый порядок инвентаризации",
+    "fullTitle": "Информационное сообщение Минфина РФ от 12.04.2023 N ИС УЧЕТ-44 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_44_2023_04_12_is_uchet_44_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_44_2023_04_12_is_uchet_44_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_44_2023_04_12_is_uchet_44_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

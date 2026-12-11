@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_106",
+    "title": "БМЦ Р-106/2019 «ИЗМЕНЕНИЕ МОДЕЛИ ОЦЕНКИ ОС…»",
+    "shortTitle": "ИЗМЕНЕНИЕ МОДЕЛИ ОЦЕНКИ ОСНОВНЫХ СРЕДСТВ ПРИ ПЕРЕХОДЕ НА ФСБУ",
+    "fullTitle": "Р-106-Изменение модели оценки ОС",
+    "currentVersionId": "bmc_r_106_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_106_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_106_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

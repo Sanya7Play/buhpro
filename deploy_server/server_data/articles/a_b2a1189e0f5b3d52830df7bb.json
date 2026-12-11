@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001",
+    "documentId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906",
+    "documentTitle": "МР «расчете величины процентного риска по активам требованиям и о…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "9 июля 2020 г. N 8-МР"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "О РАСЧЕТЕ ВЕЛИЧИНЫ ПРОЦЕНТНОГО РИСКА ПО АКТИВАМ"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "(ТРЕБОВАНИЯМ) И ОБЯЗАТЕЛЬСТВАМ (ПАССИВАМ) КРЕДИТНОЙ"
+    },
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "ОРГАНИЗАЦИИ (БАНКОВСКОЙ ГРУППЫ)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "9 июля 2020 г. N 8-МР",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "О РАСЧЕТЕ ВЕЛИЧИНЫ ПРОЦЕНТНОГО РИСКА ПО АКТИВАМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "(ТРЕБОВАНИЯМ) И ОБЯЗАТЕЛЬСТВАМ (ПАССИВАМ) КРЕДИТНОЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "ОРГАНИЗАЦИИ (БАНКОВСКОЙ ГРУППЫ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08e90609bb7775322888052c9a9de9c73faeceac579578abf497cc9d80f3cefd",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0002"
+  }
+}

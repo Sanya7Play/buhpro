@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_81",
+    "title": "БМЦ Р-81/2017 «НЕЗАВЕРШЕННЫЕ…»",
+    "shortTitle": "НЕЗАВЕРШЕННЫЕ ЭКСПЛУАТИРУЕМЫЕ ОСНОВНЫЕ СРЕДСТВА",
+    "fullTitle": "Р-81-2017 КпР Незавершенные эксплуатируемые объекты",
+    "currentVersionId": "bmc_r_81_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_81_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_81_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

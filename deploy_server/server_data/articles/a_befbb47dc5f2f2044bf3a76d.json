@@ -1,0 +1,330 @@
+{
+  "article": {
+    "id": "minfin_order_1998_12_21_64n_a_0007",
+    "documentId": "minfin_order_1998_12_21_64n",
+    "documentTitle": "План счетов (Минфин №64н)",
+    "number": "7",
+    "title": "Приложение № 6",
+    "versionId": "minfin_order_1998_12_21_64n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "1998-12-21",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 6"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Типовым рекомендациям,"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "утвержденным Приказом"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Министерства финансов"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Форма N В-5 по ОКУД"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ВЕДОМОСТЬ"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "УЧЕТА РАСЧЕТОВ И ПРОЧИХ ОПЕРАЦИЙ"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "ЗА _____________________ 19__ Г."
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "По счету(ам) N ____________________"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Наименование дебиторов, кредиторов, счетов (организаций, Ф.И.О. работников) |  | Остаток на начало месяца |  | Оборот по дебету |  | Оборот по кредиту в дебет счетов |  |  |  |  | Остаток на конец года | \n |  | дебет | кредит | сумма | корреспондирующий счет |  |  |  |  | ИТОГО | дебет | кредит\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13\n |  |  |  |  |  |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 972
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Типовым рекомендациям,",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 973
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "утвержденным Приказом",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 974
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Министерства финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 975
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 976
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Форма N В-5 по ОКУД"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Форма N В-5 по ОКУД",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 981
+      },
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ВЕДОМОСТЬ",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 984
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "УЧЕТА РАСЧЕТОВ И ПРОЧИХ ОПЕРАЦИЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 985
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "ЗА _____________________ 19__ Г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 986
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "По счету(ам) N ____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 987
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00010",
+      "order": 10
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование дебиторов, кредиторов, счетов (организаций, Ф.И.О. работников)",
+          "",
+          "Остаток на начало месяца",
+          "",
+          "Оборот по дебету",
+          "",
+          "Оборот по кредиту в дебет счетов",
+          "",
+          "",
+          "",
+          "",
+          "Остаток на конец года",
+          ""
+        ],
+        [
+          "",
+          "",
+          "дебет",
+          "кредит",
+          "сумма",
+          "корреспондирующий счет",
+          "",
+          "",
+          "",
+          "",
+          "ИТОГО",
+          "дебет",
+          "кредит"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 13,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "columnSpan": 5,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 11,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Наименование дебиторов, кредиторов, счетов (организаций, Ф.И.О. работников) |  | Остаток на начало месяца |  | Оборот по дебету |  | Оборот по кредиту в дебет счетов |  |  |  |  | Остаток на конец года | \n |  | дебет | кредит | сумма | корреспондирующий счет |  |  |  |  | ИТОГО | дебет | кредит\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13\n |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1033
+      },
+      "id": "minfin_order_1998_12_21_64n_a_0007_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_1998_12_21_64n_a_0006",
+    "nextArticleId": "minfin_order_1998_12_21_64n_a_0008"
+  }
+}

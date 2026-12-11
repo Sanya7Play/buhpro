@@ -1,0 +1,2134 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "25",
+    "title": "Приложение № 14",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 14"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ХАРАКТЕРИСТИКА СЧЕТОВ, ПРИМЕНЯЕМЫХ ПРИ УЧЕТЕ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "РАСЧЕТОВ С ПЕРСОНАЛОМ, И ОСНОВНЫЕ ПРОВОДКИ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ПО ОТРАЖЕНИЮ ЭТИХ ОПЕРАЦИЙ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Для обобщения информации о расчетах с персоналом как состоящим, так и не состоящим в списочном составе предприятия, по оплате труда (по всем видам заработной платы, премиям, пособиям, пенсиям работающим пенсионерам и другим выплатам), а также по выплате доходов по акциям и другим ценным бумагам данного предприятия предназначен счет 70 (Расчеты с персоналом по оплате труда)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Синтетический учет расчетов с персоналом ведется на следующих счетах:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": ".75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "N счета в плане счетов | Название счета | Актив | Рекомендуемая аналитика\n |  | Пассив | \n70 | Расчеты с персоналом по оплате труда | Пассив | По каждому работнику предприятия\n71 | Расчеты с подотчетными лицами | Актив/ пассив | По каждой авансовой выдаче\n73 | Расчеты с персоналом по прочим операциям | Актив/ пассив | По работникам предприятия\n76 | Расчеты с разными дебиторами и кредиторами | Актив/ пассив | По всякого рода операциям, не упомянутым в пояснениях к счетам 70 - 73"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "96"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Резервы предстоящих расходов и платежей"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Пассив"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "По видам резервов:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "- предстоящей оплаты отпусков (включая отчисления на социальное страхование и обеспечение) работников;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "- на выплату ежегодного вознаграждения за выслугу лет"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "По кредиту счета 70 \"Расчеты с персоналом по оплате труда\" отражаются суммы:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "оплаты труда, причитающиеся работникам, - в корреспонденции со счетами учета затрат на производства (издержек обращения) и других источников;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "оплаты труда, начисленные за счет образованного в установленном порядке резерва на оплату отпусков работникам и резерва вознаграждений за выслугу лет, выплачиваемого один раз в год, в корреспонденции со счетом 96 \"Резервы предстоящих расходов\";"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Дебет 70 Кредит"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "─────────────────────────────────┬────────────────────────────────"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "68,69 │ ┌─────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "┌──────┐ Сумма удержанных │ │Сальдо начальное │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│Кредит│ налогов и взносов из │ │(Задолженность предприятия │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│ │ зарплаты │ │работникам на начало периода)│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "└──────┴───────────────────────> │ └─────────────────────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ 20, 26, 44"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "71 │ Сумма начисленной ┌────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "┌──────┐ Сумма, удержанная в │ зарплаты │ Дебет │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│Кредит│ погашение подотчетных │ <────────────────────┴────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│ │ сумм │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "└──────┴───────────────────────> │ 50"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│ Внесены в кассу ┌────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Суммы, удержанные по │ излишне выплаченные │ Дебет │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "76 исполнительным листам, │ суммы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "┌──────┐ невостребованная зар- │ <────────────────────┴────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│Кредит│ плата для перечисления │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│ │ на счета в банках │ Сумма, начисленная 69"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "└──────┴───────────────────────> │ по больничным ┌────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│ листам, пенсии, │ Дебет │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "73 │ пособия │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "┌──────┐ Суммы, удержанные в │ <────────────────────┴────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│Кредит│ возмещение брака │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "└──────┴───────────────────────> │ 84"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ Сумма премий за ┌────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "50 │ счет ФМП │ Дебет │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "┌──────┐ Суммы, выплаченные │ <────────────────────┴────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│Кредит│ наличными из кассы │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "└──────┴───────────────────────> │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "─────────────────────────────────┼────────────────────────────────"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "│ ┌─────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│ │Сальдо конечное │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│ │(Задолженность предприятия │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│ │работникам на конец периода) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│ └─────────────────────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "начисленных пособий за счет отчислений на государственное социальное страхование, пенсий и другие аналогичные суммы - в корреспонденции со счетом 69 \"Расчеты по социальному страхованию и обеспечению\";"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "начисленных доходов (дивидендов) от участия в предприятии - в корреспонденции со счетами 84 \"Нераспределенная прибыль (непокрытый убыток)\" (за счет прибыли отчетного года или нераспределенной прибыли прошлых лет) или 82 \"Резервный капитал\" (за счет резервного фонда)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "По дебету счета 70 \"Расчеты с персоналом по оплате труда\" отражаются выплаченные суммы заработной платы, премий, пособий, пенсий и т.п., доходов от участия в предприятии, а также суммы начисленных налогов, платежей по исполнительным документам и других удержаний."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Аналитический учет по счету 70 \"Расчеты с персоналом по оплате труда\" ведется по каждому работнику предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "Счет 70 \"Расчеты с персоналом по оплате труда\""
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "корреспондирует со счетами"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": ".75.5.25.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "По дебету | По кредиту |  | \n50 | Касса | 08 | Капитальные вложения\n51 | Расчетный счет | 20 | Основное производство\n52 | Валютный счет | 23 | Вспомогательные производства\n55 | Специальные счета в банках | 25 | Общепроизводственные расходы\n68 | Расчеты с бюджетом | 26 | Общехозяйственные расходы\n69 | Расчеты по социальному страхованию и обеспечению | 28 | Брак в производстве\n71 | Расчеты с подотчетными лицами | 29 | Обслуживающие производства и хозяйства\n73 | Расчеты с персоналом по прочим операциям | 44 | Расходы на продажу\n76 | Расчеты с разными дебиторами и кредиторами | 50 | Касса\n79 | Внутрихозяйственные расчеты | 69 | Расчеты по социальному страхованию и обеспечению\n94 | Недостачи и потери от порчи ценностей | 76 | Расчеты с разными дебиторами и кредиторами\n |  | 79 | Внутрихозяйственные расчеты\n |  | 84 | Нераспределенная прибыль (непокрытый убыток)\n |  | 91 | Прочие доходы и расходы\n |  | 96 | Резервы предстоящих расходов\n |  | 97 | Расходы будущих периодов\n |  | 99 | Прибыли и убытки"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "Начисленные, но не выплаченные в установленный срок (из-за неявки получателей) суммы отражаются по дебету счета 70 \"Расчеты с персоналом по оплате труда\" и кредиту счета 76 \"Расчеты с разными дебиторами и кредиторами\" (субсчет \"Расчеты с депонентами\")."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "Начисление заработной платы производится согласно оформленным в установленном порядке первичным документам по учету выработки для работников со сдельной оплатой труда, фактически отработанного времени для работников с повременной оплатой труда, документам на доплату и другим документам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "Через бухгалтерию из заработной платы работника могут быть произведены следующие удержания:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "для уплаты налога на доходы (Дебет счета 70 - Кредит счета 68);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "по исполнительным листам;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "для возмещения материального ущерба, причиненного предприятию;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "для погашения задолженности по выданным авансам и излишне выплаченным суммам;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "для уплаты административных и судебных штрафов;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "удержания из заработка по исправительным работам;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "по поручениям-обязательствам за приобретенные товары в кредит;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "по письменным поручениям о переводе страховых взносов по договорам личного страхования."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Кроме того, заработная плата может быть перечислена по заявлению работника на счет личного вклада в Сберегательный банк."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "В таблице приведены типовые проводки по учету расчетов с персоналом по оплате труда."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "Содержание операции | Корреспондирующие счета | \n | Д | К\n1 | 2 | 3\nНачислена заработная плата исходя из расценок, тарифов и должностных окладов, положенных в основу принятой на предприятии системы оплаты труда: |  | \n- за доставку, погрузку, разгрузку, хранение и доукомплектование оборудования, требующего монтажа | 07 | 70\n- работникам, занятым операциями по капитальным вложениям | 08 | 70\n- работникам, занятым приобретением, хранением, погрузкой-разгрузкой и т.п. производственных запасов (материалов, МБП) (счет 15 не используется) | 10 | 70\n- работникам, занятым приобретением, доставкой и содержанием животных | 11 | 70\n- работникам, занятым приобретением, хранением, погрузкой-разгрузкой и т.п. производственных запасов при использовании счета 15 | 15 | 70\n- работникам основного производства | 20 | 70\n- работникам вспомогательного производства | 23 | 70\n- работникам, занятым на общепроизводственных работах (обслуживание машин, механизмов и т.п.) | 25 | 70\n- управленческому персоналу | 26 | 70\n- работникам, занятым исправлением брака | 28 | 70\n- работникам обслуживающих производств | 29 | 70\n- по работам, относимым к расходам будущих периодов (в сезонных, геологических и т.п.) | 97 | 70\n- по работам, включаемым в состав коммерческих расходов (реализация и сбыт продукции) | 44 | 70\n- работникам торговых, торгово-закупочных, снабжен- ческих организаций и предприятий общественного питания | 44 | 70\nВнесены в кассу излишне выплаченные суммы (оплаты труда и т.п.) - исправительная запись | 50 | 70\nНачислены пособия по временной нетрудоспособности и прочие начисления за счет внебюджетных фондов | 69 | 70\nСуммы, причитающиеся работникам за счет других предприятий, третьих лиц и т.п. | 76 | 70\nВосстановление сумм недостач, ранее отнесенных за счет работников | 94 | 70\nНачисление вознаграждения работникам за счет прибыли, остающейся в распоряжении предприятия, или специальных фондов | 84 | 70"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "При создании резервов в установленном порядке"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "- начислены отпускные"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "- вознаграждение по итогам года | 96 | 70\nУдержания из заработной платы |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Удержания в счет проданной работникам продукции и оказанных услуг собственного производства по фактической себестоимости:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "- цехами вспомогательных производств,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "- службами общепроизводственного назначения,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "- службами общехозяйственного назначения,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "- службами обслуживающих производств"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "70"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "23"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "25"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "26"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "29 |  | \nВ счет покрытия потерь от брака | 70 | 28\nВыплачены из кассы суммы, причитающиеся работникам по оплате труда | 70 | 50"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Перечислены суммы, причитающиеся работникам по оплате труда:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "- с расчетного счета"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "- с валютного счета (в случаях, предусмотренных валютным законодательством)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "- со специальных счетов в банках"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "70"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "51"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "52"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "55 |  | \nподоходного налога и других удержаний в бюджет | 70 | 68\nУдержаны не возвращенные в установленный срок подотчетные суммы | 70 | 71\nУдержания по исполнительным листам в пользу третьих лиц, за квартплату, за форменную одежду, за товары, купленные в кредит (если ссуда в банке на его покрытие не оформлялась) | 70 | 76\nДепонирование не полученной в установленный срок заработной платы | 70 | 76\nПереведены суммы заработной платы работникам внутренних подразделений, выделенным на отдельные балансы | 70 | 79\nУдержаны из заработной платы виновных лиц суммы в погашение недостач сверх норм убыли и потерь от порчи | 70 | 94"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 14",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11990
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ХАРАКТЕРИСТИКА СЧЕТОВ, ПРИМЕНЯЕМЫХ ПРИ УЧЕТЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11992
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "РАСЧЕТОВ С ПЕРСОНАЛОМ, И ОСНОВНЫЕ ПРОВОДКИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11993
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ОТРАЖЕНИЮ ЭТИХ ОПЕРАЦИЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11994
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Для обобщения информации о расчетах с персоналом как состоящим, так и не состоящим в списочном составе предприятия, по оплате труда (по всем видам заработной платы, премиям, пособиям, пенсиям работающим пенсионерам и другим выплатам), а также по выплате доходов по акциям и другим ценным бумагам данного предприятия предназначен счет 70 (Расчеты с персоналом по оплате труда).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11996
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Синтетический учет расчетов с персоналом ведется на следующих счетах:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11997
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": ".75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11998
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N счета в плане счетов",
+          "Название счета",
+          "Актив",
+          "Рекомендуемая аналитика"
+        ],
+        [
+          "",
+          "",
+          "Пассив",
+          ""
+        ],
+        [
+          "70",
+          "Расчеты с персоналом по оплате труда",
+          "Пассив",
+          "По каждому работнику предприятия"
+        ],
+        [
+          "71",
+          "Расчеты с подотчетными лицами",
+          "Актив/ пассив",
+          "По каждой авансовой выдаче"
+        ],
+        [
+          "73",
+          "Расчеты с персоналом по прочим операциям",
+          "Актив/ пассив",
+          "По работникам предприятия"
+        ],
+        [
+          "76",
+          "Расчеты с разными дебиторами и кредиторами",
+          "Актив/ пассив",
+          "По всякого рода операциям, не упомянутым в пояснениях к счетам 70 - 73"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N счета в плане счетов | Название счета | Актив | Рекомендуемая аналитика\n |  | Пассив | \n70 | Расчеты с персоналом по оплате труда | Пассив | По каждому работнику предприятия\n71 | Расчеты с подотчетными лицами | Актив/ пассив | По каждой авансовой выдаче\n73 | Расчеты с персоналом по прочим операциям | Актив/ пассив | По работникам предприятия\n76 | Расчеты с разными дебиторами и кредиторами | Актив/ пассив | По всякого рода операциям, не упомянутым в пояснениях к счетам 70 - 73",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12045
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "96",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12047
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервы предстоящих расходов и платежей",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12049
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Пассив",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12051
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "По видам резервов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12053
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "- предстоящей оплаты отпусков (включая отчисления на социальное страхование и обеспечение) работников;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12054
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00013",
+      "order": 13
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "- на выплату ежегодного вознаграждения за выслугу лет"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "- на выплату ежегодного вознаграждения за выслугу лет",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12055
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "По кредиту счета 70 \"Расчеты с персоналом по оплате труда\" отражаются суммы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12058
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "оплаты труда, причитающиеся работникам, - в корреспонденции со счетами учета затрат на производства (издержек обращения) и других источников;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12059
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "оплаты труда, начисленные за счет образованного в установленном порядке резерва на оплату отпусков работникам и резерва вознаграждений за выслугу лет, выплачиваемого один раз в год, в корреспонденции со счетом 96 \"Резервы предстоящих расходов\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12060
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Дебет 70 Кредит",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12062
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "─────────────────────────────────┬────────────────────────────────",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12063
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "68,69 │ ┌─────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12064
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┐ Сумма удержанных │ │Сальдо начальное │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12065
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│Кредит│ налогов и взносов из │ │(Задолженность предприятия │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12066
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ зарплаты │ │работникам на начало периода)│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12067
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴───────────────────────> │ └─────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12068
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 20, 26, 44",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12069
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "71 │ Сумма начисленной ┌────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12070
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┐ Сумма, удержанная в │ зарплаты │ Дебет │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12071
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│Кредит│ погашение подотчетных │ <────────────────────┴────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12072
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ сумм │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12073
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴───────────────────────> │ 50",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12074
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Внесены в кассу ┌────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12075
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Суммы, удержанные по │ излишне выплаченные │ Дебет │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12076
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "76 исполнительным листам, │ суммы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12077
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┐ невостребованная зар- │ <────────────────────┴────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12078
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│Кредит│ плата для перечисления │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12079
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ на счета в банках │ Сумма, начисленная 69",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12080
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴───────────────────────> │ по больничным ┌────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12081
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│ листам, пенсии, │ Дебет │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12082
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "73 │ пособия │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12083
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┐ Суммы, удержанные в │ <────────────────────┴────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12084
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│Кредит│ возмещение брака │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12085
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴───────────────────────> │ 84",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12086
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Сумма премий за ┌────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12087
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "50 │ счет ФМП │ Дебет │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12088
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┐ Суммы, выплаченные │ <────────────────────┴────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12089
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│Кредит│ наличными из кассы │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12090
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴───────────────────────> │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12091
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "─────────────────────────────────┼────────────────────────────────",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12092
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌─────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12093
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │Сальдо конечное │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12094
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │(Задолженность предприятия │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12095
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │работникам на конец периода) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12096
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └─────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12097
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "начисленных пособий за счет отчислений на государственное социальное страхование, пенсий и другие аналогичные суммы - в корреспонденции со счетом 69 \"Расчеты по социальному страхованию и обеспечению\";",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12099
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "начисленных доходов (дивидендов) от участия в предприятии - в корреспонденции со счетами 84 \"Нераспределенная прибыль (непокрытый убыток)\" (за счет прибыли отчетного года или нераспределенной прибыли прошлых лет) или 82 \"Резервный капитал\" (за счет резервного фонда).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12100
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "По дебету счета 70 \"Расчеты с персоналом по оплате труда\" отражаются выплаченные суммы заработной платы, премий, пособий, пенсий и т.п., доходов от участия в предприятии, а также суммы начисленных налогов, платежей по исполнительным документам и других удержаний.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12101
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналитический учет по счету 70 \"Расчеты с персоналом по оплате труда\" ведется по каждому работнику предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12102
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет 70 \"Расчеты с персоналом по оплате труда\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12104
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "корреспондирует со счетами",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12105
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": ".75.5.25.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12106
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00060",
+      "order": 60
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "По дебету",
+          "По кредиту",
+          "",
+          ""
+        ],
+        [
+          "50",
+          "Касса",
+          "08",
+          "Капитальные вложения"
+        ],
+        [
+          "51",
+          "Расчетный счет",
+          "20",
+          "Основное производство"
+        ],
+        [
+          "52",
+          "Валютный счет",
+          "23",
+          "Вспомогательные производства"
+        ],
+        [
+          "55",
+          "Специальные счета в банках",
+          "25",
+          "Общепроизводственные расходы"
+        ],
+        [
+          "68",
+          "Расчеты с бюджетом",
+          "26",
+          "Общехозяйственные расходы"
+        ],
+        [
+          "69",
+          "Расчеты по социальному страхованию и обеспечению",
+          "28",
+          "Брак в производстве"
+        ],
+        [
+          "71",
+          "Расчеты с подотчетными лицами",
+          "29",
+          "Обслуживающие производства и хозяйства"
+        ],
+        [
+          "73",
+          "Расчеты с персоналом по прочим операциям",
+          "44",
+          "Расходы на продажу"
+        ],
+        [
+          "76",
+          "Расчеты с разными дебиторами и кредиторами",
+          "50",
+          "Касса"
+        ],
+        [
+          "79",
+          "Внутрихозяйственные расчеты",
+          "69",
+          "Расчеты по социальному страхованию и обеспечению"
+        ],
+        [
+          "94",
+          "Недостачи и потери от порчи ценностей",
+          "76",
+          "Расчеты с разными дебиторами и кредиторами"
+        ],
+        [
+          "",
+          "",
+          "79",
+          "Внутрихозяйственные расчеты"
+        ],
+        [
+          "",
+          "",
+          "84",
+          "Нераспределенная прибыль (непокрытый убыток)"
+        ],
+        [
+          "",
+          "",
+          "91",
+          "Прочие доходы и расходы"
+        ],
+        [
+          "",
+          "",
+          "96",
+          "Резервы предстоящих расходов"
+        ],
+        [
+          "",
+          "",
+          "97",
+          "Расходы будущих периодов"
+        ],
+        [
+          "",
+          "",
+          "99",
+          "Прибыли и убытки"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "По дебету | По кредиту |  | \n50 | Касса | 08 | Капитальные вложения\n51 | Расчетный счет | 20 | Основное производство\n52 | Валютный счет | 23 | Вспомогательные производства\n55 | Специальные счета в банках | 25 | Общепроизводственные расходы\n68 | Расчеты с бюджетом | 26 | Общехозяйственные расходы\n69 | Расчеты по социальному страхованию и обеспечению | 28 | Брак в производстве\n71 | Расчеты с подотчетными лицами | 29 | Обслуживающие производства и хозяйства\n73 | Расчеты с персоналом по прочим операциям | 44 | Расходы на продажу\n76 | Расчеты с разными дебиторами и кредиторами | 50 | Касса\n79 | Внутрихозяйственные расчеты | 69 | Расчеты по социальному страхованию и обеспечению\n94 | Недостачи и потери от порчи ценностей | 76 | Расчеты с разными дебиторами и кредиторами\n |  | 79 | Внутрихозяйственные расчеты\n |  | 84 | Нераспределенная прибыль (непокрытый убыток)\n |  | 91 | Прочие доходы и расходы\n |  | 96 | Резервы предстоящих расходов\n |  | 97 | Расходы будущих периодов\n |  | 99 | Прибыли и убытки",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12247
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "Начисленные, но не выплаченные в установленный срок (из-за неявки получателей) суммы отражаются по дебету счета 70 \"Расчеты с персоналом по оплате труда\" и кредиту счета 76 \"Расчеты с разными дебиторами и кредиторами\" (субсчет \"Расчеты с депонентами\").",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "Начисление заработной платы производится согласно оформленным в установленном порядке первичным документам по учету выработки для работников со сдельной оплатой труда, фактически отработанного времени для работников с повременной оплатой труда, документам на доплату и другим документам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12251
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "Через бухгалтерию из заработной платы работника могут быть произведены следующие удержания:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "для уплаты налога на доходы (Дебет счета 70 - Кредит счета 68);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "по исполнительным листам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "для возмещения материального ущерба, причиненного предприятию;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "для погашения задолженности по выданным авансам и излишне выплаченным суммам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12256
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "для уплаты административных и судебных штрафов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "удержания из заработка по исправительным работам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "по поручениям-обязательствам за приобретенные товары в кредит;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12259
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "по письменным поручениям о переводе страховых взносов по договорам личного страхования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12260
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Кроме того, заработная плата может быть перечислена по заявлению работника на счет личного вклада в Сберегательный банк.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12261
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "В таблице приведены типовые проводки по учету расчетов с персоналом по оплате труда.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12262
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12263
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00075",
+      "order": 75
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Содержание операции",
+          "Корреспондирующие счета",
+          ""
+        ],
+        [
+          "",
+          "Д",
+          "К"
+        ],
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "Начислена заработная плата исходя из расценок, тарифов и должностных окладов, положенных в основу принятой на предприятии системы оплаты труда:",
+          "",
+          ""
+        ],
+        [
+          "- за доставку, погрузку, разгрузку, хранение и доукомплектование оборудования, требующего монтажа",
+          "07",
+          "70"
+        ],
+        [
+          "- работникам, занятым операциями по капитальным вложениям",
+          "08",
+          "70"
+        ],
+        [
+          "- работникам, занятым приобретением, хранением, погрузкой-разгрузкой и т.п. производственных запасов (материалов, МБП) (счет 15 не используется)",
+          "10",
+          "70"
+        ],
+        [
+          "- работникам, занятым приобретением, доставкой и содержанием животных",
+          "11",
+          "70"
+        ],
+        [
+          "- работникам, занятым приобретением, хранением, погрузкой-разгрузкой и т.п. производственных запасов при использовании счета 15",
+          "15",
+          "70"
+        ],
+        [
+          "- работникам основного производства",
+          "20",
+          "70"
+        ],
+        [
+          "- работникам вспомогательного производства",
+          "23",
+          "70"
+        ],
+        [
+          "- работникам, занятым на общепроизводственных работах (обслуживание машин, механизмов и т.п.)",
+          "25",
+          "70"
+        ],
+        [
+          "- управленческому персоналу",
+          "26",
+          "70"
+        ],
+        [
+          "- работникам, занятым исправлением брака",
+          "28",
+          "70"
+        ],
+        [
+          "- работникам обслуживающих производств",
+          "29",
+          "70"
+        ],
+        [
+          "- по работам, относимым к расходам будущих периодов (в сезонных, геологических и т.п.)",
+          "97",
+          "70"
+        ],
+        [
+          "- по работам, включаемым в состав коммерческих расходов (реализация и сбыт продукции)",
+          "44",
+          "70"
+        ],
+        [
+          "- работникам торговых, торгово-закупочных, снабжен- ческих организаций и предприятий общественного питания",
+          "44",
+          "70"
+        ],
+        [
+          "Внесены в кассу излишне выплаченные суммы (оплаты труда и т.п.) - исправительная запись",
+          "50",
+          "70"
+        ],
+        [
+          "Начислены пособия по временной нетрудоспособности и прочие начисления за счет внебюджетных фондов",
+          "69",
+          "70"
+        ],
+        [
+          "Суммы, причитающиеся работникам за счет других предприятий, третьих лиц и т.п.",
+          "76",
+          "70"
+        ],
+        [
+          "Восстановление сумм недостач, ранее отнесенных за счет работников",
+          "94",
+          "70"
+        ],
+        [
+          "Начисление вознаграждения работникам за счет прибыли, остающейся в распоряжении предприятия, или специальных фондов",
+          "84",
+          "70"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Содержание операции | Корреспондирующие счета | \n | Д | К\n1 | 2 | 3\nНачислена заработная плата исходя из расценок, тарифов и должностных окладов, положенных в основу принятой на предприятии системы оплаты труда: |  | \n- за доставку, погрузку, разгрузку, хранение и доукомплектование оборудования, требующего монтажа | 07 | 70\n- работникам, занятым операциями по капитальным вложениям | 08 | 70\n- работникам, занятым приобретением, хранением, погрузкой-разгрузкой и т.п. производственных запасов (материалов, МБП) (счет 15 не используется) | 10 | 70\n- работникам, занятым приобретением, доставкой и содержанием животных | 11 | 70\n- работникам, занятым приобретением, хранением, погрузкой-разгрузкой и т.п. производственных запасов при использовании счета 15 | 15 | 70\n- работникам основного производства | 20 | 70\n- работникам вспомогательного производства | 23 | 70\n- работникам, занятым на общепроизводственных работах (обслуживание машин, механизмов и т.п.) | 25 | 70\n- управленческому персоналу | 26 | 70\n- работникам, занятым исправлением брака | 28 | 70\n- работникам обслуживающих производств | 29 | 70\n- по работам, относимым к расходам будущих периодов (в сезонных, геологических и т.п.) | 97 | 70\n- по работам, включаемым в состав коммерческих расходов (реализация и сбыт продукции) | 44 | 70\n- работникам торговых, торгово-закупочных, снабжен- ческих организаций и предприятий общественного питания | 44 | 70\nВнесены в кассу излишне выплаченные суммы (оплаты труда и т.п.) - исправительная запись | 50 | 70\nНачислены пособия по временной нетрудоспособности и прочие начисления за счет внебюджетных фондов | 69 | 70\nСуммы, причитающиеся работникам за счет других предприятий, третьих лиц и т.п. | 76 | 70\nВосстановление сумм недостач, ранее отнесенных за счет работников | 94 | 70\nНачисление вознаграждения работникам за счет прибыли, остающейся в распоряжении предприятия, или специальных фондов | 84 | 70",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12397
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "При создании резервов в установленном порядке",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12399
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "- начислены отпускные",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12400
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00078",
+      "order": 78
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "- вознаграждение по итогам года",
+          "96",
+          "70"
+        ],
+        [
+          "Удержания из заработной платы",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "- вознаграждение по итогам года | 96 | 70\nУдержания из заработной платы |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12409
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Удержания в счет проданной работникам продукции и оказанных услуг собственного производства по фактической себестоимости:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12411
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "- цехами вспомогательных производств,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12412
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "- службами общепроизводственного назначения,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12413
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "- службами общехозяйственного назначения,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12414
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "- службами обслуживающих производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12415
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "70",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12418
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "23",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12421
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "25",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12422
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "26",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12423
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00088",
+      "order": 88
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "29",
+          "",
+          ""
+        ],
+        [
+          "В счет покрытия потерь от брака",
+          "70",
+          "28"
+        ],
+        [
+          "Выплачены из кассы суммы, причитающиеся работникам по оплате труда",
+          "70",
+          "50"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "29 |  | \nВ счет покрытия потерь от брака | 70 | 28\nВыплачены из кассы суммы, причитающиеся работникам по оплате труда | 70 | 50",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12436
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Перечислены суммы, причитающиеся работникам по оплате труда:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12438
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "- с расчетного счета",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12439
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "- с валютного счета (в случаях, предусмотренных валютным законодательством)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12440
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "- со специальных счетов в банках",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12441
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "70",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12444
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "51",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12447
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "52",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12449
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00096",
+      "order": 96
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "55",
+          "",
+          ""
+        ],
+        [
+          "подоходного налога и других удержаний в бюджет",
+          "70",
+          "68"
+        ],
+        [
+          "Удержаны не возвращенные в установленный срок подотчетные суммы",
+          "70",
+          "71"
+        ],
+        [
+          "Удержания по исполнительным листам в пользу третьих лиц, за квартплату, за форменную одежду, за товары, купленные в кредит (если ссуда в банке на его покрытие не оформлялась)",
+          "70",
+          "76"
+        ],
+        [
+          "Депонирование не полученной в установленный срок заработной платы",
+          "70",
+          "76"
+        ],
+        [
+          "Переведены суммы заработной платы работникам внутренних подразделений, выделенным на отдельные балансы",
+          "70",
+          "79"
+        ],
+        [
+          "Удержаны из заработной платы виновных лиц суммы в погашение недостач сверх норм убыли и потерь от порчи",
+          "70",
+          "94"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "55 |  | \nподоходного налога и других удержаний в бюджет | 70 | 68\nУдержаны не возвращенные в установленный срок подотчетные суммы | 70 | 71\nУдержания по исполнительным листам в пользу третьих лиц, за квартплату, за форменную одежду, за товары, купленные в кредит (если ссуда в банке на его покрытие не оформлялась) | 70 | 76\nДепонирование не полученной в установленный срок заработной платы | 70 | 76\nПереведены суммы заработной платы работникам внутренних подразделений, выделенным на отдельные балансы | 70 | 79\nУдержаны из заработной платы виновных лиц суммы в погашение недостач сверх норм убыли и потерь от порчи | 70 | 94",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 12486
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0025_b_00097",
+      "order": 97
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0024",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0026"
+  }
+}

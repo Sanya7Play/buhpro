@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_2018_122n",
+    "title": "СГС «Курсы иностранных валют»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"влияние изменений курсов иностранных валют\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"ВЛИЯНИЕ ИЗМЕНЕНИЙ КУРСОВ ИНОСТРАННЫХ ВАЛЮТ\"",
+    "currentVersionId": "minfin_order_2018_122n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2018_122n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2018_122n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_122n_a_0005",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_122n_a_0006",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_122n_a_0007",
+          "type": "article",
+          "number": "4",
+          "title": "III. Пересчет стоимости объектов бухгалтерского учета, стоимость которых выражена в иностранной валюте",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_122n_a_0008",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Пересчет стоимости объектов бухгалтерского учета загранучреждения",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_122n_a_0009",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в бухгалтерской (финансовой) отчетности",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

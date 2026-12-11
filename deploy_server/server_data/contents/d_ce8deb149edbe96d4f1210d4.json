@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_other_unknown_ob_osobennostyah_otrazheniya_v_byudzhe_3f1ee4",
+    "title": "Об особенностях отражения в бюджетном (бухгалтерском) учете лекарственных пре…",
+    "shortTitle": "Об особенностях отражения в бюджетном (бухгалтерском) учете лекарственных препаратов и медицинских материалов, полученных в рамках централизованного снабжения",
+    "fullTitle": "Об особенностях отражения в бюджетном (бухгалтерском) учете лекарственных препаратов и медицинских материалов, полученных в рамках централизованного снабжения",
+    "currentVersionId": "other_other_unknown_ob_osobennostyah_otrazheniya_v_byudzhe_3f1ee4_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_ob_osobennostyah_otrazheniya_v_byudzhe_3f1ee4_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_ob_osobennostyah_otrazheniya_v_byudzhe_3f1ee4_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_ob_osobennostyah_otrazheniya_v_byudzhe_3f1ee4_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение к письму",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

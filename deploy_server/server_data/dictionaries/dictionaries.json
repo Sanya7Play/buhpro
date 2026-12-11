@@ -1,0 +1,92 @@
+{
+  "documentTypes": [
+    {
+      "id": "order",
+      "title": "Приказ"
+    },
+    {
+      "id": "letter",
+      "title": "Письмо"
+    },
+    {
+      "id": "instruction",
+      "title": "Указание"
+    },
+    {
+      "id": "regulation",
+      "title": "Положение"
+    },
+    {
+      "id": "methodology",
+      "title": "Методические материалы"
+    },
+    {
+      "id": "other",
+      "title": "Другой документ"
+    }
+  ],
+  "sections": [
+    {
+      "id": "public_finance",
+      "title": "Государственные финансы"
+    },
+    {
+      "id": "accounting",
+      "title": "Бухгалтерский учет"
+    },
+    {
+      "id": "banking",
+      "title": "Финансовые организации"
+    },
+    {
+      "id": "audit",
+      "title": "Аудит"
+    },
+    {
+      "id": "industry_accounting",
+      "title": "Отраслевой учет"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "active",
+      "title": "В наборе данных"
+    },
+    {
+      "id": "changed",
+      "title": "Есть новые редакции"
+    }
+  ],
+  "dateFilters": [
+    {
+      "id": "today",
+      "title": "Сегодня"
+    },
+    {
+      "id": "week",
+      "title": "За неделю"
+    },
+    {
+      "id": "month",
+      "title": "За месяц"
+    },
+    {
+      "id": "year",
+      "title": "За год"
+    }
+  ],
+  "sortOptions": [
+    {
+      "id": "updated_desc",
+      "title": "Сначала новые"
+    },
+    {
+      "id": "title_asc",
+      "title": "По названию"
+    },
+    {
+      "id": "popular_desc",
+      "title": "Сначала популярные"
+    }
+  ]
+}

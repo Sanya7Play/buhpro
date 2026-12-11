@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_127",
+    "title": "БМЦ Р-127/2021 «Дистанционная инвентаризация»",
+    "shortTitle": "Дистанционная инвентаризация",
+    "fullTitle": "Р-127-Дистанционная инвентаризация в новой редакции от-8.2.2024",
+    "currentVersionId": "bmc_r_127_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_127_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_127_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

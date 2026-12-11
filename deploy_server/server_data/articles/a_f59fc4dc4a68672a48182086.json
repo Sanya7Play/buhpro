@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001",
+    "documentId": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy",
+    "documentTitle": "Минфин «Особенности бухотчётности»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ИНФОРМАЦИЯ"
+    },
+    {
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ОБ ОСОБЕННОСТЯХ ФОРМИРОВАНИЯ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ (ПЗ-1/2015)"
+    },
+    {
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Департамент регулирования бухгалтерского учета, финансовой отчетности и аудиторской деятельности обобщил вопросы, поступившие в отношении составления бухгалтерской (финансовой) отчетности некоммерческими организациями (за исключением негосударственных пенсионных фондов, кредитных потребительских кооперативов, жилищных накопительных кооперативов, микрофинансовых организаций), и сообщает следующее."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ИНФОРМАЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "ca70cf82bb76d20376f0047f9e2f91b192119d62adc4b49e08a10ded0eec520b",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ОБ ОСОБЕННОСТЯХ ФОРМИРОВАНИЯ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ (ПЗ-1/2015)",
+      "style": "Normal",
+      "source": {
+        "sha256": "ca70cf82bb76d20376f0047f9e2f91b192119d62adc4b49e08a10ded0eec520b",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Департамент регулирования бухгалтерского учета, финансовой отчетности и аудиторской деятельности обобщил вопросы, поступившие в отношении составления бухгалтерской (финансовой) отчетности некоммерческими организациями (за исключением негосударственных пенсионных фондов, кредитных потребительских кооперативов, жилищных накопительных кооперативов, микрофинансовых организаций), и сообщает следующее.",
+      "style": "Normal",
+      "source": {
+        "sha256": "ca70cf82bb76d20376f0047f9e2f91b192119d62adc4b49e08a10ded0eec520b",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0002"
+  }
+}

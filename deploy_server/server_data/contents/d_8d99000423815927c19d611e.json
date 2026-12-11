@@ -1,0 +1,59 @@
+{
+  "document": {
+    "id": "minfin_order_2018_146n",
+    "title": "СГС «Концессионные соглашения»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"концессионные соглашения\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"КОНЦЕССИОННЫЕ СОГЛАШЕНИЯ\"",
+    "currentVersionId": "minfin_order_2018_146n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2018_146n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2018_146n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_146n_a_0005",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_146n_a_0006",
+          "type": "article",
+          "number": "3",
+          "title": "II. Учет имущества и обязательств концедента",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_146n_a_0007",
+          "type": "article",
+          "number": "4",
+          "title": "III. Учет доходов и расходов концедента",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_146n_a_0008",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Раскрытие информации в Пояснениях к бухгалтерской (финансовой) отчетности",
+          "order": 5,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

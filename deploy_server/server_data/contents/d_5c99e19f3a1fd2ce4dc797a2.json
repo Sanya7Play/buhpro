@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "r118_pereklassifikaciya_doocenennyh_os_v",
+    "title": "Р118-Переклассификация дооцененных ОС в…",
+    "shortTitle": "Переклассификация дооцененных ОС в долгосрочные активы для продажи",
+    "fullTitle": "Р118-Переклассификация дооцененных основных средств в долгосрочные активы для продажи",
+    "currentVersionId": "r118_pereklassifikaciya_doocenennyh_os_v_v1"
+  },
+  "contents": [
+    {
+      "id": "r118_pereklassifikaciya_doocenennyh_os_v_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "r118_pereklassifikaciya_doocenennyh_os_v_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

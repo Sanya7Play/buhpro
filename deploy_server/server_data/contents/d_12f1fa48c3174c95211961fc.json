@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_iii_0d90e9",
+    "title": "III",
+    "shortTitle": "III",
+    "fullTitle": "III",
+    "currentVersionId": "other_other_unknown_iii_0d90e9_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_iii_0d90e9_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_iii_0d90e9_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "III. Обязательства",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

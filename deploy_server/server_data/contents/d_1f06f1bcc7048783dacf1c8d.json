@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_169",
+    "title": "БМЦ Р-169 «Разрешения»",
+    "shortTitle": "Разрешения",
+    "fullTitle": "Р-169-Разрешения",
+    "currentVersionId": "bmc_r_169_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_169_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_169_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

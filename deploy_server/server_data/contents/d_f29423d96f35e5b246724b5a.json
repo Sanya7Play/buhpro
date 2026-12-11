@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_103",
+    "title": "БМЦ Р-103/2019 «ПРЕДСТАВЛЕНИЕ В…»",
+    "shortTitle": "ПРЕДСТАВЛЕНИЕ В БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ ИНФОРМАЦИИ О ФИНАНСИРОВАНИИ",
+    "fullTitle": "Р-103-Представление в бухгалтерской отчетности информации о финансировании",
+    "currentVersionId": "bmc_r_103_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_103_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_103_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

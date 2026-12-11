@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_29",
+    "title": "БМЦ Р-29/2013 «НДС с авансов выданных и полученных»",
+    "shortTitle": "НДС с авансов выданных и полученных",
+    "fullTitle": "Рекомендация Р-292013-КПР НДС с авансов выданных и полученных (принята Фондом НРБУ БМЦ 09.08.2013)",
+    "currentVersionId": "bmc_r_29_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_29_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_29_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

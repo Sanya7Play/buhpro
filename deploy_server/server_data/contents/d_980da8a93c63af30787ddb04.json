@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "other_order_2003_06_24_153",
+    "title": "Приказ №153",
+    "shortTitle": "Об утверждении инструкции по учету доходов и расходов по обычным видам деятельности на автомобильном транспорте",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ ПО УЧЕТУ ДОХОДОВ И РАСХОДОВ ПО ОБЫЧНЫМ ВИДАМ ДЕЯТЕЛЬНОСТИ НА АВТОМОБИЛЬНОМ ТРАНСПОРТЕ",
+    "currentVersionId": "other_order_2003_06_24_153_v1"
+  },
+  "contents": [
+    {
+      "id": "other_order_2003_06_24_153_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_order_2003_06_24_153_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Состав доходов по обычным видам деятельности при осуществлении перевозок автомобильным транспортом (других работ и услуг, выполняемых автомобильным транспортом)",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Состав расходов по обычным видам деятельности при осуществлении перевозок автомобильным транспортом (других работ и услуг, выполняемых автомобильным транспортом)",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Операционные расходы",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Внереализационные расходы",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Признание расходов",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_2003_06_24_153_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Раскрытие информации в отчете о прибылях и убытках",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

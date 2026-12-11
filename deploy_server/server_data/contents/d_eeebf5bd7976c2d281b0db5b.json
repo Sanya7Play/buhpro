@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "other_methodology_2025_06_30_121n",
+    "title": "МР «121н Единый план счетов 30.06.25»",
+    "shortTitle": "121н Единый план счетов 30.06.25",
+    "fullTitle": "121н Единый план счетов 30.06.25",
+    "currentVersionId": "other_methodology_2025_06_30_121n_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_2025_06_30_121n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_2025_06_30_121n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_2025_06_30_121n_source_8886e8cb5194",
+          "type": "article",
+          "number": "",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_2025_06_30_121n_source_63a9f73d9efb",
+          "type": "article",
+          "number": "",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

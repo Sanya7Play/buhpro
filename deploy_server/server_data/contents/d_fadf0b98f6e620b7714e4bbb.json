@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_22_2020_01_30_is_uchet_22",
+    "title": "Минфин ИС-учет-22",
+    "shortTitle": "в орган государственной статистики по месту ее государственной регистрации (часть 7 статьи 18 Федерального закона \"О бухгалтерском учете\");",
+    "fullTitle": "Информационное сообщение Минфина РФ от 30.01.2020 N ИС УЧЕТ-22 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_22_2020_01_30_is_uchet_22_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_22_2020_01_30_is_uchet_22_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_22_2020_01_30_is_uchet_22_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_metodicheskie_rekomendaci_0102c8",
+    "title": "metodicheskie-rekomendaci",
+    "shortTitle": "metodicheskie-rekomendaci",
+    "fullTitle": "metodicheskie-rekomendaci",
+    "currentVersionId": "other_other_unknown_metodicheskie_rekomendaci_0102c8_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_metodicheskie_rekomendaci_0102c8_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_metodicheskie_rekomendaci_0102c8_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

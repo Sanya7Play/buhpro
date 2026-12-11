@@ -1,0 +1,314 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "35",
+    "title": "Приложение № 34",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 34"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Форма N 10-ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Наименование предприятия"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ОТЧЕТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "об использовании книжки требований по форме N 1-ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "за _____________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Член экипажа ______________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "должность, фамилия, и.о."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Инженер смены АТБ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Серия ___________________________ с N _____________ по N __________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Номер требования | Номер рейса | Номер полетного задания | Дата заправки (месяц) | Количество ГСМ, м | Отметка о сверке (дата)\n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Составил __________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "(подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "\"__\" ______________ 200_ г."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 34",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10551
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма N 10-ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10553
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Наименование предприятия",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10556
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТЧЕТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10558
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "об использовании книжки требований по форме N 1-ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10559
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "за _____________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10560
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Член экипажа ______________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10562
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "должность, фамилия, и.о.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10563
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Инженер смены АТБ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10564
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Серия ___________________________ с N _____________ по N __________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10565
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10566
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00011",
+      "order": 11
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Номер требования",
+          "Номер рейса",
+          "Номер полетного задания",
+          "Дата заправки (месяц)",
+          "Количество ГСМ, м",
+          "Отметка о сверке (дата)"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Номер требования | Номер рейса | Номер полетного задания | Дата заправки (месяц) | Количество ГСМ, м | Отметка о сверке (дата)\n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10589
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Составил __________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10592
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10593
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "\"__\" ______________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 10595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0035_b_00015",
+      "order": 15
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0034",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0036"
+  }
+}

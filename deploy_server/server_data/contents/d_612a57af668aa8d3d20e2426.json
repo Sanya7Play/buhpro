@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minagri_order_2004_02_02_73",
+    "title": "Приказ Минсельхоз №73",
+    "shortTitle": "Об утверждении методических рекомендаций по учету затрат в животноводстве",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО УЧЕТУ ЗАТРАТ В ЖИВОТНОВОДСТВЕ",
+    "currentVersionId": "minagri_order_2004_02_02_73_v1"
+  },
+  "contents": [
+    {
+      "id": "minagri_order_2004_02_02_73_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minagri_order_2004_02_02_73_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2004_02_02_73_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

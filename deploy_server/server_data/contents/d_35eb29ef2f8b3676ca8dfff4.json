@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_72",
+    "title": "БМЦ Р-72 «СЛУЧАИ ПРИЗНАНИЯ ВЫРУЧКИ ПО…»",
+    "shortTitle": "СЛУЧАИ ПРИЗНАНИЯ ВЫРУЧКИ ПО СТЕПЕНИ ГОТОВНОСТИ",
+    "fullTitle": "Р-72-2016 ОК МАШ Случаи признания выручки по степени готовности",
+    "currentVersionId": "bmc_r_72_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_72_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_72_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

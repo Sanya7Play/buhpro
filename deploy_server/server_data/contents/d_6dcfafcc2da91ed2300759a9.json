@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_62_2026_02_24_is_uchet_62",
+    "title": "Минфин ИС-учет-62",
+    "shortTitle": "Отчетность в сфере общественного капитала бизнеса",
+    "fullTitle": "Информационное сообщение Минфина РФ от 24.02.2026 N ИС учет-62 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_62_2026_02_24_is_uchet_62_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_62_2026_02_24_is_uchet_62_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_62_2026_02_24_is_uchet_62_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "11",
+    "title": "Приложение № 10",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 10"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СВОДНЫЙ БЮДЖЕТ ИЗДАТЕЛЬСТВА (ОСНОВНЫЕ СТАТЬИ)"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Доходная часть | Расходная часть\nВыручка от продажи издательской продукции | Налоги в бюджет\nВыручка от продажи прочего имущества (основных средств, МПЗ, ценных бумаг) | Заработная плата\nОперационные доходы | Платежи ЕСН, ОПС и ДС\nВнереализационные доходы | Закупки сырья и материалов\nОстатки средств на банковских счетах на начало планового периода | Оплата электроэнергии\nКредиты и займы | Выплаты по кредитам (с учетом процентов)\n | Расчеты за полиграфические работы\nПрочие доходы | Прочие расходы\nПрофицит бюджета (превышение доходов над расходами) | Дефицит бюджета (превышение расходов над доходами)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 10",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1354
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СВОДНЫЙ БЮДЖЕТ ИЗДАТЕЛЬСТВА (ОСНОВНЫЕ СТАТЬИ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1356
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Доходная часть",
+          "Расходная часть"
+        ],
+        [
+          "Выручка от продажи издательской продукции",
+          "Налоги в бюджет"
+        ],
+        [
+          "Выручка от продажи прочего имущества (основных средств, МПЗ, ценных бумаг)",
+          "Заработная плата"
+        ],
+        [
+          "Операционные доходы",
+          "Платежи ЕСН, ОПС и ДС"
+        ],
+        [
+          "Внереализационные доходы",
+          "Закупки сырья и материалов"
+        ],
+        [
+          "Остатки средств на банковских счетах на начало планового периода",
+          "Оплата электроэнергии"
+        ],
+        [
+          "Кредиты и займы",
+          "Выплаты по кредитам (с учетом процентов)"
+        ],
+        [
+          "",
+          "Расчеты за полиграфические работы"
+        ],
+        [
+          "Прочие доходы",
+          "Прочие расходы"
+        ],
+        [
+          "Профицит бюджета (превышение доходов над расходами)",
+          "Дефицит бюджета (превышение расходов над доходами)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Доходная часть | Расходная часть\nВыручка от продажи издательской продукции | Налоги в бюджет\nВыручка от продажи прочего имущества (основных средств, МПЗ, ценных бумаг) | Заработная плата\nОперационные доходы | Платежи ЕСН, ОПС и ДС\nВнереализационные доходы | Закупки сырья и материалов\nОстатки средств на банковских счетах на начало планового периода | Оплата электроэнергии\nКредиты и займы | Выплаты по кредитам (с учетом процентов)\n | Расчеты за полиграфические работы\nПрочие доходы | Прочие расходы\nПрофицит бюджета (превышение доходов над расходами) | Дефицит бюджета (превышение расходов над доходами)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 1378
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0011_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0010",
+    "nextArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0012"
+  }
+}

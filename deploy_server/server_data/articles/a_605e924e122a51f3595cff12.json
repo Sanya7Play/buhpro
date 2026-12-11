@@ -1,0 +1,2339 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd",
+    "documentTitle": "МР «Инструкция по планированию, учету и калькулированию себестоим…»",
+    "number": "12",
+    "title": "Приложение № 11",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 11"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ИНСТРУКЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ АФФИНАЖА ДРАГОЦЕННЫХ МЕТАЛЛОВ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1. Общая часть"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "1.1. Планирование, учет и калькулирование себестоимости продукции на предприятиях по аффинажу драгоценных металлов ведутся в соответствии с общей частью отраслевой \"Инструкции по планированию, учету и калькулированию себестоимости продукции на предприятиях по добыче и обработке драгоценных металлов и алмазов\"."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "В настоящей Инструкции изложены особенности планирования, учета и калькулирования себестоимости аффинажа драгметаллов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "1.2. Предприятия по аффинажу драгметаллов имеют в своем составе цехи основного производства, где получаются драгметаллы различной степени чистоты, золотой порошок и другие виды продукции, содержащей драгметаллы, а также вспомогательные и подсобные цехи, продукция, работы и услуги которых предназначены для обеспечения нормальной деятельности цехов основного производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "1.3. Технологический процесс аффинажа драгметаллов включает следующие операции:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "приемная плавка исходного сырья;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "подготовка сырья к аффинажу;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "приготовление электролитов;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "электролиз золота;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "электролиз серебра;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "плавка аффинированных золота и серебра и разливка в стандартные слитки или другие формы отливок;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "переработка полупродуктов электролиза и отходов (соров);"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "переработка цинковых осадков;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "получение драгметаллов высокой чистоты;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "получение золотого порошка."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "1.4. Основным сырьем аффинажного производства служат серебро - золотые сплавы, золото амальгированное (шлих амальгамированный и амальгама рудная), золото самородное (шлих самородный), золото катодное на углеграфитовой основе, зачистки регенерации золотосодержащие, слитки золота, сплавленные на добычных предприятиях, осадки цинковые золотосодержащие (шламы), золото вторичное в сплавах."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "1.5. Товарной продукцией аффинажного производства являются аффинированные золото и серебро различной степени чистоты, золотой порошок и другие виды продукции, содержащие драгоценные металлы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "2. Особенности планирования, учета затрат на производство и калькулирования себестоимости продукции"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "2.1. Особенностью производства по аффинажу (очистке) драгметаллов является неучастие в финансово - хозяйственной деятельности стоимости давальческого сырья."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "В себестоимость продукции стоимость сырья не включается, а включаются только собственные расходы, связанные с получением аффинированных драгметаллов и других видов продукции, содержащей драгоценные металлы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "2.2. В аффинажном производстве калькулируется себестоимость передела - аффинажа драгметаллов, производства золотого порошка и других видов продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Калькулирование себестоимости производится по видам продукции:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "золото аффинированное;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "серебро аффинированное;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "золото из цинковых осадков;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "серебро из цинковых осадков;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "золото высокой чистоты;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "золотой порошок и др."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "2.3. Калькуляционными единицами измерения являются:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "1 г золота;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "1 г серебра."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "2.4. Плановые калькуляции себестоимости составляются на год с распределением по кварталам, а при необходимости - по месяцам. Фактические калькуляции составляются ежемесячно."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Периодичность составления калькуляций определяется в документе, отражающем учетную политику предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "2.5. Для составления плановых и отчетных калькуляций себестоимости рекомендуется следующая номенклатура статей расходов:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "01. Приемная плавка и подготовка к аффинажу"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "02. Полуфабрикаты собственного производства <*>"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "--------------------"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "<*> Статья 02 \"Полуфабрикаты собственного производства\" включается только в калькуляции себестоимости золота и серебра высокой чистоты, золотого порошка и других видов продукции, содержащей драгоценные металлы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "03. Вспомогательные материалы на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "04. Электроэнергия на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "05. Тепло на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "06. Вода на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "07. Оплата труда производственных рабочих"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "08. Отчисления на социальные нужды"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "09. Расходы на содержание и эксплуатацию оборудования"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "10. Расходы на подготовку и освоение производства"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "11. Общепроизводственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Цеховая себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "12. Общехозяйственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "13. Прочие производственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Производственная себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "14. Коммерческие расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Полная себестоимость."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "2.6. В комплексную статью \"Приемная плавка и подготовка к аффинажу\" включаются расходы по этому переделу. Они могут быть определены следующим образом: составляются плановые сметы затрат по переделу на квартал раздельно по золоту и серебру. Прямые расходы рассчитываются при этом исходя из норм и нормативов по каждому металлу, накладные расходы цеха распределяются между ними пропорционально расходам на оплату труда производственных рабочих (в зависимости от трудоемкости)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "В калькуляции себестоимости аффинажа драгметаллов расходы по этой статье включаются в абсолютных (сметных) суммах раздельно по золоту и серебру в соответствии с количеством переданных на аффинаж драгметаллов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "При этом за первые два месяца каждого квартала расходы включаются в отчетную себестоимость по плановым (квартальным) нормативам на единицу передаваемой на аффинаж продукции, а в последнем месяце они корректируются в соответствии с фактическими расходами."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "2.7. В статью \"Полуфабрикаты собственного производства\" при калькулировании себестоимости драгметаллов высокой чистоты, золотого порошка и др. включаются расходы на получение аффинированных драгметаллов (по цеховой себестоимости)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "2.8. На статью \"Вспомогательные материалы на технологические цели\" относятся затраты на материалы, которые способствуют протеканию технологических процессов. Расход вспомогательных материалов, как правило, относится по прямому назначению. Стоимость вспомогательных материалов определяется по сложившимся ценам на их приобретение с учетом транспортно - заготовительных и других расходов (раздел 3.3.1 общей части Инструкции)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "2.9. На статью \"Электроэнергия на технологические цели\" относятся затраты на израсходованную электроэнергию по сложившейся на предприятии стоимости. Расход электроэнергии списывается на производство по прямому назначению на основании извещений энергетических цехов, а по видам продукции распределяется по показаниям приборов или пропорционально установленным нормам на основании специальных расчетов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "В стоимость электроэнергии включается оплата за потребляемую электроэнергию по стоимости киловатт - часа, плата за присоединенную мощность или максимальную нагрузку и все расходы, связанные с трансформированием электроэнергии и передачей до места потребления (амортизация, ремонт, содержание персонала и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "2.10. В статьи \"Тепло на технологические цели\" и \"Вода на технологические цели\" включаются расходы, которые определяются исходя из количества потребленных ресурсов и фактической себестоимости их производства на предприятии."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "Расход ресурсов определяется так же, как и расход электроэнергии."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "2.11. По статье \"Оплата труда производственных рабочих\" отражаются расходы по оплате труда рабочих, выполняющих технологические операции. Состав фонда оплаты труда приведен в разделе 3.4 общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Затраты на оплату очередных и дополнительных отпусков, а также вознаграждений за выслугу лет и по итогам года отражаются в калькуляции в сметно - нормализованном порядке по готовому плану (резервы на оплату отпусков, выплату вознаграждений за выслугу лет и по итогам года)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Суммы, отчисляемые в резерв по фонду оплаты труда, погашаются фактически начисленными суммами за отпуск, вознаграждения за выслугу лет и по итогам года с отчислениями на социальные нужды."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "2.12. Отчисления на социальные нужды производятся по установленным законодательством нормам от расходов на оплату труда."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "В эту статью включаются отчисления на социальное страхование, в Пенсионный фонд, в Государственный фонд занятости и на обязательное медицинское страхование."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "2.13. В статью \"Расходы на содержание и эксплуатацию оборудования\" включаются:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "амортизация машин, оборудования и транспортных средств на полное восстановление, затраты на эксплуатацию оборудования и все виды ремонтов, внутризаводское перемещение грузов, износ малоценных и быстроизнашивающихся инструментов и приспособлений."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Номенклатура статей затрат на содержание и эксплуатацию оборудования приведена в Приложении 2, а порядок их расчета - в разделе 5.6 общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "Расходы по содержанию и эксплуатации оборудования относятся на себестоимость аффинажа драгметаллов по прямому назначению, а в случае невозможности прямого отнесения - распределяются пропорционально оплате труда производственных рабочих или другими способами."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "2.14. В статью \"Расходы на подготовку и освоение производства\" включаются затраты, связанные с освоением новых производств, цехов (пусковые расходы), проверка готовности их к вводу в эксплуатацию путем комплексного опробования оборудования и его наладки."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "На эту статью относятся повышенные затраты на производство новых видов продукции в период их освоения, а также расходы по подготовке и освоению выпуска продукции, не предназначенной для массового производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "В себестоимость продукции не включаются затраты на подготовку и освоение новых видов продукции массового производства. Они возмещаются за счет внебюджетных фондов финансирования НИОКР."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "2.15. Общепроизводственные и общехозяйственные расходы планируются и учитываются по номенклатуре статей, приведенных в Приложениях 3, 4."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "Общепроизводственные расходы относятся на отдельные виды продукции по прямому назначению, а в случае невозможности распределяются пропорционально оплате труда основных производственных рабочих или прямым расходам."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "Общепроизводственные расходы относятся на себестоимость товаров народного потребления в том же порядке, как и на продукцию основного производства."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "Общехозяйственные расходы относятся на все виды товарной продукции (работ, услуг) предприятия и распределяются между ними пропорционально их цеховой себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "2.16. По статье \"Прочие производственные расходы\" отражаются затраты, перечень которых приведен в Приложении 5 к общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "Прочие производственные расходы распределяются между отдельными видами продукции пропорционально производственной себестоимости произведенной продукции без прочих производственных расходов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "2.17. По статье \"Коммерческие расходы\" отражаются затраты, связанные со сбытом продукции. К ним относятся затраты на тару, упаковку и маркировку готовой продукции, транспортировку (спецсвязь), комиссионные сборы и прочие расходы (Приложение 6 к общей части Инструкции)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "2.18. Аналитический учет затрат на производство ведется в соответствии с \"Планом счетов бухгалтерского учета финансово - хозяйственной деятельности предприятий\", \"Инструкцией по применению плана счетов\" и учетной политикой предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "Учет организуется по переделам технологического процесса основного производства (приемная плавка и подготовка к аффинажу, аффинаж драгметаллов, производство порошков и др.), по вспомогательным и подсобным цехам (энергетическому, ремонтно - механическому, инструментальному, транспортному), которым определяются планы производства или функции его обслуживания, лимиты затрат или плановая себестоимость."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "2.19. На счет основного производства прямые затраты (материальные затраты, расходы на оплату труда), имеющие связь с конкретной продукцией, относятся непосредственно по видам продукции, накладные (косвенные) расходы (на обслуживание и управление производством, общепроизводственные расходы) - через собирательные счета."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "Распределение накладных расходов по видам продукции производится способами, указанными в п. п. 2.15, 2.16."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "На счете вспомогательных производств учитываются затраты каждого из структурных подразделений, обслуживающих основное производство. Они распределяются по видам продукции в соответствии с объемом оказанных услуг или другими установленными на предприятии методами."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "2.20. Учет драгоценных металлов в процессе получения, движения, хранения и расходования регламентируется утвержденной \"Инструкцией о порядке получения, расходования, учета и хранения драгоценных металлов и драгоценных камней на предприятиях, в учреждениях и организациях\"."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "Все операции по получению, расходованию, учету и хранению драгоценных металлов на предприятии осуществляются специальной службой по учету баланса драгметаллов и отражаются в формах учетно - отчетной документации, утвержденной в установленном порядке."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "2.21. Анализ и оценка выполнения плана по себестоимости продукции производится в соответствии с общей частью отраслевой \"Инструкции по планированию, учету и калькулированию себестоимости добычи и обработки драгоценных металлов и алмазов\" (раздел 7)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "При анализе выполнения плана по себестоимости продукции цехов основного производства надлежит руководствоваться следующим."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "При определении отчетной себестоимости в хозрасчетном цехе расходы по зависящим статьям затрат принимаются в размере фактических расходов, а по независящим - исходя из плановых данных. Стоимость фактически израсходованных материалов, топлива, а также полуфабрикатов других цехов определяется по плановым ценам, предусмотренным в калькуляциях."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Работы и услуги вспомогательных цехов включаются в затраты основных и вспомогательных цехов, пользующихся этими услугами, по фактической себестоимости, а при оценке результатов хозрасчетной деятельности - по плановым ценам."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "Приложение 11.1"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "КАЛЬКУЛЯЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "НА _______________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "ЗА _________ 19__ ГОД"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "Калькуляционная единица"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "I. Выполнение плана производства"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "Показатели | Шифр | За месяц |  |  | С начала года |  |  | По отчету за соответствующий период прошлого года\n |  | по плану | фактически | % выполнения | по плану | фактически | % выполнения | \n1. Выпуск продукции, кг |  |  |  |  |  |  |  | \n2. Выпуск продукция в оптовых ценах, тыс. руб. |  |  |  |  |  |  |  | \n3. Затраты на 1 рубль товарной продукции, коп. |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "II. Себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "Статьи расходов | Шифр | За отчетный месяц |  |  |  | С начала года |  |  |  | По отчету за прошлый период прошлого года | \n |  | на единицу |  | на весь выпуск |  | на единицу |  | на весь выпуск |  |  | \n |  | по плану | фактически | по плану | фактически | по плану | фактически | по плану | фактически | на весь выпуск | на единицу\nА | Б | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n01. Приемная плавка и подготовка к аффинажу |  |  |  |  |  |  |  |  |  |  | \n02. Полуфабрикаты собственного производства |  |  |  |  |  |  |  |  |  |  | \n03. Вспомогательные материалы на технологические цели |  |  |  |  |  |  |  |  |  |  | \n04. Электроэнергия на технологические цели |  |  |  |  |  |  |  |  |  |  | \n05. Тепло на технологические цели |  |  |  |  |  |  |  |  |  |  | \n06. Вода на технологические цели |  |  |  |  |  |  |  |  |  |  | \n07. Оплата труда производственных рабочих (включая обработку отходов производства) |  |  |  |  |  |  |  |  |  |  | \n08. Отчисления на социальные нужды |  |  |  |  |  |  |  |  |  |  | \n09. Расходы на содержание и эксплуатацию оборудования |  |  |  |  |  |  |  |  |  |  | \n10. Расходы на подготовку и освоение производства |  |  |  |  |  |  |  |  |  |  | \n11. Общепроизводственные расходы |  |  |  |  |  |  |  |  |  |  | \nЦеховая себестоимость |  |  |  |  |  |  |  |  |  |  | \n12. Общехозяйственные расходы |  |  |  |  |  |  |  |  |  |  | \n13. Прочие производственные расходы |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость |  |  |  |  |  |  |  |  |  |  | \nКоммерческие расходы |  |  |  |  |  |  |  |  |  |  | \nПолная себестоимость |  |  |  |  |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 11",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4056
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ИНСТРУКЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4058
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ АФФИНАЖА ДРАГОЦЕННЫХ МЕТАЛЛОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4059
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Общая часть",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4062
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "1.1. Планирование, учет и калькулирование себестоимости продукции на предприятиях по аффинажу драгоценных металлов ведутся в соответствии с общей частью отраслевой \"Инструкции по планированию, учету и калькулированию себестоимости продукции на предприятиях по добыче и обработке драгоценных металлов и алмазов\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4063
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "В настоящей Инструкции изложены особенности планирования, учета и калькулирования себестоимости аффинажа драгметаллов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4064
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "1.2. Предприятия по аффинажу драгметаллов имеют в своем составе цехи основного производства, где получаются драгметаллы различной степени чистоты, золотой порошок и другие виды продукции, содержащей драгметаллы, а также вспомогательные и подсобные цехи, продукция, работы и услуги которых предназначены для обеспечения нормальной деятельности цехов основного производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4065
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "1.3. Технологический процесс аффинажа драгметаллов включает следующие операции:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4066
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "приемная плавка исходного сырья;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4067
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "подготовка сырья к аффинажу;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4068
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "приготовление электролитов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4069
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "электролиз золота;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4070
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "электролиз серебра;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4071
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "плавка аффинированных золота и серебра и разливка в стандартные слитки или другие формы отливок;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4072
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "переработка полупродуктов электролиза и отходов (соров);",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4073
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "переработка цинковых осадков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4074
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "получение драгметаллов высокой чистоты;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4075
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "получение золотого порошка.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4076
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "1.4. Основным сырьем аффинажного производства служат серебро - золотые сплавы, золото амальгированное (шлих амальгамированный и амальгама рудная), золото самородное (шлих самородный), золото катодное на углеграфитовой основе, зачистки регенерации золотосодержащие, слитки золота, сплавленные на добычных предприятиях, осадки цинковые золотосодержащие (шламы), золото вторичное в сплавах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4077
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "1.5. Товарной продукцией аффинажного производства являются аффинированные золото и серебро различной степени чистоты, золотой порошок и другие виды продукции, содержащие драгоценные металлы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4078
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Особенности планирования, учета затрат на производство и калькулирования себестоимости продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4080
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "2.1. Особенностью производства по аффинажу (очистке) драгметаллов является неучастие в финансово - хозяйственной деятельности стоимости давальческого сырья.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4081
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "В себестоимость продукции стоимость сырья не включается, а включаются только собственные расходы, связанные с получением аффинированных драгметаллов и других видов продукции, содержащей драгоценные металлы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4082
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "2.2. В аффинажном производстве калькулируется себестоимость передела - аффинажа драгметаллов, производства золотого порошка и других видов продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4083
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Калькулирование себестоимости производится по видам продукции:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4084
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "золото аффинированное;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4085
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "серебро аффинированное;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4086
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "золото из цинковых осадков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4087
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "серебро из цинковых осадков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4088
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "золото высокой чистоты;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4089
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "золотой порошок и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4090
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "2.3. Калькуляционными единицами измерения являются:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4091
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "1 г золота;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4092
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "1 г серебра.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4093
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4. Плановые калькуляции себестоимости составляются на год с распределением по кварталам, а при необходимости - по месяцам. Фактические калькуляции составляются ежемесячно.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4094
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Периодичность составления калькуляций определяется в документе, отражающем учетную политику предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4095
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "2.5. Для составления плановых и отчетных калькуляций себестоимости рекомендуется следующая номенклатура статей расходов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4096
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "01. Приемная плавка и подготовка к аффинажу",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4097
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "02. Полуфабрикаты собственного производства <*>",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4098
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4100
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Статья 02 \"Полуфабрикаты собственного производства\" включается только в калькуляции себестоимости золота и серебра высокой чистоты, золотого порошка и других видов продукции, содержащей драгоценные металлы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4101
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "03. Вспомогательные материалы на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4103
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "04. Электроэнергия на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4104
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "05. Тепло на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4105
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "06. Вода на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4106
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "07. Оплата труда производственных рабочих",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4107
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "08. Отчисления на социальные нужды",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4108
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "09. Расходы на содержание и эксплуатацию оборудования",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4109
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Расходы на подготовку и освоение производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4110
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Общепроизводственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4111
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Цеховая себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4112
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "12. Общехозяйственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4113
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "13. Прочие производственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4114
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственная себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4115
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "14. Коммерческие расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4116
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Полная себестоимость.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4117
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "2.6. В комплексную статью \"Приемная плавка и подготовка к аффинажу\" включаются расходы по этому переделу. Они могут быть определены следующим образом: составляются плановые сметы затрат по переделу на квартал раздельно по золоту и серебру. Прямые расходы рассчитываются при этом исходя из норм и нормативов по каждому металлу, накладные расходы цеха распределяются между ними пропорционально расходам на оплату труда производственных рабочих (в зависимости от трудоемкости).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4118
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "В калькуляции себестоимости аффинажа драгметаллов расходы по этой статье включаются в абсолютных (сметных) суммах раздельно по золоту и серебру в соответствии с количеством переданных на аффинаж драгметаллов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4119
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "При этом за первые два месяца каждого квартала расходы включаются в отчетную себестоимость по плановым (квартальным) нормативам на единицу передаваемой на аффинаж продукции, а в последнем месяце они корректируются в соответствии с фактическими расходами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4120
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "2.7. В статью \"Полуфабрикаты собственного производства\" при калькулировании себестоимости драгметаллов высокой чистоты, золотого порошка и др. включаются расходы на получение аффинированных драгметаллов (по цеховой себестоимости).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4121
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "2.8. На статью \"Вспомогательные материалы на технологические цели\" относятся затраты на материалы, которые способствуют протеканию технологических процессов. Расход вспомогательных материалов, как правило, относится по прямому назначению. Стоимость вспомогательных материалов определяется по сложившимся ценам на их приобретение с учетом транспортно - заготовительных и других расходов (раздел 3.3.1 общей части Инструкции).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4122
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "2.9. На статью \"Электроэнергия на технологические цели\" относятся затраты на израсходованную электроэнергию по сложившейся на предприятии стоимости. Расход электроэнергии списывается на производство по прямому назначению на основании извещений энергетических цехов, а по видам продукции распределяется по показаниям приборов или пропорционально установленным нормам на основании специальных расчетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4123
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "В стоимость электроэнергии включается оплата за потребляемую электроэнергию по стоимости киловатт - часа, плата за присоединенную мощность или максимальную нагрузку и все расходы, связанные с трансформированием электроэнергии и передачей до места потребления (амортизация, ремонт, содержание персонала и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4124
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "2.10. В статьи \"Тепло на технологические цели\" и \"Вода на технологические цели\" включаются расходы, которые определяются исходя из количества потребленных ресурсов и фактической себестоимости их производства на предприятии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4125
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "Расход ресурсов определяется так же, как и расход электроэнергии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4126
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "2.11. По статье \"Оплата труда производственных рабочих\" отражаются расходы по оплате труда рабочих, выполняющих технологические операции. Состав фонда оплаты труда приведен в разделе 3.4 общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4127
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на оплату очередных и дополнительных отпусков, а также вознаграждений за выслугу лет и по итогам года отражаются в калькуляции в сметно - нормализованном порядке по готовому плану (резервы на оплату отпусков, выплату вознаграждений за выслугу лет и по итогам года).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4128
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "Суммы, отчисляемые в резерв по фонду оплаты труда, погашаются фактически начисленными суммами за отпуск, вознаграждения за выслугу лет и по итогам года с отчислениями на социальные нужды.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4129
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "2.12. Отчисления на социальные нужды производятся по установленным законодательством нормам от расходов на оплату труда.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4130
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "В эту статью включаются отчисления на социальное страхование, в Пенсионный фонд, в Государственный фонд занятости и на обязательное медицинское страхование.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4131
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "2.13. В статью \"Расходы на содержание и эксплуатацию оборудования\" включаются:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4132
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизация машин, оборудования и транспортных средств на полное восстановление, затраты на эксплуатацию оборудования и все виды ремонтов, внутризаводское перемещение грузов, износ малоценных и быстроизнашивающихся инструментов и приспособлений.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4133
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Номенклатура статей затрат на содержание и эксплуатацию оборудования приведена в Приложении 2, а порядок их расчета - в разделе 5.6 общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4134
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы по содержанию и эксплуатации оборудования относятся на себестоимость аффинажа драгметаллов по прямому назначению, а в случае невозможности прямого отнесения - распределяются пропорционально оплате труда производственных рабочих или другими способами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4135
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "2.14. В статью \"Расходы на подготовку и освоение производства\" включаются затраты, связанные с освоением новых производств, цехов (пусковые расходы), проверка готовности их к вводу в эксплуатацию путем комплексного опробования оборудования и его наладки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4136
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "На эту статью относятся повышенные затраты на производство новых видов продукции в период их освоения, а также расходы по подготовке и освоению выпуска продукции, не предназначенной для массового производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4137
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "В себестоимость продукции не включаются затраты на подготовку и освоение новых видов продукции массового производства. Они возмещаются за счет внебюджетных фондов финансирования НИОКР.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4138
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "2.15. Общепроизводственные и общехозяйственные расходы планируются и учитываются по номенклатуре статей, приведенных в Приложениях 3, 4.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4139
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "Общепроизводственные расходы относятся на отдельные виды продукции по прямому назначению, а в случае невозможности распределяются пропорционально оплате труда основных производственных рабочих или прямым расходам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4140
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "Общепроизводственные расходы относятся на себестоимость товаров народного потребления в том же порядке, как и на продукцию основного производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4141
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "Общехозяйственные расходы относятся на все виды товарной продукции (работ, услуг) предприятия и распределяются между ними пропорционально их цеховой себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4142
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "2.16. По статье \"Прочие производственные расходы\" отражаются затраты, перечень которых приведен в Приложении 5 к общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4143
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "Прочие производственные расходы распределяются между отдельными видами продукции пропорционально производственной себестоимости произведенной продукции без прочих производственных расходов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4144
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "2.17. По статье \"Коммерческие расходы\" отражаются затраты, связанные со сбытом продукции. К ним относятся затраты на тару, упаковку и маркировку готовой продукции, транспортировку (спецсвязь), комиссионные сборы и прочие расходы (Приложение 6 к общей части Инструкции).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4145
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "2.18. Аналитический учет затрат на производство ведется в соответствии с \"Планом счетов бухгалтерского учета финансово - хозяйственной деятельности предприятий\", \"Инструкцией по применению плана счетов\" и учетной политикой предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4146
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет организуется по переделам технологического процесса основного производства (приемная плавка и подготовка к аффинажу, аффинаж драгметаллов, производство порошков и др.), по вспомогательным и подсобным цехам (энергетическому, ремонтно - механическому, инструментальному, транспортному), которым определяются планы производства или функции его обслуживания, лимиты затрат или плановая себестоимость.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4147
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "2.19. На счет основного производства прямые затраты (материальные затраты, расходы на оплату труда), имеющие связь с конкретной продукцией, относятся непосредственно по видам продукции, накладные (косвенные) расходы (на обслуживание и управление производством, общепроизводственные расходы) - через собирательные счета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4148
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "Распределение накладных расходов по видам продукции производится способами, указанными в п. п. 2.15, 2.16.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4149
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "На счете вспомогательных производств учитываются затраты каждого из структурных подразделений, обслуживающих основное производство. Они распределяются по видам продукции в соответствии с объемом оказанных услуг или другими установленными на предприятии методами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4150
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "2.20. Учет драгоценных металлов в процессе получения, движения, хранения и расходования регламентируется утвержденной \"Инструкцией о порядке получения, расходования, учета и хранения драгоценных металлов и драгоценных камней на предприятиях, в учреждениях и организациях\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4151
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "Все операции по получению, расходованию, учету и хранению драгоценных металлов на предприятии осуществляются специальной службой по учету баланса драгметаллов и отражаются в формах учетно - отчетной документации, утвержденной в установленном порядке.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4152
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "2.21. Анализ и оценка выполнения плана по себестоимости продукции производится в соответствии с общей частью отраслевой \"Инструкции по планированию, учету и калькулированию себестоимости добычи и обработки драгоценных металлов и алмазов\" (раздел 7).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4153
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "При анализе выполнения плана по себестоимости продукции цехов основного производства надлежит руководствоваться следующим.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4154
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "При определении отчетной себестоимости в хозрасчетном цехе расходы по зависящим статьям затрат принимаются в размере фактических расходов, а по независящим - исходя из плановых данных. Стоимость фактически израсходованных материалов, топлива, а также полуфабрикатов других цехов определяется по плановым ценам, предусмотренным в калькуляциях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4155
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "Работы и услуги вспомогательных цехов включаются в затраты основных и вспомогательных цехов, пользующихся этими услугами, по фактической себестоимости, а при оценке результатов хозрасчетной деятельности - по плановым ценам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4156
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 11.1",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4158
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "КАЛЬКУЛЯЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4160
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "НА _______________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4161
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "ЗА _________ 19__ ГОД",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4162
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "Калькуляционная единица",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4165
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "I. Выполнение плана производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4167
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00101",
+      "order": 101
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Показатели",
+          "Шифр",
+          "За месяц",
+          "",
+          "",
+          "С начала года",
+          "",
+          "",
+          "По отчету за соответствующий период прошлого года"
+        ],
+        [
+          "",
+          "",
+          "по плану",
+          "фактически",
+          "% выполнения",
+          "по плану",
+          "фактически",
+          "% выполнения",
+          ""
+        ],
+        [
+          "1. Выпуск продукции, кг",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. Выпуск продукция в оптовых ценах, тыс. руб.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. Затраты на 1 рубль товарной продукции, коп.",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 9,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Показатели | Шифр | За месяц |  |  | С начала года |  |  | По отчету за соответствующий период прошлого года\n |  | по плану | фактически | % выполнения | по плану | фактически | % выполнения | \n1. Выпуск продукции, кг |  |  |  |  |  |  |  | \n2. Выпуск продукция в оптовых ценах, тыс. руб. |  |  |  |  |  |  |  | \n3. Затраты на 1 рубль товарной продукции, коп. |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4210
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "II. Себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4213
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00103",
+      "order": 103
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Статьи расходов",
+          "Шифр",
+          "За отчетный месяц",
+          "",
+          "",
+          "",
+          "С начала года",
+          "",
+          "",
+          "",
+          "По отчету за прошлый период прошлого года",
+          ""
+        ],
+        [
+          "",
+          "",
+          "на единицу",
+          "",
+          "на весь выпуск",
+          "",
+          "на единицу",
+          "",
+          "на весь выпуск",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически",
+          "на весь выпуск",
+          "на единицу"
+        ],
+        [
+          "А",
+          "Б",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "01. Приемная плавка и подготовка к аффинажу",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "02. Полуфабрикаты собственного производства",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "03. Вспомогательные материалы на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "04. Электроэнергия на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "05. Тепло на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "06. Вода на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "07. Оплата труда производственных рабочих (включая обработку отходов производства)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "08. Отчисления на социальные нужды",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "09. Расходы на содержание и эксплуатацию оборудования",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "10. Расходы на подготовку и освоение производства",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "11. Общепроизводственные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Цеховая себестоимость",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "12. Общехозяйственные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "13. Прочие производственные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Производственная себестоимость",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Коммерческие расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Полная себестоимость",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 12,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 8,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Статьи расходов | Шифр | За отчетный месяц |  |  |  | С начала года |  |  |  | По отчету за прошлый период прошлого года | \n |  | на единицу |  | на весь выпуск |  | на единицу |  | на весь выпуск |  |  | \n |  | по плану | фактически | по плану | фактически | по плану | фактически | по плану | фактически | на весь выпуск | на единицу\nА | Б | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n01. Приемная плавка и подготовка к аффинажу |  |  |  |  |  |  |  |  |  |  | \n02. Полуфабрикаты собственного производства |  |  |  |  |  |  |  |  |  |  | \n03. Вспомогательные материалы на технологические цели |  |  |  |  |  |  |  |  |  |  | \n04. Электроэнергия на технологические цели |  |  |  |  |  |  |  |  |  |  | \n05. Тепло на технологические цели |  |  |  |  |  |  |  |  |  |  | \n06. Вода на технологические цели |  |  |  |  |  |  |  |  |  |  | \n07. Оплата труда производственных рабочих (включая обработку отходов производства) |  |  |  |  |  |  |  |  |  |  | \n08. Отчисления на социальные нужды |  |  |  |  |  |  |  |  |  |  | \n09. Расходы на содержание и эксплуатацию оборудования |  |  |  |  |  |  |  |  |  |  | \n10. Расходы на подготовку и освоение производства |  |  |  |  |  |  |  |  |  |  | \n11. Общепроизводственные расходы |  |  |  |  |  |  |  |  |  |  | \nЦеховая себестоимость |  |  |  |  |  |  |  |  |  |  | \n12. Общехозяйственные расходы |  |  |  |  |  |  |  |  |  |  | \n13. Прочие производственные расходы |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость |  |  |  |  |  |  |  |  |  |  | \nКоммерческие расходы |  |  |  |  |  |  |  |  |  |  | \nПолная себестоимость |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4455
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012_b_00104",
+      "order": 104
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011",
+    "nextArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0013"
+  }
+}

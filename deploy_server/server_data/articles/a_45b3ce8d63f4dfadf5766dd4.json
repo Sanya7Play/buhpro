@@ -1,0 +1,413 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "documentTitle": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "number": "7",
+    "title": "Приложение № 6",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 6"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "\n(наименование предприятия, организации)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": " | Карточка N |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "учета расхода |  |  | автомобилем |  | Код топлива |  | \n |  | (наименование топлива) |  |  |  |  | \nМарка автомобиля |  | Государственный номер |  |  | Гаражный номер |  | \n |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "за |  | 200_ г.\n | (месяц) | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Число месяца | N путевого листа | Фамилия водителя | Табельный номер водителя | Пробег, км | Выполнено ткм. (ездок) | Остаток топлива при выезде, л | Получено, л | Возвращено, л | Остаток топлива при возврате, л | Расход |  | Результат работы | \n |  |  |  |  |  |  |  |  |  | по норме | фактически |  | \n |  |  |  |  |  |  |  |  |  |  |  | экономия | перерасход\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14\n |  |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Печатается с оборотом без титульной части."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Итого за месяц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "На обороте внизу печатается:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Составил |  |  | \n | (должность, фамилия и.о.) |  | (подпись)\nПроверил |  |  | \n | (должность, фамилия и.о.) |  | (подпись)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 987
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование предприятия, организации)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование предприятия, организации)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 992
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Карточка N",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Карточка N |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 998
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "учета расхода",
+          "",
+          "",
+          "автомобилем",
+          "",
+          "Код топлива",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(наименование топлива)",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Марка автомобиля",
+          "",
+          "Государственный номер",
+          "",
+          "",
+          "Гаражный номер",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "учета расхода |  |  | автомобилем |  | Код топлива |  | \n |  | (наименование топлива) |  |  |  |  | \nМарка автомобиля |  | Государственный номер |  |  | Гаражный номер |  | \n |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1032
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "за",
+          "",
+          "200_ г."
+        ],
+        [
+          "",
+          "(месяц)",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "за |  | 200_ г.\n | (месяц) | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1040
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Число месяца",
+          "N путевого листа",
+          "Фамилия водителя",
+          "Табельный номер водителя",
+          "Пробег, км",
+          "Выполнено ткм. (ездок)",
+          "Остаток топлива при выезде, л",
+          "Получено, л",
+          "Возвращено, л",
+          "Остаток топлива при возврате, л",
+          "Расход",
+          "",
+          "Результат работы",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "по норме",
+          "фактически",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "экономия",
+          "перерасход"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 14,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 12,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 12,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Число месяца | N путевого листа | Фамилия водителя | Табельный номер водителя | Пробег, км | Выполнено ткм. (ездок) | Остаток топлива при выезде, л | Получено, л | Возвращено, л | Остаток топлива при возврате, л | Расход |  | Результат работы | \n |  |  |  |  |  |  |  |  |  | по норме | фактически |  | \n |  |  |  |  |  |  |  |  |  |  |  | экономия | перерасход\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14\n |  |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1109
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Печатается с оборотом без титульной части.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1110
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого за месяц",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1111
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "На обороте внизу печатается:",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1113
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Составил",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(должность, фамилия и.о.)",
+          "",
+          "(подпись)"
+        ],
+        [
+          "Проверил",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(должность, фамилия и.о.)",
+          "",
+          "(подпись)"
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Составил |  |  | \n | (должность, фамилия и.о.) |  | (подпись)\nПроверил |  |  | \n | (должность, фамилия и.о.) |  | (подпись)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1130
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0008"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_133",
+    "title": "БМЦ Р-133/2021 «СПРАВЕДЛИВАЯ СТОИМОСТЬ…»",
+    "shortTitle": "СПРАВЕДЛИВАЯ СТОИМОСТЬ ПРЕДМЕТА ЛИЗИНГА",
+    "fullTitle": "Р-133-Справедливая стоимость предмета аренды",
+    "currentVersionId": "bmc_r_133_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_133_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_133_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

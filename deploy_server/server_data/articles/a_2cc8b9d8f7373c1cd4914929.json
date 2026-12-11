@@ -1,0 +1,96 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2",
+    "documentTitle": "МР «бухгалтерскому учету затрат и выхода продукции в растениеводс…»",
+    "number": "5",
+    "title": "II. Накапливание и группировка данных первичной информации",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "II. Накапливание и группировка данных первичной информации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "2.1. Накапливание данных в регистрах синтетического и аналитического учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "2.2. Распределение косвенных затрат между объектами учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "2.3. При определенных условиях распределение затрат между внутренними производственными (структурными) подразделениями и составлением внутренней отчетности (как правило, в условиях организации управленческого учета)."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "II. Накапливание и группировка данных первичной информации",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 964
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "2.1. Накапливание данных в регистрах синтетического и аналитического учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 966
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "2.2. Распределение косвенных затрат между объектами учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 967
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "2.3. При определенных условиях распределение затрат между внутренними производственными (структурными) подразделениями и составлением внутренней отчетности (как правило, в условиях организации управленческого учета).",
+      "style": "Normal",
+      "source": {
+        "sha256": "8f66c2a9dd05bb719345737d456c947fe8566ee37a350ae5a94af6d4527b419e",
+        "paragraph": 968
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0005_b_00004",
+      "order": 4
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0004",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__8f66c2_a_0006"
+  }
+}

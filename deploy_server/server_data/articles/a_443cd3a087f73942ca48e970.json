@@ -1,0 +1,230 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0479",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "385.3.",
+    "title": "Статья 385.3. Особенности исчисления налога в отношении железнодорожных путей общего пользования и сооружений, являющихся их неотъемлемой технологической частью (в ред. Федерального закона от 28.12.2016 N 464-ФЗ)",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "385.3."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 385.3. Особенности исчисления налога в отношении железнодорожных путей общего пользования и сооружений, являющихся их неотъемлемой технологической частью (в ред. Федерального закона от 28.12.2016 N 464-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1. В отношении железнодорожных путей общего пользования и сооружений, являющихся их неотъемлемой технологической частью, соответствующих требованиям, установленным Правительством Российской Федерации, впервые принятых на учет в качестве объектов основных средств начиная с 1 января 2017 года, сумма налога исчисляется с применением коэффициента , значение которого определяется в соответствии с пунктом 2 настоящей статьи."
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "[Иллюстрация из исходного документа]"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "2. В течение шести налоговых периодов начиная с 1-го числа налогового периода, в котором соответствующее имущество было впервые принято на учет в качестве объекта основных средств, коэффициент принимается равным:"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "[Иллюстрация из исходного документа]"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "0 - в течение первого налогового периода;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "0,1 - в течение второго налогового периода;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "0,2 - в течение третьего налогового периода;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "0,4 - в течение четвертого налогового периода;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "0,6 - в течение пятого налогового периода;"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "0,8 - в течение шестого налогового периода."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 385.3. Особенности исчисления налога в отношении железнодорожных путей общего пользования и сооружений, являющихся их неотъемлемой технологической частью (в ред. Федерального закона от 28.12.2016 N 464-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17750
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1. В отношении железнодорожных путей общего пользования и сооружений, являющихся их неотъемлемой технологической частью, соответствующих требованиям, установленным Правительством Российской Федерации, впервые принятых на учет в качестве объектов основных средств начиная с 1 января 2017 года, сумма налога исчисляется с применением коэффициента , значение которого определяется в соответствии с пунктом 2 настоящей статьи.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17751
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00002",
+      "order": 2
+    },
+    {
+      "type": "image",
+      "assetPath": "assets/images/reparsed/bde011bcff639d89f4bf18f99268884d5d4b40d50be76475bb360ebd0026939d.gif",
+      "src": "/api/client/files/assets/images/reparsed/bde011bcff639d89f4bf18f99268884d5d4b40d50be76475bb360ebd0026939d.gif",
+      "mimeType": "image/gif",
+      "width": 32,
+      "height": 21,
+      "alt": "Иллюстрация из исходного документа",
+      "caption": "",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17751
+      },
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "2. В течение шести налоговых периодов начиная с 1-го числа налогового периода, в котором соответствующее имущество было впервые принято на учет в качестве объекта основных средств, коэффициент принимается равным:",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17752
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00004",
+      "order": 4
+    },
+    {
+      "type": "image",
+      "assetPath": "assets/images/reparsed/bde011bcff639d89f4bf18f99268884d5d4b40d50be76475bb360ebd0026939d.gif",
+      "src": "/api/client/files/assets/images/reparsed/bde011bcff639d89f4bf18f99268884d5d4b40d50be76475bb360ebd0026939d.gif",
+      "mimeType": "image/gif",
+      "width": 32,
+      "height": 21,
+      "alt": "Иллюстрация из исходного документа",
+      "caption": "",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17752
+      },
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "0 - в течение первого налогового периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17753
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "0,1 - в течение второго налогового периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17754
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "0,2 - в течение третьего налогового периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17755
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "0,4 - в течение четвертого налогового периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17756
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "0,6 - в течение пятого налогового периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17757
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "0,8 - в течение шестого налогового периода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 17758
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0479_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0478",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0480"
+  }
+}

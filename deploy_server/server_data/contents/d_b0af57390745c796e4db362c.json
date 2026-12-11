@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_45",
+    "title": "БМЦ Р-45/2013 «КОМПЛЕКСНЫЕ ОСНОВНЫЕ…»",
+    "shortTitle": "КОМПЛЕКСНЫЕ ОСНОВНЫЕ СРЕДСТВА (ЛЭП,ВОЛС)",
+    "fullTitle": "Р-45-2013-ОК Связь Комплексные основные средства ЛЭП ВОЛС",
+    "currentVersionId": "bmc_r_45_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_45_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_45_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy",
+    "title": "Минфин «Особенности бухотчётности»",
+    "shortTitle": "Об особенностях формирования бухгалтерской (финансовой) отчетности некоммерческих организаций (пз-1/2015)",
+    "fullTitle": "ОБ ОСОБЕННОСТЯХ ФОРМИРОВАНИЯ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ НЕКОММЕРЧЕСКИХ ОРГАНИЗАЦИЙ (ПЗ-1/2015)",
+    "currentVersionId": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_v1"
+  },
+  "contents": [
+    {
+      "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Особенности формирования показателей бухгалтерского баланса",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Особенности формирования информации о доходах и расходах",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Особенности раскрытия информации о корректировках в связи с изменением учетной политики и исправлением ошибок",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "informaciya_minfina_osobennostyah_formirovaniya_buhgalterskoy_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Особенности формирования показателей отчета о целевом использовании средств",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+{
+  "article": {
+    "id": "minfin_order_2010_06_28_63n_a_0001",
+    "documentId": "minfin_order_2010_06_28_63n",
+    "documentTitle": "Приказ Минфин №63н",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_order_2010_06_28_63n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2010-06-28",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИСПРАВЛЕНИЕ ОШИБОК В БУХГАЛТЕРСКОМ УЧЕТЕ И ОТЧЕТНОСТИ\" (ПБУ 22/2010)"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "(в ред. Приказов Минфина РФ от 25.10.2010 N 132н, от 08.11.2010 N 144н, от 27.04.2012 N 55н, от 06.04.2015 N 57н, от 07.02.2020 N 19н)"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "В целях совершенствования нормативно-правового регулирования в сфере бухгалтерского учета и бухгалтерской отчетности и в соответствии с Положением о Министерстве финансов Российской Федерации, утвержденным Постановлением Правительства Российской Федерации от 30 июня 2004 г. N 329 (Собрание законодательства Российской Федерации, 2004, N 31, ст. 3258; N 49, ст. 4908; 2005, N 23, ст. 2270; N 52, ст. 5755; 2006, N 32, ст. 3569; N 47, ст. 4900; 2007, N 23, ст. 2801; N 45, ст. 5491; 2008, N 5, ст. 411; N 46, ст. 5337; 2009, N 3, ст. 378; N 6, ст. 738; N 8, ст. 973; N 11, ст. 1312; N 26, ст. 3212; N 31, ст. 3954; 2010, N 5, ст. 531; N 9, ст. 967; N 11, ст. 1224), приказываю:"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1. Утвердить прилагаемое Положение по бухгалтерскому учету \"Исправление ошибок в бухгалтерском учете и отчетности\" (ПБУ 22/2010)."
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "2. Установить, что настоящий Приказ вступает в силу с годовой бухгалтерской отчетностью за 2010 год."
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Заместитель"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Председателя Правительства"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Российской Федерации -"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Министр финансов"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "А.Л. КУДРИН"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "ПОЛОЖЕНИЕ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИСПРАВЛЕНИЕ ОШИБОК В БУХГАЛТЕРСКОМ УЧЕТЕ И ОТЧЕТНОСТИ\" (ПБУ 22/2010)"
+    },
+    {
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "(в ред. Приказов Минфина РФ от 25.10.2010 N 132н, от 08.11.2010 N 144н, от 27.04.2012 N 55н, от 06.04.2015 N 57н, от 07.02.2020 N 19н)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИСПРАВЛЕНИЕ ОШИБОК В БУХГАЛТЕРСКОМ УЧЕТЕ И ОТЧЕТНОСТИ\" (ПБУ 22/2010)",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Приказов Минфина РФ от 25.10.2010 N 132н, от 08.11.2010 N 144н, от 27.04.2012 N 55н, от 06.04.2015 N 57н, от 07.02.2020 N 19н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "В целях совершенствования нормативно-правового регулирования в сфере бухгалтерского учета и бухгалтерской отчетности и в соответствии с Положением о Министерстве финансов Российской Федерации, утвержденным Постановлением Правительства Российской Федерации от 30 июня 2004 г. N 329 (Собрание законодательства Российской Федерации, 2004, N 31, ст. 3258; N 49, ст. 4908; 2005, N 23, ст. 2270; N 52, ст. 5755; 2006, N 32, ст. 3569; N 47, ст. 4900; 2007, N 23, ст. 2801; N 45, ст. 5491; 2008, N 5, ст. 411; N 46, ст. 5337; 2009, N 3, ст. 378; N 6, ст. 738; N 8, ст. 973; N 11, ст. 1312; N 26, ст. 3212; N 31, ст. 3954; 2010, N 5, ст. 531; N 9, ст. 967; N 11, ст. 1224), приказываю:",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Утвердить прилагаемое Положение по бухгалтерскому учету \"Исправление ошибок в бухгалтерском учете и отчетности\" (ПБУ 22/2010).",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Установить, что настоящий Приказ вступает в силу с годовой бухгалтерской отчетностью за 2010 год.",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Заместитель",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Председателя Правительства",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации -",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 21
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Министр финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 22
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 23
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "А.Л. КУДРИН",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 24
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "ПОЛОЖЕНИЕ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИСПРАВЛЕНИЕ ОШИБОК В БУХГАЛТЕРСКОМ УЧЕТЕ И ОТЧЕТНОСТИ\" (ПБУ 22/2010)",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 32
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Приказов Минфина РФ от 25.10.2010 N 132н, от 08.11.2010 N 144н, от 27.04.2012 N 55н, от 06.04.2015 N 57н, от 07.02.2020 N 19н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "9b4df78ab6c3924f8f8c88625f480fadde63ee6edfc3fcd8b44cedf52aecbefc",
+        "paragraph": 33
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2010_06_28_63n_a_0001_b_00013",
+      "order": 13
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_order_2010_06_28_63n_a_0002"
+  }
+}

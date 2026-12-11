@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_40",
+    "title": "БМЦ Р-40/2013 «НАЧАЛО АМОРТИЗАЦИИ БЫВШИХ…»",
+    "shortTitle": "НАЧАЛО АМОРТИЗАЦИИ БЫВШИХ НЕМАТЕРИАЛЬНЫХ ПОИСКОВЫХ АКТИВОВ",
+    "fullTitle": "Р-40-2013-ОК Нефтегаз Амортизация активов переведенных из НПА",
+    "currentVersionId": "bmc_r_40_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_40_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_40_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "cbr_letter_2022_04_29_17_1_5237",
+    "title": "Письмо ЦБ №17-1-5237",
+    "shortTitle": "О бухгалтерском учете заблокированных активов",
+    "fullTitle": "О БУХГАЛТЕРСКОМ УЧЕТЕ ЗАБЛОКИРОВАННЫХ АКТИВОВ",
+    "currentVersionId": "cbr_letter_2022_04_29_17_1_5237_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_letter_2022_04_29_17_1_5237_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_letter_2022_04_29_17_1_5237_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

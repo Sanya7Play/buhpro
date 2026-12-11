@@ -1,0 +1,412 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "documentTitle": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "number": "2",
+    "title": "Приложение № 1",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "\n(наименование организации)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": " | Ведомость N |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Учета выдачи |  |  | Код вида выдачи |  | \n | (наименование и марка нефтепродукта) |  |  |  | \n |  |  | Код марки |  | \nза \"__\" ____________ 200_ г. |  |  |  |  | \n |  |  |  |  | \nМатериально ответственное лицо |  |  |  |  | \n |  | (фамилия, имя, отчество) |  |  | \n |  |  |  |  | \n |  |  | Табельный номер |  | \n |  |  |  |  | \n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Автомобиль |  | Номер путевого листа | Фамилия, имя, отчество водителя | Табельный номер водителя | Выдано |  | Серия талонов | Номера талонов | Расписка водителя в получении\nмодель | номер |  |  |  | цифрами | прописью |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "На каждую марку нефтепродукта ведется отдельная ведомость."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Печатается с оборотом без титульной части; на обороте внизу перед подписью печатается \"Всего по ведомости N ___ выдано"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "\n(наименование нефтепродукта или талонов и количество прописью)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Выдачу произвел |  |  | Проверил |  | \n | (подпись) |  |  | (подпись) | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 273
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование организации)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование организации)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 278
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Ведомость N",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Ведомость N |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 284
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Учета выдачи",
+          "",
+          "",
+          "Код вида выдачи",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(наименование и марка нефтепродукта)",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Код марки",
+          "",
+          ""
+        ],
+        [
+          "за \"__\" ____________ 200_ г.",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Материально ответственное лицо",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(фамилия, имя, отчество)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Табельный номер",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 3,
+          "column": 0,
+          "columnSpan": 6,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 6,
+          "column": 2,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Учета выдачи |  |  | Код вида выдачи |  | \n | (наименование и марка нефтепродукта) |  |  |  | \n |  |  | Код марки |  | \nза \"__\" ____________ 200_ г. |  |  |  |  | \n |  |  |  |  | \nМатериально ответственное лицо |  |  |  |  | \n |  | (фамилия, имя, отчество) |  |  | \n |  |  |  |  | \n |  |  | Табельный номер |  | \n |  |  |  |  | \n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 344
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Автомобиль",
+          "",
+          "Номер путевого листа",
+          "Фамилия, имя, отчество водителя",
+          "Табельный номер водителя",
+          "Выдано",
+          "",
+          "Серия талонов",
+          "Номера талонов",
+          "Расписка водителя в получении"
+        ],
+        [
+          "модель",
+          "номер",
+          "",
+          "",
+          "",
+          "цифрами",
+          "прописью",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Автомобиль |  | Номер путевого листа | Фамилия, имя, отчество водителя | Табельный номер водителя | Выдано |  | Серия талонов | Номера талонов | Расписка водителя в получении\nмодель | номер |  |  |  | цифрами | прописью |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 384
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "На каждую марку нефтепродукта ведется отдельная ведомость.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 385
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Печатается с оборотом без титульной части; на обороте внизу перед подписью печатается \"Всего по ведомости N ___ выдано",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 386
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование нефтепродукта или талонов и количество прописью)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование нефтепродукта или талонов и количество прописью)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 389
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00008",
+      "order": 8
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Выдачу произвел",
+          "",
+          "",
+          "Проверил",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(подпись)",
+          "",
+          "",
+          "(подпись)",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Выдачу произвел |  |  | Проверил |  | \n | (подпись) |  |  | (подпись) | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 403
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002_b_00009",
+      "order": 9
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0001",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003"
+  }
+}

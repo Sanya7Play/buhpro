@@ -1,0 +1,107 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b",
+    "title": "МР «Типовые методические рекомендации по планированию, учету и ка…»",
+    "shortTitle": "Типовые методические рекомендации по планированию, учету и калькулированию себестоимости",
+    "fullTitle": "Типовые методические рекомендации по планированию, учету и калькулированию себестоимости",
+    "currentVersionId": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Состав, классификация и группировка затрат, включаемых в себестоимость научно-технической продукции",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Группировка затрат по статьям",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Планирование себестоимости научно-технической продукции",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Учет затрат на создание научно-технической продукции",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 1",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 2",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 3",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 4",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_tipovye_metodicheskie_rekomendacii_po__ab612b_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 5",
+          "order": 11,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_42",
+    "title": "БМЦ Р-42/2013 «ИСПРАВЛЕНИЯ В ЭЛЕКТРОННЫХ…»",
+    "shortTitle": "ИСПРАВЛЕНИЯ В ЭЛЕКТРОННЫХ ДОКУМЕНТАХ",
+    "fullTitle": "Р-42-2013-КпР Исправления в электронных документах",
+    "currentVersionId": "bmc_r_42_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_42_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_42_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

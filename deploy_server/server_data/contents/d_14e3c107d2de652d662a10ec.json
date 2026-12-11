@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2022_09_27_02_07_0793188",
+    "title": "Письмо Минфин №02-07-0793188",
+    "shortTitle": "О порядке отражения в бухгалтерском учете безвозмездных неденежных поступлений и передач",
+    "fullTitle": "О ПОРЯДКЕ ОТРАЖЕНИЯ В БУХГАЛТЕРСКОМ УЧЕТЕ БЕЗВОЗМЕЗДНЫХ НЕДЕНЕЖНЫХ ПОСТУПЛЕНИЙ И ПЕРЕДАЧ",
+    "currentVersionId": "minfin_letter_2022_09_27_02_07_0793188_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2022_09_27_02_07_0793188_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2022_09_27_02_07_0793188_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2022_09_27_02_07_0793188_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

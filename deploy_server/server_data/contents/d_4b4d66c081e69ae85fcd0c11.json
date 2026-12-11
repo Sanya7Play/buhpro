@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_uchet_operaciy_sistemy_kaznacheyskih_p_83d833",
+    "title": "СГС «Учет операций системы казначейских платежей»",
+    "shortTitle": "Учет операций системы казначейских платежей",
+    "fullTitle": "Учет операций системы казначейских платежей",
+    "currentVersionId": "other_other_unknown_uchet_operaciy_sistemy_kaznacheyskih_p_83d833_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_uchet_operaciy_sistemy_kaznacheyskih_p_83d833_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_uchet_operaciy_sistemy_kaznacheyskih_p_83d833_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

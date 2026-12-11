@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "minfin_order_2016_12_31_258n",
+    "title": "Приказ Минфин №258н",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"аренда\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"АРЕНДА\"",
+    "currentVersionId": "minfin_order_2016_12_31_258n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2016_12_31_258n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Классификация объектов учета аренды",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Отражение объектов учета аренды в бухгалтерском учете пользователя (арендатора) имущества.",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Отражение объектов учета аренды в бухгалтерском учете правообладателя (арендодателя) имущества",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Особенности отражения объектов учета аренды по справедливой стоимости",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_258n_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Раскрытие информации в бухгалтерской (финансовой) отчетности",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

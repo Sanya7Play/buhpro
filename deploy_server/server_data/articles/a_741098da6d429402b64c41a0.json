@@ -1,0 +1,405 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "16",
+    "title": "Приложение № 6",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 6"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СМЕТА"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "расходов на содержание лесовозных дорог (тыс. руб.)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": " | Основные показатели и наименование статей расходов | Автомобильные дороги | Рельсовые дороги (УЖД) | Тракторные дороги | Всего на 200_ г.\n1 | 2 | 3 | 4 | 5 | 6\n | Количество дорог |  |  |  | \n | Протяженность, км |  |  |  | \n1. | Оплата труда вспомогательных рабочих |  |  |  | \n2. | Суммы единого социального налога вспомогательных рабочих |  |  |  | \n3. | Услуги вспомогательных производств |  |  |  | \n4. | Текущий, средний, капитальный ремонт |  |  |  | \n5. | Суммы начисленной амортизации <*> |  |  |  | \n6. | Прочие расходы |  |  |  | \n | Итого |  |  |  | \n | Расходы на 1 км, тыс. руб. |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Из общей суммы расходов отнесено на:"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "I квартал |  |  |  |  |  | \n | II квартал |  |  |  |  | \n | III квартал |  |  |  |  | \n | IV квартал |  |  |  |  | "
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "<*> Суммы начисленной амортизации только от стоимости дорог,"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "построенных ранее за счет капиталовложений и учитываемых в составе основных"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "средств."
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Начальник планового отдела __________________"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9508
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СМЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9510
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "расходов на содержание лесовозных дорог (тыс. руб.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9511
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9512
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Основные показатели и наименование статей расходов",
+          "Автомобильные дороги",
+          "Рельсовые дороги (УЖД)",
+          "Тракторные дороги",
+          "Всего на 200_ г."
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        [
+          "",
+          "Количество дорог",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Протяженность, км",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1.",
+          "Оплата труда вспомогательных рабочих",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2.",
+          "Суммы единого социального налога вспомогательных рабочих",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3.",
+          "Услуги вспомогательных производств",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4.",
+          "Текущий, средний, капитальный ремонт",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5.",
+          "Суммы начисленной амортизации <*>",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "6.",
+          "Прочие расходы",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Итого",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Расходы на 1 км, тыс. руб.",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | Основные показатели и наименование статей расходов | Автомобильные дороги | Рельсовые дороги (УЖД) | Тракторные дороги | Всего на 200_ г.\n1 | 2 | 3 | 4 | 5 | 6\n | Количество дорог |  |  |  | \n | Протяженность, км |  |  |  | \n1. | Оплата труда вспомогательных рабочих |  |  |  | \n2. | Суммы единого социального налога вспомогательных рабочих |  |  |  | \n3. | Услуги вспомогательных производств |  |  |  | \n4. | Текущий, средний, капитальный ремонт |  |  |  | \n5. | Суммы начисленной амортизации <*> |  |  |  | \n6. | Прочие расходы |  |  |  | \n | Итого |  |  |  | \n | Расходы на 1 км, тыс. руб. |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9655
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Из общей суммы расходов отнесено на:",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9659
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "I квартал",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "II квартал",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "III квартал",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "IV квартал",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 7,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 4,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "I квартал |  |  |  |  |  | \n | II квартал |  |  |  |  | \n | III квартал |  |  |  |  | \n | IV квартал |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9704
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9707
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Суммы начисленной амортизации только от стоимости дорог,",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9708
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "построенных ранее за счет капиталовложений и учитываемых в составе основных",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9709
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "средств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9710
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Начальник планового отдела __________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 9712
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0016_b_00012",
+      "order": 12
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0015",
+    "nextArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0017"
+  }
+}

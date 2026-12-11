@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "uproschennyy_buhuchet_obschie_principy",
+    "title": "Упрощённый бухучёт: общие принципы",
+    "shortTitle": "Общие принципы установления упрощенных способов ведения бухучета (одобрены…",
+    "fullTitle": "Общие принципы установления упрощенных способов ведения бухгалтерского учета (одобрены Экспертной",
+    "currentVersionId": "uproschennyy_buhuchet_obschie_principy_v1"
+  },
+  "contents": [
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "uproschennyy_buhuchet_obschie_principy_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

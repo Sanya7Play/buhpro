@@ -1,0 +1,186 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796",
+    "documentTitle": "МР «бухгалтерскому учету затрат и исчислению себестоимости продук…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Утверждаю"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Директор Департамента финансов"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "и бухгалтерского учета"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Минсельхоза России"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Е.В.ФАСТОВА"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "22 октября 2008 года"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "ПО БУХГАЛТЕРСКОМУ УЧЕТУ ЗАТРАТ И ИСЧИСЛЕНИЮ СЕБЕСТОИМОСТИ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "ПРОДУКЦИИ ОВЦЕВОДСТВА"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Утверждаю",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 3
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Директор Департамента финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 4
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "и бухгалтерского учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Минсельхоза России",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Е.В.ФАСТОВА",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "22 октября 2008 года",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО БУХГАЛТЕРСКОМУ УЧЕТУ ЗАТРАТ И ИСЧИСЛЕНИЮ СЕБЕСТОИМОСТИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРОДУКЦИИ ОВЦЕВОДСТВА",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001_b_00009",
+      "order": 9
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0002"
+  }
+}

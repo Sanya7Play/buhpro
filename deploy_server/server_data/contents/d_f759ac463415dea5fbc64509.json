@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_regulation_unknown_metodicheskie_rekomendacii_po_buhgalte_fdfe50",
+    "title": "Методические рекомендации по бухгалтерскому учету договоров, на которые распр…",
+    "shortTitle": "Методические рекомендации по бухгалтерскому учету договоров, на которые распространяется Положение",
+    "fullTitle": "Методические рекомендации по бухгалтерскому учету договоров, на которые распространяется Положение",
+    "currentVersionId": "other_regulation_unknown_metodicheskie_rekomendacii_po_buhgalte_fdfe50_v1"
+  },
+  "contents": [
+    {
+      "id": "other_regulation_unknown_metodicheskie_rekomendacii_po_buhgalte_fdfe50_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_regulation_unknown_metodicheskie_rekomendacii_po_buhgalte_fdfe50_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_regulation_unknown_metodicheskie_rekomendacii_po_buhgalte_fdfe50_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

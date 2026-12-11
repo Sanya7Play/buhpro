@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_55",
+    "title": "БМЦ Р-55/2014 «ВЫРУЧКА ПО «МНОГОКОМПОНЕНТНЫМ»",
+    "shortTitle": "ВЫРУЧКА ПО «МНОГОКОМПОНЕНТНЫМ",
+    "fullTitle": "Р-55 2014-ОК Связь Выручка по многокомпонентным договорам",
+    "currentVersionId": "bmc_r_55_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_55_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_55_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

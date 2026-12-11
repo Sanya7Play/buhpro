@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_181",
+    "title": "БМЦ Р-181 «Долевое строительство у застройщика»",
+    "shortTitle": "Долевое строительство у застройщика",
+    "fullTitle": "Р-181-Долевое строительство у застройщика",
+    "currentVersionId": "bmc_r_181_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_181_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_181_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

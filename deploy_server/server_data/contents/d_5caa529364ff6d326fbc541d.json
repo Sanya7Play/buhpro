@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_121",
+    "title": "БМЦ Р-121/2020 «ВЫЯВЛЕНИЕ НЕИСПОЛЬЗУЕМЫХ…»",
+    "shortTitle": "ВЫЯВЛЕНИЕ НЕИСПОЛЬЗУЕМЫХ НЕМАТЕРИАЛЬНЫХ АКТИВОВ",
+    "fullTitle": "Р-121-Выявление неиспользуемых НМА",
+    "currentVersionId": "bmc_r_121_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_121_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_121_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

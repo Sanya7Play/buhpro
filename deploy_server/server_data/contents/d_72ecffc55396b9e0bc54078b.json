@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_41_2022_08_15_is_uchet_41",
+    "title": "Минфин ИС-учет-41",
+    "shortTitle": "--------------------",
+    "fullTitle": "Информационное сообщение Минфина РФ от 15.08.2022 N ИС УЧЕТ-41 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_41_2022_08_15_is_uchet_41_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_41_2022_08_15_is_uchet_41_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_41_2022_08_15_is_uchet_41_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

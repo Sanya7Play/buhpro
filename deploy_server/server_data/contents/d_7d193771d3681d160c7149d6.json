@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_120",
+    "title": "БМЦ Р-120/2020 «АКТИВЫ, ВЫЯВЛЕННЫЕ В…»",
+    "shortTitle": "АКТИВЫ, ВЫЯВЛЕННЫЕ В РЕЗУЛЬТАТЕ ИНВЕНТАРИЗАЦИИ",
+    "fullTitle": "Р-120-Активы выявленные в результате инвентаризации",
+    "currentVersionId": "bmc_r_120_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_120_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_120_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

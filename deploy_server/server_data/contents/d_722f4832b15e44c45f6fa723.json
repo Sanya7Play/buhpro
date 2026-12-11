@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "cbr_letter_2014_12_22_215_t",
+    "title": "Письмо ЦБ №215-Т",
+    "shortTitle": "О методических рекомендациях \"о бухгалтерском учете договоров репо\"",
+    "fullTitle": "О МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЯХ \"О БУХГАЛТЕРСКОМ УЧЕТЕ ДОГОВОРОВ РЕПО\"",
+    "currentVersionId": "cbr_letter_2014_12_22_215_t_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_letter_2014_12_22_215_t_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_letter_2014_12_22_215_t_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_letter_2014_12_22_215_t_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

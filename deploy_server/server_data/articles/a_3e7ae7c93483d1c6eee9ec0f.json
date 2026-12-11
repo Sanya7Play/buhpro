@@ -1,0 +1,2022 @@
+{
+  "article": {
+    "id": "minfin_letter_0127_16_62_ab_a_0008",
+    "documentId": "minfin_letter_0127_16_62_ab",
+    "documentTitle": "Письмо Минфин №АБ",
+    "number": "8",
+    "title": "Приложение № 3",
+    "versionId": "minfin_letter_0127_16_62_ab_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "0127-16-62",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "│ N │Наименование статей│ Характеристика и содержание расходов │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "│п/п│ расходов │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "├───┴───────────────────┴────────────────────────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "│ А. ПО МЕХАНИЗИРОВАННЫМ РАБОТАМ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "├───┬───────────────────┬────────────────────────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│1. │Амортизация обору- │Амортизационные отчисления по действую- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│ │дования и транспор-│щим нормам производственного оборудова- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ │тных средств │ния, транспортных средств и ценного ин- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │ │струмента │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│2. │Эксплуатация обору-│Стоимость смазочных, обтирочных материа-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │дования (кроме рас-│лов, эмульсии для охлаждения и прочих │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ходов на текущий │вспомогательных материалов, необходимых │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│ │ремонт) │для ухода за оборудованием и содержанием│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│ │ │его в рабочем состоянии; основная и до- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│ │ │полнительная заработная плата вспомога- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│ │ │тельных рабочих, обслуживающих оборудо- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│ │ │вание (наладчиков, смазчиков, шорников, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ │ │электромонтеров, слесарей, ремонтных и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│ │ │других вспомогательных рабочих, обслужи-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│ │ │вающих производственное оборудование), │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│ │ │и отчисления на социальное страхование; │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│ │ │стоимость потребленных топлива, электро-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│ │ │энергии, воды, пара, сжатого воздуха и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ │ │других видов энергии на приведение в │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│ │ │движение станков, кранов, насосов, подъ-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "│ │ │емников, прессов и других производствен-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│ │ │ных механизмов, стоимость услуг вспомо- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│ │ │гательных производств, связанных с со- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "│ │ │держанием и эксплуатацией оборудования, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│ │ │и тому подобные расходы │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "│3. │Текущий ремонт обо-│Затраты на текущий ремонт производствен-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│ │рудования и транс- │ного оборудования, ценных инструментов и│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│ │портных средств │транспортных средств: стоимость запасных│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│ │ │частей и других материалов, расходуемых │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│ │ │при текущем ремонте производственного │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│ │ │оборудования, транспортных средств и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│ │ │ценных инструментов; заработная плата и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│ │ │отчисления на социальное страхование │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│ │ │ремонтных рабочих (слесарей, станочников│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│ │ │и других), занятых на работах по ремон- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ │ │ту; стоимость услуг ремонтных цехов и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│ │ │других вспомогательных производств по │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│ │ │текущему ремонту оборудования, транспор-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│ │ │тных средств, ценных инструментов и т.п.│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "│4. │Внутризаводское │Расходы на содержание и эксплуатацию │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "│ │перемещение грузов │собственных и привлеченных со стороны │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│ │ │транспортных средств (грузовых автома- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│ │ │шин, авто- и электрокар и пр.), занятых │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│ │ │перемещением сырья, материалов, инстру- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│ │ │ментов, деталей, заготовок и т.п. с │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "│ │ │базисного склада в цехи и доставкой го- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "│ │ │товой продукции на склады хранения; сто-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "│ │ │имость смазочных и обтирочных материа- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "│ │ │лов, горючего, запасных частей и других │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│ │ │материалов, израсходованных в связи с │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ │ │эксплуатацией указанных транспортных │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│ │ │средств; заработная плата рабочих │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "│ │ │(водителей авто- и электрокаров и т.п.),│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ │ │занятых перемещением грузов, подвозкой в│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│ │ │цех, выгрузкой материалов, инструментов │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│ │ │и деталей к рабочим местам и уборкой их │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│ │ │от станков и других рабочих мест и дос- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│ │ │тавкой готовой продукции на склады хра- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "│ │ │нения, а также отчисления на социальное │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "│ │ │страхование; стоимость транспортных ус- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "│ │ │луг вспомогательных цехов и хозяйств; │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "│ │ │стоимость транспортных услуг, оказанных │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "│ │ │сторонними организациями │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "│5. │Износ малоценных и │Сумма износа малоценных и быстроизнаши- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "│ │быстроизнашивающих-│вающихся инструментов и приспособлений, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "│ │ся инструментов и │стоимость их заточки и ремонта и др. │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│ │приспособлений │Стоимость малоценных и быстроизнашиваю- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "│ │ │щихся инструментов стоимостью до 2 руб- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "│ │ │лей за единицу при передаче их со склада│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "│ │ │в эксплуатацию │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "│6. │Прочие расходы │Другие расходы, не перечисленные в пре- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│ │ │дыдущих статьях, связанные с содержанием│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│ │ │и эксплуатацией оборудования │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "├───┴───────────────────┴────────────────────────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "│ Б. ПО НЕМЕХАНИЗИРОВАННЫМ (РУЧНЫМ) РАБОТАМ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "├───┬───────────────────┬────────────────────────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "│7. │Амортизация верста-│Амортизационные отчисления по действую- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│ │ков, стендов и │щим нормам │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "│ │т.п., а также цен- │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "│ │ного инструмента, │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│ │используемого при │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "│ │немеханизированных │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "│ │работах │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "│8. │Текущий ремонт вер-│Затраты на материалы, расходуемые при │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "│ │стаков, стендов и │текущем ремонте, а также заработная пла-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "│ │ценного инструмента│та с отчислениями на социальное страхо- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "│ │ │вание ремонтных рабочих, стоимость услуг│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "│ │ │ремонтных цехов и т.п. │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│9. │Износ малоценных и │Сумма износа слесарного, сборочного и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│ │быстроизнашивающих-│других инструментов и приспособлений, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│ │ся инструментов и │используемых при немеханизированных ра- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "│ │приспособлений │ботах │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "│10.│Прочие расходы │Другие расходы, связанные с содержанием │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "│ │ │немеханизированных рабочих мест │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "└───┴───────────────────┴────────────────────────────────────────┘"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "Приложение N 3"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "НОМЕНКЛАТУРА СТАТЕЙ ЦЕХОВЫХ РАСХОДОВ"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "│ N │Наименование статей│ Характеристика и содержание расходов │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2123
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "│п/п│ расходов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2124
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┴───────────────────┴────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2125
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "│ А. ПО МЕХАНИЗИРОВАННЫМ РАБОТАМ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2126
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┬───────────────────┬────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2127
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│1. │Амортизация обору- │Амортизационные отчисления по действую- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2128
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │дования и транспор-│щим нормам производственного оборудова- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2129
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │тных средств │ния, транспортных средств и ценного ин- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2130
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │струмента │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2131
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2132
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│2. │Эксплуатация обору-│Стоимость смазочных, обтирочных материа-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2133
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │дования (кроме рас-│лов, эмульсии для охлаждения и прочих │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2134
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ходов на текущий │вспомогательных материалов, необходимых │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2135
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ремонт) │для ухода за оборудованием и содержанием│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2136
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │его в рабочем состоянии; основная и до- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2137
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │полнительная заработная плата вспомога- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2138
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │тельных рабочих, обслуживающих оборудо- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2139
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │вание (наладчиков, смазчиков, шорников, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2140
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │электромонтеров, слесарей, ремонтных и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2141
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │других вспомогательных рабочих, обслужи-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2142
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │вающих производственное оборудование), │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2143
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и отчисления на социальное страхование; │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2144
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │стоимость потребленных топлива, электро-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2145
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │энергии, воды, пара, сжатого воздуха и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2146
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │других видов энергии на приведение в │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2147
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │движение станков, кранов, насосов, подъ-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2148
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │емников, прессов и других производствен-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2149
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ных механизмов, стоимость услуг вспомо- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2150
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │гательных производств, связанных с со- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2151
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │держанием и эксплуатацией оборудования, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2152
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и тому подобные расходы │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2153
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2154
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "│3. │Текущий ремонт обо-│Затраты на текущий ремонт производствен-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2155
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │рудования и транс- │ного оборудования, ценных инструментов и│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2156
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │портных средств │транспортных средств: стоимость запасных│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2157
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │частей и других материалов, расходуемых │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2158
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │при текущем ремонте производственного │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2159
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │оборудования, транспортных средств и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2160
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ценных инструментов; заработная плата и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2161
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │отчисления на социальное страхование │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2162
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ремонтных рабочих (слесарей, станочников│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2163
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и других), занятых на работах по ремон- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2164
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ту; стоимость услуг ремонтных цехов и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2165
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │других вспомогательных производств по │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2166
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │текущему ремонту оборудования, транспор-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2167
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │тных средств, ценных инструментов и т.п.│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2168
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2169
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "│4. │Внутризаводское │Расходы на содержание и эксплуатацию │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2170
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │перемещение грузов │собственных и привлеченных со стороны │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2171
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │транспортных средств (грузовых автома- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2172
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │шин, авто- и электрокар и пр.), занятых │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2173
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │перемещением сырья, материалов, инстру- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2174
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ментов, деталей, заготовок и т.п. с │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2175
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │базисного склада в цехи и доставкой го- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2176
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │товой продукции на склады хранения; сто-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2177
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │имость смазочных и обтирочных материа- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2178
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │лов, горючего, запасных частей и других │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2179
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │материалов, израсходованных в связи с │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2180
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │эксплуатацией указанных транспортных │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2181
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │средств; заработная плата рабочих │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2182
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │(водителей авто- и электрокаров и т.п.),│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2183
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │занятых перемещением грузов, подвозкой в│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2184
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │цех, выгрузкой материалов, инструментов │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2185
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и деталей к рабочим местам и уборкой их │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2186
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │от станков и других рабочих мест и дос- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2187
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │тавкой готовой продукции на склады хра- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2188
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │нения, а также отчисления на социальное │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2189
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │страхование; стоимость транспортных ус- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2190
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │луг вспомогательных цехов и хозяйств; │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2191
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │стоимость транспортных услуг, оказанных │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2192
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │сторонними организациями │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2193
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2194
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "│5. │Износ малоценных и │Сумма износа малоценных и быстроизнаши- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2195
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │быстроизнашивающих-│вающихся инструментов и приспособлений, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2196
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ся инструментов и │стоимость их заточки и ремонта и др. │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2197
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │приспособлений │Стоимость малоценных и быстроизнашиваю- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2198
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │щихся инструментов стоимостью до 2 руб- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2199
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │лей за единицу при передаче их со склада│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2200
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │в эксплуатацию │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2201
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2202
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "│6. │Прочие расходы │Другие расходы, не перечисленные в пре- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2203
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │дыдущих статьях, связанные с содержанием│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2204
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и эксплуатацией оборудования │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2205
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┴───────────────────┴────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2206
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Б. ПО НЕМЕХАНИЗИРОВАННЫМ (РУЧНЫМ) РАБОТАМ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2207
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┬───────────────────┬────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2208
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "│7. │Амортизация верста-│Амортизационные отчисления по действую- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2209
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ков, стендов и │щим нормам │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2210
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │т.п., а также цен- │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2211
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ного инструмента, │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2212
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │используемого при │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2213
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │немеханизированных │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2214
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │работах │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2215
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2216
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "│8. │Текущий ремонт вер-│Затраты на материалы, расходуемые при │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2217
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │стаков, стендов и │текущем ремонте, а также заработная пла-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2218
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ценного инструмента│та с отчислениями на социальное страхо- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2219
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │вание ремонтных рабочих, стоимость услуг│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2220
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ремонтных цехов и т.п. │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2221
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2222
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│9. │Износ малоценных и │Сумма износа слесарного, сборочного и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2223
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │быстроизнашивающих-│других инструментов и приспособлений, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2224
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ся инструментов и │используемых при немеханизированных ра- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2225
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │приспособлений │ботах │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2226
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2227
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "│10.│Прочие расходы │Другие расходы, связанные с содержанием │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2228
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │немеханизированных рабочих мест │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2229
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "└───┴───────────────────┴────────────────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2230
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение N 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2232
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА СТАТЕЙ ЦЕХОВЫХ РАСХОДОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2234
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2236
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0008_b_00111",
+      "order": 111
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_letter_0127_16_62_ab_a_0007",
+    "nextArticleId": "minfin_letter_0127_16_62_ab_a_0009"
+  }
+}

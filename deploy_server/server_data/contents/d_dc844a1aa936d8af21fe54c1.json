@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_49",
+    "title": "БМЦ Р-49/2014 «ЗАТРАТЫ НА ПРИЕМО-СДАТОЧНЫЕ…»",
+    "shortTitle": "ЗАТРАТЫ НА ПРИЕМО-СДАТОЧНЫЕ ИСПЫТАНИЯ",
+    "fullTitle": "Р-49-2014-ОК Маш Затраты на приемо сдаточные испытания",
+    "currentVersionId": "bmc_r_49_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_49_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_49_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

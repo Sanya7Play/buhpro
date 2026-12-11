@@ -1,0 +1,1374 @@
+{
+  "article": {
+    "id": "minfin_letter_0127_16_62_ab_a_0007",
+    "documentId": "minfin_letter_0127_16_62_ab",
+    "documentTitle": "Письмо Минфин №АБ",
+    "number": "7",
+    "title": "Приложение № 2",
+    "versionId": "minfin_letter_0127_16_62_ab_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "0127-16-62",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "│ N │Наименование статей│ Характеристика и содержание расходов │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "│п/п│ расходов │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "├───┼───────────────────┼────────────────────────────────────────┤"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "│1. │Проектирование и │Затраты на проектирование, конструирова-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "│ │конструирование но-│ние, разработку технологического процес-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│ │вого изделия, раз- │са изготовления и составление техничес- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│ │работка технологи- │кой документации на новое изделие, ос- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│ │ческого процесса │новная и дополнительная заработная плата│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │его изготовления │и отчисления на социальное страхование │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ │ │конструкторов, технологов, чертежников и│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ │ │др. работников, занятых на перечисленных│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │ │работах │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│2. │Проектирование ин- │Затраты на проектирование, конструирова-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│ │струментальной ос- │ние и разработку технологического про- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│ │настки и разработка│цесса изготовления инструментальной ос- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│ │технологического │настки (штампов, моделей, пресс-форм и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│ │процесса ее изго- │приспособлений целевого назначения), ос-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ │товления │новная и дополнительная заработная плата│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│ │ │и отчисления на социальное страхование │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│ │ │работников предприятия, занятых на пере-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│ │ │численных работах │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│3. │Разработка и оформ-│Основная и дополнительная заработная │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ │ление расходных │плата и отчисления на социальное страхо-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│ │нормативов │вание работников предприятия и другие │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "│ │ │затраты на разработку норм затрат труда │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│ │ │и заработной платы, расхода материалов, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│ │ │топлива, инструментов, на составление │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "│ │ │нормативных калькуляций себестоимости │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│ │ │изделий и др. │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "│4. │Корректировка тех- │Те же виды расходов, которые указаны в │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│ │нической документа-│статьях 1 - 3 │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│ │ции перед переходом│ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│ │на серийный (массо-│ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│ │вый) выпуск нового │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│ │изделия │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│5. │Испытание материа- │Затраты цехов и лабораторий на изучение,│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│ │лов, полуфабрика- │подбор, испытания образцов материалов, │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│ │тов, инструментов │полуфабрикатов, инструментов и приспо- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ │и приспособлений │соблений, используемых при производстве │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│ │для производства │нового изделия │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│ │новых изделий │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "│6. │Перепланировка, │Расходы на перепланировку цехов, пере- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "│ │перестановка и на- │становку и наладку оборудования (за иск-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "│ │ладка оборудования │лючением затрат капитального характера),│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│ │ │производимые в связи с организацией про-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│ │ │изводства нового изделия │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│7. │Изготовление нового│Затраты на изготовление опытного образца│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "│ │образца (партии) │(партии) изделий за вычетом выручки от │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "│ │изделий │его реализации │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "│8. │Разработка и освое-│Затраты на проектирование новой заводс- │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│ │ние новой заводской│кой технологии процессов производства и │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ │технологии процес- │составление технической документации на │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│ │сов производства │новый технологический процесс. │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "│ │ │Затраты, связанные с освоением новой за-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ │ │водской технологии процессов производст-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│ │ │ва │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│ │ │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│9. │Испытание на пред- │Затраты на испытания на предприятиях-из-│"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│ │приятиях-изготови- │готовителях и у потребителей опытной │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "│ │телях и у потреби- │партии продукции, полученной по новой │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "│ │телей опытной пар- │технологии │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "│ │тии продукции │ │"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "└───┴───────────────────┴────────────────────────────────────────┘"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "Приложение N 2"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "НОМЕНКЛАТУРА"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "СТАТЕЙ РАСХОДОВ НА СОДЕРЖАНИЕ И ЭКСПЛУАТАЦИЮ ОБОРУДОВАНИЯ"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "И ДРУГИХ РАБОЧИХ МЕСТ"
+    },
+    {
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "│ N │Наименование статей│ Характеристика и содержание расходов │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2045
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "│п/п│ расходов │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2046
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "├───┼───────────────────┼────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2047
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "│1. │Проектирование и │Затраты на проектирование, конструирова-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2048
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │конструирование но-│ние, разработку технологического процес-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2049
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │вого изделия, раз- │са изготовления и составление техничес- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2050
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │работка технологи- │кой документации на новое изделие, ос- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2051
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ческого процесса │новная и дополнительная заработная плата│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2052
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │его изготовления │и отчисления на социальное страхование │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2053
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │конструкторов, технологов, чертежников и│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2054
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │др. работников, занятых на перечисленных│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2055
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │работах │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2056
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2057
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│2. │Проектирование ин- │Затраты на проектирование, конструирова-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2058
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │струментальной ос- │ние и разработку технологического про- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2059
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │настки и разработка│цесса изготовления инструментальной ос- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2060
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │технологического │настки (штампов, моделей, пресс-форм и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2061
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │процесса ее изго- │приспособлений целевого назначения), ос-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2062
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │товления │новная и дополнительная заработная плата│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2063
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и отчисления на социальное страхование │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2064
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │работников предприятия, занятых на пере-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2065
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │численных работах │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2066
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2067
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│3. │Разработка и оформ-│Основная и дополнительная заработная │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2068
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ление расходных │плата и отчисления на социальное страхо-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2069
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │нормативов │вание работников предприятия и другие │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2070
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │затраты на разработку норм затрат труда │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2071
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │и заработной платы, расхода материалов, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2072
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │топлива, инструментов, на составление │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2073
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │нормативных калькуляций себестоимости │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2074
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │изделий и др. │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2075
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2076
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "│4. │Корректировка тех- │Те же виды расходов, которые указаны в │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2077
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │нической документа-│статьях 1 - 3 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2078
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ции перед переходом│ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2079
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │на серийный (массо-│ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2080
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │вый) выпуск нового │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2081
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │изделия │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2082
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2083
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│5. │Испытание материа- │Затраты цехов и лабораторий на изучение,│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2084
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │лов, полуфабрика- │подбор, испытания образцов материалов, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2085
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │тов, инструментов │полуфабрикатов, инструментов и приспо- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2086
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │и приспособлений │соблений, используемых при производстве │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2087
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │для производства │нового изделия │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2088
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │новых изделий │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2089
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2090
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "│6. │Перепланировка, │Расходы на перепланировку цехов, пере- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2091
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │перестановка и на- │становку и наладку оборудования (за иск-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2092
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ладка оборудования │лючением затрат капитального характера),│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2093
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │производимые в связи с организацией про-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2094
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │изводства нового изделия │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2095
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2096
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│7. │Изготовление нового│Затраты на изготовление опытного образца│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2097
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │образца (партии) │(партии) изделий за вычетом выручки от │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2098
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │изделий │его реализации │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2099
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2100
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "│8. │Разработка и освое-│Затраты на проектирование новой заводс- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2101
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ние новой заводской│кой технологии процессов производства и │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2102
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │технологии процес- │составление технической документации на │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2103
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │сов производства │новый технологический процесс. │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2104
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │Затраты, связанные с освоением новой за-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2105
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │водской технологии процессов производст-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2106
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ва │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2107
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2108
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│9. │Испытание на пред- │Затраты на испытания на предприятиях-из-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2109
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │приятиях-изготови- │готовителях и у потребителей опытной │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2110
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │телях и у потреби- │партии продукции, полученной по новой │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2111
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │телей опытной пар- │технологии │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2112
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │тии продукции │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2113
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "└───┴───────────────────┴────────────────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2114
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение N 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2116
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2118
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "СТАТЕЙ РАСХОДОВ НА СОДЕРЖАНИЕ И ЭКСПЛУАТАЦИЮ ОБОРУДОВАНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2119
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "И ДРУГИХ РАБОЧИХ МЕСТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2120
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───┬───────────────────┬────────────────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "9822158717ee213b37ac4c88c9ee5113c435424da16cc9c96b89f51dc7e7a13f",
+        "paragraph": 2122
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_0127_16_62_ab_a_0007_b_00075",
+      "order": 75
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_letter_0127_16_62_ab_a_0006",
+    "nextArticleId": "minfin_letter_0127_16_62_ab_a_0008"
+  }
+}

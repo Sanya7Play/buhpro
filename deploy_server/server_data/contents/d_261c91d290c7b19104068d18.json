@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_51_2024_07_25_is_uchet_51",
+    "title": "Минфин ИС-учет-51",
+    "shortTitle": "НЕБАНКОВСКИЕ КРЕДИТНЫЕ ОРГАНИЗАЦИИ ОСВОБОЖДЕНЫ ОТ ОБЯЗАННОСТИ СОСТАВЛЯТЬ ОТЧЕТНОСТЬ ПО МСФО",
+    "fullTitle": "Информационное сообщение Минфина РФ от 25.07.2024 N ИС УЧЕТ-51 Небанковские кредитные организации",
+    "currentVersionId": "minfin_is_uchet_51_2024_07_25_is_uchet_51_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_51_2024_07_25_is_uchet_51_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_51_2024_07_25_is_uchet_51_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

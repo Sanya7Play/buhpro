@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_2016_12_31_260n",
+    "title": "Приказ Минфин №260н",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"представление бухгалтерской (финансовой) отчетности\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"ПРЕДСТАВЛЕНИЕ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ\"",
+    "currentVersionId": "minfin_order_2016_12_31_260n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2016_12_31_260n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2016_12_31_260n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_260n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_260n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_260n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Общие требования к бухгалтерской (финансовой) отчетности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_260n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Состав и содержание показателей бухгалтерской (финансовой) отчетности, подлежащих публичному раскрытию",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2016_12_31_260n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Переходные положения настоящего Стандарта при его первом применении",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

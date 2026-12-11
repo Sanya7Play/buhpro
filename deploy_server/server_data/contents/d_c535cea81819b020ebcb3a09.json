@@ -1,0 +1,107 @@
+{
+  "document": {
+    "id": "cbr_regulation_2022_11_24_809_p",
+    "title": "План счетов (ЦБ №809-П)",
+    "shortTitle": "О плане счетов бухгалтерского учета для кредитных организаций и порядке его применения",
+    "fullTitle": "О ПЛАНЕ СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ КРЕДИТНЫХ ОРГАНИЗАЦИЙ И ПОРЯДКЕ ЕГО ПРИМЕНЕНИЯ",
+    "currentVersionId": "cbr_regulation_2022_11_24_809_p_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_regulation_2022_11_24_809_p_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 1",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 2",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 3",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 4",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 5",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 6",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 7",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 8",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2022_11_24_809_p_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 9",
+          "order": 11,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

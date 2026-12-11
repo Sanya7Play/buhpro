@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "minfin_order_2015_03_30_52n_a_0006",
+    "documentId": "minfin_order_2015_03_30_52n",
+    "documentTitle": "Приказ Минфин №52н",
+    "number": "6",
+    "title": "Приложение № 4",
+    "versionId": "minfin_order_2015_03_30_52n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2015-03-30",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2015_03_30_52n_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 4"
+    },
+    {
+      "id": "minfin_order_2015_03_30_52n_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к приказу Министерства финансов"
+    },
+    {
+      "id": "minfin_order_2015_03_30_52n_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Российской Федерации"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "bec3e200015cccb2f2f9cfaf0f1ec9a3c60f096e44a5e829f0524f1a83176192",
+        "paragraph": 28474
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2015_03_30_52n_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к приказу Министерства финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "bec3e200015cccb2f2f9cfaf0f1ec9a3c60f096e44a5e829f0524f1a83176192",
+        "paragraph": 28475
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2015_03_30_52n_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "bec3e200015cccb2f2f9cfaf0f1ec9a3c60f096e44a5e829f0524f1a83176192",
+        "paragraph": 28476
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2015_03_30_52n_a_0006_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2015_03_30_52n_a_0005",
+    "nextArticleId": "minfin_order_2015_03_30_52n_a_0007"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "minfin_order_2011_10_06_125n",
+    "title": "Приказ Минфин №125н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"учет затрат на освоение природных ресурсов\" (пбу 24/2011)",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ ЗАТРАТ НА ОСВОЕНИЕ ПРИРОДНЫХ РЕСУРСОВ\" (ПБУ 24/2011)",
+    "currentVersionId": "minfin_order_2011_10_06_125n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2011_10_06_125n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Признание поисковых затрат",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Оценка поисковых активов при признании",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Последующая оценка поисковых активов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Прекращение признания поисковых активов",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Раскрытие информации в бухгалтерской отчетности",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2011_10_06_125n_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

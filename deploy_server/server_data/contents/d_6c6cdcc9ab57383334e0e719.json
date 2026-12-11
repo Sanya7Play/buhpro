@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_letter_2022_10_25_34",
+    "title": "Письмо №34",
+    "shortTitle": "О бухгалтерском учете заблокированных активов депонентов",
+    "fullTitle": "О БУХГАЛТЕРСКОМ УЧЕТЕ ЗАБЛОКИРОВАННЫХ АКТИВОВ ДЕПОНЕНТОВ",
+    "currentVersionId": "other_letter_2022_10_25_34_v1"
+  },
+  "contents": [
+    {
+      "id": "other_letter_2022_10_25_34_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_letter_2022_10_25_34_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_letter_2022_10_25_34_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_68",
+    "title": "БМЦ Р-68/2016 «ДОПОЛНИТЕЛЬНЫЕ ФИНАНСОВЫЕ…»",
+    "shortTitle": "ДОПОЛНИТЕЛЬНЫЕ ФИНАНСОВЫЕ ВЛОЖЕНИЯ",
+    "fullTitle": "Р-68-2016 КпР Доп финансовые вложения",
+    "currentVersionId": "bmc_r_68_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_68_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_68_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

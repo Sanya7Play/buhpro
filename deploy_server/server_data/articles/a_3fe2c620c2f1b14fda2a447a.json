@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0384",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "344.",
+    "title": "Статья 344. Сроки уплаты налога (в ред. Федерального закона от 29.05.2002 N 57-ФЗ)",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "344."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0384_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 344. Сроки уплаты налога (в ред. Федерального закона от 29.05.2002 N 57-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0384_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Сумма налога, подлежащая уплате по итогу налогового периода, уплачивается не позднее 28-го числа месяца, следующего за истекшим налоговым периодом. (в ред. Федерального закона от 14.07.2022 N 263-ФЗ)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 344. Сроки уплаты налога (в ред. Федерального закона от 29.05.2002 N 57-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 16004
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0384_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма налога, подлежащая уплате по итогу налогового периода, уплачивается не позднее 28-го числа месяца, следующего за истекшим налоговым периодом. (в ред. Федерального закона от 14.07.2022 N 263-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 16005
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0384_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0383",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0385"
+  }
+}

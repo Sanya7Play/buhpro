@@ -1,0 +1,91 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796",
+    "title": "МР «бухгалтерскому учету затрат и исчислению себестоимости продук…»",
+    "shortTitle": "бухгалтерскому учету затрат и исчислению себестоимости продукции овцеводства",
+    "fullTitle": "бухгалтерскому учету затрат и исчислению себестоимости продукции овцеводства",
+    "currentVersionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Организация первичного учета в овцеводстве",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Организация аналитического и синтетического",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "I. Затраты на производство продукции овцеводства (дебет субсчета 20-2 \"Животноводство\", аналитического счета по овцеводству);",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "II. Выход продукции (кредит субсчета 20-2 \"Животноводство\").",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "IV. Калькулирование себестоимости продукции овцеводства",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "V. Управленческие аспекты учета затрат",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение",
+          "order": 9,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

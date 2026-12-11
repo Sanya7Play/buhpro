@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_56_2025_05_12_is_uchet_56",
+    "title": "Минфин ИС-учет-56",
+    "shortTitle": "Уточнена программа разработки федеральных стандартов бухгалтерского учета на 2022 - 2026 гг.",
+    "fullTitle": "Информационное сообщение Минфина РФ от 12.05.2025 N ИС УЧЕТ-56 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_56_2025_05_12_is_uchet_56_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_56_2025_05_12_is_uchet_56_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_56_2025_05_12_is_uchet_56_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

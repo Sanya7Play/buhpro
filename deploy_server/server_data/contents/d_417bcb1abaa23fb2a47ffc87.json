@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_letter_2014_01_23_02_06_072378",
+    "title": "Письмо Минфин №02-06-072378",
+    "shortTitle": "Об уточнении бухгалтерских записей по отражению",
+    "fullTitle": "Об уточнении бухгалтерских записей по отражению",
+    "currentVersionId": "minfin_letter_2014_01_23_02_06_072378_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2014_01_23_02_06_072378_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2014_01_23_02_06_072378_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

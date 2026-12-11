@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_4_2016_06_07_is_uchet_4",
+    "title": "Минфин ИС-учет-4",
+    "shortTitle": "регулирования бухгалтерского учета,",
+    "fullTitle": "Информационное сообщение Минфина РФ от 07.06.2016 N ИС УЧЕТ-4 Об утверждении программы разработки",
+    "currentVersionId": "minfin_is_uchet_4_2016_06_07_is_uchet_4_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_4_2016_06_07_is_uchet_4_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_4_2016_06_07_is_uchet_4_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

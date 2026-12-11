@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_55_2025_01_13_is_uchet_55",
+    "title": "Минфин ИС-учет-55",
+    "shortTitle": "Расширено содержание ГИРБО",
+    "fullTitle": "Информационное сообщение Минфина РФ от 13.01.2025 N ИС УЧЕТ-55 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_55_2025_01_13_is_uchet_55_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_55_2025_01_13_is_uchet_55_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_55_2025_01_13_is_uchet_55_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

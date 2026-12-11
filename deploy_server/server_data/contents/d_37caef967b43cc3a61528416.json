@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_41",
+    "title": "БМЦ Р-41/2013 «ИСПРАВЛЕНИЯ В ПЕРВИЧНЫХ…»",
+    "shortTitle": "ИСПРАВЛЕНИЯ В ПЕРВИЧНЫХ УЧЕТНЫХ ДОКУМЕНТАХ",
+    "fullTitle": "Р-41-2013-КпР Исправления в первичных учетных документах",
+    "currentVersionId": "bmc_r_41_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_41_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_41_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

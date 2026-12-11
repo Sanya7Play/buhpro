@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_49_2023_12_13_is_uchet_49",
+    "title": "Минфин ИС-учет-49",
+    "shortTitle": "Расширен круг организаций, которые вправе применять упрощенные способы ведения бухгалтерского учета",
+    "fullTitle": "Информационное сообщение Минфина РФ от 13.12.2023 N ИС УЧЕТ-49 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_49_2023_12_13_is_uchet_49_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_49_2023_12_13_is_uchet_49_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_49_2023_12_13_is_uchet_49_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

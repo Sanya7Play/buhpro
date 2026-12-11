@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "minfin_order_2003_05_20_44n_a_0001",
+    "documentId": "minfin_order_2003_05_20_44n",
+    "documentTitle": "Приказ Минфин №44н",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_order_2003_05_20_44n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2003-05-20",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2003_05_20_44n_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ УКАЗАНИЙ ПО ФОРМИРОВАНИЮ БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ ПРИ ОСУЩЕСТВЛЕНИИ РЕОРГАНИЗАЦИИ ОРГАНИЗАЦИЙ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ УКАЗАНИЙ ПО ФОРМИРОВАНИЮ БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ ПРИ ОСУЩЕСТВЛЕНИИ РЕОРГАНИЗАЦИИ ОРГАНИЗАЦИЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "7b7422bde082f7d111381586a14fdc76e21b2157a616ee4a98de75e34fd1d7e1",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2003_05_20_44n_a_0001_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_order_2003_05_20_44n_a_0002"
+  }
+}

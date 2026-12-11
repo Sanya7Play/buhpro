@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_76",
+    "title": "БМЦ Р-76/2016 «3D-МОДЕЛИ МЕСТОРОЖДЕНИЙ»",
+    "shortTitle": "3D-МОДЕЛИ МЕСТОРОЖДЕНИЙ",
+    "fullTitle": "Р-76-2016 ОК Нефтегаз 3D модели месторождений",
+    "currentVersionId": "bmc_r_76_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_76_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_76_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

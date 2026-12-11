@@ -1,0 +1,366 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "21",
+    "title": "Приложение № 6",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Сельскохозяйственная организация __________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Ведомость выполнения норм выработки"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "механизированных работ в растениеводстве"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "┌───────┬─────┬─────┬────┬─────┬──────────────┬─────┬─────┬───────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "│Произ- │Та- │Фами-│Дата│Номер│ Наименование │Мар- │Ин- │ Расчет дополнительной │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│водств.│бель-│лия, │ │доку-│культуры, вида│ка │вен- │ оплаты труда │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│подраз-│ный │имя, │ │мента│ и группы │трак-│тар- │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│деление│номер│от- │ │ │работ, единицы│тора │ный │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│ │ │чест-│ │ │ измерения │ │но- │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ │ │во │ │ ├──────────────┤ │мер ├─────┬────┬──────┬───────┬─────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ │ │ │ │ │код культуры, │ │ │план │факт│выпол-│процент│оцен-│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │ │ │ │ │вида и группы │ │ │(но- │ │нено │выпол- │ка за│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │ │ │ │работ, единицы│ │ │мера)│ │нормо-│нения │день │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│ │ │ │ │ │ измерения │ │ │ │ │смен │плана │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "├───────┼─────┼─────┼────┼─────┼──────────────┼─────┼─────┼─────┼────┼──────┼───────┼─────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 10 │ 11 │ 12 │ 13 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "└───────┴─────┴─────┴────┴─────┴──────────────┴─────┴─────┴─────┴────┴──────┴───────┴─────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Итого по производственному подразделению"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Приложение 6"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Сельскохозяйственная организация __________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1525
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Ведомость выполнения норм выработки",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1527
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "механизированных работ в растениеводстве",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1528
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───────┬─────┬─────┬────┬─────┬──────────────┬─────┬─────┬───────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1530
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "│Произ- │Та- │Фами-│Дата│Номер│ Наименование │Мар- │Ин- │ Расчет дополнительной │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1531
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│водств.│бель-│лия, │ │доку-│культуры, вида│ка │вен- │ оплаты труда │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1532
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│подраз-│ный │имя, │ │мента│ и группы │трак-│тар- │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1533
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│деление│номер│от- │ │ │работ, единицы│тора │ный │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1534
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │чест-│ │ │ измерения │ │но- │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1535
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │во │ │ ├──────────────┤ │мер ├─────┬────┬──────┬───────┬─────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1536
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │код культуры, │ │ │план │факт│выпол-│процент│оцен-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1537
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │вида и группы │ │ │(но- │ │нено │выпол- │ка за│",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1538
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │работ, единицы│ │ │мера)│ │нормо-│нения │день │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1539
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ измерения │ │ │ │ │смен │плана │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1540
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "├───────┼─────┼─────┼────┼─────┼──────────────┼─────┼─────┼─────┼────┼──────┼───────┼─────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1541
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 10 │ 11 │ 12 │ 13 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1542
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "└───────┴─────┴─────┴────┴─────┴──────────────┴─────┴─────┴─────┴────┴──────┴───────┴─────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1543
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по производственному подразделению",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1545
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1547
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021_b_00019",
+      "order": 19
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0020",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022"
+  }
+}

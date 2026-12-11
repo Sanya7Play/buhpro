@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_39_2022_06_23_is_uchet_39",
+    "title": "Минфин ИС-учет-39",
+    "shortTitle": "Уточнение сроков перехода к применению документов МСФО",
+    "fullTitle": "Информационное сообщение Минфина РФ от 23.06.2022 N ИС УЧЕТ-39 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_39_2022_06_23_is_uchet_39_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_39_2022_06_23_is_uchet_39_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_39_2022_06_23_is_uchet_39_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

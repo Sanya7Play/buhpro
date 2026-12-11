@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "bmc_r_31",
+    "title": "БМЦ Р-31/2013 «ПРОИЗВОДНЫЕ ФИНАНСОВЫЕ…»",
+    "shortTitle": "ПРОИЗВОДНЫЕ ФИНАНСОВЫЕ ИНСТРУМЕНТЫ",
+    "fullTitle": "Р-31-2013-КпР Производные финансовых инструментов",
+    "currentVersionId": "bmc_r_31_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_31_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_31_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_31_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "minfin_order_2010_06_28_63n",
+    "title": "Приказ Минфин №63н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"исправление ошибок в бухгалтерском учете и отчетности\" (пбу 22/2010)",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ИСПРАВЛЕНИЕ ОШИБОК В БУХГАЛТЕРСКОМ УЧЕТЕ И ОТЧЕТНОСТИ\" (ПБУ 22/2010)",
+    "currentVersionId": "minfin_order_2010_06_28_63n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2010_06_28_63n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2010_06_28_63n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_06_28_63n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_06_28_63n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Порядок исправления ошибок",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_06_28_63n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Раскрытие информации в бухгалтерской отчетности",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

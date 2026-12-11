@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_23_2020_02_26_is_uchet_23",
+    "title": "Минфин ИС-учет-23",
+    "shortTitle": "Уточнен перечень архивных документов бухгалтерского учета",
+    "fullTitle": "Информационное сообщение Минфина РФ от 26.02.2020 N ИС УЧЕТ-23 Об уточнении перечня архивных",
+    "currentVersionId": "minfin_is_uchet_23_2020_02_26_is_uchet_23_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_23_2020_02_26_is_uchet_23_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_23_2020_02_26_is_uchet_23_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

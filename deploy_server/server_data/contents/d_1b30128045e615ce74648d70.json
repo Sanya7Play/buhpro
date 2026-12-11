@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_letter_2022_11_17_02_07_07112263",
+    "title": "Письмо Минфин №02-07-07112263",
+    "shortTitle": "В дополнение к письму Министерства финансов",
+    "fullTitle": "В дополнение к письму Министерства финансов",
+    "currentVersionId": "minfin_letter_2022_11_17_02_07_07112263_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2022_11_17_02_07_07112263_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2022_11_17_02_07_07112263_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_37",
+    "title": "БМЦ Р-37/2013 «ОТДЕЛЬНЫЕ ОБЪЕКТЫ ПРАВ»",
+    "shortTitle": "ОТДЕЛЬНЫЕ ОБЪЕКТЫ ПРАВ",
+    "fullTitle": "Р-37-2013-ОК Cвязь Отдельные объекты прав",
+    "currentVersionId": "bmc_r_37_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_37_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_37_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

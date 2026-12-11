@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_v_ba6183",
+    "title": "V",
+    "shortTitle": "V",
+    "fullTitle": "V",
+    "currentVersionId": "other_other_unknown_v_ba6183_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_v_ba6183_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_v_ba6183_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "V. Санкционирование расходов хозяйствующего субъекта",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

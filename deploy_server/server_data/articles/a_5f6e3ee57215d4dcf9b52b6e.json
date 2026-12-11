@@ -1,0 +1,96 @@
+{
+  "article": {
+    "id": "minfin_order_2024_09_30_144n_a_0031",
+    "documentId": "minfin_order_2024_09_30_144n",
+    "documentTitle": "Приказ Минфин №144н",
+    "number": "14",
+    "title": "Приложение № 4",
+    "versionId": "minfin_order_2024_09_30_144n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2024-09-30",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 4"
+    },
+    {
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к разделу 2 Акта о результатах"
+    },
+    {
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "инвентаризации (ф. 0510463)"
+    },
+    {
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "2.4. Информация о выявленных отклонениях на счетах учета расчетов по поступлениям (дебиторская задолженность)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba40b6df1242bb1d4cfb4abf87781f496f145aa78ef11e233c8246def986a2f6",
+        "paragraph": 8182
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к разделу 2 Акта о результатах",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba40b6df1242bb1d4cfb4abf87781f496f145aa78ef11e233c8246def986a2f6",
+        "paragraph": 8183
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "инвентаризации (ф. 0510463)",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba40b6df1242bb1d4cfb4abf87781f496f145aa78ef11e233c8246def986a2f6",
+        "paragraph": 8184
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4. Информация о выявленных отклонениях на счетах учета расчетов по поступлениям (дебиторская задолженность)",
+      "style": "Normal",
+      "source": {
+        "sha256": "ba40b6df1242bb1d4cfb4abf87781f496f145aa78ef11e233c8246def986a2f6",
+        "paragraph": 8187
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2024_09_30_144n_a_0031_b_00004",
+      "order": 4
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2024_09_30_144n_a_0030",
+    "nextArticleId": "minfin_order_2024_09_30_144n_a_0032"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17",
+    "title": "МР «утверждении Методических указаний по…»",
+    "shortTitle": "Об утверждении методических указаний по определению величины накладных расходов в строительстве (мдс 81-4.99)",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ УКАЗАНИЙ ПО ОПРЕДЕЛЕНИЮ ВЕЛИЧИНЫ НАКЛАДНЫХ РАСХОДОВ В СТРОИТЕЛЬСТВЕ (МДС 81-4.99)",
+    "currentVersionId": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_v1"
+  },
+  "contents": [
+    {
+      "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 3",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 4",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 5",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 6",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "mr_utverzhdenii_metodicheskih_ukazaniy_po_1999_12_17_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 7",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

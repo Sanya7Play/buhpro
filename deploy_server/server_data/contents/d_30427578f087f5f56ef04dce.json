@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "17_dekabrya_2025_g_n_is_uchet_61",
+    "title": "Минфин ИС-учет-61",
+    "shortTitle": "Уточнен порядок исчисления отчетного года",
+    "fullTitle": "17 dekabrya 2025 g. N IS uchet-61",
+    "currentVersionId": "17_dekabrya_2025_g_n_is_uchet_61_v1"
+  },
+  "contents": [
+    {
+      "id": "17_dekabrya_2025_g_n_is_uchet_61_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "17_dekabrya_2025_g_n_is_uchet_61_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

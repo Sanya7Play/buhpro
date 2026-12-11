@@ -1,0 +1,2388 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd",
+    "documentTitle": "МР «Инструкция по планированию, учету и калькулированию себестоим…»",
+    "number": "11",
+    "title": "Приложение № 10",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 10"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ИНСТРУКЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ ОБОГАЩЕНИЯ РУД ДРАГМЕТАЛЛОВ И АЛМАЗОВ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1. Общая часть"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "1.1. Обогатительные фабрики на правах цехов входят в состав горно - обогатительных предприятий (корпораций, объединений, комбинатов, ассоциаций, рудников и т.д.), занимаются переработкой руды, поступившей из горных цехов этих предприятий или с других предприятий."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "1.2. Процесс переработки руды, осуществляемый на обогатительных фабриках, состоит в отделении полезных минералов от пустой породы с целью получения обогащенного продукта."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Основными операциями технологического процесса обогащения руды на обогатительных фабриках являются:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "на золотоизвлекательных - крупное, среднее, мелкое дробление и грохочение;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "тонкое измельчение;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "флотация, гравитация, магнитная сепарация;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "обезвоживание (сгущение, фильтрация, сушка);"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "растворение, осаждение, регенерация, электролитическое выделение золота;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "удаление хвостов и очистка промышленных стоков;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "обжиг золотосодержащих концентратов на обжиговых заводах;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "на алмазоизвлекательных - крупное дробление и бесшаровое измельчение;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "грохочение, обесшламливание и классификация;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "рентгено - люминесцентная сепарация;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "гравитационное обогащение и пенная сепарация, липкостная сепарация;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "электросепарация и магнитная сепарация;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "измельчение, флотация и магнетизирующий обжиг;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "разделение в тяжелых жидкостях, обработка в кислотах, растворение в кипящих щелочах;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "сортировка алмазов;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "удаление хвостов и очистка промышленных стоков."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "1.3. Продукцией обогатительных фабрик являются золотосодержащие концентраты, шлихи, цинковые и катодные осадки, огарки (на обжиговых заводах), алмазы, соответствующие установленным государственным стандартам или техническим условиям, принятые ОТК предприятия на основании химического анализа и сданные на склад готовой продукции. В выпуск готовой продукции за отчетный месяц включается продукт, принятый на склад до 24 часов последнего числа отчетного месяца."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Приемка готовой продукции оформляется актом, в котором по данным лабораторного анализа указывается процент влажности и сухая масса (концентрата, осадка, огарка), содержание и количество каждого металла (минерала)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "2. Особенности калькулирования себестоимости продукции"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "2.1. Учет затрат и калькулирование себестоимости продукции на обогатительных фабриках производится в соответствии с общей частью отраслевой \"Инструкции по планированию, учету и калькулированию себестоимости продукции на предприятиях по добыче и обработке драгметаллов\" с учетом особенностей производственного процесса."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "2.2. Калькуляционными единицами измерения считаются:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "на фабриках по обогащению золотосодержащих руд - 1 т переработанной руды, 1 г золота в готовом продукте;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "на обжиговых заводах - 1 т огарка, 1 г золота в огарке;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "на фабриках по обогащению алмазосодержащих руд - 1 т переработанной руды, 1 карат алмазов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Расходные коэффициенты и затраты по отдельным статьям рассчитываются в калькуляциях на 1 т перерабатываемой руды."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "2.3. Для составления плановых и отчетных калькуляций себестоимости устанавливается следующая номенклатура статей расходов:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "01. Руда (промпродукт)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "02. Транспортно - заготовительные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Итого:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "03. Вспомогательные материалы на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "04. Топливо на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "05. Энергия на технологические цели"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "06. Оплата труда производственных рабочих"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "07. Отчисления на социальные нужды"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "08. Расходы на подготовку и освоение производства"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "09. Расходы на содержание и эксплуатацию оборудования."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "В том числе:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "амортизация на полное восстановление"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "10. Общепроизводственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "Цеховая себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "11. Незавершенное производство:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "на начало месяца (+)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "на конец месяца (-)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "12. Попутная продукция (-)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "13. Общехозяйственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "14. Прочие производственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Производственная себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "15. Коммерческие расходы"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Полная себестоимость товарной продукции"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "в том числе все потери от брака."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "2.4. Содержание калькуляционных статей расходов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "2.4.1. По статье \"Руда\" (промпродукт) показывается стоимость руды, израсходованной на выработку готовой продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Транспортные расходы по доставке руды на фабрику от рудника или мест хранения, предусмотренных планом ведения горных работ, а также по доставке промпродукта показываются по статье \"Транспортно - заготовительные расходы\" и включаются в себестоимость руды или промпродукта."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "Списание стоимости руды на производство осуществляется на основании весовых данных ежесуточного журнала поступления руды из горного цеха, технического отчета, баланса металлов и ежесуточного (посменного) акта приемки руды, подписанных представителями фабрики, горного цеха и ОТК."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "В акте, помимо количества руды, которое показывается в физической массе со скидкой на влагу, должны приводиться данные анализа на влажность и содержание металлов в руде."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "На обогатительных фабриках списание сырья на производство осуществляется по фактической массе, указанной в актах, подписанных контролером ОТК (заведующим складом) и представителем фабрики. Помимо массы, в актах должны также указываться поставщик руды или промпродукта, данные химического анализа на влагу, содержание металлов и вредных примесей."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "2.4.2. По статье \"Вспомогательные материалы на технологические цели\" показывается стоимость израсходованных на производство реагентов (флотомасла, ксантата, соды кальцинированной, каустической, сернистого натрия, соснового масла и др.), а также износ сменного оборудования, начисленный по удельным нормам расхода (шаров, стержней, футеровки, фильтроткани, транспортерной ленты, приводных ремней, сетки для грохотов, материалов для обезвреживания стоков и т.п.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "2.4.3. По статье \"Топливо на технологические цели\" показывается стоимость израсходованного на сушку концентрата топлива (каменного угля, мазута и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "2.4.4. По статье \"Энергия на технологические цели\" показывается стоимость различных видов энергии, израсходованной на отдельные производственные процессы при переработке руды."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Отнесение стоимости услуг энергетических цехов производится на основании показателей измерительных приборов, подтвержденных подписями начальника фабрики и главного энергетика предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "2.4.5. В статью \"Оплата труда производственных рабочих\" включаются затраты по оплате труда рабочих, занятых на дроблении, измельчении, грохочении руды, классификации измельченного материала, обогащении, обезвоживании и сушке полученного концентрата, а также по содержанию хвостового хозяйства и очистке промышленных стоков. Состав фонда оплаты труда приведен в общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Оплата труда рабочих, занятых на ремонте и обслуживании оборудования, по этой статье не показывается, а учитывается в затратах на содержание и эксплуатацию оборудования."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "Затраты на оплату очередных и дополнительных отпусков, а также вознаграждений за выслугу лет и по итогам года отражаются в калькуляции в сметно - нормализованном порядке по годовому плану (резерв на оплату отпусков рабочим, резервы на выплату в конце года вознаграждений за выслугу лет и по итогам года)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "2.4.6. Расходы по статье \"Отчисления на социальные нужды\" (органам государственного социального страхования, в пенсионный фонд, в государственный фонд занятости, на обязательное медицинское страхование) отражаются по установленным законодательством нормам от расходов на оплату труда работающих, заработная плата которых включается в себестоимость продукции (работ, услуг)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "2.4.7. Затраты по статьям \"Расходы на подготовку и освоение производства\" и \"Расходы на содержание и эксплуатацию оборудования\" планируются и учитываются в порядке, установленном в общей части отраслевой Инструкции, и относятся на затраты производства по прямому назначению."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "2.4.8. По статье \"Общепроизводственные расходы\" показываются затраты общецехового характера обогатительной фабрики по обслуживанию производства и управлению в соответствии с перечнем и в порядке, приведенными в общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "При отнесении на эту статью амортизации необходимо иметь в виду, что амортизационные отчисления на полное восстановление основных средств хвостового хозяйства должны производиться исходя из объема (емкости) хвостохранилища с таким расчетом, чтобы после заполнения одного хвостохранилища и сооружения нового стоимость первого хвостохранилища была полностью амортизирована за период его эксплуатации (заполнения)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "2.4.9. Статья \"Незавершенное производство\" на обогатительных фабриках при калькулировании себестоимости, как правило, не учитывается, так как остатки его на всех стадиях производства являются незначительными и обычно остаются постоянными (неизменными на начало и конец месяца). В составе незавершенного производства учитывается лишь кондиционный концентрат, выпущенный в конце месяца. На фабриках но не принятый ОТК из-за отсутствия лабораторных анализов. Он оценивается по производственной себестоимости отчетного месяца с обособленным переделом дробления руды, где имеет место значительное изменение остатков дробленой руды в бункерах, в незавершенном производстве может учитываться изменение остатков этой руды. Такая руда оценивается по цене ее поступления на фабрику."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "В случаях, когда на обогатительной фабрике не обеспечен нормальный ритм производства и вследствие этого остатки концентрата в сгустителях на начало и конец месяца значительно изменяются, в незавершенном производстве надлежит учитывать эти остатки. Стоимость остатков должна определяться исходя из данных замера их в сгустителях коллективной флотации, в сгустителях обезвоживания и суммы плановых затрат на этих стадиях производства на 1 т соответствующего концентрата."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "2.4.10. По статье \"Попутная продукция\" показывается стоимость серебра в золотосодержащих продуктах и стоимость золота в продуктах обогащения серебряных и золото - сурьмяных руд. Попутная продукция оценивается по действующим ценам и исключается из затрат на производство основной продукции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "2.4.11. По статье \"Общехозяйственные расходы\" показываются затраты по управлению объединением (комбинатом и т.п.) и затраты общехозяйственного назначения в соответствии с перечнем, приведенным в общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "Общехозяйственные расходы распределяются между отдельными видами товарной продукции пропорционально цеховой себестоимости за минусом стоимости сырья, поступившего со стороны. К распределению принимается та часть расходов, которая остается после исключения из них расходов на работы, выполненные на сторону, для собственного капитального строительства и непромышленных хозяйств."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "2.4.12. По статье \"Прочие производственные расходы\" отражаются затраты, приведенные в приложении к общей части Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "2.4.13. По статье \"Коммерческие расходы\" показываются затраты, не относимые на себестоимость производства. Коммерческие расходы учитываются по установленной номенклатуре статей и относятся на товарную продукцию в порядке, установленном в общей части отраслевой Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "3. Учет сырья, готовой продукции, попутной продукции, брака, отходов производства и услуг вспомогательных цехов"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "3.1. На обогатительных фабриках горно - обогатительных предприятий сырьем считается руда из очистной добычи, попутно добытая руда на данном предприятии при проведении горно - подготовительных, геологоразведочных и горно - капитальных работ, руда, поступившая от других предприятий."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "Предназначенная для переработки на обогатительных фабриках руда учитывается на балансовом счете \"Сырье и материалы\" и списывается на производство по фактической себестоимости."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "3.2. Основанием для учета готовой продукции являются следующие документы: акт съема металла, анализы лаборатории, акт комплектации партии, а по алмазам - отчет цеха окончательной доводки алмазов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "Перерасчеты с аффинажными заводами отражаются в учете и отчетности в месяце получения расчетов от завода или банка независимо от того, в каком месяце добыт и реализован металл."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "При получении перерасчетов в период, когда добыча металла не производится, результаты их отражаются на добыче в последующие месяцы. Аналогично этому отражаются перерасчеты по алмазам."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "3.3. Попутная продукция на обогатительных фабриках не калькулируется, а приходуется за счет уменьшения затрат на основную продукцию по действующим ценам."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "3.4. Брак в производстве на обогатительных фабриках является исправимым. Браком считаются партии продукции, не принятые ОТК предприятия, как не соответствующие стандартам или техническим условиям. Забракованная продукция направляется на повторную переработку."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "Переработка забракованной продукции производится в общем производственном процессе, в связи с чем фактические затраты на его исправление не могут быть учтены. Ввиду этого, потери от брака определяются плановым расчетом исходя из суммы затрат на его исправление за вычетом установленных удержаний с виновника брака."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "3.5. Отходами производства обогатительных фабрик являются хвосты, которые направляются в отвал (хвостохранилище) и как безвозвратные отходы не оцениваются и бухгалтерией не учитываются. Учет их ведется только технической службой предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "В случаях, когда хвосты с целью дополнительного извлечения из них полезных компонентов подвергаются вторичному обогащению, стоимость их слагается из затрат на выемку из отвалов и транспортировку."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "Если хвосты обогащаются совместно с рудой, то все затраты на их переработку включаются в общую калькуляцию на обогащение руды. При раздельном процессе обогащения хвостов составляется отдельная калькуляция."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "3.6. Оценка услуг вспомогательных цехов и отнесение их на затраты производства осуществляются в порядке, установленном в общей части отраслевой Инструкции."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Приложение 10.1"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "КАЛЬКУЛЯЦИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "НА ПЕРЕРАБОТКУ РУДЫ НА ОБОГАТИТЕЛЬНОЙ ФАБРИКЕ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "I. Выполнение плана производства"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "Показатели | Шифр | За месяц |  |  | С начала года |  |  | По отчету за соответствующий период прошлого года\n |  | по плану | фактически | % выполнения | по плану | фактически | % выполнения | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n1.Переработано руды, т | 01 |  |  |  |  |  |  | \n2. Количество металла в переработанной руде, кг | 02 |  |  |  |  |  |  | \n3. Содержание металла в переработанной руде, г/т | 03 |  |  |  |  |  |  | \n4. Извлечение металла из руды, % | 04 |  |  |  |  |  |  | \n5. Количество извлеченного металла, кг | 05 |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "II. Себестоимость"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "Статьи затрат | Шифр | За отчетный месяц |  |  |  | С начала года |  |  |  | По отчету за соответствующий период прошлого года | \n |  | на единицу |  | на весь выпуск |  | на единицу |  | на весь выпуск |  |  | \n |  | по плану | фактически | по плану | фактически | по плану | фактически | по плану | фактически | по плану | фактически\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12\n01. Руда |  |  |  |  |  |  |  |  |  |  | \n02. Транспортно - заготовительные расходы |  |  |  |  |  |  |  |  |  |  | \nИтого |  |  |  |  |  |  |  |  |  |  | \n03. Вспомогательные материалы на технологические цели |  |  |  |  |  |  |  |  |  |  | \n04. Топливо на технологические цели |  |  |  |  |  |  |  |  |  |  | \n05. Энергия на технологические цели |  |  |  |  |  |  |  |  |  |  | \n06. Оплата труда производственных рабочих |  |  |  |  |  |  |  |  |  |  | \n07. Отчисления на социальные нужды |  |  |  |  |  |  |  |  |  |  | \n08. Расходы на подготовку и освоение производства |  |  |  |  |  |  |  |  |  |  | \n09. Расходы на содержание и эксплуатацию оборудования |  |  |  |  |  |  |  |  |  |  | \n10.Общепроизводственные расходы |  |  |  |  |  |  |  |  |  |  | \nЦеховая себестоимость |  |  |  |  |  |  |  |  |  |  | \n11. Незавершенное производство |  |  |  |  |  |  |  |  |  |  | \nна начало месяца (+) |  |  |  |  |  |  |  |  |  |  | \nна конец месяца (-) |  |  |  |  |  |  |  |  |  |  | \n12. Попутная продукция (-) |  |  |  |  |  |  |  |  |  |  | \n13. Общехозяйственные расходы |  |  |  |  |  |  |  |  |  |  | \n14. Прочие производственные расходы |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость |  |  |  |  |  |  |  |  |  |  | \n15. Коммерческие расходы |  |  |  |  |  |  |  |  |  |  | \nПолная себестоимость товарной продукции |  |  |  |  |  |  |  |  |  |  | \nВ том числе все потери от брака |  |  |  |  |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 10",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3571
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ИНСТРУКЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3573
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ ОБОГАЩЕНИЯ РУД ДРАГМЕТАЛЛОВ И АЛМАЗОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3574
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Общая часть",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3577
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "1.1. Обогатительные фабрики на правах цехов входят в состав горно - обогатительных предприятий (корпораций, объединений, комбинатов, ассоциаций, рудников и т.д.), занимаются переработкой руды, поступившей из горных цехов этих предприятий или с других предприятий.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3578
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "1.2. Процесс переработки руды, осуществляемый на обогатительных фабриках, состоит в отделении полезных минералов от пустой породы с целью получения обогащенного продукта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3579
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Основными операциями технологического процесса обогащения руды на обогатительных фабриках являются:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3580
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "на золотоизвлекательных - крупное, среднее, мелкое дробление и грохочение;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3581
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "тонкое измельчение;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3582
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "флотация, гравитация, магнитная сепарация;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3583
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "обезвоживание (сгущение, фильтрация, сушка);",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3584
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "растворение, осаждение, регенерация, электролитическое выделение золота;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3585
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "удаление хвостов и очистка промышленных стоков;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3586
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "обжиг золотосодержащих концентратов на обжиговых заводах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3587
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "на алмазоизвлекательных - крупное дробление и бесшаровое измельчение;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3588
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "грохочение, обесшламливание и классификация;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3589
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "рентгено - люминесцентная сепарация;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3590
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "гравитационное обогащение и пенная сепарация, липкостная сепарация;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3591
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "электросепарация и магнитная сепарация;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3592
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "измельчение, флотация и магнетизирующий обжиг;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3593
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "разделение в тяжелых жидкостях, обработка в кислотах, растворение в кипящих щелочах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3594
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "сортировка алмазов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "удаление хвостов и очистка промышленных стоков.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3596
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "1.3. Продукцией обогатительных фабрик являются золотосодержащие концентраты, шлихи, цинковые и катодные осадки, огарки (на обжиговых заводах), алмазы, соответствующие установленным государственным стандартам или техническим условиям, принятые ОТК предприятия на основании химического анализа и сданные на склад готовой продукции. В выпуск готовой продукции за отчетный месяц включается продукт, принятый на склад до 24 часов последнего числа отчетного месяца.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Приемка готовой продукции оформляется актом, в котором по данным лабораторного анализа указывается процент влажности и сухая масса (концентрата, осадка, огарка), содержание и количество каждого металла (минерала).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3598
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Особенности калькулирования себестоимости продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3600
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "2.1. Учет затрат и калькулирование себестоимости продукции на обогатительных фабриках производится в соответствии с общей частью отраслевой \"Инструкции по планированию, учету и калькулированию себестоимости продукции на предприятиях по добыче и обработке драгметаллов\" с учетом особенностей производственного процесса.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3601
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "2.2. Калькуляционными единицами измерения считаются:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3602
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "на фабриках по обогащению золотосодержащих руд - 1 т переработанной руды, 1 г золота в готовом продукте;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3603
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "на обжиговых заводах - 1 т огарка, 1 г золота в огарке;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3604
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "на фабриках по обогащению алмазосодержащих руд - 1 т переработанной руды, 1 карат алмазов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3605
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходные коэффициенты и затраты по отдельным статьям рассчитываются в калькуляциях на 1 т перерабатываемой руды.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3606
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "2.3. Для составления плановых и отчетных калькуляций себестоимости устанавливается следующая номенклатура статей расходов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3607
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "01. Руда (промпродукт)",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3608
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "02. Транспортно - заготовительные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3609
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3610
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "03. Вспомогательные материалы на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "04. Топливо на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3612
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "05. Энергия на технологические цели",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3613
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "06. Оплата труда производственных рабочих",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3614
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "07. Отчисления на социальные нужды",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3615
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "08. Расходы на подготовку и освоение производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3616
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "09. Расходы на содержание и эксплуатацию оборудования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3617
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "В том числе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3618
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "амортизация на полное восстановление",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3619
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Общепроизводственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3620
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "Цеховая себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3621
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Незавершенное производство:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3622
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "на начало месяца (+)",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3623
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "на конец месяца (-)",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3624
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "12. Попутная продукция (-)",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3625
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "13. Общехозяйственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3626
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "14. Прочие производственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3627
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственная себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3628
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "15. Коммерческие расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3629
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Полная себестоимость товарной продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3630
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "в том числе все потери от брака.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3631
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4. Содержание калькуляционных статей расходов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3632
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.1. По статье \"Руда\" (промпродукт) показывается стоимость руды, израсходованной на выработку готовой продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3633
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Транспортные расходы по доставке руды на фабрику от рудника или мест хранения, предусмотренных планом ведения горных работ, а также по доставке промпродукта показываются по статье \"Транспортно - заготовительные расходы\" и включаются в себестоимость руды или промпродукта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3634
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "Списание стоимости руды на производство осуществляется на основании весовых данных ежесуточного журнала поступления руды из горного цеха, технического отчета, баланса металлов и ежесуточного (посменного) акта приемки руды, подписанных представителями фабрики, горного цеха и ОТК.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3635
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "В акте, помимо количества руды, которое показывается в физической массе со скидкой на влагу, должны приводиться данные анализа на влажность и содержание металлов в руде.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3636
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "На обогатительных фабриках списание сырья на производство осуществляется по фактической массе, указанной в актах, подписанных контролером ОТК (заведующим складом) и представителем фабрики. Помимо массы, в актах должны также указываться поставщик руды или промпродукта, данные химического анализа на влагу, содержание металлов и вредных примесей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3637
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.2. По статье \"Вспомогательные материалы на технологические цели\" показывается стоимость израсходованных на производство реагентов (флотомасла, ксантата, соды кальцинированной, каустической, сернистого натрия, соснового масла и др.), а также износ сменного оборудования, начисленный по удельным нормам расхода (шаров, стержней, футеровки, фильтроткани, транспортерной ленты, приводных ремней, сетки для грохотов, материалов для обезвреживания стоков и т.п.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3638
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.3. По статье \"Топливо на технологические цели\" показывается стоимость израсходованного на сушку концентрата топлива (каменного угля, мазута и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3639
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.4. По статье \"Энергия на технологические цели\" показывается стоимость различных видов энергии, израсходованной на отдельные производственные процессы при переработке руды.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3640
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Отнесение стоимости услуг энергетических цехов производится на основании показателей измерительных приборов, подтвержденных подписями начальника фабрики и главного энергетика предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3641
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.5. В статью \"Оплата труда производственных рабочих\" включаются затраты по оплате труда рабочих, занятых на дроблении, измельчении, грохочении руды, классификации измельченного материала, обогащении, обезвоживании и сушке полученного концентрата, а также по содержанию хвостового хозяйства и очистке промышленных стоков. Состав фонда оплаты труда приведен в общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3642
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Оплата труда рабочих, занятых на ремонте и обслуживании оборудования, по этой статье не показывается, а учитывается в затратах на содержание и эксплуатацию оборудования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3643
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на оплату очередных и дополнительных отпусков, а также вознаграждений за выслугу лет и по итогам года отражаются в калькуляции в сметно - нормализованном порядке по годовому плану (резерв на оплату отпусков рабочим, резервы на выплату в конце года вознаграждений за выслугу лет и по итогам года).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3644
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.6. Расходы по статье \"Отчисления на социальные нужды\" (органам государственного социального страхования, в пенсионный фонд, в государственный фонд занятости, на обязательное медицинское страхование) отражаются по установленным законодательством нормам от расходов на оплату труда работающих, заработная плата которых включается в себестоимость продукции (работ, услуг).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3645
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.7. Затраты по статьям \"Расходы на подготовку и освоение производства\" и \"Расходы на содержание и эксплуатацию оборудования\" планируются и учитываются в порядке, установленном в общей части отраслевой Инструкции, и относятся на затраты производства по прямому назначению.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3646
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.8. По статье \"Общепроизводственные расходы\" показываются затраты общецехового характера обогатительной фабрики по обслуживанию производства и управлению в соответствии с перечнем и в порядке, приведенными в общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3647
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "При отнесении на эту статью амортизации необходимо иметь в виду, что амортизационные отчисления на полное восстановление основных средств хвостового хозяйства должны производиться исходя из объема (емкости) хвостохранилища с таким расчетом, чтобы после заполнения одного хвостохранилища и сооружения нового стоимость первого хвостохранилища была полностью амортизирована за период его эксплуатации (заполнения).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3648
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.9. Статья \"Незавершенное производство\" на обогатительных фабриках при калькулировании себестоимости, как правило, не учитывается, так как остатки его на всех стадиях производства являются незначительными и обычно остаются постоянными (неизменными на начало и конец месяца). В составе незавершенного производства учитывается лишь кондиционный концентрат, выпущенный в конце месяца. На фабриках но не принятый ОТК из-за отсутствия лабораторных анализов. Он оценивается по производственной себестоимости отчетного месяца с обособленным переделом дробления руды, где имеет место значительное изменение остатков дробленой руды в бункерах, в незавершенном производстве может учитываться изменение остатков этой руды. Такая руда оценивается по цене ее поступления на фабрику.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3649
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "В случаях, когда на обогатительной фабрике не обеспечен нормальный ритм производства и вследствие этого остатки концентрата в сгустителях на начало и конец месяца значительно изменяются, в незавершенном производстве надлежит учитывать эти остатки. Стоимость остатков должна определяться исходя из данных замера их в сгустителях коллективной флотации, в сгустителях обезвоживания и суммы плановых затрат на этих стадиях производства на 1 т соответствующего концентрата.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3650
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.10. По статье \"Попутная продукция\" показывается стоимость серебра в золотосодержащих продуктах и стоимость золота в продуктах обогащения серебряных и золото - сурьмяных руд. Попутная продукция оценивается по действующим ценам и исключается из затрат на производство основной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3651
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.11. По статье \"Общехозяйственные расходы\" показываются затраты по управлению объединением (комбинатом и т.п.) и затраты общехозяйственного назначения в соответствии с перечнем, приведенным в общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3652
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "Общехозяйственные расходы распределяются между отдельными видами товарной продукции пропорционально цеховой себестоимости за минусом стоимости сырья, поступившего со стороны. К распределению принимается та часть расходов, которая остается после исключения из них расходов на работы, выполненные на сторону, для собственного капитального строительства и непромышленных хозяйств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3653
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.12. По статье \"Прочие производственные расходы\" отражаются затраты, приведенные в приложении к общей части Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3654
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "2.4.13. По статье \"Коммерческие расходы\" показываются затраты, не относимые на себестоимость производства. Коммерческие расходы учитываются по установленной номенклатуре статей и относятся на товарную продукцию в порядке, установленном в общей части отраслевой Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Учет сырья, готовой продукции, попутной продукции, брака, отходов производства и услуг вспомогательных цехов",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "3.1. На обогатительных фабриках горно - обогатительных предприятий сырьем считается руда из очистной добычи, попутно добытая руда на данном предприятии при проведении горно - подготовительных, геологоразведочных и горно - капитальных работ, руда, поступившая от других предприятий.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3658
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "Предназначенная для переработки на обогатительных фабриках руда учитывается на балансовом счете \"Сырье и материалы\" и списывается на производство по фактической себестоимости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3659
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "3.2. Основанием для учета готовой продукции являются следующие документы: акт съема металла, анализы лаборатории, акт комплектации партии, а по алмазам - отчет цеха окончательной доводки алмазов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3660
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "Перерасчеты с аффинажными заводами отражаются в учете и отчетности в месяце получения расчетов от завода или банка независимо от того, в каком месяце добыт и реализован металл.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3661
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "При получении перерасчетов в период, когда добыча металла не производится, результаты их отражаются на добыче в последующие месяцы. Аналогично этому отражаются перерасчеты по алмазам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3662
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "3.3. Попутная продукция на обогатительных фабриках не калькулируется, а приходуется за счет уменьшения затрат на основную продукцию по действующим ценам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3663
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "3.4. Брак в производстве на обогатительных фабриках является исправимым. Браком считаются партии продукции, не принятые ОТК предприятия, как не соответствующие стандартам или техническим условиям. Забракованная продукция направляется на повторную переработку.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3664
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "Переработка забракованной продукции производится в общем производственном процессе, в связи с чем фактические затраты на его исправление не могут быть учтены. Ввиду этого, потери от брака определяются плановым расчетом исходя из суммы затрат на его исправление за вычетом установленных удержаний с виновника брака.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3665
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "3.5. Отходами производства обогатительных фабрик являются хвосты, которые направляются в отвал (хвостохранилище) и как безвозвратные отходы не оцениваются и бухгалтерией не учитываются. Учет их ведется только технической службой предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3666
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "В случаях, когда хвосты с целью дополнительного извлечения из них полезных компонентов подвергаются вторичному обогащению, стоимость их слагается из затрат на выемку из отвалов и транспортировку.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3667
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "Если хвосты обогащаются совместно с рудой, то все затраты на их переработку включаются в общую калькуляцию на обогащение руды. При раздельном процессе обогащения хвостов составляется отдельная калькуляция.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3668
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "3.6. Оценка услуг вспомогательных цехов и отнесение их на затраты производства осуществляются в порядке, установленном в общей части отраслевой Инструкции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3669
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 10.1",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3671
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "КАЛЬКУЛЯЦИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3673
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "НА ПЕРЕРАБОТКУ РУДЫ НА ОБОГАТИТЕЛЬНОЙ ФАБРИКЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "I. Выполнение плана производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00098",
+      "order": 98
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Показатели",
+          "Шифр",
+          "За месяц",
+          "",
+          "",
+          "С начала года",
+          "",
+          "",
+          "По отчету за соответствующий период прошлого года"
+        ],
+        [
+          "",
+          "",
+          "по плану",
+          "фактически",
+          "% выполнения",
+          "по плану",
+          "фактически",
+          "% выполнения",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "1.Переработано руды, т",
+          "01",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2. Количество металла в переработанной руде, кг",
+          "02",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "3. Содержание металла в переработанной руде, г/т",
+          "03",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4. Извлечение металла из руды, %",
+          "04",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "5. Количество извлеченного металла, кг",
+          "05",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 9,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "Показатели | Шифр | За месяц |  |  | С начала года |  |  | По отчету за соответствующий период прошлого года\n |  | по плану | фактически | % выполнения | по плану | фактически | % выполнения | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n1.Переработано руды, т | 01 |  |  |  |  |  |  | \n2. Количество металла в переработанной руде, кг | 02 |  |  |  |  |  |  | \n3. Содержание металла в переработанной руде, г/т | 03 |  |  |  |  |  |  | \n4. Извлечение металла из руды, % | 04 |  |  |  |  |  |  | \n5. Количество извлеченного металла, кг | 05 |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3748
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "II. Себестоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 3751
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00100",
+      "order": 100
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Статьи затрат",
+          "Шифр",
+          "За отчетный месяц",
+          "",
+          "",
+          "",
+          "С начала года",
+          "",
+          "",
+          "",
+          "По отчету за соответствующий период прошлого года",
+          ""
+        ],
+        [
+          "",
+          "",
+          "на единицу",
+          "",
+          "на весь выпуск",
+          "",
+          "на единицу",
+          "",
+          "на весь выпуск",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически",
+          "по плану",
+          "фактически"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        [
+          "01. Руда",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "02. Транспортно - заготовительные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "03. Вспомогательные материалы на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "04. Топливо на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "05. Энергия на технологические цели",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "06. Оплата труда производственных рабочих",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "07. Отчисления на социальные нужды",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "08. Расходы на подготовку и освоение производства",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "09. Расходы на содержание и эксплуатацию оборудования",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "10.Общепроизводственные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Цеховая себестоимость",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "11. Незавершенное производство",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "на начало месяца (+)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "на конец месяца (-)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "12. Попутная продукция (-)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "13. Общехозяйственные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "14. Прочие производственные расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Производственная себестоимость",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "15. Коммерческие расходы",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Полная себестоимость товарной продукции",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "В том числе все потери от брака",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 12,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 10,
+          "columnSpan": 2,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 8,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Статьи затрат | Шифр | За отчетный месяц |  |  |  | С начала года |  |  |  | По отчету за соответствующий период прошлого года | \n |  | на единицу |  | на весь выпуск |  | на единицу |  | на весь выпуск |  |  | \n |  | по плану | фактически | по плану | фактически | по плану | фактически | по плану | фактически | по плану | фактически\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12\n01. Руда |  |  |  |  |  |  |  |  |  |  | \n02. Транспортно - заготовительные расходы |  |  |  |  |  |  |  |  |  |  | \nИтого |  |  |  |  |  |  |  |  |  |  | \n03. Вспомогательные материалы на технологические цели |  |  |  |  |  |  |  |  |  |  | \n04. Топливо на технологические цели |  |  |  |  |  |  |  |  |  |  | \n05. Энергия на технологические цели |  |  |  |  |  |  |  |  |  |  | \n06. Оплата труда производственных рабочих |  |  |  |  |  |  |  |  |  |  | \n07. Отчисления на социальные нужды |  |  |  |  |  |  |  |  |  |  | \n08. Расходы на подготовку и освоение производства |  |  |  |  |  |  |  |  |  |  | \n09. Расходы на содержание и эксплуатацию оборудования |  |  |  |  |  |  |  |  |  |  | \n10.Общепроизводственные расходы |  |  |  |  |  |  |  |  |  |  | \nЦеховая себестоимость |  |  |  |  |  |  |  |  |  |  | \n11. Незавершенное производство |  |  |  |  |  |  |  |  |  |  | \nна начало месяца (+) |  |  |  |  |  |  |  |  |  |  | \nна конец месяца (-) |  |  |  |  |  |  |  |  |  |  | \n12. Попутная продукция (-) |  |  |  |  |  |  |  |  |  |  | \n13. Общехозяйственные расходы |  |  |  |  |  |  |  |  |  |  | \n14. Прочие производственные расходы |  |  |  |  |  |  |  |  |  |  | \nПроизводственная себестоимость |  |  |  |  |  |  |  |  |  |  | \n15. Коммерческие расходы |  |  |  |  |  |  |  |  |  |  | \nПолная себестоимость товарной продукции |  |  |  |  |  |  |  |  |  |  | \nВ том числе все потери от брака |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 4053
+      },
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0011_b_00101",
+      "order": 101
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0010",
+    "nextArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0012"
+  }
+}

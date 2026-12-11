@@ -1,0 +1,123 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "title": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "shortTitle": "бухгалтерскому учету горюче-смазочных материалов в сельскохозяйственных",
+    "fullTitle": "бухгалтерскому учету горюче-смазочных материалов в сельскохозяйственных",
+    "currentVersionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 3",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 4",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 5",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 6",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 7",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 8",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 9",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 10",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0012",
+          "type": "article",
+          "number": "12",
+          "title": "Приложение № 12",
+          "order": 12,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0013",
+          "type": "article",
+          "number": "13",
+          "title": "Приложение № 13",
+          "order": 13,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

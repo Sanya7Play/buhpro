@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_117",
+    "title": "БМЦ Р-117/2020 «КОМПЕНСАЦИОННОЕ…»",
+    "shortTitle": "КОМПЕНСАЦИОННОЕ ЛЕСОВОССТАНОВЛЕНИЕ",
+    "fullTitle": "Р-117-Компенсационное лесовосстановление",
+    "currentVersionId": "bmc_r_117_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_117_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_117_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

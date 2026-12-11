@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "bmc_r_34",
+    "title": "БМЦ Р-34/2013 «ПОЯСНИТЕЛЬНАЯ ЗАПИСКА В…»",
+    "shortTitle": "ПОЯСНИТЕЛЬНАЯ ЗАПИСКА В БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ",
+    "fullTitle": "Р-34-2013-КпР Пояснительная записка",
+    "currentVersionId": "bmc_r_34_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_34_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_34_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_34_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_i_1f2be0",
+    "title": "I",
+    "shortTitle": "I",
+    "fullTitle": "I",
+    "currentVersionId": "other_other_unknown_i_1f2be0_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_i_1f2be0_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_i_1f2be0_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

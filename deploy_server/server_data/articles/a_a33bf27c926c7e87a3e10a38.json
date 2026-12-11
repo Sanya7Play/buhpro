@@ -1,0 +1,404 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "documentTitle": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "number": "9",
+    "title": "Приложение № 8",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 8"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "\n(наименование предприятия, организации)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": " | УТВЕРЖДАЮ |  | \n | Руководитель организации |  | \n |  | (подпись) | \n | \"__\" _________ 200_ г. |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": " | Ведомость N |  | \nучета расходования горюче-смазочных материалов на техническое |  |  | \nобслуживание и ремонт транспортных средств, машин и механизмов |  |  | \nза _________ 200_ г. |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Наименование и марка материалов |  |  | Код |  | \n |  |  |  |  | \nМатериально ответственное лицо |  |  | Табельный номер |  | \n | (фамилия, имя, отчество) |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Наименование транспортного средства, машины, механизма |  | Номер путевого листа, наряда на работу | Фамилия, имя, отчество водителя | Табельный номер водителя | Наименование (код) выполняемой работы | Использовано горюче-смазочных материалов | Расписка водителя в принятии работы | Расход горюче-смазочных материалов по норме | Результат - экономия (-), перерасход (+)\nмодель | номер |  |  |  |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Приложено документов |  | шт.\n | (прописью) | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Материально ответственное лицо |  |  | Проверил |  | \n | (подпись) |  |  | (должность и подпись) | \n\"__\" ___________ 200_ г. |  |  | \"__\" _____________ 200_ г. |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 8",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1223
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00001",
+      "order": 1
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование предприятия, организации)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование предприятия, организации)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1228
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "УТВЕРЖДАЮ",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Руководитель организации",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(подпись)",
+          ""
+        ],
+        [
+          "",
+          "\"__\" _________ 200_ г.",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": " | УТВЕРЖДАЮ |  | \n | Руководитель организации |  | \n |  | (подпись) | \n | \"__\" _________ 200_ г. |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1245
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00003",
+      "order": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Ведомость N",
+          "",
+          ""
+        ],
+        [
+          "учета расходования горюче-смазочных материалов на техническое",
+          "",
+          "",
+          ""
+        ],
+        [
+          "обслуживание и ремонт транспортных средств, машин и механизмов",
+          "",
+          "",
+          ""
+        ],
+        [
+          "за _________ 200_ г.",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 1,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": " | Ведомость N |  | \nучета расходования горюче-смазочных материалов на техническое |  |  | \nобслуживание и ремонт транспортных средств, машин и механизмов |  |  | \nза _________ 200_ г. |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1254
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование и марка материалов",
+          "",
+          "",
+          "Код",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Материально ответственное лицо",
+          "",
+          "",
+          "Табельный номер",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(фамилия, имя, отчество)",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование и марка материалов |  |  | Код |  | \n |  |  |  |  | \nМатериально ответственное лицо |  |  | Табельный номер |  | \n | (фамилия, имя, отчество) |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1280
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование транспортного средства, машины, механизма",
+          "",
+          "Номер путевого листа, наряда на работу",
+          "Фамилия, имя, отчество водителя",
+          "Табельный номер водителя",
+          "Наименование (код) выполняемой работы",
+          "Использовано горюче-смазочных материалов",
+          "Расписка водителя в принятии работы",
+          "Расход горюче-смазочных материалов по норме",
+          "Результат - экономия (-), перерасход (+)"
+        ],
+        [
+          "модель",
+          "номер",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Наименование транспортного средства, машины, механизма |  | Номер путевого листа, наряда на работу | Фамилия, имя, отчество водителя | Табельный номер водителя | Наименование (код) выполняемой работы | Использовано горюче-смазочных материалов | Расписка водителя в принятии работы | Расход горюче-смазочных материалов по норме | Результат - экономия (-), перерасход (+)\nмодель | номер |  |  |  |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1321
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Приложено документов",
+          "",
+          "шт."
+        ],
+        [
+          "",
+          "(прописью)",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Приложено документов |  | шт.\n | (прописью) | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1329
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Материально ответственное лицо",
+          "",
+          "",
+          "Проверил",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(подпись)",
+          "",
+          "",
+          "(должность и подпись)",
+          ""
+        ],
+        [
+          "\"__\" ___________ 200_ г.",
+          "",
+          "",
+          "\"__\" _____________ 200_ г.",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 2,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Материально ответственное лицо |  |  | Проверил |  | \n | (подпись) |  |  | (должность и подпись) | \n\"__\" ___________ 200_ г. |  |  | \"__\" _____________ 200_ г. |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 1348
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0009_b_00008",
+      "order": 8
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0008",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0010"
+  }
+}

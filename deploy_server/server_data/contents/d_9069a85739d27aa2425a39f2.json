@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_48",
+    "title": "БМЦ Р-48/2014 «СЕБЕСТОИМОСТЬ ПРОДУКЦИИ ПРИ…»",
+    "shortTitle": "СЕБЕСТОИМОСТЬ ПРОДУКЦИИ ПРИ НЕПОЛНОЙ ЗАГРУЗКЕ МОЩНОСТЕЙ",
+    "fullTitle": "Р-48-2014-ОК Маш Себестоимость продукции при неполной загрузке мощностей",
+    "currentVersionId": "bmc_r_48_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_48_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_48_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

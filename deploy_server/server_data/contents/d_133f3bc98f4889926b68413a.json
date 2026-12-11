@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_183",
+    "title": "БМЦ Р-183/2026 «Основные средства»",
+    "shortTitle": "Основные средства",
+    "fullTitle": "Р-183-Изменение элементов амортизации",
+    "currentVersionId": "bmc_r_183_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_183_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_183_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

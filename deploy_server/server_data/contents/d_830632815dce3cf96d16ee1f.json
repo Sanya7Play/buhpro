@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_unknown_133n",
+    "title": "СГС «План счетов БУ и АУ»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов «План счетов бухгалтерского учета бюджетных и автономных учреждений»",
+    "fullTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов «План счетов бухгалтерского учета бюджетных и автономных учреждений»",
+    "currentVersionId": "minfin_order_unknown_133n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_unknown_133n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_unknown_133n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_unknown_133n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_unknown_133n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_unknown_133n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Минимально необходимые требования к бухгалтерскому учету на счетах Плана счетов бухгалтерского учета учреждений",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_unknown_133n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 1",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_unknown_133n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 2",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

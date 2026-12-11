@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_77",
+    "title": "БМЦ Р-77/2016 «НКО Резерв сомнительных долгов по…»",
+    "shortTitle": "НКО Резерв сомнительных долгов по взносам на кап ремонт",
+    "fullTitle": "Р-77-2016 ОК НКО Резерв сомнительных долгов по взносам на кап ремонт",
+    "currentVersionId": "bmc_r_77_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_77_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_77_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

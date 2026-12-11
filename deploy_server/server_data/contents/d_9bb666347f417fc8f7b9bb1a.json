@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2020_11_30_02_07_07104384",
+    "title": "СГС «Нематериальные активы»",
+    "shortTitle": "Нематериальные активы",
+    "fullTitle": "Нематериальные активы",
+    "currentVersionId": "minfin_letter_2020_11_30_02_07_07104384_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2020_11_30_02_07_07104384_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2020_11_30_02_07_07104384_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2020_11_30_02_07_07104384_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

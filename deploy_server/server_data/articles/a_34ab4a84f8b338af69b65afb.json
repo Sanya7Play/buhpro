@@ -1,0 +1,738 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "26",
+    "title": "Приложение № 25",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 25"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Форма \"А\""
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "АЭРОФЛОТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Аэродром посадки _____________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Счет N _______________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "---------------------------------------------------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ГОСУДАРСТВЕННЫЕ АЭРОПОРТОВЫЕ И АЭРОНАВИГАЦИОННЫЕ СБОРЫ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "И НАЗЕМНОЕ ОБСЛУЖИВАНИЕ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "---------------------------------------------------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "1. Номер рейса и цель полета ______________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "2. Владелец судна, страна _________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "3. Тип самолета и номер ___________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "4. Максимальная взлетная масса ____________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "5. Маршрут следования _____________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "6. Дата и время посадки ___________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "7. Дата и время вылета ____________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "8. Рубежи входа и выхода из РУВД __________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "9. Ортодромное расстояние _________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": ".5.0.5.0.5.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "ПЕРЕЧЕНЬ СБОРОВ И СТАВОК | Сведения по услугам | Стоимость | Примечание |  | \n | предоставление | единица измерения | рубли | валюта | \n10. Сборы |  |  |  |  | \n- посадка |  |  |  |  | \n- стоянка |  |  |  |  | \n- аэронавигация |  |  |  |  | \n- обеспечение безопасности |  |  |  |  | \n- аэропортовый пассажирский сбор |  |  |  |  | \n- пользование ангаром |  |  |  |  | \n11. Охрана |  |  |  |  | \n12. Бортпитание |  |  |  |  | \n13. Гостиница |  |  |  |  | \n14. ИТОГО |  |  |  |  | \n15. Посредничество |  |  |  |  | \n16. Вид обслуживания |  |  |  |  | \n- техническое |  |  |  |  | \n- коммерческое |  |  |  |  | \n- пользование телетрапом |  |  |  |  | \n- агрегат запуска |  |  |  |  | \n- кондиционер |  |  |  |  | \n- агрегат подогрева |  |  |  |  | \n- наземный источник питания |  |  |  |  | \n- удаление льда |  |  |  |  | \n- буксировка |  |  |  |  | \n- пассажирские трапы |  |  |  |  | \n- автотранспорт для пассажиров |  |  |  |  | \n- автотранспорт для экипажа |  |  |  |  | \n17. ГСМ |  |  |  |  | \n18. Услуги цеха б/питания |  |  |  |  | \n19. Лидирование |  |  |  |  | \n20. ВСЕГО |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "21. Оплата - безналичная"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "- наличная |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Подпись АДП аэропорта _________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Подпись ПДСП аэропорта ________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "За Аэрофлот За владельца судна"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 25",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4667
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма \"А\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4669
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "АЭРОФЛОТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4671
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Аэродром посадки _____________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4673
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Счет N _______________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "---------------------------------------------------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ГОСУДАРСТВЕННЫЕ АЭРОПОРТОВЫЕ И АЭРОНАВИГАЦИОННЫЕ СБОРЫ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4677
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "И НАЗЕМНОЕ ОБСЛУЖИВАНИЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "---------------------------------------------------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Номер рейса и цель полета ______________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Владелец судна, страна _________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Тип самолета и номер ___________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4683
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Максимальная взлетная масса ____________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Маршрут следования _____________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4685
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Дата и время посадки ___________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Дата и время вылета ____________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Рубежи входа и выхода из РУВД __________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Ортодромное расстояние _________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4689
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": ".5.0.5.0.5.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4690
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00019",
+      "order": 19
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "ПЕРЕЧЕНЬ СБОРОВ И СТАВОК",
+          "Сведения по услугам",
+          "Стоимость",
+          "Примечание",
+          "",
+          ""
+        ],
+        [
+          "",
+          "предоставление",
+          "единица измерения",
+          "рубли",
+          "валюта",
+          ""
+        ],
+        [
+          "10. Сборы",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- посадка",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- стоянка",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- аэронавигация",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- обеспечение безопасности",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- аэропортовый пассажирский сбор",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- пользование ангаром",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "11. Охрана",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "12. Бортпитание",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "13. Гостиница",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "14. ИТОГО",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "15. Посредничество",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "16. Вид обслуживания",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- техническое",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- коммерческое",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- пользование телетрапом",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- агрегат запуска",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- кондиционер",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- агрегат подогрева",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- наземный источник питания",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- удаление льда",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- буксировка",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- пассажирские трапы",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- автотранспорт для пассажиров",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "- автотранспорт для экипажа",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "17. ГСМ",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "18. Услуги цеха б/питания",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "19. Лидирование",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "20. ВСЕГО",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "ПЕРЕЧЕНЬ СБОРОВ И СТАВОК | Сведения по услугам | Стоимость | Примечание |  | \n | предоставление | единица измерения | рубли | валюта | \n10. Сборы |  |  |  |  | \n- посадка |  |  |  |  | \n- стоянка |  |  |  |  | \n- аэронавигация |  |  |  |  | \n- обеспечение безопасности |  |  |  |  | \n- аэропортовый пассажирский сбор |  |  |  |  | \n- пользование ангаром |  |  |  |  | \n11. Охрана |  |  |  |  | \n12. Бортпитание |  |  |  |  | \n13. Гостиница |  |  |  |  | \n14. ИТОГО |  |  |  |  | \n15. Посредничество |  |  |  |  | \n16. Вид обслуживания |  |  |  |  | \n- техническое |  |  |  |  | \n- коммерческое |  |  |  |  | \n- пользование телетрапом |  |  |  |  | \n- агрегат запуска |  |  |  |  | \n- кондиционер |  |  |  |  | \n- агрегат подогрева |  |  |  |  | \n- наземный источник питания |  |  |  |  | \n- удаление льда |  |  |  |  | \n- буксировка |  |  |  |  | \n- пассажирские трапы |  |  |  |  | \n- автотранспорт для пассажиров |  |  |  |  | \n- автотранспорт для экипажа |  |  |  |  | \n17. ГСМ |  |  |  |  | \n18. Услуги цеха б/питания |  |  |  |  | \n19. Лидирование |  |  |  |  | \n20. ВСЕГО |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5059
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "21. Оплата - безналичная",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5061
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00021",
+      "order": 21
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "- наличная",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "- наличная |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5072
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись АДП аэропорта _________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5075
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Подпись ПДСП аэропорта ________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5077
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "За Аэрофлот За владельца судна",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5079
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0026_b_00025",
+      "order": 25
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0025",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0027"
+  }
+}

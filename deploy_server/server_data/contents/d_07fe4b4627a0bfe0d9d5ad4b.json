@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_5_2016_06_24_is_uchet_5",
+    "title": "Минфин ИС-учет-5",
+    "shortTitle": "--------------------",
+    "fullTitle": "Информационное сообщение Минфина РФ от 24.06.2016 N ИС УЧЕТ-5 О дальнейшем упрощении ведения",
+    "currentVersionId": "minfin_is_uchet_5_2016_06_24_is_uchet_5_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_5_2016_06_24_is_uchet_5_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_5_2016_06_24_is_uchet_5_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

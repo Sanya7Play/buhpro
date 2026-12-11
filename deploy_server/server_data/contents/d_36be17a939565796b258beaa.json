@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_173",
+    "title": "БМЦ Р-173 «НКО Согласование статей ОЦИС»",
+    "shortTitle": "НКО Согласование статей ОЦИС",
+    "fullTitle": "Р-173-НКО Согласование статей ОЦИС",
+    "currentVersionId": "bmc_r_173_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_173_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_173_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

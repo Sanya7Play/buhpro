@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_137",
+    "title": "БМЦ Р-137/2022 «АРЕНДА ДЛЯ НЕДРОПОЛЬЗОВАНИЯ»",
+    "shortTitle": "АРЕНДА ДЛЯ НЕДРОПОЛЬЗОВАНИЯ",
+    "fullTitle": "Р-137-Аренда для недропользования-2022-3-24",
+    "currentVersionId": "bmc_r_137_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_137_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_137_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

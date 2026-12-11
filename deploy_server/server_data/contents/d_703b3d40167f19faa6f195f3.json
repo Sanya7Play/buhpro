@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_174",
+    "title": "БМЦ Р-174 «НКО Безвозмездное пользование»",
+    "shortTitle": "НКО Безвозмездное пользование",
+    "fullTitle": "Р-174-НКО Безвозмездное пользование",
+    "currentVersionId": "bmc_r_174_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_174_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_174_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

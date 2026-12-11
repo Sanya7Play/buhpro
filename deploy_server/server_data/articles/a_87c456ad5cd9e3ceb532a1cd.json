@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001",
+    "documentId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108",
+    "documentTitle": "о порядке бухгалтерского учета отложенных налоговых обязательств и отложенных…",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "25 ноября 2013 г. N 409-П"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "О ПОРЯДКЕ БУХГАЛТЕРСКОГО УЧЕТА ОТЛОЖЕННЫХ НАЛОГОВЫХ ОБЯЗАТЕЛЬСТВ И ОТЛОЖЕННЫХ НАЛОГОВЫХ АКТИВОВ"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "(в ред. Указания ЦБ РФ от 24.02.2025 N 6999-У)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "25 ноября 2013 г. N 409-П",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "О ПОРЯДКЕ БУХГАЛТЕРСКОГО УЧЕТА ОТЛОЖЕННЫХ НАЛОГОВЫХ ОБЯЗАТЕЛЬСТВ И ОТЛОЖЕННЫХ НАЛОГОВЫХ АКТИВОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Указания ЦБ РФ от 24.02.2025 N 6999-У)",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0001_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0002"
+  }
+}

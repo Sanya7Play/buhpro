@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "minfin_order_2023_01_13_4n",
+    "title": "ФСБУ 28/2023 «ИНВЕНТАРИЗАЦИЯ»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета фсбу 28/2023 \"инвентаризация\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ФСБУ 28/2023 \"ИНВЕНТАРИЗАЦИЯ\"",
+    "currentVersionId": "minfin_order_2023_01_13_4n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2023_01_13_4n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2023_01_13_4n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2023_01_13_4n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2023_01_13_4n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Требования к инвентаризации",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2023_01_13_4n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Обязательное проведение инвентаризации",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

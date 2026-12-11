@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_39",
+    "title": "БМЦ Р-39/2013 «ДОКУМЕНТАЛЬНОЕ ПОДТВЕРЖДЕНИЕ…»",
+    "shortTitle": "ДОКУМЕНТАЛЬНОЕ ПОДТВЕРЖДЕНИЕ КОММЕРЧЕСКОЙ ЦЕЛЕСООБРАЗНОСТИ ДОБЫЧИ",
+    "fullTitle": "Р-39-2013-ОК Нефтегаз Коммерческая целесообразность добычи",
+    "currentVersionId": "bmc_r_39_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_39_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_39_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

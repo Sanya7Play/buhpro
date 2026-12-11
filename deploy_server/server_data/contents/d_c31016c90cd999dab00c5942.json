@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "cbr_regulation_2015_04_15_465_p",
+    "title": "Положение ЦБ №465-П",
+    "shortTitle": "Отраслевой стандарт бухгалтерского учета вознаграждений",
+    "fullTitle": "Отраслевой стандарт бухгалтерского учета вознаграждений",
+    "currentVersionId": "cbr_regulation_2015_04_15_465_p_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_regulation_2015_04_15_465_p_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Бухгалтерский учет краткосрочных вознаграждений работникам",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Бухгалтерский учет долгосрочных вознаграждений работникам по окончании трудовой деятельности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Бухгалтерский учет прочих долгосрочных вознаграждений работникам",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Бухгалтерский учет выходных пособий",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_regulation_2015_04_15_465_p_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Глава 6. Заключительные положения",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

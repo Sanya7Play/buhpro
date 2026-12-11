@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_35",
+    "title": "БМЦ Р-35/2013 «РЕТРОСПЕКТИВНЫЕ СКИДКИ»",
+    "shortTitle": "РЕТРОСПЕКТИВНЫЕ СКИДКИ",
+    "fullTitle": "Р-35-2013-КпР Ретроспективные скидки",
+    "currentVersionId": "bmc_r_35_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_35_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_35_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

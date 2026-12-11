@@ -1,0 +1,273 @@
+{
+  "article": {
+    "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011",
+    "documentId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11",
+    "documentTitle": "МР «инструкция по планированию учету и…»",
+    "number": "11",
+    "title": "Приложение № 1",
+    "versionId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-02-11",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "НОМЕНКЛАТУРА"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "СТАТЕЙ РАСХОДОВ, ОТНОСИМЫХ НА ПЛАТУ ЗА ДРЕВЕСИНУ,"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ОТПУСКАЕМУЮ НА КОРНЮ, И НА ПЛАТУ ЗА ПРАВО ЗАГОТОВКИ ЖИВИЦЫ"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "(ЛЕСОХИМИЧЕСКОГО СЫРЬЯ)"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "N п/п"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Наименование"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "статей расходов"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Характеристика"
+    },
+    {
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "и содержание расходов |  | \n1 | 2 | 3\n1. Плата за древесину, отпускаемую на корню |  | \n1. | Лесные подати | Плата за древесину, отпускаемую на корню; плата за второстепенные лесные материалы.\n2. | Арендная плата | Плата за аренду участков лесного фонда для заготовки древесины.\n2. Плата за право заготовки живицы (лесохимического сырья) |  | \n1. | Лесные подати | Плата, взимаемая за заготовку живицы, плата за заготовку других видов лесохимического сырья.\n2. | Арендная плата | Плата за аренду участков лесного фонда для подсочки и др."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8515
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8517
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "СТАТЕЙ РАСХОДОВ, ОТНОСИМЫХ НА ПЛАТУ ЗА ДРЕВЕСИНУ,",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8518
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТПУСКАЕМУЮ НА КОРНЮ, И НА ПЛАТУ ЗА ПРАВО ЗАГОТОВКИ ЖИВИЦЫ",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8519
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "(ЛЕСОХИМИЧЕСКОГО СЫРЬЯ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8520
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8521
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "N п/п",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8522
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Наименование",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8524
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "статей расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8525
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Характеристика",
+      "style": "Normal",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8527
+      },
+      "numberingPrefix": "",
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00010",
+      "order": 10
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "и содержание расходов",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "1. Плата за древесину, отпускаемую на корню",
+          "",
+          ""
+        ],
+        [
+          "1.",
+          "Лесные подати",
+          "Плата за древесину, отпускаемую на корню; плата за второстепенные лесные материалы."
+        ],
+        [
+          "2.",
+          "Арендная плата",
+          "Плата за аренду участков лесного фонда для заготовки древесины."
+        ],
+        [
+          "2. Плата за право заготовки живицы (лесохимического сырья)",
+          "",
+          ""
+        ],
+        [
+          "1.",
+          "Лесные подати",
+          "Плата, взимаемая за заготовку живицы, плата за заготовку других видов лесохимического сырья."
+        ],
+        [
+          "2.",
+          "Арендная плата",
+          "Плата за аренду участков лесного фонда для подсочки и др."
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "и содержание расходов |  | \n1 | 2 | 3\n1. Плата за древесину, отпускаемую на корню |  | \n1. | Лесные подати | Плата за древесину, отпускаемую на корню; плата за второстепенные лесные материалы.\n2. | Арендная плата | Плата за аренду участков лесного фонда для заготовки древесины.\n2. Плата за право заготовки живицы (лесохимического сырья) |  | \n1. | Лесные подати | Плата, взимаемая за заготовку живицы, плата за заготовку других видов лесохимического сырья.\n2. | Арендная плата | Плата за аренду участков лесного фонда для подсочки и др.",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "24203007c0b0f55e6cb4cc9604959e356596b017982f88975f5a0d9bf1cbc63f",
+        "paragraph": 8566
+      },
+      "id": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0011_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0010",
+    "nextArticleId": "mr_instrukciya_po_planirovaniyu_uchetu_i_2002_02_11_a_0012"
+  }
+}

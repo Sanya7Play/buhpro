@@ -1,0 +1,3102 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6",
+    "documentTitle": "МР «Инструкция по планированию учету и калькулированию себестоимо…»",
+    "number": "9",
+    "title": "Приложение № 7",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 7"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Форма N П-2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Минтопэнерго России"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "25 декабря 1996 года"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Кому высылается _________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Министерство (ведомство) ________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Акционерное общество ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Предприятие _____________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Адрес предприятия _______________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "ОТЧЕТ О СЕБЕСТОИМОСТИ ОБОГАЩЕНИЯ УГЛЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "ЗА _________ 199_ Г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "┌──────────────────┬──────┬───────────────────────────────┬───────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ N │ Квартал │ С начала года │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "│ │строки├───────────────┬───────────────┼───────────────┬───────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│ │ │ обогащение │ зольность │ обогащение │ зольность │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "│ │ ├────┬──────────┼────┬──────────┼────┬──────────┼────┬──────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│ │ │план│фактически│план│фактически│план│фактически│план│фактически│"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "├──────────────────┼──────┼────┼──────────┼────┼──────────┼────┼──────────┼────┼──────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ А │ Б │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "├──────────────────┼──────┼────┼──────────┼────┼──────────┼────┼──────────┼────┼──────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│I. Поступило в │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│переработку │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│кондиционных углей│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│Количество, тыс. т│ 01 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│услуги │ 02 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "│II. Выпуск │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│продукции │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│Концентрат, тыс. т│ 03 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│услуги │ 04 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "│___________ │ 05 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│Промпродукт, тыс. │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│т │ 07 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│услуги │ 08 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "│Шлам, тыс. т │ 09 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│услуги │ 10 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "│Отсев, тыс. т │ 11 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│услуги │ 12 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│Итого выпуска, │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "│тыс. т │ 13 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│услуги │ 14 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "│Порода, тыс. т │ 15 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "│в т.ч. из сырья, │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "│поставляемого по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "│услуги │ 16 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "│Потери, тыс. т │ 17 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│в т.ч. из сырья, │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "│поставляемого по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "│услуги │ 18 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "│Всего, тыс. т │ 19 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│в т.ч. из сырья, │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "│поставляемого по │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "│договорам подряда │ 20 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "│Кроме того, │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│нестандартная │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "│продукция, тыс. т │ 21 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "│ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│Количество горной │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "│массы, тыс. т │ 22 │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "└──────────────────┴──────┴────┴──────────┴────┴──────────┴────┴──────────┴────┴──────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "<*> Акционерное общество заполняет в тыс. единиц, без десятых."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "III. ЗАТРАТЫ НА ОБОГАЩЕНИЕ УГЛЯ ИЗ ПОКУПНОГО СЫРЬЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "ПО ЭЛЕМЕНТАМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "┌──────────────────────────┬──────┬─────────────┬───────────────┬─────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "│ Элементы затрат │ N │Фактически за│ План на 1 т, │ Фактически │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "│ │строки│ соответ. │ руб. │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│ │ │ период с ├────────┬──────┼──────────────┬──────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│ │ │ начала │ на │ с │ за отчетный │с начала года │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│ │ │прошлого года│отчетный│начала│ квартал │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "│ │ │на 1 т, руб. │ квартал│ года ├─────────┬────┼─────────┬────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│ │ │ │ │ │на всю │на 1│на всю │на 1│"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "│ │ │ │ │ │продукц. │ т, │продукц. │ т, │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "│ │ │ │ │ │обога- │руб.│обога- │руб.│"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "│ │ │ │ │ │щен., │ │щен., │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "│ │ │ │ │ │млн. руб.│ │млн. руб.│ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "├──────────────────────────┼──────┼─────────────┼────────┼──────┼─────────┼────┼─────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "│ А │ Б │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "├──────────────────────────┼──────┼─────────────┼────────┼──────┼─────────┼────┼─────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "│Материальные затраты (за │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "│вычетом возвратных отхо- │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "│дов) │ 23 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "│Затраты на оплату труда │ 24 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "│в т.ч. резерв на выслугу │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "│лет │ 25 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "│Отчисления на социальные │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "│нужды │ 26 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "│Амортизация основных фон- │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "│дов │ 28 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "│Прочие расходы │ 29 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "│Итого производственная │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "│себестоимость продуктов │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "│обогащения │ 30 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "│Исключается: промпродукт │ 31 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "│шлам │ 32 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "│отсев │ 33 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "│Итого производственная │ 35 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "│себестоимость концентрата │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "│Внепроизводственные расхо-│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "│ды │ 36 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "│Полная себестоимость │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "│концентрата │ 37 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "│в т.ч. из стр. 23: │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "│сырье │ 38 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "│транспортные расходы │ 39 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "│Стоимость услуг по │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "│переработке сырья, │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "│поставляемого по договорам│ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "│на услуги (в графах 1, 2, │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "│3, 5 и 7 на 1 т сырья) │ 40 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "│ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "│Затраты по переработке │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "│сырья, поставляемого по │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "│договорам на услуги (в │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "│графах 1, 2, 3, 5 и 7 на │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "│1 т сырья) │ 41 │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "└──────────────────────────┴──────┴─────────────┴────────┴──────┴─────────┴────┴─────────┴────┘"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "<*> Акционерное общество заполняет в тыс. единиц, без десятых."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "Руководитель акционерного Главный бухгалтер"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "общества"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "\"__\" _________ 199_ г."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2554
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма N П-2",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2556
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Минтопэнерго России",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2559
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "25 декабря 1996 года",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2560
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Кому высылается _________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2562
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Министерство (ведомство) ________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2564
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Акционерное общество ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2566
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Предприятие _____________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2568
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Адрес предприятия _______________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2570
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТЧЕТ О СЕБЕСТОИМОСТИ ОБОГАЩЕНИЯ УГЛЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2573
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "ЗА _________ 199_ Г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2574
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────────────────┬──────┬───────────────────────────────┬───────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2576
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ N │ Квартал │ С начала года │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2577
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │строки├───────────────┬───────────────┼───────────────┬───────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2578
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ обогащение │ зольность │ обогащение │ зольность │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2579
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ ├────┬──────────┼────┬──────────┼────┬──────────┼────┬──────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2580
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │план│фактически│план│фактически│план│фактически│план│фактически│",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2581
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────────────────┼──────┼────┼──────────┼────┼──────────┼────┼──────────┼────┼──────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2582
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ А │ Б │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2583
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────────────────┼──────┼────┼──────────┼────┼──────────┼────┼──────────┼────┼──────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2584
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│I. Поступило в │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2585
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│переработку │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2586
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│кондиционных углей│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2587
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2588
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│Количество, тыс. т│ 01 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2589
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2590
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2591
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2592
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 02 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2593
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2594
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "│II. Выпуск │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│продукции │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2596
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│Концентрат, тыс. т│ 03 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2598
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2599
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2600
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2601
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 04 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2602
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "│___________ │ 05 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2603
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2604
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│Промпродукт, тыс. │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2605
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│т │ 07 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2606
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2607
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2608
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2609
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 08 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2610
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "│Шлам, тыс. т │ 09 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2612
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2613
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2614
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2615
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 10 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2616
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2617
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "│Отсев, тыс. т │ 11 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2618
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2619
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2620
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2621
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 12 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2622
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2623
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│Итого выпуска, │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2624
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "│тыс. т │ 13 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2625
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2626
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2627
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2628
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 14 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2629
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2630
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "│Порода, тыс. т │ 15 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2631
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2632
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. из сырья, │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2633
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "│поставляемого по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2634
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2635
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 16 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2636
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2637
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "│Потери, тыс. т │ 17 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2638
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2639
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. из сырья, │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2640
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "│поставляемого по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2641
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2642
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "│услуги │ 18 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2643
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2644
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "│Всего, тыс. т │ 19 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2645
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2646
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. из сырья, │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2647
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "│поставляемого по │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2648
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам подряда │ 20 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2649
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2650
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "│Кроме того, │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2651
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│нестандартная │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2652
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "│продукция, тыс. т │ 21 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2653
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2654
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│Количество горной │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "│массы, тыс. т │ 22 │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2656
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────────────────┴──────┴────┴──────────┴────┴──────────┴────┴──────────┴────┴──────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2659
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Акционерное общество заполняет в тыс. единиц, без десятых.",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2660
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "III. ЗАТРАТЫ НА ОБОГАЩЕНИЕ УГЛЯ ИЗ ПОКУПНОГО СЫРЬЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2662
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ЭЛЕМЕНТАМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2663
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────────────────────────┬──────┬─────────────┬───────────────┬─────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2665
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Элементы затрат │ N │Фактически за│ План на 1 т, │ Фактически │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2666
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │строки│ соответ. │ руб. │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2667
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ период с ├────────┬──────┼──────────────┬──────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2668
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ начала │ на │ с │ за отчетный │с начала года │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2669
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │прошлого года│отчетный│начала│ квартал │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2670
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │на 1 т, руб. │ квартал│ года ├─────────┬────┼─────────┬────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2671
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │на всю │на 1│на всю │на 1│",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2672
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │продукц. │ т, │продукц. │ т, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2673
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │обога- │руб.│обога- │руб.│",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │щен., │ │щен., │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2675
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │млн. руб.│ │млн. руб.│ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────────────────────────┼──────┼─────────────┼────────┼──────┼─────────┼────┼─────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2677
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "│ А │ Б │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────────────────────────┼──────┼─────────────┼────────┼──────┼─────────┼────┼─────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "│Материальные затраты (за │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2680
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "│вычетом возвратных отхо- │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "│дов) │ 23 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2683
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "│Затраты на оплату труда │ 24 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2685
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. резерв на выслугу │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "│лет │ 25 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2688
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "│Отчисления на социальные │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2689
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "│нужды │ 26 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2690
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2691
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "│Амортизация основных фон- │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2692
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "│дов │ 28 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2693
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2694
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "│Прочие расходы │ 29 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2695
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2696
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "│Итого производственная │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2697
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "│себестоимость продуктов │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2698
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "│обогащения │ 30 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2699
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2700
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "│Исключается: промпродукт │ 31 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2701
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2702
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "│шлам │ 32 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2703
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2704
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "│отсев │ 33 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2705
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2706
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "│Итого производственная │ 35 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2707
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "│себестоимость концентрата │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2708
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2709
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "│Внепроизводственные расхо-│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2710
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "│ды │ 36 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2711
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2712
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "│Полная себестоимость │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2713
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "│концентрата │ 37 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2714
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2715
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "│в т.ч. из стр. 23: │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2716
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2717
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "│сырье │ 38 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2718
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2719
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "│транспортные расходы │ 39 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2720
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2721
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "│Стоимость услуг по │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2722
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "│переработке сырья, │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2723
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "│поставляемого по договорам│ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2724
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "│на услуги (в графах 1, 2, │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2725
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "│3, 5 и 7 на 1 т сырья) │ 40 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2726
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2727
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "│Затраты по переработке │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2728
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "│сырья, поставляемого по │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2729
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "│договорам на услуги (в │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2730
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "│графах 1, 2, 3, 5 и 7 на │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2731
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "│1 т сырья) │ 41 │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2732
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────────────────────────┴──────┴─────────────┴────────┴──────┴─────────┴────┴─────────┴────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2733
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2735
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Акционерное общество заполняет в тыс. единиц, без десятых.",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2736
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "Руководитель акционерного Главный бухгалтер",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2738
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "общества",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2739
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "\"__\" _________ 199_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "f2ace6bf7cf02b933e296f6870a0ad574a68f5c0a690ed2a28a0703243525eaa",
+        "paragraph": 2740
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0010_b_00171",
+      "order": 171
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__f2ace6_a_0009",
+    "nextArticleId": ""
+  }
+}

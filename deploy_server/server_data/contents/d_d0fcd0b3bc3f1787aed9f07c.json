@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_27_2020_04_10_is_uchet_27",
+    "title": "Минфин ИС-учет-27",
+    "shortTitle": "ФСБУ 5/2019 разработан на основе МСФО (IAS) 2 \"Запасы\", введенного в действие на территории Российской Федерации приказом Минфина России от 28 декабря 2015 г. N 217н.",
+    "fullTitle": "Информационное сообщение Минфина РФ от 10.04.2020 N ИС УЧЕТ-27 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_27_2020_04_10_is_uchet_27_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_27_2020_04_10_is_uchet_27_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_27_2020_04_10_is_uchet_27_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

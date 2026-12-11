@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "bmc_r_44",
+    "title": "БМЦ Р-44/2013 «МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ ПО…»",
+    "shortTitle": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ ПО ОРГАНИЗАЦИИ И ОСУЩЕСТВЛЕНИЮ ВНУТРЕННЕГО КОНТРОЛЯ",
+    "fullTitle": "Р-44-2013-КпР СВКФО",
+    "currentVersionId": "bmc_r_44_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_44_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_44_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "bmc_r_44_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

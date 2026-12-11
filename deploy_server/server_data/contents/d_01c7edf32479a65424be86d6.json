@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_66",
+    "title": "БМЦ Р-66/2015 «ВЫЧИТАЕМЫЕ ИЗ НАЛОГА НА…»",
+    "shortTitle": "ВЫЧИТАЕМЫЕ ИЗ НАЛОГА НА ПРИБЫЛЬ СБОРЫ",
+    "fullTitle": "Р-66-2015 КпР Вычитаемые из налога на прибыль сборы",
+    "currentVersionId": "bmc_r_66_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_66_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_66_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

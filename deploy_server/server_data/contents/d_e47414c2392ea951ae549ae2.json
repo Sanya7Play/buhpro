@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "minfin_order_2018_02_14_26n",
+    "title": "Приказ Минфин №26н",
+    "shortTitle": "Об общих требованиях к порядку составления, утверждения и ведения бюджетных смет казенных учреждений",
+    "fullTitle": "ОБ ОБЩИХ ТРЕБОВАНИЯХ К ПОРЯДКУ СОСТАВЛЕНИЯ, УТВЕРЖДЕНИЯ И ВЕДЕНИЯ БЮДЖЕТНЫХ СМЕТ КАЗЕННЫХ УЧРЕЖДЕНИЙ",
+    "currentVersionId": "minfin_order_2018_02_14_26n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2018_02_14_26n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Составление смет учреждений",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Утверждение смет учреждений",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Ведение смет учреждений",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 1",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_02_14_26n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 2",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

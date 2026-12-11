@@ -1,0 +1,924 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007",
+    "documentId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6",
+    "documentTitle": "МР «Отраслевая Инструкция по составу затрат и калькуляции себесто…»",
+    "number": "7",
+    "title": "Приложение № 2",
+    "versionId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 2"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "СОСТАВ ЗАТРАТ,"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ОСУЩЕСТВЛЯЕМЫХ ЗА СЧЕТ ПРИБЫЛИ, ОСТАЮЩЕЙСЯ В РАСПОРЯЖЕНИИ ПРЕДПРИЯТИЯ, ДРУГИХ ИСТОЧНИКОВ И ЦЕЛЕВЫХ ПОСТУПЛЕНИЙ"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Не включаются в себестоимость и осуществляются за счет прибыли и других источников и целевых поступлений следующие затраты:"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "- выплаты работникам предприятия в денежной и натуральной формах;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "- премии, выплачиваемые за счет средств специального назначения и иных целевых поступлений (в т.ч. за создание, освоение и внедрение новой техники, по итогам смотров и конкурсов, направленных на повышение эффективности производства и т.п.), кроме премий, выплачиваемых за счет себестоимости продукции, работ и услуг;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "- материальная помощь (в т.ч. безвозмездная материальная помощь работникам для первоначального взноса и частичное погашение кредита на кооперативное и индивидуальное жилищное строительство), беспроцентная ссуда на улучшение жилищных условий, обзаведение домашним хозяйством и иные социальные потребности;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "- оплата дополнительно предоставляемых по коллективному договору (сверх предусмотренных законодательством) отпусков работникам, в т.ч. женщинам, воспитывающим детей;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "- оплата проезда членов семьи работника к месту использования отпуска и обратно в соответствии с действующим законодательством для предприятий, расположенных в районах Крайнего Севера, приравненных к ним местностях и отдаленных районах Дальнего Востока;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "- оплата проезда к месту работы транспортом общего пользования, специальными маршрутами, ведомственным транспортом (за исключением сумм, подлежащих отнесению на себестоимость продукции (работ, услуг));"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "- надбавки к пенсиям, единовременные пособия уходящим на пенсию ветеранам труда;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "- компенсационные выплаты в связи с повышением цен, производимые сверх размеров индексации доходов по решению Правительства РФ;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "- компенсация удорожания стоимости питания в столовых, буфетах и профилакториях либо предоставление его по льготным ценам или бесплатно (кроме специального питания для отдельных категорий работников в случаях, предусмотренных законодательством);"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "- затраты на усиление питания работников, проходящих курс лечения в профилакториях, и детей, находящихся в детских садах, яслях, пионерских и оздоровительных лагерях;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "- ценовые разницы по продукции (работам, услугам), предоставляемой работникам или отпускаемой подсобными хозяйствами для общественного питания предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "- оплата путевок на лечение и отдых, экскурсий и путешествий, занятий в спортивных секциях, кружках, клубах, посещений культурно - зрелищных и спортивных мероприятий, подписки и товаров для личного потребления работников и другие аналогичные выплаты и затраты;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "- доходы (дивиденды, проценты), выплачиваемые по акциям и вкладам трудового коллектива предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "- другие виды выплат, не связанные непосредственно с оплатой труда и не учитываемые по статье \"Затраты на оплату труда\" в составе эксплуатационных расходов;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "- отчисления на государственное социальное страхование и пенсионное обеспечение, в государственный фонд занятости населения от расходов на оплату труда работников предприятия, занятых в непроизводственной сфере (работников жилищно - коммунального хозяйства, детских дошкольных, медицинских, оздоровительных учреждений и т.д.) включаются в сметы расходов на содержание хозяйств, учреждений непроизводственной сферы, финансируемых за счет соответствующих источников;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "- отчисления в негосударственные пенсионные фонды, на добровольное медицинское страхование и на другие виды добровольного страхования работников предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "- затраты, связанные с отчислением средств профсоюзным организациям, на цели, определяемые коллективным договором;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "- затраты на мероприятия по охране здоровья и организацию отдыха, не связанные непосредственно с участием работников в производственном процессе;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "- затраты на содержание находящихся на балансе предприятия объектов учреждений здравоохранения, народного образования, культуры и спорта, детских дошкольных учреждений, детских лагерей отдыха, жилищного фонда, а также затраты на эти цели при долевом участии предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "- затраты, связанные с содержанием учебных заведений, состоящих на балансе предприятия, и оказание им бесплатных услуг;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "- затраты на возмещение убытков ЖКХ, состоящего на балансе предприятия, а также возмещение разницы в ценах на топливо и покупную теплоэнергию, реализуемые работникам предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "- затраты по благоустройству городов и поселков, оказанию помощи сельскому хозяйству, а также по организации и развитию подсобного сельского хозяйства предприятия и благоустройству коллективных садов;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "- затраты на выполнение предприятием в порядке оказания помощи (или оплату им) работ и услуг для других предприятий и организаций, не связанные с производством продукции (работ, услуг);"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "- оплата процентов по ссудам, полученным на восполнение недостатка собственных оборотных средств, на приобретение основных средств и нематериальных активов, а также по просроченным и отсроченным ссудам, кроме случаев, когда законодательством предусмотрено покрытие указанных платежей за счет затрат на производство;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "- платежи по кредитам банков, сверх ставок, установленных законодательством;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "- затраты, связанные с выпуском и распространением акций, облигаций и других ценных бумаг (приобретением бланков, уплатой комиссионного вознаграждения банку за их распространение, прочие);"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "- затраты, связанные с ревизией финансово - хозяйственной и коммерческой деятельности предприятия, проводимой по инициативе одного из его участников (собственников);"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "- взносы в создание объединенных инвестиционных фондов, а также в создание совместных предприятий, акционерных обществ, ассоциаций;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "- отчисления на содержание аппарата управления межотраслевых государственных объединений, ассоциаций, концернов, а также иных структур вневедомственного управления;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "- выплаты всех видов налогов, которые по действующему законодательству осуществляются за счет прибыли, остающейся в распоряжении предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "- затраты на подготовку и освоение производства новых видов продукции серийного и массового производства и технологических процессов;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "- затраты на шефмонтаж, осуществляемый заводами - поставщиками оборудования или по их поручению специализированными предприятиями;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "- затраты на содержание дирекции строящегося предприятия, а при ее отсутствии - группы технического надзора (затраты на содержание которой предусматриваются в сводных сметах расчетах стоимости строительства), а также затраты, связанные с приемкой новых предприятий и объектов в эксплуатацию;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "- затраты по созданию и совершенствованию средств управления;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "- затраты по подготовке кадров для работы на вновь вводимом в действие предприятии;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "- затраты на проведение модернизации оборудования, а также реконструкцию объектов основных фондов;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "- платежи за превышение предельно допустимых выбросов (сбросов) загрязняющих веществ в природную среду;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "- дополнительные выплаты, производимые по решению руководителя предприятия в порядке исключения, связанные с командировками и компенсациями за использование личных легковых автомобилей для служебных поездок, сверх норм возмещения, предусмотренных законодательством;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "- затраты по отдельным видам представительских расходов при отсутствии утвержденных советом (правлением) смет предприятия на отчетный год на представительские расходы и расходы по проведению заседаний совета (правления) предприятия и ревизионной комиссии предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "- затраты капитального характера на осуществление природоохранных мероприятий;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "- затраты по уплате штрафных санкций и возмещению ущерба в случаях:"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "несоблюдения требований по охране окружающей среды от загрязнений и иных вредных воздействий, использования природных ресурсов сверх установленных лимитов, несоблюдения санитарных норм и правил;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "получения необоснованной прибыли вследствие завышения цен на продукцию (работы, услуги);"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "сокрытия (занижения) прибыли или иных объектов налогообложения;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "другие виды штрафных санкций, которые в соответствии с действующим законодательством подлежат внесению в бюджет;"
+    },
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "- прочие виды затрат, не включаемые в состав себестоимости продукции (работ, услуг)."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1069
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "СОСТАВ ЗАТРАТ,",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1071
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ОСУЩЕСТВЛЯЕМЫХ ЗА СЧЕТ ПРИБЫЛИ, ОСТАЮЩЕЙСЯ В РАСПОРЯЖЕНИИ ПРЕДПРИЯТИЯ, ДРУГИХ ИСТОЧНИКОВ И ЦЕЛЕВЫХ ПОСТУПЛЕНИЙ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1072
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Не включаются в себестоимость и осуществляются за счет прибыли и других источников и целевых поступлений следующие затраты:",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1073
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "- выплаты работникам предприятия в денежной и натуральной формах;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1074
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "- премии, выплачиваемые за счет средств специального назначения и иных целевых поступлений (в т.ч. за создание, освоение и внедрение новой техники, по итогам смотров и конкурсов, направленных на повышение эффективности производства и т.п.), кроме премий, выплачиваемых за счет себестоимости продукции, работ и услуг;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1075
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "- материальная помощь (в т.ч. безвозмездная материальная помощь работникам для первоначального взноса и частичное погашение кредита на кооперативное и индивидуальное жилищное строительство), беспроцентная ссуда на улучшение жилищных условий, обзаведение домашним хозяйством и иные социальные потребности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1076
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "- оплата дополнительно предоставляемых по коллективному договору (сверх предусмотренных законодательством) отпусков работникам, в т.ч. женщинам, воспитывающим детей;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1077
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "- оплата проезда членов семьи работника к месту использования отпуска и обратно в соответствии с действующим законодательством для предприятий, расположенных в районах Крайнего Севера, приравненных к ним местностях и отдаленных районах Дальнего Востока;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1078
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "- оплата проезда к месту работы транспортом общего пользования, специальными маршрутами, ведомственным транспортом (за исключением сумм, подлежащих отнесению на себестоимость продукции (работ, услуг));",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1079
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "- надбавки к пенсиям, единовременные пособия уходящим на пенсию ветеранам труда;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1080
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "- компенсационные выплаты в связи с повышением цен, производимые сверх размеров индексации доходов по решению Правительства РФ;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1081
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "- компенсация удорожания стоимости питания в столовых, буфетах и профилакториях либо предоставление его по льготным ценам или бесплатно (кроме специального питания для отдельных категорий работников в случаях, предусмотренных законодательством);",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1082
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на усиление питания работников, проходящих курс лечения в профилакториях, и детей, находящихся в детских садах, яслях, пионерских и оздоровительных лагерях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1083
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "- ценовые разницы по продукции (работам, услугам), предоставляемой работникам или отпускаемой подсобными хозяйствами для общественного питания предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1084
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "- оплата путевок на лечение и отдых, экскурсий и путешествий, занятий в спортивных секциях, кружках, клубах, посещений культурно - зрелищных и спортивных мероприятий, подписки и товаров для личного потребления работников и другие аналогичные выплаты и затраты;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1085
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "- доходы (дивиденды, проценты), выплачиваемые по акциям и вкладам трудового коллектива предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1086
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "- другие виды выплат, не связанные непосредственно с оплатой труда и не учитываемые по статье \"Затраты на оплату труда\" в составе эксплуатационных расходов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1087
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "- отчисления на государственное социальное страхование и пенсионное обеспечение, в государственный фонд занятости населения от расходов на оплату труда работников предприятия, занятых в непроизводственной сфере (работников жилищно - коммунального хозяйства, детских дошкольных, медицинских, оздоровительных учреждений и т.д.) включаются в сметы расходов на содержание хозяйств, учреждений непроизводственной сферы, финансируемых за счет соответствующих источников;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1088
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "- отчисления в негосударственные пенсионные фонды, на добровольное медицинское страхование и на другие виды добровольного страхования работников предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1089
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты, связанные с отчислением средств профсоюзным организациям, на цели, определяемые коллективным договором;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1090
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на мероприятия по охране здоровья и организацию отдыха, не связанные непосредственно с участием работников в производственном процессе;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1091
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на содержание находящихся на балансе предприятия объектов учреждений здравоохранения, народного образования, культуры и спорта, детских дошкольных учреждений, детских лагерей отдыха, жилищного фонда, а также затраты на эти цели при долевом участии предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1092
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты, связанные с содержанием учебных заведений, состоящих на балансе предприятия, и оказание им бесплатных услуг;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1093
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на возмещение убытков ЖКХ, состоящего на балансе предприятия, а также возмещение разницы в ценах на топливо и покупную теплоэнергию, реализуемые работникам предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1094
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты по благоустройству городов и поселков, оказанию помощи сельскому хозяйству, а также по организации и развитию подсобного сельского хозяйства предприятия и благоустройству коллективных садов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1095
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на выполнение предприятием в порядке оказания помощи (или оплату им) работ и услуг для других предприятий и организаций, не связанные с производством продукции (работ, услуг);",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1096
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "- оплата процентов по ссудам, полученным на восполнение недостатка собственных оборотных средств, на приобретение основных средств и нематериальных активов, а также по просроченным и отсроченным ссудам, кроме случаев, когда законодательством предусмотрено покрытие указанных платежей за счет затрат на производство;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1097
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "- платежи по кредитам банков, сверх ставок, установленных законодательством;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1098
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты, связанные с выпуском и распространением акций, облигаций и других ценных бумаг (приобретением бланков, уплатой комиссионного вознаграждения банку за их распространение, прочие);",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1099
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты, связанные с ревизией финансово - хозяйственной и коммерческой деятельности предприятия, проводимой по инициативе одного из его участников (собственников);",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1100
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "- взносы в создание объединенных инвестиционных фондов, а также в создание совместных предприятий, акционерных обществ, ассоциаций;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1101
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "- отчисления на содержание аппарата управления межотраслевых государственных объединений, ассоциаций, концернов, а также иных структур вневедомственного управления;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1102
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "- выплаты всех видов налогов, которые по действующему законодательству осуществляются за счет прибыли, остающейся в распоряжении предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1103
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на подготовку и освоение производства новых видов продукции серийного и массового производства и технологических процессов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1104
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на шефмонтаж, осуществляемый заводами - поставщиками оборудования или по их поручению специализированными предприятиями;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1105
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на содержание дирекции строящегося предприятия, а при ее отсутствии - группы технического надзора (затраты на содержание которой предусматриваются в сводных сметах расчетах стоимости строительства), а также затраты, связанные с приемкой новых предприятий и объектов в эксплуатацию;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1106
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты по созданию и совершенствованию средств управления;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1107
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты по подготовке кадров для работы на вновь вводимом в действие предприятии;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1108
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты на проведение модернизации оборудования, а также реконструкцию объектов основных фондов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1109
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "- платежи за превышение предельно допустимых выбросов (сбросов) загрязняющих веществ в природную среду;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1110
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "- дополнительные выплаты, производимые по решению руководителя предприятия в порядке исключения, связанные с командировками и компенсациями за использование личных легковых автомобилей для служебных поездок, сверх норм возмещения, предусмотренных законодательством;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1111
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты по отдельным видам представительских расходов при отсутствии утвержденных советом (правлением) смет предприятия на отчетный год на представительские расходы и расходы по проведению заседаний совета (правления) предприятия и ревизионной комиссии предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1112
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты капитального характера на осуществление природоохранных мероприятий;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1113
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "- затраты по уплате штрафных санкций и возмещению ущерба в случаях:",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1114
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "несоблюдения требований по охране окружающей среды от загрязнений и иных вредных воздействий, использования природных ресурсов сверх установленных лимитов, несоблюдения санитарных норм и правил;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1115
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "получения необоснованной прибыли вследствие завышения цен на продукцию (работы, услуги);",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1116
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "сокрытия (занижения) прибыли или иных объектов налогообложения;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1117
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "другие виды штрафных санкций, которые в соответствии с действующим законодательством подлежат внесению в бюджет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1118
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "- прочие виды затрат, не включаемые в состав себестоимости продукции (работ, услуг).",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 1119
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0007_b_00050",
+      "order": 50
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0006",
+    "nextArticleId": ""
+  }
+}

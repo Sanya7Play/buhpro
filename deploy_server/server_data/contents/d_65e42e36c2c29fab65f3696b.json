@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_175",
+    "title": "БМЦ Р-175 «Единый налоговый счет»",
+    "shortTitle": "Единый налоговый счет",
+    "fullTitle": "Р-175-Единый налоговый счет",
+    "currentVersionId": "bmc_r_175_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_175_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_175_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

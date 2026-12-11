@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_14",
+    "title": "БМЦ Р-14/2011 «ИСКЛЮЧИТЕЛЬНЫЕ ПРАВА КАК…»",
+    "shortTitle": "ИСКЛЮЧИТЕЛЬНЫЕ ПРАВА КАК КРИТЕРИЙ ПРИЗНАНИЯ НЕМАТЕРИАЛЬНЫХ АКТИВОВ",
+    "fullTitle": "Р-14 2011-КпР",
+    "currentVersionId": "bmc_r_14_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_14_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_14_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

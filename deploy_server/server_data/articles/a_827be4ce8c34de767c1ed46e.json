@@ -1,0 +1,439 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "21",
+    "title": "Приложение № 20",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 20"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "(наименование организации)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ВЕДОМОСТЬ N"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "учета возврата талонов на ____________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "(наименование и марка нефтепродукта)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "за \"__\" __________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Приемщик ______________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "(фамилия, И.О.)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": ".0.0.0.0.0.0.0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Автомобиль | Номер путевого листа | Фамилия, И.О. водителя | Табельный номер водителя | Возвращено (литров) | Номера талонов | Подпись водителя, сдававшего талоны |  | \nмодель | номер |  |  |  | цифрами | прописью |  | \n |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "и т.д. до конца"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Печатается с оборотом без титульной части на обороте внизу перед подписями"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "печатается"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Всего по ведомости N _________ возвращено _________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "(наименование талонов по маркам"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "и количество прописью)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Приемщик _____________________________ _______________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "(фамилия, И.О.) (подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Указанные в ведомости N талоны для повторной выдачи водителям"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Получил ______________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "(подпись раздатчика талонов)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 20",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4247
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование организации)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ВЕДОМОСТЬ N",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "учета возврата талонов на ____________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование и марка нефтепродукта)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "за \"__\" __________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Приемщик ______________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "(фамилия, И.О.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0.0.0.0.0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4259
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Автомобиль",
+          "Номер путевого листа",
+          "Фамилия, И.О. водителя",
+          "Табельный номер водителя",
+          "Возвращено (литров)",
+          "Номера талонов",
+          "Подпись водителя, сдававшего талоны",
+          "",
+          ""
+        ],
+        [
+          "модель",
+          "номер",
+          "",
+          "",
+          "",
+          "цифрами",
+          "прописью",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 9,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Автомобиль | Номер путевого листа | Фамилия, И.О. водителя | Табельный номер водителя | Возвращено (литров) | Номера талонов | Подпись водителя, сдававшего талоны |  | \nмодель | номер |  |  |  | цифрами | прописью |  | \n |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4310
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "и т.д. до конца",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4313
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Печатается с оборотом без титульной части на обороте внизу перед подписями",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4315
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "печатается",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4316
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Всего по ведомости N _________ возвращено _________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование талонов по маркам",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4319
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "и количество прописью)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4320
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Приемщик _____________________________ _______________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4322
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "(фамилия, И.О.) (подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4323
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Указанные в ведомости N талоны для повторной выдачи водителям",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4325
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Получил ______________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4327
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись раздатчика талонов)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 4328
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0021_b_00021",
+      "order": 21
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0020",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0022"
+  }
+}

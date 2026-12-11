@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_audit_60_2023_01_11_is_audit_60",
+    "title": "Минфин ИС-аудит-60",
+    "shortTitle": "НОВОЕ В АУДИТОРСКОМ ЗАКОНОДАТЕЛЬСТВЕ: ФАКТЫ И КОММЕНТАРИИ",
+    "fullTitle": "Информационное сообщение Минфина РФ от 11.01.2023 N ИС АУДИТ-60 Новое в аудиторском",
+    "currentVersionId": "minfin_is_audit_60_2023_01_11_is_audit_60_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_audit_60_2023_01_11_is_audit_60_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_audit_60_2023_01_11_is_audit_60_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

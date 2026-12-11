@@ -1,0 +1,60 @@
+{
+  "article": {
+    "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0001",
+    "documentId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16",
+    "documentTitle": "о порядке бухгалтерского учета производных финансовых инструментов (утв. ЦБ Р…",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2011-07-04",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "О ПОРЯДКЕ БУХГАЛТЕРСКОГО УЧЕТА ПРОИЗВОДНЫХ ФИНАНСОВЫХ ИНСТРУМЕНТОВ"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "(в ред. Указаний ЦБ РФ от 06.11.2013 N 3106-У, от 30.11.2015 N 3864-У, от 16.11.2017 N 4611-У, от 06.06.2023 N 6438-У)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "О ПОРЯДКЕ БУХГАЛТЕРСКОГО УЧЕТА ПРОИЗВОДНЫХ ФИНАНСОВЫХ ИНСТРУМЕНТОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Указаний ЦБ РФ от 06.11.2013 N 3106-У, от 30.11.2015 N 3864-У, от 16.11.2017 N 4611-У, от 06.06.2023 N 6438-У)",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0001_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0002"
+  }
+}

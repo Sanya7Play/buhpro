@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "pismo_minfin_pz_42009_o_2009_12_21_pz_42009_o",
+    "title": "Письмо Минфин №ПЗ-42009_О",
+    "shortTitle": "О раскрытии информации о финансовых вложениях организации в годовой бухгалтерской отчетности",
+    "fullTitle": "О РАСКРЫТИИ ИНФОРМАЦИИ О ФИНАНСОВЫХ ВЛОЖЕНИЯХ ОРГАНИЗАЦИИ В ГОДОВОЙ БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ",
+    "currentVersionId": "pismo_minfin_pz_42009_o_2009_12_21_pz_42009_o_v1"
+  },
+  "contents": [
+    {
+      "id": "pismo_minfin_pz_42009_o_2009_12_21_pz_42009_o_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "pismo_minfin_pz_42009_o_2009_12_21_pz_42009_o_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

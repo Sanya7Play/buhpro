@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "razyasneniya_minfina_fsbu_92025_dohody",
+    "title": "Минфин ИС-учет-59",
+    "shortTitle": "Новый порядок учета доходов",
+    "fullTitle": "razyasneniya minfina fsbu 92025 dohody",
+    "currentVersionId": "razyasneniya_minfina_fsbu_92025_dohody_v1"
+  },
+  "contents": [
+    {
+      "id": "razyasneniya_minfina_fsbu_92025_dohody_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "razyasneniya_minfina_fsbu_92025_dohody_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

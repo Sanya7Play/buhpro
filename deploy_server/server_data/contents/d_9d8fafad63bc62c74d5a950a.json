@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_vklyuchae_d3686d",
+    "title": "МР «бухгалтерскому учету затрат, включаемых в издержки обращения и»",
+    "shortTitle": "бухгалтерскому учету затрат, включаемых в издержки обращения и",
+    "fullTitle": "бухгалтерскому учету затрат, включаемых в издержки обращения и",
+    "currentVersionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_vklyuchae_d3686d_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_vklyuchae_d3686d_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_vklyuchae_d3686d_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

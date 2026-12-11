@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_34_2021_07_05_is_uchet_34",
+    "title": "Минфин ИС-учет-34",
+    "shortTitle": "Отменено представление бухгалтерской отчетности в органы власти",
+    "fullTitle": "Информационное сообщение Минфина РФ от 05.07.2021 N ИС УЧЕТ-34 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_34_2021_07_05_is_uchet_34_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_34_2021_07_05_is_uchet_34_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_34_2021_07_05_is_uchet_34_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

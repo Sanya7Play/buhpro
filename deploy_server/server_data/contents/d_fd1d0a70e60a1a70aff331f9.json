@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_other_unknown_id110325_osnovnye_normativnye_akty_i_d_6b583c",
+    "title": "id110325-osnovnye-normativnye-akty-i-dokumenty",
+    "shortTitle": "id110325-osnovnye-normativnye-akty-i-dokumenty",
+    "fullTitle": "id110325-osnovnye-normativnye-akty-i-dokumenty",
+    "currentVersionId": "other_other_unknown_id110325_osnovnye_normativnye_akty_i_d_6b583c_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_id110325_osnovnye_normativnye_akty_i_d_6b583c_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_id110325_osnovnye_normativnye_akty_i_d_6b583c_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

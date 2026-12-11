@@ -1,0 +1,474 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "22",
+    "title": "Приложение № 7",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Сельскохозяйственная организация __________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Ведомость эксплуатационных показателей работы <*>"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "тракторов, комбайнов (по инвентарным номерам и маркам)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "за _________________ 20__ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "┌───────────┬───────────────┬──────┬────────┬─────┬───────┬───────────────────┬─────────┬───────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "│Наименова- │ Отработано │Выпол-│ Пробег │Убра-│Переве-│ Объем работ │ Расход │ Сумма оплаты труда │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│ние марки │ │нено │ │но, │зено │ │горючего │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "├────┬──────┼───────┬───────┤нормо-├───┬────┤га │(намо- ├────┬──────┬───────┼────┬────┼────┬─────┬─────┬─────────┬────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "│мар-│инвен-│машино-│машино-│смен │об-│с │(чис-│лочено │усл.│тонно-│мото-, │по │фак-│ос- │до- │нату-│единовр.,│ИТО-│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "│ка │тарный│дней │смен │ │щий│гру-│ло │тонн) │эт. │ км │машино-│нор-│ти- │нов-│пол- │раль-│поощр. и │ГО │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "│ │номер │ │ │ │ │зом │тонн)│ │га │ │часы │ме │чес-│ная │ни- │ная │ др. │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ │ │ │ │ │ │ │ │ │ │ │ │ │ки │ │тель-│ │ выплаты │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "│ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ная │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "├────┼──────┼───────┼───────┼──────┼───┼────┼─────┼───────┼────┼──────┼───────┼────┼────┼────┼─────┼─────┼─────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 10 │ 11 │ 12 │ 13 │ 14 │ 15 │ 16 │ 17 │ 18 │ 19 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "└────┴──────┴───────┴───────┴──────┴───┴────┴─────┴───────┴────┴──────┴───────┴────┴────┴────┴─────┴─────┴─────────┴────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Итого по инвентарному номеру за месяц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Итого по инвентарному номеру с начала года"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Итого по марке за месяц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Итого по марке с начала года"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Итого по сельскохозяйственной организации за месяц"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Итого по сельскохозяйственной организации с начала года"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "--------------------------------"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "<*> Примечание. Эксплуатационные показатели тракторов на транспортных работах и комбайнов отражаются самостоятельными разделами ведомости."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Приложение 7"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Сельскохозяйственная организация __________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1549
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Ведомость эксплуатационных показателей работы <*>",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1551
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "тракторов, комбайнов (по инвентарным номерам и маркам)",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1552
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "за _________________ 20__ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1554
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───────────┬───────────────┬──────┬────────┬─────┬───────┬───────────────────┬─────────┬───────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1556
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "│Наименова- │ Отработано │Выпол-│ Пробег │Убра-│Переве-│ Объем работ │ Расход │ Сумма оплаты труда │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1557
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│ние марки │ │нено │ │но, │зено │ │горючего │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1558
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "├────┬──────┼───────┬───────┤нормо-├───┬────┤га │(намо- ├────┬──────┬───────┼────┬────┼────┬─────┬─────┬─────────┬────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1559
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "│мар-│инвен-│машино-│машино-│смен │об-│с │(чис-│лочено │усл.│тонно-│мото-, │по │фак-│ос- │до- │нату-│единовр.,│ИТО-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1560
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "│ка │тарный│дней │смен │ │щий│гру-│ло │тонн) │эт. │ км │машино-│нор-│ти- │нов-│пол- │раль-│поощр. и │ГО │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1561
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │номер │ │ │ │ │зом │тонн)│ │га │ │часы │ме │чес-│ная │ни- │ная │ др. │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1562
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │ │ │ │ки │ │тель-│ │ выплаты │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1563
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ │ │ │ │ │ │ │ │ │ │ │ │ная │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1564
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "├────┼──────┼───────┼───────┼──────┼───┼────┼─────┼───────┼────┼──────┼───────┼────┼────┼────┼─────┼─────┼─────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1565
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 10 │ 11 │ 12 │ 13 │ 14 │ 15 │ 16 │ 17 │ 18 │ 19 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1566
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "└────┴──────┴───────┴───────┴──────┴───┴────┴─────┴───────┴────┴──────┴───────┴────┴────┴────┴─────┴─────┴─────────┴────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1567
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по инвентарному номеру за месяц",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1569
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по инвентарному номеру с начала года",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1570
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по марке за месяц",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1571
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по марке с начала года",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1572
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по сельскохозяйственной организации за месяц",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1573
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Итого по сельскохозяйственной организации с начала года",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1574
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "--------------------------------",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1576
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "<*> Примечание. Эксплуатационные показатели тракторов на транспортных работах и комбайнов отражаются самостоятельными разделами ведомости.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1577
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Приложение 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 1579
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0022_b_00025",
+      "order": 25
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0021",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0023"
+  }
+}

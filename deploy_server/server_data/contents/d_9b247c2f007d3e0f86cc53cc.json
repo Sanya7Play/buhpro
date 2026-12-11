@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_125",
+    "title": "БМЦ Р-125/2021 «Групповая единица учета ОС»",
+    "shortTitle": "Групповая единица учета ОС",
+    "fullTitle": "Рекомендация Р-1252021-КПР Групповая единица учета основных средств (утв. фондом НРБУ БМЦ 19.03",
+    "currentVersionId": "bmc_r_125_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_125_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_125_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

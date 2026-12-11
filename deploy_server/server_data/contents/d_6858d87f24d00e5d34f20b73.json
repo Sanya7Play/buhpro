@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_31_2021_01_19_is_uchet_31",
+    "title": "Минфин ИС-учет-31",
+    "shortTitle": "--------------------",
+    "fullTitle": "Информационное сообщение Минфина РФ от 19.01.2021 N ИС УЧЕТ-31 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_31_2021_01_19_is_uchet_31_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_31_2021_01_19_is_uchet_31_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_31_2021_01_19_is_uchet_31_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

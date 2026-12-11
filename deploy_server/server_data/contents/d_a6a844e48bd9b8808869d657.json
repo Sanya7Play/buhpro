@@ -1,0 +1,123 @@
+{
+  "document": {
+    "id": "minfin_letter_0127_16_62_ab",
+    "title": "Письмо Минфин №АБ",
+    "shortTitle": "Госплана СССР N АБ 162 16 127 Минфина СССР Госкомцен СССР N 10 86 1080 ЦСУ СССР от 10 06 1975",
+    "fullTitle": "Госплана СССР N АБ 162 16 127 Минфина СССР Госкомцен СССР N 10 86 1080 ЦСУ СССР от 10 06 1975",
+    "currentVersionId": "minfin_letter_0127_16_62_ab_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_0127_16_62_ab_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. ОСНОВНЫЕ ПРИНЦИПЫ ПЛАНИРОВАНИЯ, УЧЕТА И КАЛЬКУЛИРОВАНИЯ",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "I. Фактические расходы II. Расходы по содержанию и",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "II. ПОРЯДОК РАЗРАБОТКИ ПЛАНА ПО СЕБЕСТОИМОСТИ ПРОДУКЦИИ",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "III. УЧЕТ ЗАТРАТ НА ПРОИЗВОДСТВО И КАЛЬКУЛИРОВАНИЕ",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 1",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 2",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 3",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 4",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 5",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 8",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0012",
+          "type": "article",
+          "number": "12",
+          "title": "Приложение № 10",
+          "order": 12,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_0127_16_62_ab_a_0013",
+          "type": "article",
+          "number": "13",
+          "title": "Приложение № 11",
+          "order": 13,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

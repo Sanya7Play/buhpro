@@ -1,0 +1,114 @@
+{
+  "article": {
+    "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009",
+    "documentId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16",
+    "documentTitle": "о порядке бухгалтерского учета производных финансовых инструментов (утв. ЦБ Р…",
+    "number": "9",
+    "title": "Глава 8. Заключительные положения",
+    "versionId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2011-07-04",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 8. Заключительные положения"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "8.1. Настоящее Положение подлежит официальному опубликованию в \"Вестнике Банка России\" и вступает в силу с 1 января 2012 года."
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Председатель Центрального банка"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "С.М.ИГНАТЬЕВ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 8. Заключительные положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 179
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "8.1. Настоящее Положение подлежит официальному опубликованию в \"Вестнике Банка России\" и вступает в силу с 1 января 2012 года.",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 180
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Председатель Центрального банка",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 182
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 183
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "С.М.ИГНАТЬЕВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "2aac1603e65e2b1ca0dabb5b9559492f4d4b95a5136a520946b2730b02e2d6d4",
+        "paragraph": 184
+      },
+      "numberingPrefix": "",
+      "id": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0009_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "cbr_regulation_2011_07_04_o_poryadke_buhgalterskogo_ucheta_proiz_2aac16_a_0008",
+    "nextArticleId": ""
+  }
+}

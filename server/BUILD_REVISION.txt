@@ -1,0 +1,24 @@
+document_server revision: forum-v3.0-2026-09-09 transport-3
+
+Dataset version endpoint:
+GET /api/client/version
+
+The endpoint reads the small server_data/version.json file and does not parse
+or hash the full manifest while serving a client request.
+
+Forum endpoints:
+GET /api/forum/v1/home
+GET /api/forum/v1/latest-replies
+POST /api/forum/v1/topics/<topicId>/posts
+POST /api/forum/v1/posts/<postId>/like
+POST /api/forum/v1/topics/<topicId>/solution
+
+The forum uses an independent SQLite database and returns the topic feed,
+categories, popular topics, latest replies and popular tags required by the
+community forum sketch. Forum schema version 3 persists reply likes, the
+accepted solution, twelve styled categories and
+a separate forum_user_avatars table. Author objects expose an optional
+avatarUrl and keep avatarColor as the client fallback. Replies may reference
+another post through replyToId; the
+latest-replies block contains only direct replies addressed to the current
+authenticated user and excludes that user's own replies.

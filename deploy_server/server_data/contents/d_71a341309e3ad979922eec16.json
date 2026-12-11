@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_89",
+    "title": "БМЦ Р-89/2018 «ТЕХНОЛОГИЧЕСКИЕ ОСТАТКИ…»",
+    "shortTitle": "ТЕХНОЛОГИЧЕСКИЕ ОСТАТКИ УГЛЕВОДОРОДОВ",
+    "fullTitle": "Р-89-2018 ОК Нефтегаз Технологические остатки углеводородов",
+    "currentVersionId": "bmc_r_89_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_89_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_89_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

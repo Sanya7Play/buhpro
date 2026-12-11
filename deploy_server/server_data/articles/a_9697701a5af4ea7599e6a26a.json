@@ -1,0 +1,2688 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37",
+    "documentTitle": "МР «бухгалтерскому учету затрат и выхода продукции в молочном и м…»",
+    "number": "2",
+    "title": "Приложение № 1",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Утверждаю: ________________ \"__\" ____ 20__ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Предприятие (организация) руководитель"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "_________________________ предприятия"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "(наименование)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "┌─────────┬────┬─────────────┬─────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "│ N │ │ Шифр │ Табельный │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "│документа│ │подразделения│ номер или │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Производственный отчет │ │ │ или │фамилия, и.о.│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "(лицевой счет) хозрасчетного │ │ │наименование │ руководителя│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "подразделения за __ 20__ г. ├─────────┼────┼─────────────┼─────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "│ 10 │ │ 1 │ 98 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "└─────────┴────┴─────────────┴─────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "1. Затраты на производство продукции, работ и услуг (образец 1 раздела)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "(дебет счета 20-2)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "┌──────┬─────────────────┬────────────────────────────────────────────────────────────────────┬────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "│Номер │ Объем работ, │ Объект производства (виды и группы животных, производства и т.д.) │Корреспон- │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "│строки│затраты (расходы)├─────────────────┬───────────────────┬─────┬────────────────────────┤денция счета│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "│ │ │ молочное стадо │ животные │ и │ итого │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "│ │ │ КРС │ на выращивании │т.д. │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "│ │ │ │ и откорме │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "│ │ ├─────────────────┴───────────────────┤ ├────────────┬───────────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "│ │ │объект наблюдения и обобщения затрат │ │ за период │ с начала │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "│ │ │ (передел, процесс, фаза и т.д.) │ │ (месяц) │ года │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "│ │ ├─────────────────┬───────────────────┤ ├──────┬─────┼──────┬────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "│ │ │ зимний период │ летний период │ │норма-│факт │норма-│факт│ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "│ │ ├─────┬──────┬────┼──────┬──────┬─────┤ │тив │ │тив │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "│ │ │нор- │откло-│факт│норма-│откло-│факт │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "│ │ │матив│нение │ │тив │нение │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "│ │ │ │(+, -)│ │ │(+, -)│ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "│ А │ Б │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 10 │ 11 │ 12 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "│01 │Отработано чел.- │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "│ │час. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "│02 │Объем работ, │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "│ │усл. гол. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "│03 │Переменные │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "│ │и условно- │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "│ │переменные прямые│ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "│ │затраты: │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "│ │Оплата труда осн.│ │ │ │ │ │ │ │ │ │ │ │ 70 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "│ │работников │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "│ │и т.д. │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "│04 │Работы и услуги: │ │ │ │ │ │ │ │ │ │ │ │ 23-4 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "│ │грузовых │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "│ │автомашин │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "│ │тракторов │ │ │ │ │ │ │ │ │ │ │ │ 23-3 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "│ │и т.д. │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│05 │Всего затрат │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│ │В т.ч.: │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "│ │а) переменные, │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ │условно- │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│ │переменные │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│ │и смешанные │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│ │затраты │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "│ │б) постоянные │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "│ │затраты │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "├──────┴─────────────────┴─────┴──────┴────┴──────┴──────┴─────┴─────┴──────┴─────┴──────┴────┴────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "│2. Производство и себестоимость продукции (работ, услуг) (кредит счета 20-2) (образец 2 раздела) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "├──────┬─────────────────┬─────┬──────┬────┬──────┬──────┬─────┬─────┬──────┬─────┬─────┬─────┬────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "│08 │Молоко, ц │ │ │ │ │ │ │ │ │ │ │ │ 43-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "│09 │Приплод, голов │ │ │ │ │ │ │ │ │ │ │ │ 11-1 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│10 │Прирост живой │ │ │ │ │ │ │ │ │ │ │ │ 11-2 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "│ │массы, ц │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "│11 │Побочная │ │ │ │ │ │ │ │ │ │ │ │ 10-2 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "│ │продукция, т │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│12 │Доля │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│ │выбракованных │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "│ │животных, ц │ │ │ │ │ │ │ │ │ │ │ │ 11-2 │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "│13 │ │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│14 │И т.д. │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "│15 │Себестоимость │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│ │единицы продукции│ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "│ │(работ, услуг) │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "│ │подразделения, │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "│ │руб.: молока │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "│ │приплода │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "│ │прироста живой │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "│ │массы │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│ │побочной │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│ │продукции │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "│ │доли выб. │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│ │животных │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "│ │и т.д. │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "├──────┴─────────────────┴─────┴──────┴────┴──────┴──────┴─────┴─────┴──────┴─────┴─────┴─────┴────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "│3. Конечные результаты и оценка эффективности производства (образец 3 раздела) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "├──────┬─────────────────┬─────┬──────┬────┬──────┬──────┬─────┬─────┬──────┬─────┬─────┬─────┬────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "│16 │Стоимость │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "│ │продукции (работ,│ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "│ │услуг) по │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "│ │расчетным ценам, │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "│17 │Маржинальный │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "│ │доход, руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "│18 │Прибыль по │ │ │ │ │ │ │ │ │ │ │ │ x │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "│ │подразделению, │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "│19 │Распределено │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "│ │между членами │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "│ │подразделения, │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "│20 │Отнесено в │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "│ │резерв, руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "│21 │Снято с резерва, │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "│22 │Остаток резерва, │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "│23 │Прибыль │ │ │ │ │ │ │ │ │ │ │ │ - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "│ │в расчете на │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "│ │производственный │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "│ │потенциал, руб. │ │ │ │ │ │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "└──────┴─────────────────┴─────┴──────┴────┴──────┴──────┴─────┴─────┴──────┴─────┴─────┴─────┴────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "Бригадир (зав. фермой) _____________ ________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "(подпись) (расшифровка ф.и.о.)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "Бухгалтер ________________ ____________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "(подпись) (расшифровка ф.и.о.)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "Проверил внутренний аудитор ______________ ___________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "(подпись) (расшифровка ф.и.о.)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1462
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Утверждаю: ________________ \"__\" ____ 20__ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1464
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Предприятие (организация) руководитель",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1465
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "_________________________ предприятия",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1466
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование)",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1467
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "┌─────────┬────┬─────────────┬─────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1468
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "│ N │ │ Шифр │ Табельный │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1469
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "│документа│ │подразделения│ номер или │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1470
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственный отчет │ │ │ или │фамилия, и.о.│",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1471
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "(лицевой счет) хозрасчетного │ │ │наименование │ руководителя│",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1472
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "подразделения за __ 20__ г. ├─────────┼────┼─────────────┼─────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1473
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "│ 10 │ │ 1 │ 98 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1474
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "└─────────┴────┴─────────────┴─────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1475
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Затраты на производство продукции, работ и услуг (образец 1 раздела)",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1477
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "(дебет счета 20-2)",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1478
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────┬─────────────────┬────────────────────────────────────────────────────────────────────┬────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1480
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "│Номер │ Объем работ, │ Объект производства (виды и группы животных, производства и т.д.) │Корреспон- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1481
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "│строки│затраты (расходы)├─────────────────┬───────────────────┬─────┬────────────────────────┤денция счета│",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1482
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ молочное стадо │ животные │ и │ итого │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1483
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ КРС │ на выращивании │т.д. │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1484
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ и откорме │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1485
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ ├─────────────────┴───────────────────┤ ├────────────┬───────────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1486
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │объект наблюдения и обобщения затрат │ │ за период │ с начала │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1487
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ (передел, процесс, фаза и т.д.) │ │ (месяц) │ года │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1488
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ ├─────────────────┬───────────────────┤ ├──────┬─────┼──────┬────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1489
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ зимний период │ летний период │ │норма-│факт │норма-│факт│ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1490
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ ├─────┬──────┬────┼──────┬──────┬─────┤ │тив │ │тив │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1491
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │нор- │откло-│факт│норма-│откло-│факт │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1492
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │матив│нение │ │тив │нение │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1493
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │(+, -)│ │ │(+, -)│ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1494
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1495
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "│ А │ Б │ 1 │ 2 │ 3 │ 4 │ 5 │ 6 │ 7 │ 8 │ 9 │ 10 │ 11 │ 12 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1496
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1497
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "│01 │Отработано чел.- │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1498
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │час. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1499
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1500
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "│02 │Объем работ, │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1501
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │усл. гол. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1502
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1503
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "│03 │Переменные │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1504
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │и условно- │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1505
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │переменные прямые│ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1506
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │затраты: │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1507
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1508
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │Оплата труда осн.│ │ │ │ │ │ │ │ │ │ │ │ 70 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1509
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │работников │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1510
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1511
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │и т.д. │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1512
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1513
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "│04 │Работы и услуги: │ │ │ │ │ │ │ │ │ │ │ │ 23-4 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1514
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │грузовых │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1515
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │автомашин │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1516
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1517
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │тракторов │ │ │ │ │ │ │ │ │ │ │ │ 23-3 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1518
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1519
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │и т.д. │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1520
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1521
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│05 │Всего затрат │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1522
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1523
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │В т.ч.: │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1524
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │а) переменные, │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1525
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │условно- │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1526
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │переменные │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1527
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │и смешанные │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1528
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │затраты │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1529
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼──────┼────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1530
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │б) постоянные │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1531
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │затраты │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1532
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┴─────────────────┴─────┴──────┴────┴──────┴──────┴─────┴─────┴──────┴─────┴──────┴────┴────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1533
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "│2. Производство и себестоимость продукции (работ, услуг) (кредит счета 20-2) (образец 2 раздела) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1534
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┬─────────────────┬─────┬──────┬────┬──────┬──────┬─────┬─────┬──────┬─────┬─────┬─────┬────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1535
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "│08 │Молоко, ц │ │ │ │ │ │ │ │ │ │ │ │ 43-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1536
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1537
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "│09 │Приплод, голов │ │ │ │ │ │ │ │ │ │ │ │ 11-1 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1538
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1539
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│10 │Прирост живой │ │ │ │ │ │ │ │ │ │ │ │ 11-2 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1540
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │массы, ц │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1541
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1542
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "│11 │Побочная │ │ │ │ │ │ │ │ │ │ │ │ 10-2 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1543
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукция, т │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1544
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1545
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│12 │Доля │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1546
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │выбракованных │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1547
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │животных, ц │ │ │ │ │ │ │ │ │ │ │ │ 11-2 │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1548
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1549
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "│13 │ │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1550
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1551
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│14 │И т.д. │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1552
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1553
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "│15 │Себестоимость │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1554
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │единицы продукции│ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1555
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │(работ, услуг) │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1556
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │подразделения, │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1557
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │руб.: молока │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1558
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1559
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │приплода │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1560
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1561
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │прироста живой │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1562
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │массы │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1563
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1564
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │побочной │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1565
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукции │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1566
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1567
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │доли выб. │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1568
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │животных │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1569
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1570
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │и т.д. │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1571
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┴─────────────────┴─────┴──────┴────┴──────┴──────┴─────┴─────┴──────┴─────┴─────┴─────┴────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1572
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "│3. Конечные результаты и оценка эффективности производства (образец 3 раздела) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1573
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┬─────────────────┬─────┬──────┬────┬──────┬──────┬─────┬─────┬──────┬─────┬─────┬─────┬────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1574
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "│16 │Стоимость │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1575
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │продукции (работ,│ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1576
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │услуг) по │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1577
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │расчетным ценам, │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1578
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1579
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1580
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "│17 │Маржинальный │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1581
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │доход, руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1582
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1583
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "│18 │Прибыль по │ │ │ │ │ │ │ │ │ │ │ │ x │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1584
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │подразделению, │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1585
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1586
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1587
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "│19 │Распределено │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1588
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │между членами │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1589
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │подразделения, │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1590
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1591
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1592
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "│20 │Отнесено в │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1593
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │резерв, руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1594
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "│21 │Снято с резерва, │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1596
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1598
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "│22 │Остаток резерва, │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1599
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1600
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "├──────┼─────────────────┼─────┼──────┼────┼──────┼──────┼─────┼─────┼──────┼─────┼─────┼─────┼────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1601
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "│23 │Прибыль │ │ │ │ │ │ │ │ │ │ │ │ - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1602
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │в расчете на │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1603
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │производственный │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1604
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │потенциал, руб. │ │ │ │ │ │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1605
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "└──────┴─────────────────┴─────┴──────┴────┴──────┴──────┴─────┴─────┴──────┴─────┴─────┴─────┴────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1606
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "Бригадир (зав. фермой) _____________ ________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1608
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (расшифровка ф.и.о.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1609
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтер ________________ ____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (расшифровка ф.и.о.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1612
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "Проверил внутренний аудитор ______________ ___________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1614
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (расшифровка ф.и.о.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "45fd3788142ec8694b46131f3f580b2a7096776fc0c9212f0d0b277abbc4c47d",
+        "paragraph": 1615
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0002_b_00148",
+      "order": 148
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0001",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_vyhoda__45fd37_a_0003"
+  }
+}

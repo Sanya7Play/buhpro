@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_instrukciya_po_sostavu_uchetu_i_kalkul_1b9846",
+    "title": "МР «Инструкция по составу, учету и калькулированию затрат, включа…»",
+    "shortTitle": "Инструкция по составу, учету и калькулированию затрат, включаемых в себестоимость перевозок (работ,",
+    "fullTitle": "Инструкция по составу, учету и калькулированию затрат, включаемых в себестоимость перевозок (работ,",
+    "currentVersionId": "other_methodology_unknown_instrukciya_po_sostavu_uchetu_i_kalkul_1b9846_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_sostavu_uchetu_i_kalkul_1b9846_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_instrukciya_po_sostavu_uchetu_i_kalkul_1b9846_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

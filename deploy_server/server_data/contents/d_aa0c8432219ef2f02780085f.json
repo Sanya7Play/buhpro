@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84",
+    "title": "Бухгалтерский-учет-в-сельскохозяйственном-потребительском-кооперативе",
+    "shortTitle": "Бухгалтерский-учет-в-сельскохозяйственном-потребительском-кооперативе",
+    "fullTitle": "Бухгалтерский-учет-в-сельскохозяйственном-потребительском-кооперативе",
+    "currentVersionId": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_v1"
+  },
+  "contents": [
+    {
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. ОБЩАЯ ЧАСТЬ",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. СПЕЦИАЛЬНАЯ ЧАСТЬ",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "document": {
+    "id": "cbr_instruction_2018_11_27_4983_u",
+    "title": "Указание ЦБ №4983-У",
+    "shortTitle": "О формах, порядке и сроках раскрытия кредитными организациями информации о своей деятельности",
+    "fullTitle": "О ФОРМАХ, ПОРЯДКЕ И СРОКАХ РАСКРЫТИЯ КРЕДИТНЫМИ ОРГАНИЗАЦИЯМИ ИНФОРМАЦИИ О СВОЕЙ ДЕЯТЕЛЬНОСТИ",
+    "currentVersionId": "cbr_instruction_2018_11_27_4983_u_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_instruction_2018_11_27_4983_u_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_instruction_2018_11_27_4983_u_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2018_11_27_4983_u_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Формы раскрытия кредитными организациями информации о своей деятельности",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2018_11_27_4983_u_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение",
+          "order": 3,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

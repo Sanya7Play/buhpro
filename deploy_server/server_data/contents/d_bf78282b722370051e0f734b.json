@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2017_12_13_02_07_0783463",
+    "title": "Письмо Минфин №02-07-0783463",
+    "shortTitle": "О Методических указаниях по переходным положениям",
+    "fullTitle": "О Методических указаниях по переходным положениям",
+    "currentVersionId": "minfin_letter_2017_12_13_02_07_0783463_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2017_12_13_02_07_0783463_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2017_12_13_02_07_0783463_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2017_12_13_02_07_0783463_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

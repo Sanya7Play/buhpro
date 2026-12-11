@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_132",
+    "title": "БМЦ Р-132/2021 «ЗАТРАТЫ АРЕНДОДАТЕЛЯ ДО…»",
+    "shortTitle": "ЗАТРАТЫ АРЕНДОДАТЕЛЯ ДО НАЧАЛА ФИНАНСОВОЙ АРЕНДЫ",
+    "fullTitle": "Р-132-Затраты арендодателя до начала финансовой аренды",
+    "currentVersionId": "bmc_r_132_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_132_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_132_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

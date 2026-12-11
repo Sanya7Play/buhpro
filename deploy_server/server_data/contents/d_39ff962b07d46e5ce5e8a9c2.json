@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_64",
+    "title": "БМЦ Р-64/2015 «ФИСКАЛЬНЫЕ САНКЦИИ»",
+    "shortTitle": "ФИСКАЛЬНЫЕ САНКЦИИ",
+    "fullTitle": "Р-64-2015 КпР Фискальные санкции",
+    "currentVersionId": "bmc_r_64_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_64_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_64_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "treasury_letter_2024_05_17_07_04_0508_13392",
+    "title": "Письмо Казначейство №07-04-0508-13392",
+    "shortTitle": "Об отражении расходов на страховые взносы с суточных, превышающих установленные размеры",
+    "fullTitle": "Об отражении расходов на страховые взносы с суточных, превышающих установленные размеры",
+    "currentVersionId": "treasury_letter_2024_05_17_07_04_0508_13392_v1"
+  },
+  "contents": [
+    {
+      "id": "treasury_letter_2024_05_17_07_04_0508_13392_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "treasury_letter_2024_05_17_07_04_0508_13392_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "treasury_letter_2024_05_17_07_04_0508_13392_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

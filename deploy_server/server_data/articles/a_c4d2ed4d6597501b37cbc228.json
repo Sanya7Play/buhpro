@@ -1,0 +1,3084 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "19",
+    "title": "Приложение № 8",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 8"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ОСНОВНЫЕ ТРЕБОВАНИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "И КРИТЕРИИ ФОРМИРОВАНИЯ УЧЕТНОЙ ПОЛИТИКИ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Учетная политика организации должна обеспечивать:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "требование полноты - полное отражение в бухгалтерском учете всех факторов хозяйственной деятельности;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "требование своевременности - своевременное отражение фактов хозяйственной деятельности в бухгалтерском учете и отчетности;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "требование осмотрительности - большую готовность к признанию в бухгалтерском учете расходов и обязательств, чем возможных доходов и активов, не допуская создания скрытых резервов;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "требование приоритета содержания перед формой - отражение в бухгалтерском учете факторов хозяйственной деятельности исходя не столько из их правовой формы, сколько из экономического содержания фактов и условий хозяйствования;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "требование непротиворечивости - тождество данных аналитического учета оборотам и остаткам по счетам синтетического учета на последний календарный день каждого месяца;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "требование рациональности - рациональное ведение бухгалтерского учета, исходя из условий хозяйственной деятельности и величины организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "При формировании учетной политики следует руководствоваться рядом допущений:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "допущение имущественной обособленности предприятия - имущество и обязательства предприятия существуют обособленно от имущества и обязательств собственников этого предприятия и других предприятий;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "допущение непрерывности деятельности предприятия - предприятие будет продолжать свою деятельность в обозримом будущем, и у него отсутствуют намерения и необходимость ликвидации или существенного сокращения деятельности и, следовательно, обязательства будут погашаться в установленном порядке;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "допущение последовательности применения учетной политики - выбранная предприятием учетная политика применяется последовательно от одного отчетного года к другому;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "допущение временной определенности фактов хозяйственной деятельности - факты хозяйственной деятельности предприятия относятся к тому отчетному периоду (следовательно, отражаются в бухгалтерском учете), в котором они имели место, независимо от фактического времени поступления или выплаты денежных средств, связанных с этими фактами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Способы ведения бухгалтерского учета, избранные организацией при формировании учетной политики, применяются с первого января года, следующего за годом утверждения соответствующего организационно-распорядительного документа."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "Вновь созданная организация оформляет избранную учетную политику до первой публикации бухгалтерской отчетности, но не позднее 90 дней со дня государственной регистрации. Принятая вновь созданной организацией учетная политика считается применяемой со дня государственной регистрации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Содержание приказа об учетной политике должно раскрывать два направления:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "описание элементов организационно-технического характера:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "- рабочий план счетов,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "- формы первичных документов,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "- порядок организации документооборота,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "- форма бухгалтерского учета и технология обработки учетной информации,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "- порядок проведения инвентаризации имущества и обязательств;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "описание методологических способов ведения учета отдельных объектов:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "по основным средствам (согласно п. 8.2 ПБУ 6/01)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "- о способах оценки объектов основных средств, приобретенных в обмен на другое имущество, отличное от денежных средств,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "- об изменениях стоимости основных средств, в которой они приняты к бухгалтерскому учету (включая в случаях достройки, дооборудования, реконструкции и частичной ликвидации),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "- о принятых организацией сроках полезного использования объектов основных средств (по основным группам),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "- об объектах основных средств, стоимость которых не погашается,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "- об объектах основных средств, предоставленных и полученных по договору аренды,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "- о способах начисления в бухгалтерском учете амортизационных отчислений по отдельным объектам основных средств;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "по нематериальным активам -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "- перечень нематериальных активов, подлежащих амортизации,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "- способы начисления амортизации по отдельным видам нематериальных активов;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "по материально-производственным запасам -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "- методы оценки материально-производственных запасов по их видам,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "- последствия изменений в учетной политике методов оценки материально-производственных запасов,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "- стоимость материально-производственных запасов, переданных в залог,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "- разница между фактической себестоимостью материально-производственных запасов и их стоимостью возможной реализации, отнесенная на финансовые результаты организации, в случае наличия у организации на конец отчетного года запасов (кроме оборудования к установке и малоценных и быстроизнашивающихся предметов) в оценке, превышающей стоимость их возможной реализации, в случае уменьшения продажных цен, нанесения ущерба ценностям или если они полностью или частично устарели;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "по товарно-материальным запасам -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "- порядок оценки товаров в торговых организациях,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "- порядок распределения заготовительно-складских расходов,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "- методы оценки ценностей при их выбытии;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "по финансовым вложениям -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "- порядок оценки долговых ценных бумаг;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "по учету затрат на производство и незавершенному производству -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "- установление объекта учета затрат при производстве продукции,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "- определение состава затрат, формирующих себестоимость производства продукции, которые учитываются по объекту учета затрат;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "по учету выручки от реализации продукции -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "- метод оценки выручки (в рублях или в условных денежных единицах),"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "- метод определения выручки и финансового результата от выполненных работ,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "- метод определения выручки от реализации продукции для целей налогообложения (по отгрузке или по оплате);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "по учету валютных операций -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "- учет курсовых разниц в течение отчетного периода;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "другие элементы учетной политики."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Перечисленный состав и содержание приказа об учетной политике может включать и решение других методологических вопросов, регламентирующих бухгалтерский учет в организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "Основное назначение правил, утвержденных в учетной политике, - обеспечение максимального эффекта от ведения бухгалтерского учета: своевременное и достоверное формирование финансовой и управленческой информации, оптимизация налоговых платежей законным образом, а также эффективное использование материальных и денежных ресурсов, ускорение оборачиваемости капитала. Все это позволяет влиять на размеры налоговых платежей, производимых за счет прибыли."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "В соответствии с пунктом 16 ПБУ 1/98 изменение учетной политики организации может производиться в случаях:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "изменения законодательства Российской Федерации или нормативных актов по бухгалтерскому учету;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "разработки организацией новых способов ведения бухгалтерского учета. Применение нового способа ведения бухгалтерского учета предполагает более достоверное представление фактов хозяйственной деятельности в учете и отчетности организации или меньшую трудоемкость учетного процесса без снижения степени достоверности информации;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "существенного изменения условий деятельности:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "- при реорганизации,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "- при смене собственников,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "- при изменении видов деятельности и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "Следует отметить, что не считается изменением учетной политики утверждение способа ведения бухгалтерского учета фактов хозяйственной деятельности, которые отличны по существу от фактов, имевших место ранее, или возникли впервые в деятельности организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Все изменения в учетной политике должны вводиться с начала финансового года. Изменения учетной политики на год, следующий за отчетным, объявляются в пояснительной записке в бухгалтерской отчетности организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "┌───────────────────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "│ Способы ведения бухгалтерского учета, │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "│ отражаемые в учетной политике │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "└───────────────┬───────────────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "┌──────────────────┴──────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "┌────────┴────────┐ ┌────────────┴──────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "│ Организационно- │ │ Методологический раздел │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "│ технический │ └────────────┬──────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│ раздел │ ┌──────────────────┐ │ ┌──────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "├─────────────────┘ │ учет │ │ │ учет │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "│ ┌───────────────┐ │ основных средств ├──┼─┤нематериальных│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "│ │ организация │ └┬─────────────────┘ │ │ активов │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "├─┤бухгалтерского │ ├─ способ │ └┬─────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "│ │ учета │ │ амортизации │ ├─ способ начисления"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│ └───────────────┘ ├─ сроки полезного │ │ амортизации по"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│ ┌───────────────┐ │ использования │ │ отдельным группам"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "│ │ разработка │ └─ порядок │ └─ сроки полезного"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "├─┤ рабочего │ переоценки │ использования"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "│ │ плана счетов │ ┌──────────────────┐ │ ┌──────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "│ └───────────────┘ │ учет материально-│ │ │учет выручки │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│ ┌───────────────┐ │ производственных ├──┼─┤от реализации │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "│ │формы первичных│ │ запасов │ │ │продукции │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "├─┤ учетных │ └┬─────────────────┘ │ └─┬────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│ │ документов │ ├─ в торговых │ ├─ метод оценки"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "│ └───────────────┘ │ организациях │ │ обязательств"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "│ ┌────────────────┐ │ ├─ порядок оценки │ │ └─ в рублях или"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "│ │ организация │ │ │ товаров │ │ условных"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "├─┤документооборота│ │ ├─ порядок │ │ единицах"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "│ └────────────────┘ │ │ распределения │ ├─ метод"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "│ ┌───────────────┐ │ │ заготовительно-│ │ определения"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "│ │ внутренняя │ │ │ складских │ │ выручки от"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "├─┤ отчетность │ │ │ расходов │ │ реализации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "│ │ организации │ │ └─ способ учета │ │ продукции"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│ └───────────────┘ │ поступающих │ │ └─ по отгрузке"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│ ┌───────────────┐ │ товаров │ │ или по оплате"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│ │ форма │ └─на производственных│ └─ метод"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "├─┤ бухгалтерского│ предприятиях │ определения"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│ │ учета │ ├─ способ отражения│ выручки для"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "│ └───────────────┘ │ готовой │ целей"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "│ ┌───────────────┐ │ продукции │ налогообложения"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "│ │ технология │ └─ способ оценки │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "│ │ обработки │ незавершенного │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "├─┤ учетной │ производства │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "│ │ информации │ ┌──────────────────┐_ │ ┌───────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "│ └───────────────┘ │ учет валютных │ │ │учет финансовых│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "│ ┌───────────────┐ │ операций ├──┴──┤ вложений │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "│ │ порядок │ └┬─────────────────┘ └┬──────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "├─┤ проведения │ └─ учет курсовых └─ оценка долговых"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "│ │инвентаризации │ разниц бумаг"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "│ └───────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "│ ┌───────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "│ │ порядок │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "│ │ контроля за │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "└─┤ хозяйственными│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "│ операциями │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "└───────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "Основные элементы учета затрат"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "в учетной политике предприятия"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "┌────────────────────┬───────────────────────┬─────────────────────┬───────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "┌──────────┴────┐ ┌──────────┴──────────┐ ┌─────────┴────────┐ ┌─────────┴────────┐ ┌────────┴──────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "│ Рабочий план │ │ Документальное │ │ Виды │ │ Методы учета │ │Форма │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "│ счетов │ │оформление (в разрезе│ │ калькуляций │ │ затрат │ │бухгалтерского │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "└┬──────────────┘ │статей калькуляции и │ └┬─────────────────┘ └┬─────────────────┘ │учета │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "│ │ элементов затрат) │ │ │ └┬──────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "│ └┬────────────────────┘ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "│ ┌───────────────┐ │ ┌───────────────┐ │ ┌────────────────┐ │ ┌─────────────┐ │ ┌───────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "├─┤Калькуляционные│ ├─┤ Материалы │ ├─┤Производственная│ ├─┤ Позаказный │ │ │ Журнал - │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "│ └┬──────────────┘ │ └┬──────────────┘ │ └┬───────────────┘ │ └┬────────────┘ ├─┤ главная │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "│ ├─ 20 (по видам │ └─ 10 (требования, │ └─ 20 + 25 │ └─ 20 (по заказам │ └───────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "│ │ продукции │ лимитно-заборные │ по каждому виду │ в карточках │ ┌────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "│ │ и услуг) │ карты и др.) │ изготовляемой │ аналит. │ │Мемориально-│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "│ └─ 23 (по видам │ ┌─────────────────┐ │ продукции │ учета) ├─┤ ордерная │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "│ работ) ├─┤Заработная плата │ │ ┌────────────────┐ │ ┌──────────────┐ │ └────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "│ ┌───────────────┐ │ └┬────────────────┘ │ │ Фабрично- │ └─┤Попередельный │ │ ┌────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "├─┤Отчетно-распре-│ │ └─ 70 (наряды и т.п.) ├─┤ заводская │ └┬─────────────┘ │ │ Журнально- │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "│ │делительные │ │ ┌─────────────────┐ │ └┬───────────────┘ └─ 20, 23 ├─┤ ордерная │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "│ └┬──────────────┘ │ │ Хозяйственные │ │ └─ 20 + 25 + 26 в разрезе │ └┬───────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "│ ├─ 97 (по статьям ├─┤ расходы │ │ по каждому виду цехов и │ └─ регистры"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "│ │ и видам │ └┬────────────────┘ │ изготовляемой законченных │ синтетиче-"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "│ │ расходов) │ └─ 71 (авансовые │ продукции технологичес- │ ского учета"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "│ └─ 96 (по статьям │ отчеты) │ ┌────────────────┐ ких процессов │ журналы-"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "│ и видам резер- │ ┌─────────────────┐ └─┤ Полная │ │ ордера"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "│ вов и платежей)├─┤ Амортизация │ └┬───────────────┘ │ (N 10, 10/1)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "│ ┌───────────────┐ │ └┬────────────────┘ └─ 20 + 25 + 26 + 44 │ └─ аналити-"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "│ │Собирательно- │ │ └─ 02, 05 по каждому виду │ ческий"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "└─┤распределитель-│ │ (разработочные изготовляемой │ учет"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "│ные │ │ таблицы, продукции │ ведомости"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "└┬──────────────┘ │ справки-расчеты │ N 12, 15"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "├─ 25 (по статьям │ бухгалтерии) │ ┌─────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "│ сметы и цехам │ ┌─────────────────┐ └─┤Автоматизи- │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "│ - структурным │ │ Услуги сторонних│ │рованная │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "│ подразделениям)└─┤ организаций │ └┬────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "└─ 26 (по статьям └┬────────────────┘ └─ регистры"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "сметы) └─ 60, 76 (акты зависят от"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "выполненных работ) использ."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "программы"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "└─аналит."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "учет -"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "формы"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "зависят"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "от ис-"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "польз."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "программы"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 8",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11092
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ОСНОВНЫЕ ТРЕБОВАНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11094
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "И КРИТЕРИИ ФОРМИРОВАНИЯ УЧЕТНОЙ ПОЛИТИКИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11095
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетная политика организации должна обеспечивать:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11097
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "требование полноты - полное отражение в бухгалтерском учете всех факторов хозяйственной деятельности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11098
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "требование своевременности - своевременное отражение фактов хозяйственной деятельности в бухгалтерском учете и отчетности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11099
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "требование осмотрительности - большую готовность к признанию в бухгалтерском учете расходов и обязательств, чем возможных доходов и активов, не допуская создания скрытых резервов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11100
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "требование приоритета содержания перед формой - отражение в бухгалтерском учете факторов хозяйственной деятельности исходя не столько из их правовой формы, сколько из экономического содержания фактов и условий хозяйствования;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11101
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "требование непротиворечивости - тождество данных аналитического учета оборотам и остаткам по счетам синтетического учета на последний календарный день каждого месяца;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11102
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "требование рациональности - рациональное ведение бухгалтерского учета, исходя из условий хозяйственной деятельности и величины организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11103
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "При формировании учетной политики следует руководствоваться рядом допущений:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11104
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "допущение имущественной обособленности предприятия - имущество и обязательства предприятия существуют обособленно от имущества и обязательств собственников этого предприятия и других предприятий;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11105
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "допущение непрерывности деятельности предприятия - предприятие будет продолжать свою деятельность в обозримом будущем, и у него отсутствуют намерения и необходимость ликвидации или существенного сокращения деятельности и, следовательно, обязательства будут погашаться в установленном порядке;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11106
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "допущение последовательности применения учетной политики - выбранная предприятием учетная политика применяется последовательно от одного отчетного года к другому;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11107
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "допущение временной определенности фактов хозяйственной деятельности - факты хозяйственной деятельности предприятия относятся к тому отчетному периоду (следовательно, отражаются в бухгалтерском учете), в котором они имели место, независимо от фактического времени поступления или выплаты денежных средств, связанных с этими фактами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11108
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Способы ведения бухгалтерского учета, избранные организацией при формировании учетной политики, применяются с первого января года, следующего за годом утверждения соответствующего организационно-распорядительного документа.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11109
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "Вновь созданная организация оформляет избранную учетную политику до первой публикации бухгалтерской отчетности, но не позднее 90 дней со дня государственной регистрации. Принятая вновь созданной организацией учетная политика считается применяемой со дня государственной регистрации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11110
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Содержание приказа об учетной политике должно раскрывать два направления:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11111
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "описание элементов организационно-технического характера:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11112
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "- рабочий план счетов,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11113
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "- формы первичных документов,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11114
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок организации документооборота,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11115
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "- форма бухгалтерского учета и технология обработки учетной информации,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11116
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок проведения инвентаризации имущества и обязательств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11117
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "описание методологических способов ведения учета отдельных объектов:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11118
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "по основным средствам (согласно п. 8.2 ПБУ 6/01)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11119
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "- о способах оценки объектов основных средств, приобретенных в обмен на другое имущество, отличное от денежных средств,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11120
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "- об изменениях стоимости основных средств, в которой они приняты к бухгалтерскому учету (включая в случаях достройки, дооборудования, реконструкции и частичной ликвидации),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11121
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "- о принятых организацией сроках полезного использования объектов основных средств (по основным группам),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11122
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "- об объектах основных средств, стоимость которых не погашается,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11123
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "- об объектах основных средств, предоставленных и полученных по договору аренды,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11124
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "- о способах начисления в бухгалтерском учете амортизационных отчислений по отдельным объектам основных средств;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11125
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "по нематериальным активам -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11126
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "- перечень нематериальных активов, подлежащих амортизации,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11127
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "- способы начисления амортизации по отдельным видам нематериальных активов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11128
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "по материально-производственным запасам -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11129
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "- методы оценки материально-производственных запасов по их видам,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11130
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "- последствия изменений в учетной политике методов оценки материально-производственных запасов,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11131
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "- стоимость материально-производственных запасов, переданных в залог,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11132
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "- разница между фактической себестоимостью материально-производственных запасов и их стоимостью возможной реализации, отнесенная на финансовые результаты организации, в случае наличия у организации на конец отчетного года запасов (кроме оборудования к установке и малоценных и быстроизнашивающихся предметов) в оценке, превышающей стоимость их возможной реализации, в случае уменьшения продажных цен, нанесения ущерба ценностям или если они полностью или частично устарели;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11133
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "по товарно-материальным запасам -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11134
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок оценки товаров в торговых организациях,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11135
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок распределения заготовительно-складских расходов,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11136
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "- методы оценки ценностей при их выбытии;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11137
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "по финансовым вложениям -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11138
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "- порядок оценки долговых ценных бумаг;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11139
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "по учету затрат на производство и незавершенному производству -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11140
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "- установление объекта учета затрат при производстве продукции,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11141
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "- определение состава затрат, формирующих себестоимость производства продукции, которые учитываются по объекту учета затрат;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11142
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "по учету выручки от реализации продукции -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11143
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "- метод оценки выручки (в рублях или в условных денежных единицах),",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11144
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "- метод определения выручки и финансового результата от выполненных работ,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11145
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "- метод определения выручки от реализации продукции для целей налогообложения (по отгрузке или по оплате);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11146
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "по учету валютных операций -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11147
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "- учет курсовых разниц в течение отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11148
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "другие элементы учетной политики.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11149
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Перечисленный состав и содержание приказа об учетной политике может включать и решение других методологических вопросов, регламентирующих бухгалтерский учет в организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11150
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "Основное назначение правил, утвержденных в учетной политике, - обеспечение максимального эффекта от ведения бухгалтерского учета: своевременное и достоверное формирование финансовой и управленческой информации, оптимизация налоговых платежей законным образом, а также эффективное использование материальных и денежных ресурсов, ускорение оборачиваемости капитала. Все это позволяет влиять на размеры налоговых платежей, производимых за счет прибыли.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11151
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с пунктом 16 ПБУ 1/98 изменение учетной политики организации может производиться в случаях:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11152
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "изменения законодательства Российской Федерации или нормативных актов по бухгалтерскому учету;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11153
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "разработки организацией новых способов ведения бухгалтерского учета. Применение нового способа ведения бухгалтерского учета предполагает более достоверное представление фактов хозяйственной деятельности в учете и отчетности организации или меньшую трудоемкость учетного процесса без снижения степени достоверности информации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11154
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "существенного изменения условий деятельности:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11155
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "- при реорганизации,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11156
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "- при смене собственников,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11157
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "- при изменении видов деятельности и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11158
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "Следует отметить, что не считается изменением учетной политики утверждение способа ведения бухгалтерского учета фактов хозяйственной деятельности, которые отличны по существу от фактов, имевших место ранее, или возникли впервые в деятельности организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11159
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Все изменения в учетной политике должны вводиться с начала финансового года. Изменения учетной политики на год, следующий за отчетным, объявляются в пояснительной записке в бухгалтерской отчетности организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11160
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "┌───────────────────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11162
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Способы ведения бухгалтерского учета, │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11163
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "│ отражаемые в учетной политике │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11164
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "└───────────────┬───────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11165
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────────────────┴──────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11166
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────────┴────────┐ ┌────────────┴──────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11167
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Организационно- │ │ Методологический раздел │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11168
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "│ технический │ └────────────┬──────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11169
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│ раздел │ ┌──────────────────┐ │ ┌──────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11170
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────┘ │ учет │ │ │ учет │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11171
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ основных средств ├──┼─┤нематериальных│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11172
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ организация │ └┬─────────────────┘ │ │ активов │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11173
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤бухгалтерского │ ├─ способ │ └┬─────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11174
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ учета │ │ амортизации │ ├─ способ начисления",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11175
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘ ├─ сроки полезного │ │ амортизации по",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11176
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ использования │ │ отдельным группам",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11177
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ разработка │ └─ порядок │ └─ сроки полезного",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11178
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤ рабочего │ переоценки │ использования",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11179
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ плана счетов │ ┌──────────────────┐ │ ┌──────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11180
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘ │ учет материально-│ │ │учет выручки │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11181
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ производственных ├──┼─┤от реализации │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11182
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │формы первичных│ │ запасов │ │ │продукции │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11183
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤ учетных │ └┬─────────────────┘ │ └─┬────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11184
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ документов │ ├─ в торговых │ ├─ метод оценки",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11185
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘ │ организациях │ │ обязательств",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11186
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌────────────────┐ │ ├─ порядок оценки │ │ └─ в рублях или",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11187
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ организация │ │ │ товаров │ │ условных",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11188
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤документооборота│ │ ├─ порядок │ │ единицах",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11189
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └────────────────┘ │ │ распределения │ ├─ метод",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11190
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ │ заготовительно-│ │ определения",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11191
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ внутренняя │ │ │ складских │ │ выручки от",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11192
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤ отчетность │ │ │ расходов │ │ реализации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11193
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ организации │ │ └─ способ учета │ │ продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11194
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘ │ поступающих │ │ └─ по отгрузке",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11195
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ товаров │ │ или по оплате",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11196
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ форма │ └─на производственных│ └─ метод",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11197
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤ бухгалтерского│ предприятиях │ определения",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11198
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ учета │ ├─ способ отражения│ выручки для",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11199
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘ │ готовой │ целей",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11200
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ продукции │ налогообложения",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11201
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ технология │ └─ способ оценки │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11202
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ обработки │ незавершенного │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11203
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤ учетной │ производства │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11204
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ информации │ ┌──────────────────┐_ │ ┌───────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11205
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘ │ учет валютных │ │ │учет финансовых│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11206
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ операций ├──┴──┤ вложений │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11207
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ порядок │ └┬─────────────────┘ └┬──────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11208
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤ проведения │ └─ учет курсовых └─ оценка долговых",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11209
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │инвентаризации │ разниц бумаг",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11210
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └───────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11211
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11212
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ порядок │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11213
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ контроля за │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11214
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "└─┤ хозяйственными│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11215
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "│ операциями │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11216
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "└───────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11217
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные элементы учета затрат",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11219
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "в учетной политике предприятия",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11220
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────────────────────┬───────────────────────┬─────────────────────┬───────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11222
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "┌──────────┴────┐ ┌──────────┴──────────┐ ┌─────────┴────────┐ ┌─────────┴────────┐ ┌────────┴──────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11223
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Рабочий план │ │ Документальное │ │ Виды │ │ Методы учета │ │Форма │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11224
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "│ счетов │ │оформление (в разрезе│ │ калькуляций │ │ затрат │ │бухгалтерского │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11225
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "└┬──────────────┘ │статей калькуляции и │ └┬─────────────────┘ └┬─────────────────┘ │учета │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11226
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ элементов затрат) │ │ │ └┬──────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11227
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └┬────────────────────┘ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11228
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ ┌───────────────┐ │ ┌────────────────┐ │ ┌─────────────┐ │ ┌───────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11229
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤Калькуляционные│ ├─┤ Материалы │ ├─┤Производственная│ ├─┤ Позаказный │ │ │ Журнал - │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11230
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └┬──────────────┘ │ └┬──────────────┘ │ └┬───────────────┘ │ └┬────────────┘ ├─┤ главная │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11231
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─ 20 (по видам │ └─ 10 (требования, │ └─ 20 + 25 │ └─ 20 (по заказам │ └───────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11232
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ продукции │ лимитно-заборные │ по каждому виду │ в карточках │ ┌────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11233
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ и услуг) │ карты и др.) │ изготовляемой │ аналит. │ │Мемориально-│",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11234
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └─ 23 (по видам │ ┌─────────────────┐ │ продукции │ учета) ├─┤ ордерная │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11235
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "│ работ) ├─┤Заработная плата │ │ ┌────────────────┐ │ ┌──────────────┐ │ └────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11236
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ └┬────────────────┘ │ │ Фабрично- │ └─┤Попередельный │ │ ┌────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11237
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "├─┤Отчетно-распре-│ │ └─ 70 (наряды и т.п.) ├─┤ заводская │ └┬─────────────┘ │ │ Журнально- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11238
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │делительные │ │ ┌─────────────────┐ │ └┬───────────────┘ └─ 20, 23 ├─┤ ордерная │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11239
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └┬──────────────┘ │ │ Хозяйственные │ │ └─ 20 + 25 + 26 в разрезе │ └┬───────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11240
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ├─ 97 (по статьям ├─┤ расходы │ │ по каждому виду цехов и │ └─ регистры",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11241
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ и видам │ └┬────────────────┘ │ изготовляемой законченных │ синтетиче-",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11242
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ расходов) │ └─ 71 (авансовые │ продукции технологичес- │ ского учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11243
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "│ └─ 96 (по статьям │ отчеты) │ ┌────────────────┐ ких процессов │ журналы-",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11244
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "│ и видам резер- │ ┌─────────────────┐ └─┤ Полная │ │ ордера",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11245
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "│ вов и платежей)├─┤ Амортизация │ └┬───────────────┘ │ (N 10, 10/1)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11246
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "│ ┌───────────────┐ │ └┬────────────────┘ └─ 20 + 25 + 26 + 44 │ └─ аналити-",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11247
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │Собирательно- │ │ └─ 02, 05 по каждому виду │ ческий",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11248
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "└─┤распределитель-│ │ (разработочные изготовляемой │ учет",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11249
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "│ные │ │ таблицы, продукции │ ведомости",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11250
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "└┬──────────────┘ │ справки-расчеты │ N 12, 15",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11251
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "├─ 25 (по статьям │ бухгалтерии) │ ┌─────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11252
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "│ сметы и цехам │ ┌─────────────────┐ └─┤Автоматизи- │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11253
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "│ - структурным │ │ Услуги сторонних│ │рованная │",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11254
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "│ подразделениям)└─┤ организаций │ └┬────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11255
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "└─ 26 (по статьям └┬────────────────┘ └─ регистры",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11256
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "сметы) └─ 60, 76 (акты зависят от",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11257
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "выполненных работ) использ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11258
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "программы",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11259
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "└─аналит.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11260
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "учет -",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11261
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "формы",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11262
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "зависят",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11263
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "от ис-",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11264
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "польз.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11265
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "программы",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11266
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019_b_00170",
+      "order": 170
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0020"
+  }
+}

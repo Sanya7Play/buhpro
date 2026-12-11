@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966",
+    "title": "МР «осуществлению контроля за планированием обоснованием бюджетны…»",
+    "shortTitle": "осуществлению контроля за планированием обоснованием бюджетных ассигнований и использованием средств федерального бюджета на научно исследовательские и опытно конструкторские работы",
+    "fullTitle": "осуществлению контроля за планированием обоснованием бюджетных ассигнований и использованием средств федерального бюджета на научно исследовательские и опытно конструкторские работы",
+    "currentVersionId": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_planirov_c2c966_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Вопросы, которые могут быть изучены при проведении",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

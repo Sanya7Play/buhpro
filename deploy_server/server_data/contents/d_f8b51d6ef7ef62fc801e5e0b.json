@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minagri_order_2005_01_20_6_rtf",
+    "title": "План счетов (Минсельхоз №6.rtf)",
+    "shortTitle": "Об утверждении методических рекомендаций по ведению бухгалтерского учета в крестьянских",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО ВЕДЕНИЮ БУХГАЛТЕРСКОГО УЧЕТА В КРЕСТЬЯНСКИХ",
+    "currentVersionId": "minagri_order_2005_01_20_6_rtf_v1"
+  },
+  "contents": [
+    {
+      "id": "minagri_order_2005_01_20_6_rtf_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minagri_order_2005_01_20_6_rtf_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2005_01_20_6_rtf_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

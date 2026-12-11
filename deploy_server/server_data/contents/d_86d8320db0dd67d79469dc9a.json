@@ -1,0 +1,131 @@
+{
+  "document": {
+    "id": "other_order_1998_11_17_371",
+    "title": "Приказ №371",
+    "shortTitle": "Об утверждении инструкции по планированию, учету и калькулированию себестоимости продукции на нефтеперерабатывающих и нефтехимических предприятиях",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ ПО ПЛАНИРОВАНИЮ, УЧЕТУ И КАЛЬКУЛИРОВАНИЮ СЕБЕСТОИМОСТИ ПРОДУКЦИИ НА НЕФТЕПЕРЕРАБАТЫВАЮЩИХ И НЕФТЕХИМИЧЕСКИХ ПРЕДПРИЯТИЯХ",
+    "currentVersionId": "other_order_1998_11_17_371_v1"
+  },
+  "contents": [
+    {
+      "id": "other_order_1998_11_17_371_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_order_1998_11_17_371_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Состав затрат, включаемых в себестоимость продукции (работ, услуг)",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Классификация и группировка затрат, включаемых в себестоимость продукции (работ, услуг)",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Особенности планирования, учета и калькулирования себестоимости продукции нефтепереработки и нефтехимии",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Планирование себестоимости продукции",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Учет затрат на производство и калькулирование фактической себестоимости продукции",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Планирование и учет затрат вспомогательных производств",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0009",
+          "type": "article",
+          "number": "9",
+          "title": "I. Общие положения",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0010",
+          "type": "article",
+          "number": "10",
+          "title": "II. Состав затрат, учитываемых при переработке \"Давальческой нефти\" (процессинга)",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0011",
+          "type": "article",
+          "number": "11",
+          "title": "I. Общие положения",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0012",
+          "type": "article",
+          "number": "12",
+          "title": "II. Состав затрат, включаемых в себестоимость нефтепродуктов",
+          "order": 12,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0013",
+          "type": "article",
+          "number": "13",
+          "title": "III. Учет затрат на производство и калькулирование плановой и фактической себестоимости нефтепродуктов",
+          "order": 13,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1998_11_17_371_a_0014",
+          "type": "article",
+          "number": "14",
+          "title": "Приложение № 1",
+          "order": 14,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

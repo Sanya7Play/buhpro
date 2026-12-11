@@ -1,0 +1,3012 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796",
+    "documentTitle": "МР «бухгалтерскому учету затрат и исчислению себестоимости продук…»",
+    "number": "8",
+    "title": "V. Управленческие аспекты учета затрат",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "V. Управленческие аспекты учета затрат"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "на производство в овцеводстве"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "121. Для обеспечения потребностей управления производством в овцеводстве бухгалтерский учет должен стать составной частью общей информационной системы каждого хозяйствующего субъекта с присущими ей следующими основными принципами:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "- плановые и нормативные показатели должны быть сопоставимы с учетными;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "- показатели об издержках должны быть сравнимы за определенные промежутки времени;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "- показатель себестоимости, формируемый данной системой, должен отвечать следующим требованиям: адресности (представления конкретным пользователям); полезности и необходимости; аналитичности и достаточности; полноты и достоверности; оперативности и экономичности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Соблюдение этих принципов наиболее полно обеспечивается при организации управленческого учета, а также при модификации традиционного производственного учета применительно к требованиям внутрихозяйственного управления."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "122. Объекты учета затрат в системе как управленческого, так и производственного учета целесообразно группировать в овцеводстве по организационно-технологическим группам и производственным направлениям (см. раздел III настоящих Методических рекомендаций)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Такой подход позволяет определить рациональную организацию аналитического учета, исчислить и проанализировать показатель себестоимости продукции овцеводства не только по отдельному технологическому процессу (например, выращивание молодняка), но и по каждому центру ответственности, технологическому процессу в разрезе центра ответственности и группе овец."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "123. В рыночных условиях увеличивается потребность сельскохозяйственных товаропроизводителей, в том числе овцеводческих организаций в точной и своевременной информации о затратах на производство и продажу продукции овцеводства, не искаженных в результате распределения косвенных расходов, которые (на единицу продукции) относительно неизменны при любом объеме производства. Такую информацию в виде неполной производственной себестоимости (в части прямых, переменных или всех производственных затрат) и маржинального дохода (суммы покрытия) - разницы между ценой продажи и неполной себестоимостью продукции или проданной продукции в целом - дает система управленческого учета \"директ-костинг\", что может быть осуществлено в рамках производственного учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "124. Планирование и учет ограниченной (неполной) себестоимости может включать в себя только переменные затраты, т.е. зависящие от изменения объемов производства. Остальные затраты (в большей части являются постоянными) не включаются в калькуляционные расходы, а возмещаются общей суммой из выручки от продаж."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "В связи с усилением роли управления затратами в овцеводческих организациях также может быть сделан акцент на эту систему, при которой затраты разграничиваются по отношению к объему производства на постоянные и переменные. Группировка и учет переменных и постоянных затрат обеспечивает оперативный контроль за уровнем затрат в результате исчисления \"усеченной\" себестоимости по переменным затратам на формирование себестоимости продукции овцеводства."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "С этой целью для изучения взаимосвязи между объемом производства и затратами применяют графический и аналитический методы. При использовании графического метода строится график точки критического объема производства, т.е. такого объема, при котором выручка от реализации продукции равна ее полной себестоимости. Для определения точки критического объема производства (К) используется следующая формула:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "К = З / МД ,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "пост. прод."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "где З - величина условно-постоянных затрат в составе текущих"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "пост."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "издержек производства отчетного периода;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "МД - величина маржинального дохода на единицу продукции (разница"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "прод."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "между ценой продажи продукции и величиной себестоимости, исчисленной по"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "условно-переменным расходам)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "После установления цены равновесия организация должна проанализировать все затраты для их максимального сокращения, чему и призвана способствовать вышеуказанная организация текущего учета издержек производства."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "125. В современных условиях одним из важнейших элементов комплексной системы управления формированием себестоимости выступает система нормативного учета и регулирования затрат, что может применяться и в овцеводстве, где имеет место большая концентрация поголовья овец в производственных помещениях и требуется эффективно использовать имеющиеся производственные ресурсы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "При применении нормативной системы управления затратами в овцеводстве на основе норм необходимы:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "- определение целей, задач, моделей управления производственными затратами;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "- поиск путей поддержания затрат в пределах плановых норм и смет;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "- сбор данных о нормируемых и фактических издержках;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "- оценка и выбор вариантов действий по управлению затратами;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "- принятие решений;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "- сравнение фактических затрат с планируемыми;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "- контроль и регулирование затрат по местам их возникновения и центрам ответственности;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "- сравнение фактической себестоимости с нормативной."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Важным условием успешного внедрения нормативной системы в учетно-экономическую практику овцеводческих организаций является правильная организация нормирования материальных и трудовых затрат с применением научно-обоснованных норм и нормативов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Бухгалтерская обработка сданных в бухгалтерию документов при нормативном учете сводится, прежде всего, к выявлению количества и стоимости фактического расхода материальных запасов, определению их расхода по норме и исчислению отклонений в количественных и суммовых значениях. Так как на овцефермах в большинстве случаев фактически произведенный расход материалов равен их отпуску в производство, в этом случае отпадает необходимость в составлении дополнительных документов (рапортов) об использовании материалов. Дополнительный расход материальных ресурсов сверх установленных лимитов производится по накладным, которые выписываются также в случае замены одних материалов другими. Эти накладные прилагаются к соответствующей лимитно-заборной карте или ведомости расхода кормов. На основании этих документов, сданных в установленные сроки в бухгалтерию всеми производственными подразделениями, составляют сводную ведомость использования материалов по их видам, подразделениям организации и всей организации в целом."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Усилению контрольной и аналитической функции в системе управления может способствовать внедрение в практику учета такого регистра, как Ведомость учета и анализа отклонений фактических затрат от нормативных, которая предназначена для сбора и обобщения информации об отклонении затрат от норм по следующим направлениям:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "- по периодам с начала года до отчетного месяца;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "- по объектам учета затрат (технологическим процессам, технологическим группам и центрам ответственности);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "- по статьям (элементам) затрат."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Заполнение Ведомости учета и анализа отклонений производится на основании сводной Ведомости использования материалов, сводной Ведомости затрат по оплате труда, Ведомости распределения общепроизводственных и общехозяйственных расходов, которые являются регистрами аналитического учета и обеспечивают информацией как по видам, так и по центрам ответственности и технологическим процессам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Применение нормативного способа учета затрат для калькуляции себестоимости продукции овцеводства предполагает наличие твердых расценок по оплате труда и строгого нормирования всех видов работ."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "Разность в оценке фактического количества отработанного времени по фактической и нормативной расценкам составит сумму отклонений от нормативов за счет изменения расценок."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Разность в оценке фактического количества отработанного времени по нормативным расценкам и оценке нормативного количества времени на фактический объем работ по тем же нормативным расценкам даст величину отклонений за счет изменения в нормах рабочего времени."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "Для указанных выше целей используется Сводная ведомость затрат по оплате труда, которая позволяет провести оперативный анализ изменения затрат труда на его оплату по всем подразделениям организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "Итоговые данные ведомости переносятся в Ведомость учета и анализа отклонений фактических затрат от нормативных по соответствующей строке. Ведомость может содержать данные об отклонениях затрат при формировании как сокращенной, так и полной производственной себестоимости. Назначение данного регистра заключается в том, что в конце месяца информация об отклонениях, сгруппированная по различным направлениям, переносится в сводный производственный отчет, а также сопоставляется с данными об отклонениях, зафиксированных в лицевых счетах (производственных отчетах) подразделений."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "Таким образом, данный регистр позволяет осуществлять контроль затрат на двух уровнях: на уровне подразделений и на уровне предприятия в целом. Организация учета, контроля и анализа данных способствует улучшению контроля уровня затрат и, следовательно, служит принятию управленческих решений в рамках как центров ответственности, так и сельскохозяйственной организации в целом."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "126. Для эффективной практической реализации мотивационного механизма в овцеводческих организациях в условиях развития рыночных отношений можно рекомендовать при организации управленческого учета сочетание принципов \"директ-костинга\" и нормативного метода учета затрат. При этом может быть обеспечена связь прямых переменных затрат с объемом производства продукции овцеводства в центрах ответственности. При этом уровень маржинального дохода будет зависеть от объема продаж."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "Для принятия управленческих решений по контролю затрат и объема производства и продаж эта система может являться оптимальной. Она вполне согласуется с действующими нормативными документами по организации производственного учета, предусматривающими определение полной себестоимости продукции. Во избежание дублирования двух систем производственный учет организуется в целом по организации в разрезе объектов учета затрат и исчисления полной фактической себестоимости производственной продукции. Управленческий же учет организуется по центрам ответственности на базе прямых переменных затрат без их деления по объектам учета. Косвенные расходы (общепроизводственные) - отраслевые расходы по организации и обслуживанию; общехозяйственные (управленческие расходы) отражаются в целом по организации без распределения по центрам ответственности, так как их уровень не зависит от результатов деятельности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "Определение маржинального дохода по центрам ответственности производится путем сопоставления объема продаж (полученной выручки) с суммой прямых переменных затрат. Его формирование по центрам ответственности позволит определить степень их участия в полученной организацией прибыли и соответственно долю каждого из них в использовании фонда материального поощрения, образованного в организации из части нераспределенной прибыли."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "Учет прямых переменных затрат, формируемых и контролируемых центрами ответственности, объема продаж продукции (для определения маржинального дохода) можно осуществлять в структурно-модифицированной форме Лицевого счета (производственного отчета) ф. N 83-АПК. По итогам работы каждого отчетного месяца руководители центра ответственности получат Лицевой счет с результатами работы центра."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Рассмотренный подход как один из вариантов управленческого учета в сочетании с традиционной системой может обеспечить оптимальное сочетание внутрихозяйственной организации производства и управления в рамках имущественно-финансового комплекса овцеводческой организации для достижения эффективности своей деятельности в условиях развития рыночных отношений."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "127. С целью более точного распределения затрат между видами сопряженной продукции в овцеводстве может применяться попроцессный метод учета затрат. Возможное применение его обусловлено необходимостью перегруппировки затрат с целью более точного их отнесения на виды производимой продукции (табл. 14)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Таблица 14"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "Производственные процессы и объекты учета"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "затрат в овцеводстве"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "┌─────────────────────────────────┬────────────┬───────────┬────────────────────┬───────────────────────────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "│ Пункт первичной обработки │ Содержание │Содержание │Содержание основного│ Объекты аналитического │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "│ смушек (каракуля, каракульчи) │откормочного│ремонтного │ стада (по группам, │ учета (традиционные) │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "│ │ поголовья │ молодняка │ по местам │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "│ │ │ │ содержания) │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "├─────────────────────────────────┼────────────┼───────────┼────────────────────┼──────────────────┬────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "│ X │Падеж │Затраты на │Затраты на │Воспроизводство (в│Процессы│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "│ │ │проведение │содержание пункта │ т.ч. осеменение) │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "│ │ │бонитировок│искусственного │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "│ │ │Падеж │осеменения, процесс │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "│ │ │ │осеменения │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "│ │ │ │Затраты на │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "│ │ │ │проведение │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "│ │ │ │бонитировок │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "│ │ │ │Падеж │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "├─────────────────────────────────┼────────────┴───────────┴────────────────────┼──────────────────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "│ X │Затраты на корма и обеспечение процесса │ Кормление │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "│ │кормления (содержание кормоцехов, стоимость │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "│ │кормов и т.д.) │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "├─────────────────────────────────┼─────────────────────────────────────────────┼──────────────────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "│ X │Затраты на процесс купания овец, стрижки, │ Получение │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "│ │первичной обработки шерсти (классировка и │ шерсти, смушек │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "│ │т.д.) │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "├─────────────────────────────────┼────────────┬───────────┬────────────────────┼──────────────────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "│ X │ X │ X │Содержание доильных │ Доение │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "│ │ │ │площадок (пунктов). │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "│ │ │ │Затраты на процесс │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "│ │ │ │доения, первичной │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "│ │ │ │обработки, оценки │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "│ │ │ │качества молока │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "├─────────────────────────────────┼────────────┴───────────┴────────────────────┼──────────────────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "│ X │Стоимость подстилки. │ Навозоудаление │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "│ │Затраты на удаление, обработку, │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "│ │обеззараживание, хранение, утилизацию навоза │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "├─────────────────────────────────┼────────────┬───────────┬────────────────────┼──────────────────┤ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "│Затраты на убой и первичную │ X │ X │ X │ Убой │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "│обработку смушек (каракуль, │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "│каракульча) │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "└─────────────────────────────────┴────────────┴───────────┴────────────────────┴──────────────────┴────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "Так, затраты по доению овец должны относиться на себестоимость молока и не распределяться между шерстью и приростом живой массы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "128. По каждому процессу затраты могут учитываться не только по объекту учета затрат, но и по статьям затрат (табл. 15)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Таблица 15"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "Состав элементов и статей затрат по основным"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "производственным процессам в овцеводстве"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "┌────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┐"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "│ Элементы и статьи │Воспроизводство│Кормление│Купание│Стрижка│Доение│Навозоудаление│Убой│"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "│ затрат │ (в т.ч. │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "│ │ осеменение) │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "├────────────────────┴───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "│Материальные: │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "├────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "│- корма │ │ X │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "│- средства защиты │ X │ │ X │ │ X │ │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "│животных, │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "│ветпрепараты │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "│- инвентарь │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "│- прочие │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "├────────────────────┴───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "│Заработная плата │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "├────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "│- основная │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "│- дополнительная │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "│Отчисления на │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "│социальные нужды │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "├────────────────────┴───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "│Затраты на │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "│содержание основных │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "│средств │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "├────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "│- амортизация │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "│- ремонт │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "│Работы и услуги │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "│вспомогательных │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "│производств (по │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "│видам) │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "│Потери от падежа │ X │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "│животных │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "│Работы и услуги │ X │ X │ X │ X │ │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "│сторонних │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "│организаций и лиц │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "│Прочие │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "│Итого затрат │ X │ X │ X │ X │ X │ X │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "│на процесс │ │ │ │ │ │ │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "├────────────────────┼───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "│Налоги и другие │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "│платежи │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "├────────────────────┼────────────────────────────────────────────────────────────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "│Общепроизводственные│ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "│расходы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "├────────────────────┼────────────────────────────────────────────────────────────────────┤"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "│Общехозяйственные │ X │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "│расходы │ │"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "└────────────────────┴────────────────────────────────────────────────────────────────────┘"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "129. Статьи затрат \"Налоги и другие платежи\", \"Общепроизводственные расходы\", \"Общехозяйственные расходы\" будут относиться на все процессы и впоследствии распределяться пропорционально экономически обоснованной базе, например, основной заработной плате."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "Затраты по процессу \"Воспроизводство\" могут распределяться между видами сопряженной продукции:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "1) по методу реализационных цен, т.е. пропорционально выручке от ее продажи. Данный метод может применяться в случае, если вся продукции товарная;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "2) по методу коэффициентов, которые устанавливаются для каждого объекта учета затрат (основное стадо, бараны, ремонтный молодняк, молодняк на откорме)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "130. Применение попроцессного метода учета затрат позволит анализировать структуру понесенных затрат как по объектам учета, так и в разрезе производственных процессов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "Для сопоставления сумм понесенных затрат по разным периодам рекомендуется их относить к численности поголовья овец. Анализ показателей в динамике даст возможность оценить качество принимаемых управленческих решений в овцеводстве."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "Попроцессный метод учета затрат и калькулирования себестоимости не заменяет методик калькуляции, предложенных в разделе IV \"Калькулирование себестоимости продукции овцеводства\", и может применяться как альтернативный вариант в системе управленческого учета."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "V. Управленческие аспекты учета затрат",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1325
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "на производство в овцеводстве",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1326
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "121. Для обеспечения потребностей управления производством в овцеводстве бухгалтерский учет должен стать составной частью общей информационной системы каждого хозяйствующего субъекта с присущими ей следующими основными принципами:",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1328
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "- плановые и нормативные показатели должны быть сопоставимы с учетными;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1329
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "- показатели об издержках должны быть сравнимы за определенные промежутки времени;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1330
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "- показатель себестоимости, формируемый данной системой, должен отвечать следующим требованиям: адресности (представления конкретным пользователям); полезности и необходимости; аналитичности и достаточности; полноты и достоверности; оперативности и экономичности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1331
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Соблюдение этих принципов наиболее полно обеспечивается при организации управленческого учета, а также при модификации традиционного производственного учета применительно к требованиям внутрихозяйственного управления.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1332
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "122. Объекты учета затрат в системе как управленческого, так и производственного учета целесообразно группировать в овцеводстве по организационно-технологическим группам и производственным направлениям (см. раздел III настоящих Методических рекомендаций).",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1333
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Такой подход позволяет определить рациональную организацию аналитического учета, исчислить и проанализировать показатель себестоимости продукции овцеводства не только по отдельному технологическому процессу (например, выращивание молодняка), но и по каждому центру ответственности, технологическому процессу в разрезе центра ответственности и группе овец.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1334
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "123. В рыночных условиях увеличивается потребность сельскохозяйственных товаропроизводителей, в том числе овцеводческих организаций в точной и своевременной информации о затратах на производство и продажу продукции овцеводства, не искаженных в результате распределения косвенных расходов, которые (на единицу продукции) относительно неизменны при любом объеме производства. Такую информацию в виде неполной производственной себестоимости (в части прямых, переменных или всех производственных затрат) и маржинального дохода (суммы покрытия) - разницы между ценой продажи и неполной себестоимостью продукции или проданной продукции в целом - дает система управленческого учета \"директ-костинг\", что может быть осуществлено в рамках производственного учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1335
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "124. Планирование и учет ограниченной (неполной) себестоимости может включать в себя только переменные затраты, т.е. зависящие от изменения объемов производства. Остальные затраты (в большей части являются постоянными) не включаются в калькуляционные расходы, а возмещаются общей суммой из выручки от продаж.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1336
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "В связи с усилением роли управления затратами в овцеводческих организациях также может быть сделан акцент на эту систему, при которой затраты разграничиваются по отношению к объему производства на постоянные и переменные. Группировка и учет переменных и постоянных затрат обеспечивает оперативный контроль за уровнем затрат в результате исчисления \"усеченной\" себестоимости по переменным затратам на формирование себестоимости продукции овцеводства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1337
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "С этой целью для изучения взаимосвязи между объемом производства и затратами применяют графический и аналитический методы. При использовании графического метода строится график точки критического объема производства, т.е. такого объема, при котором выручка от реализации продукции равна ее полной себестоимости. Для определения точки критического объема производства (К) используется следующая формула:",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1338
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "К = З / МД ,",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1340
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "пост. прод.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1341
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "где З - величина условно-постоянных затрат в составе текущих",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1343
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "пост.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1344
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "издержек производства отчетного периода;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1345
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "МД - величина маржинального дохода на единицу продукции (разница",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1346
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "прод.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1347
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "между ценой продажи продукции и величиной себестоимости, исчисленной по",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1348
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "условно-переменным расходам).",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1349
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "После установления цены равновесия организация должна проанализировать все затраты для их максимального сокращения, чему и призвана способствовать вышеуказанная организация текущего учета издержек производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1350
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "125. В современных условиях одним из важнейших элементов комплексной системы управления формированием себестоимости выступает система нормативного учета и регулирования затрат, что может применяться и в овцеводстве, где имеет место большая концентрация поголовья овец в производственных помещениях и требуется эффективно использовать имеющиеся производственные ресурсы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1351
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "При применении нормативной системы управления затратами в овцеводстве на основе норм необходимы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1352
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "- определение целей, задач, моделей управления производственными затратами;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1353
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "- поиск путей поддержания затрат в пределах плановых норм и смет;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1354
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "- сбор данных о нормируемых и фактических издержках;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1355
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "- оценка и выбор вариантов действий по управлению затратами;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1356
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "- принятие решений;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1357
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "- сравнение фактических затрат с планируемыми;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1358
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "- контроль и регулирование затрат по местам их возникновения и центрам ответственности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "- сравнение фактической себестоимости с нормативной.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1360
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Важным условием успешного внедрения нормативной системы в учетно-экономическую практику овцеводческих организаций является правильная организация нормирования материальных и трудовых затрат с применением научно-обоснованных норм и нормативов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1361
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерская обработка сданных в бухгалтерию документов при нормативном учете сводится, прежде всего, к выявлению количества и стоимости фактического расхода материальных запасов, определению их расхода по норме и исчислению отклонений в количественных и суммовых значениях. Так как на овцефермах в большинстве случаев фактически произведенный расход материалов равен их отпуску в производство, в этом случае отпадает необходимость в составлении дополнительных документов (рапортов) об использовании материалов. Дополнительный расход материальных ресурсов сверх установленных лимитов производится по накладным, которые выписываются также в случае замены одних материалов другими. Эти накладные прилагаются к соответствующей лимитно-заборной карте или ведомости расхода кормов. На основании этих документов, сданных в установленные сроки в бухгалтерию всеми производственными подразделениями, составляют сводную ведомость использования материалов по их видам, подразделениям организации и всей организации в целом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1362
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Усилению контрольной и аналитической функции в системе управления может способствовать внедрение в практику учета такого регистра, как Ведомость учета и анализа отклонений фактических затрат от нормативных, которая предназначена для сбора и обобщения информации об отклонении затрат от норм по следующим направлениям:",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1363
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "- по периодам с начала года до отчетного месяца;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1364
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "- по объектам учета затрат (технологическим процессам, технологическим группам и центрам ответственности);",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1365
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "- по статьям (элементам) затрат.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1366
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Заполнение Ведомости учета и анализа отклонений производится на основании сводной Ведомости использования материалов, сводной Ведомости затрат по оплате труда, Ведомости распределения общепроизводственных и общехозяйственных расходов, которые являются регистрами аналитического учета и обеспечивают информацией как по видам, так и по центрам ответственности и технологическим процессам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1367
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Применение нормативного способа учета затрат для калькуляции себестоимости продукции овцеводства предполагает наличие твердых расценок по оплате труда и строгого нормирования всех видов работ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1368
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "Разность в оценке фактического количества отработанного времени по фактической и нормативной расценкам составит сумму отклонений от нормативов за счет изменения расценок.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1369
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Разность в оценке фактического количества отработанного времени по нормативным расценкам и оценке нормативного количества времени на фактический объем работ по тем же нормативным расценкам даст величину отклонений за счет изменения в нормах рабочего времени.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1370
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "Для указанных выше целей используется Сводная ведомость затрат по оплате труда, которая позволяет провести оперативный анализ изменения затрат труда на его оплату по всем подразделениям организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1371
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "Итоговые данные ведомости переносятся в Ведомость учета и анализа отклонений фактических затрат от нормативных по соответствующей строке. Ведомость может содержать данные об отклонениях затрат при формировании как сокращенной, так и полной производственной себестоимости. Назначение данного регистра заключается в том, что в конце месяца информация об отклонениях, сгруппированная по различным направлениям, переносится в сводный производственный отчет, а также сопоставляется с данными об отклонениях, зафиксированных в лицевых счетах (производственных отчетах) подразделений.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1372
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "Таким образом, данный регистр позволяет осуществлять контроль затрат на двух уровнях: на уровне подразделений и на уровне предприятия в целом. Организация учета, контроля и анализа данных способствует улучшению контроля уровня затрат и, следовательно, служит принятию управленческих решений в рамках как центров ответственности, так и сельскохозяйственной организации в целом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1373
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "126. Для эффективной практической реализации мотивационного механизма в овцеводческих организациях в условиях развития рыночных отношений можно рекомендовать при организации управленческого учета сочетание принципов \"директ-костинга\" и нормативного метода учета затрат. При этом может быть обеспечена связь прямых переменных затрат с объемом производства продукции овцеводства в центрах ответственности. При этом уровень маржинального дохода будет зависеть от объема продаж.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1374
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "Для принятия управленческих решений по контролю затрат и объема производства и продаж эта система может являться оптимальной. Она вполне согласуется с действующими нормативными документами по организации производственного учета, предусматривающими определение полной себестоимости продукции. Во избежание дублирования двух систем производственный учет организуется в целом по организации в разрезе объектов учета затрат и исчисления полной фактической себестоимости производственной продукции. Управленческий же учет организуется по центрам ответственности на базе прямых переменных затрат без их деления по объектам учета. Косвенные расходы (общепроизводственные) - отраслевые расходы по организации и обслуживанию; общехозяйственные (управленческие расходы) отражаются в целом по организации без распределения по центрам ответственности, так как их уровень не зависит от результатов деятельности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1375
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "Определение маржинального дохода по центрам ответственности производится путем сопоставления объема продаж (полученной выручки) с суммой прямых переменных затрат. Его формирование по центрам ответственности позволит определить степень их участия в полученной организацией прибыли и соответственно долю каждого из них в использовании фонда материального поощрения, образованного в организации из части нераспределенной прибыли.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1376
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "Учет прямых переменных затрат, формируемых и контролируемых центрами ответственности, объема продаж продукции (для определения маржинального дохода) можно осуществлять в структурно-модифицированной форме Лицевого счета (производственного отчета) ф. N 83-АПК. По итогам работы каждого отчетного месяца руководители центра ответственности получат Лицевой счет с результатами работы центра.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1377
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Рассмотренный подход как один из вариантов управленческого учета в сочетании с традиционной системой может обеспечить оптимальное сочетание внутрихозяйственной организации производства и управления в рамках имущественно-финансового комплекса овцеводческой организации для достижения эффективности своей деятельности в условиях развития рыночных отношений.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1378
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "127. С целью более точного распределения затрат между видами сопряженной продукции в овцеводстве может применяться попроцессный метод учета затрат. Возможное применение его обусловлено необходимостью перегруппировки затрат с целью более точного их отнесения на виды производимой продукции (табл. 14).",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1379
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 14",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1381
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственные процессы и объекты учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1383
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "затрат в овцеводстве",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1384
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "┌─────────────────────────────────┬────────────┬───────────┬────────────────────┬───────────────────────────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1386
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Пункт первичной обработки │ Содержание │Содержание │Содержание основного│ Объекты аналитического │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1387
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "│ смушек (каракуля, каракульчи) │откормочного│ремонтного │ стада (по группам, │ учета (традиционные) │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1388
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ поголовья │ молодняка │ по местам │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1389
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │ содержания) │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1390
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────┼────────────┼───────────┼────────────────────┼──────────────────┬────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1391
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "│ X │Падеж │Затраты на │Затраты на │Воспроизводство (в│Процессы│",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1392
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │проведение │содержание пункта │ т.ч. осеменение) │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1393
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │бонитировок│искусственного │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1394
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │Падеж │осеменения, процесс │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1395
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │осеменения │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1396
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │Затраты на │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1397
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │проведение │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1398
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │бонитировок │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1399
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │Падеж │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1400
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────┼────────────┴───────────┴────────────────────┼──────────────────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1401
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "│ X │Затраты на корма и обеспечение процесса │ Кормление │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1402
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │кормления (содержание кормоцехов, стоимость │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1403
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │кормов и т.д.) │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1404
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────┼─────────────────────────────────────────────┼──────────────────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1405
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "│ X │Затраты на процесс купания овец, стрижки, │ Получение │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1406
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │первичной обработки шерсти (классировка и │ шерсти, смушек │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1407
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │т.д.) │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1408
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────┼────────────┬───────────┬────────────────────┼──────────────────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1409
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "│ X │ X │ X │Содержание доильных │ Доение │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1410
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │площадок (пунктов). │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1411
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │Затраты на процесс │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1412
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │доения, первичной │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1413
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │обработки, оценки │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1414
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ │ │качества молока │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1415
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────┼────────────┴───────────┴────────────────────┼──────────────────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1416
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "│ X │Стоимость подстилки. │ Навозоудаление │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1417
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │Затраты на удаление, обработку, │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1418
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │обеззараживание, хранение, утилизацию навоза │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1419
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "├─────────────────────────────────┼────────────┬───────────┬────────────────────┼──────────────────┤ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1420
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "│Затраты на убой и первичную │ X │ X │ X │ Убой │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1421
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "│обработку смушек (каракуль, │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1422
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "│каракульча) │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1423
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "└─────────────────────────────────┴────────────┴───────────┴────────────────────┴──────────────────┴────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1424
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "Так, затраты по доению овец должны относиться на себестоимость молока и не распределяться между шерстью и приростом живой массы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1426
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "128. По каждому процессу затраты могут учитываться не только по объекту учета затрат, но и по статьям затрат (табл. 15).",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1427
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Таблица 15",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1429
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "Состав элементов и статей затрат по основным",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1431
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "производственным процессам в овцеводстве",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1432
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "┌────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┐",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1434
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "│ Элементы и статьи │Воспроизводство│Кормление│Купание│Стрижка│Доение│Навозоудаление│Убой│",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1435
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "│ затрат │ (в т.ч. │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1436
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "│ │ осеменение) │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1437
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┴───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1438
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "│Материальные: │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1439
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1440
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "│- корма │ │ X │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1441
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1442
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "│- средства защиты │ X │ │ X │ │ X │ │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1443
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "│животных, │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1444
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "│ветпрепараты │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1445
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1446
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "│- инвентарь │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1447
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1448
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "│- прочие │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1449
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┴───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1450
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "│Заработная плата │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1451
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1452
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "│- основная │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1453
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1454
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "│- дополнительная │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1455
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1456
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "│Отчисления на │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1457
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "│социальные нужды │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1458
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┴───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1459
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "│Затраты на │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1460
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "│содержание основных │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1461
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "│средств │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1462
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┬───────────────┬─────────┬───────┬───────┬──────┬──────────────┬────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1463
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "│- амортизация │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1464
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1465
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "│- ремонт │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1466
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1467
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "│Работы и услуги │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1468
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "│вспомогательных │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1469
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "│производств (по │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1470
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "│видам) │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1471
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1472
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "│Потери от падежа │ X │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1473
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "│животных │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1474
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1475
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "│Работы и услуги │ X │ X │ X │ X │ │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1476
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "│сторонних │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1477
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "│организаций и лиц │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1478
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1479
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "│Прочие │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1480
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┼─────────┼───────┼───────┼──────┼──────────────┼────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1481
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "│Итого затрат │ X │ X │ X │ X │ X │ X │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1482
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "│на процесс │ │ │ │ │ │ │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1483
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼───────────────┴─────────┴───────┴───────┴──────┴──────────────┴────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1484
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "│Налоги и другие │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1485
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "│платежи │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1486
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼────────────────────────────────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1487
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "│Общепроизводственные│ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1488
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "│расходы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1489
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "├────────────────────┼────────────────────────────────────────────────────────────────────┤",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1490
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "│Общехозяйственные │ X │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1491
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "│расходы │ │",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1492
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "└────────────────────┴────────────────────────────────────────────────────────────────────┘",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1493
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "129. Статьи затрат \"Налоги и другие платежи\", \"Общепроизводственные расходы\", \"Общехозяйственные расходы\" будут относиться на все процессы и впоследствии распределяться пропорционально экономически обоснованной базе, например, основной заработной плате.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1495
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты по процессу \"Воспроизводство\" могут распределяться между видами сопряженной продукции:",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1496
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "1) по методу реализационных цен, т.е. пропорционально выручке от ее продажи. Данный метод может применяться в случае, если вся продукции товарная;",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1497
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "2) по методу коэффициентов, которые устанавливаются для каждого объекта учета затрат (основное стадо, бараны, ремонтный молодняк, молодняк на откорме).",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1498
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "130. Применение попроцессного метода учета затрат позволит анализировать структуру понесенных затрат как по объектам учета, так и в разрезе производственных процессов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1499
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "Для сопоставления сумм понесенных затрат по разным периодам рекомендуется их относить к численности поголовья овец. Анализ показателей в динамике даст возможность оценить качество принимаемых управленческих решений в овцеводстве.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1500
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "Попроцессный метод учета затрат и калькулирования себестоимости не заменяет методик калькуляции, предложенных в разделе IV \"Калькулирование себестоимости продукции овцеводства\", и может применяться как альтернативный вариант в системе управленческого учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 1501
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0008_b_00166",
+      "order": 166
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0007",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0009"
+  }
+}

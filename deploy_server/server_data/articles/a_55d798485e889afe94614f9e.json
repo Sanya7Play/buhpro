@@ -1,0 +1,204 @@
+{
+  "article": {
+    "id": "minfin_order_2002_11_19_114n_a_0001",
+    "documentId": "minfin_order_2002_11_19_114n",
+    "documentTitle": "Приказ Минфин №114н",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_order_2002_11_19_114n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-11-19",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ РАСЧЕТОВ ПО НАЛОГУ НА ПРИБЫЛЬ ОРГАНИЗАЦИЙ\" ПБУ 18/02"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "(в ред. Приказов Минфина РФ от 11.02.2008 N 23н, от 25.10.2010 N 132н, от 24.12.2010 N 186н, от 06.04.2015 N 57н, от 20.11.2018 N 236н)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Во исполнение Программы реформирования бухгалтерского учета в соответствии с международными стандартами финансовой отчетности, утвержденной Постановлением Правительства Российской Федерации от 6 марта 1998 г. N 283, приказываю:"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1. Утвердить прилагаемое Положение по бухгалтерскому учету \"Учет расчетов по налогу на прибыль организаций\" ПБУ 18/02. (в ред. Приказа Минфина РФ от 11.02.2008 N 23н)"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "2. Ввести в действие настоящий Приказ начиная с бухгалтерской отчетности за 2003 год."
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Министр"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "А.Л.КУДРИН"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "финансов Российской Федерации"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "ПОЛОЖЕНИЕ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ РАСЧЕТОВ ПО НАЛОГУ НА ПРИБЫЛЬ ОРГАНИЗАЦИЙ\" ПБУ 18/02"
+    },
+    {
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "(в ред. Приказов Минфина РФ от 11.02.2008 N 23н, от 25.10.2010 N 132н, от 24.12.2010 N 186н, от 06.04.2015 N 57н, от 20.11.2018 N 236н)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ РАСЧЕТОВ ПО НАЛОГУ НА ПРИБЫЛЬ ОРГАНИЗАЦИЙ\" ПБУ 18/02",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Приказов Минфина РФ от 11.02.2008 N 23н, от 25.10.2010 N 132н, от 24.12.2010 N 186н, от 06.04.2015 N 57н, от 20.11.2018 N 236н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Во исполнение Программы реформирования бухгалтерского учета в соответствии с международными стандартами финансовой отчетности, утвержденной Постановлением Правительства Российской Федерации от 6 марта 1998 г. N 283, приказываю:",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Утвердить прилагаемое Положение по бухгалтерскому учету \"Учет расчетов по налогу на прибыль организаций\" ПБУ 18/02. (в ред. Приказа Минфина РФ от 11.02.2008 N 23н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Ввести в действие настоящий Приказ начиная с бухгалтерской отчетности за 2003 год.",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Министр",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "А.Л.КУДРИН",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "финансов Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 25
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "ПОЛОЖЕНИЕ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ РАСЧЕТОВ ПО НАЛОГУ НА ПРИБЫЛЬ ОРГАНИЗАЦИЙ\" ПБУ 18/02",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 28
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. Приказов Минфина РФ от 11.02.2008 N 23н, от 25.10.2010 N 132н, от 24.12.2010 N 186н, от 06.04.2015 N 57н, от 20.11.2018 N 236н)",
+      "style": "Normal",
+      "source": {
+        "sha256": "08b9c001713fb2801e99ad3acca1cb786117986924d6b87f9b6fc30cc44efb2a",
+        "paragraph": 29
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_11_19_114n_a_0001_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_order_2002_11_19_114n_a_0002"
+  }
+}

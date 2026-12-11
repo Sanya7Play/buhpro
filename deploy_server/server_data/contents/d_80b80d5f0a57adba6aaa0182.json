@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_54_2024_11_27_is_uchet_54",
+    "title": "Минфин ИС-учет-54",
+    "shortTitle": "НОВОЕ В АУДИТОРСКОМ ЗАКОНОДАТЕЛЬСТВЕ: ФАКТЫ И КОММЕНТАРИИ",
+    "fullTitle": "Информационное сообщение Минфина РФ от 27.11.2024 N ИС УЧЕТ-54 Новое в аудиторском законодательстве",
+    "currentVersionId": "minfin_is_uchet_54_2024_11_27_is_uchet_54_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_54_2024_11_27_is_uchet_54_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_54_2024_11_27_is_uchet_54_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

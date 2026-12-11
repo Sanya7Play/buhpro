@@ -1,0 +1,4793 @@
+{
+  "article": {
+    "id": "bmc_r_103_a_0001",
+    "documentId": "bmc_r_103",
+    "documentTitle": "БМЦ Р-103/2019 «ПРЕДСТАВЛЕНИЕ В…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "bmc_r_103_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2018-02-27",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "bmc_r_103_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "РЕГУЛЯТОР БУХГАЛТЕРСКОГО УЧЕТА"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "«БУХГАЛТЕРСКИЙ МЕТОДОЛОГИЧЕСКИЙ ЦЕНТР»"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "(ФОНД «НРБУ «БМЦ»)"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Принята"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "отраслевым комитетом по бухгалтерскому учету"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "в некоммерческих организациях (ОК НКО)"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "2019-08-05"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "РЕКОМЕНДАЦИЯ Р-103/2019-ОК НКО"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "«ПРЕДСТАВЛЕНИЕ В БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "ИНФОРМАЦИИ О ФИНАНСИРОВАНИИ»"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "1. Поступления средств представляются в бухгалтерской отчетности по ви-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "дам поступлений. При этом должно быть обеспечено отдельное пред-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "ставление:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": " поступлений от обменных операций и от необменных операций;"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": " поступлений средств с ограничениями и средств без ограничений;"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": " поступлений денежных средств и поступлений неденежного иму-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "щества (имущественных прав)."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "2. Любое поступление средств должно быть квалифицировано либо как"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "обменная, либо как необменная операция."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "3. Обменные операции – операции, в которых одна сторона получает ак-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "тивы, результаты работ, услуг или освобождение от своих обязательств"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "и передает в обмен другой стороне активы, результаты работ, услуг или"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "освобождает от обязательств примерно равной стоимости."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "1"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "4. Необменные операции – операции, не являющиеся обменными. В рам-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "ках необменных операций организация получает активы, результаты ра-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "бот, услуг или освобождение от своих обязательств без обязательного"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "предоставления в обмен другой стороне активов, результатов работ,"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "услуг примерно равной стоимости. В том числе к необменным опера-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "циям относятся операции по получению активов, результатов работ,"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "услуг безвозмездно или по незначимым ценам по отношению к их ры-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "ночной цене."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "5. В рамках необменной операции выгоды, получаемые ресурсодателем,"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "второстепенны по отношению к потенциальным общественным выго-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "дам. В рамках обменной операции потенциальные общественные вы-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "годы вторичны по отношению к потенциальным выгодам ресурсода-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "теля. Наличие выгоды у ресурсодателя не является признаком квалифи-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "кации операции в качестве обменной или необменной."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "6. Средства, полученные в рамках как необменных, так и обменных опе-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "раций подлежат подразделению на ограниченные и неограниченные в"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "использовании. В бухгалтерской отчетности представляются остатки"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "средств (чистых активов) некоммерческой организации с ограничени-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "ями и без ограничений на начало и конец отчетного периода и каждого"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "из представленных сравнительных периодов."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "7. Любое поступление средств должно быть квалифицировано либо как"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "поступление средств с ограничениями, либо как без ограничений."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "8. Ограниченные в использовании средства – это средства, имеющие огра-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "ничения в использовании, установленные ресурсодателем и (или) упол-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "номоченными органами государственной власти, иными структурами,"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "2"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "признаваемыми некоммерческой организацией правомочными на при-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "нятие таких решений и/или характером предоставленного финансиро-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "вания."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "9. Ограничениями в использовании считаются такие ограничения, кото-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "рые организация не может изменить решением своего высшего либо по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "стоянно действующего коллегиального выборного и/или единоличного"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "исполнительного органа. Средства признаются ограниченными в ис-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "пользовании, если ограничения установлены ресурсодателем более"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "строго по сравнению с имеющимися ограничениями в силу таких фак-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "торов как характер деятельности некоммерческой организации (НКО),"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "условия ее деятельности, цели, указанные в ее учредительном договоре,"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "уставе или аналогичных документах."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "10. Неограниченные в использовании средства – это средства, не являющи-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "еся ограниченными в использовании."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "11. Ограничения по отношению к средствам могут носить постоянный или"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "временный характер. При прекращении фактора, обусловливающего"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "временный характер ограничений, средства подлежат переквалифика-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "ции в неограниченные в использовании."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "12. Организация в пояснениях к бухгалтерскому балансу и отчету об ис-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "пользовании средств финансирования должна раскрыть факторы, огра-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "ничивающие использование финансирования."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "ОСНОВА ДЛЯ ВЫВОДОВ"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Определение понятий «обменная операция» и «необменная операция»"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "дано в Федеральном стандарте бухгалтерского учета для организаций"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "3"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "государственного сектора «Основные средства». Утвержден приказом"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "Минфина России от 31 декабря 2016 г. № 257н (далее – СГС «Основные"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "средства»)."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "7. В настоящем Стандарте используются следующие термины в указан-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "ных значениях."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "…"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "Обменные операции – операции, в ходе которых субъект учета передает"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "(получает) активы на условии получения (передачи) активов, сопоставимых по"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "денежной величине (стоимости), преимущественно в форме денежных средств"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "(их эквивалентов) и (или) иных материальных ценностей, работ, услуг, прав"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "на пользование имуществом."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "Необменные операции – операции, в ходе которых субъект учета полу-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "чает (передает) активы без непосредственного предоставления (получения) в"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "обмен активов, сопоставимых по денежной величине (денежным эквивален-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "там). К необменным операциям относятся операции по передаче (получению)"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "активов безвозмездно (без взимания платы) или по незначимым ценам по от-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "ношению к рыночной цене обменной операции с подобными активами."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "В международных стандартах для общественного (государственного) сек-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "тора определение понятий «обменная операция» и «необменная операция»"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "дано в International Public Sector Accounting Standard (IPSAS) 9 “Revenue"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "From Exchange Transactions”"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Definitions"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": "11. The following terms are used in this Standard with the meanings specified:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "Exchange transactions are transactions in which one entity receives assets or"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "services, or has liabilities extinguished, and directly gives approximately equal value"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "4"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "(primarily in the form of cash, goods, services, or use of assets) to another entity in"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "exchange."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "Обменные операции – это операции, при которых организация получает"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "активы или услуги или погашает обязательства и передает в обмен непосред-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "ственно другой организации приблизительно равную стоимость (в основном в"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "виде товаров, услуг или возможности использования активов)."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "…"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "Non-exchange transactions are transactions that are not exchange transac-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "tions. In a non-exchange transaction, an entity either receives value from another"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "entity without directly giving approximately equal value in exchange, or gives value"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "to another entity without directly receiving approximately equal value in exchange."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "Необменные операции – это операции, не являющиеся обменными. При"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "осуществлении необменной операции организация либо получает стоимость"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "от другой организации без непосредственной передачи в обмен приблизи-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "тельно равной стоимости, либо передает стоимость другой стороне без непо-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "средственного получения в обмен приблизительно равной стоимости."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": "В российском аналоге IPSAS 9, Федеральном стандарте бухгалтерского"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "учета для организаций государственного сектора \"Доходы\" (далее – СГС"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "«Доходы»), утвержденном приказом Минфина от 27.02.2018 N 32н, в пункте"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "6 дается определение «учетной группы доходов» и выделяется два вида учет-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "ных групп доходов: доходы от необменных операций и доходы от обменных"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "операций."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "В соответствии с пунктом 5 СГС «Доходы»:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "5. Термины, определения которым даны в других нормативных правовых"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "актах, регулирующих ведение бухгалтерского учета и составление бухгалтер-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "ской (финансовой) отчетности, используются в настоящем Стандарте в том же"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "значении, в каком они используются в этих нормативных правовых актах."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "5"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "На основании вышеизложенного при учете доходов от обменных и необ-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "менных операций необходимо использовать определение обменных и необме-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "нных операций, данное в СГС «Основные средства»."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "US GAAP 958-20-20. Глоссарий"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "Взнос. Безусловная передача денежных средств или прочих активов в"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "пользу организации либо погашение или отмена ее обязательств на добро-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "вольной безвозмездной основе другой организацией, не являющейся соб-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "ственником. Эти характеристики отличают взносы от обменных операций,"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "которые представляют собой возмездную передачу активов, в рамках ко-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "торой каждая из сторон получает и передает активы примерно одинаковой"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "стоимости; от инвестиций собственников и выплат собственникам, кото-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": "рые представляют собой безвозмездную передачу активов в рамках отно-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "шений между организацией и ее собственниками; от других случаев без-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "возмездной передачи активов, таких как налоговые платежи или выплаты"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "по решению суда, штрафы и кражи, когда передача активов не является"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "добровольной. В рамках операции по внесению взноса возмещение, полу-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "чаемое ресурсодателем (если таковое предусмотрено), второстепенно по"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "отношению к потенциальным общественным выгодам. В рамках обменной"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "операции потенциальные общественные выгоды вторичны по отношению"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "к потенциальным частным выгодам для ресурсодателя. Термин «доход в"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "форме взноса» используется применительно к операциям, которые осу-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "ществляются в рамках текущих наиболее важных или основных видов де-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "ятельности (доходы) или которые являются второстепенными или непро-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "фильными для организации (внереализационная прибыль). См. также"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "определение понятия «операция, приравниваемая к взносу»."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "6"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "Операция, приравниваемая к взносу. Внесение взноса организацией по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "средством добровольной передачи активов (или чистых активов) или ока-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "зания услуг другой организации без обмена на какие-либо активы или с"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "обменом на активы значительно более низкой стоимости и без получения"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "каких-либо прав или привилегий соразмерной стоимости."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "Contribution"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "An unconditional transfer of cash or other assets to an entity or a settlement or"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "cancellation of its liabilities in a voluntary nonreciprocal transfer by another en-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "tity acting other than as an owner. Those characteristics distinguish contributions"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "from exchange transactions, which are reciprocal transfers in which each party"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "receives and sacrifices approximately equal value; from investments by owners"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "and distributions to owners, which are nonreciprocal transfers between an entity"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "and its owners; and from other nonreciprocal transfers, such as impositions of"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "taxes or legal judgments, fines, and thefts, which are not voluntary transfers. In"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "a contribution transaction, the value, if any, returned to the resource provider is"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "incidental to potential public benefits. In an exchange transaction, the potential"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00172",
+      "type": "paragraph",
+      "order": 172,
+      "text": "public benefits are secondary to the potential proprietary benefits to the resource"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00173",
+      "type": "paragraph",
+      "order": 173,
+      "text": "provider. The term contribution revenue is used to apply to transactions that are"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00174",
+      "type": "paragraph",
+      "order": 174,
+      "text": "part of the entity's ongoing major or central activities (revenues), or are periph-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00175",
+      "type": "paragraph",
+      "order": 175,
+      "text": "eral or incidental to the entity (gains). See also Inherent Contribution."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00176",
+      "type": "paragraph",
+      "order": 176,
+      "text": "Inherent Contribution"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00177",
+      "type": "paragraph",
+      "order": 177,
+      "text": "A contribution that results if an entity voluntarily transfers assets (or net assets)"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00178",
+      "type": "paragraph",
+      "order": 178,
+      "text": "or performs services for another entity in exchange for either no assets or for"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00179",
+      "type": "paragraph",
+      "order": 179,
+      "text": "assets of substantially lower value and unstated rights or privileges of a com-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00180",
+      "type": "paragraph",
+      "order": 180,
+      "text": "mensurate value are not involved."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00181",
+      "type": "paragraph",
+      "order": 181,
+      "text": "В соответствии с австралийским стандартом Accounting Standard"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00182",
+      "type": "paragraph",
+      "order": 182,
+      "text": "AASB 1058 «Income of Not-for-Profit Entities»:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00183",
+      "type": "paragraph",
+      "order": 183,
+      "text": "7"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00184",
+      "type": "paragraph",
+      "order": 184,
+      "text": "Objective"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00185",
+      "type": "paragraph",
+      "order": 185,
+      "text": "Цель"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00186",
+      "type": "paragraph",
+      "order": 186,
+      "text": "1 This Standard establishes principles"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00187",
+      "type": "paragraph",
+      "order": 187,
+      "text": "1 Настоящий стандарт устанавли-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00188",
+      "type": "paragraph",
+      "order": 188,
+      "text": "for not-for-profit entities that apply to:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00189",
+      "type": "paragraph",
+      "order": 189,
+      "text": "вает принципы для некоммерче-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00190",
+      "type": "paragraph",
+      "order": 190,
+      "text": "ских организаций, которые приме-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00191",
+      "type": "paragraph",
+      "order": 191,
+      "text": "(a) transactions where the considera-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00192",
+      "type": "paragraph",
+      "order": 192,
+      "text": "няются к:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00193",
+      "type": "paragraph",
+      "order": 193,
+      "text": "tion to acquire an asset is signifi-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00194",
+      "type": "paragraph",
+      "order": 194,
+      "text": "cantly less than fair value princi-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00195",
+      "type": "paragraph",
+      "order": 195,
+      "text": "(a) операциям, в которых возна-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00196",
+      "type": "paragraph",
+      "order": 196,
+      "text": "pally to enable a not-for-profit en-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00197",
+      "type": "paragraph",
+      "order": 197,
+      "text": "граждение за приобретение актива"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00198",
+      "type": "paragraph",
+      "order": 198,
+      "text": "tity to further its objectives;"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00199",
+      "type": "paragraph",
+      "order": 199,
+      "text": "значительно меньше справедли-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00200",
+      "type": "paragraph",
+      "order": 200,
+      "text": "(b) the receipt of volunteer services."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00201",
+      "type": "paragraph",
+      "order": 201,
+      "text": "вой стоимости, и которые осу-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00202",
+      "type": "paragraph",
+      "order": 202,
+      "text": "ществляются главным образом"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00203",
+      "type": "paragraph",
+      "order": 203,
+      "text": "для того, чтобы некоммерческая"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00204",
+      "type": "paragraph",
+      "order": 204,
+      "text": "организация могла достичь своих"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00205",
+      "type": "paragraph",
+      "order": 205,
+      "text": "целей;"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00206",
+      "type": "paragraph",
+      "order": 206,
+      "text": "В соответствии с пунктами 5.3. – 5.5. UK FRS 102 «Accounting and Report-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00207",
+      "type": "paragraph",
+      "order": 207,
+      "text": "ing by Charities»:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00208",
+      "type": "paragraph",
+      "order": 208,
+      "text": "5.3. There are two broad categories of"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00209",
+      "type": "paragraph",
+      "order": 209,
+      "text": "5.3. Выделяются две широкие кате-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00210",
+      "type": "paragraph",
+      "order": 210,
+      "text": "income: income from exchange trans-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00211",
+      "type": "paragraph",
+      "order": 211,
+      "text": "гории поступлений (доходов): по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00212",
+      "type": "paragraph",
+      "order": 212,
+      "text": "actions (contract income) and income"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00213",
+      "type": "paragraph",
+      "order": 213,
+      "text": "ступления (доходы) от обменных"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00214",
+      "type": "paragraph",
+      "order": 214,
+      "text": "from non-exchange transactions"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00215",
+      "type": "paragraph",
+      "order": 215,
+      "text": "операций (доходы по контрактам) и"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00216",
+      "type": "paragraph",
+      "order": 216,
+      "text": "(gifts). It is important for charities to"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00217",
+      "type": "paragraph",
+      "order": 217,
+      "text": "поступления (доходы) от не обмен-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00218",
+      "type": "paragraph",
+      "order": 218,
+      "text": "distinguish between the two as they"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00219",
+      "type": "paragraph",
+      "order": 219,
+      "text": "ных операций (пожертвования, по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00220",
+      "type": "paragraph",
+      "order": 220,
+      "text": "are recognised differently in a char-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00221",
+      "type": "paragraph",
+      "order": 221,
+      "text": "дарки). Для благотворительных ор-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00222",
+      "type": "paragraph",
+      "order": 222,
+      "text": "ity’s accounts."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00223",
+      "type": "paragraph",
+      "order": 223,
+      "text": "ганизаций важно проводить разли-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00224",
+      "type": "paragraph",
+      "order": 224,
+      "text": "чие между ними, поскольку они по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00225",
+      "type": "paragraph",
+      "order": 225,
+      "text": "8"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00226",
+      "type": "paragraph",
+      "order": 226,
+      "text": " | разному признаются в счетах бла- готворительной организации.\n5.4. Income from exchange transac- tions is received by the charity for goods or services supplied under con- tract. The income the charity receives is approximately equal in value to the goods or services supplied by the charity to the purchaser. The essential feature of income from a non-ex- change transaction is that the charity receives value from the donor without providing equal value in exchange. | 5.4. Поступления (доход) от обмен- ных операций некоммерческая ор- ганизация получает за поставляе- мые по договору товары или услуги. Такие поступления при- близительно равны стоимости това- ров или услуг, предоставляемых некоммерческой организацией в рамках договоров купли-продажи. Существенной особенностью по- ступлений (дохода) от необменной операции является то, что неком- мерческая организация получает ценности (стоимость) от донора (ресурсодателя) без предоставле- ния равной стоимости в обмен.\n5.5. Income from non-exchange trans- actions (gifts) are donations of money, goods, facilities or services which are given freely to the charity by a donor. Grants are a form of non- exchange transaction where the grant- maker awards a grant without receiv- ing equal value in exchange. How- ever, even though grants are classified | 5.5. Доходом от необменных опера- ций могут выступать пожертвова- ния денег, товаров, услуг или услуг, которые безвозмездно предостав- ляются некоммерческой организа- ции донором. Гранты-это форма не- обменной операции, когда гранто- датель присуждает грант без полу- чения в обмен равной стоимости."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00227",
+      "type": "paragraph",
+      "order": 227,
+      "text": "9"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00228",
+      "type": "paragraph",
+      "order": 228,
+      "text": "as non-exchange transactions, a grant"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00229",
+      "type": "paragraph",
+      "order": 229,
+      "text": "Однако, даже если гранты класси-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00230",
+      "type": "paragraph",
+      "order": 230,
+      "text": "may be presented as income from"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00231",
+      "type": "paragraph",
+      "order": 231,
+      "text": "фицируются как необменные опе-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00232",
+      "type": "paragraph",
+      "order": 232,
+      "text": "charitable activities where the pay-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00233",
+      "type": "paragraph",
+      "order": 233,
+      "text": "рации, грант может быть представ-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00234",
+      "type": "paragraph",
+      "order": 234,
+      "text": "ment is made to secure the provision"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00235",
+      "type": "paragraph",
+      "order": 235,
+      "text": "лен как поступление от некоммер-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00236",
+      "type": "paragraph",
+      "order": 236,
+      "text": "of particular goods or services."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00237",
+      "type": "paragraph",
+      "order": 237,
+      "text": "ческой деятельности, где оплата"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00238",
+      "type": "paragraph",
+      "order": 238,
+      "text": "производится для обеспечения за-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00239",
+      "type": "paragraph",
+      "order": 239,
+      "text": "щиты конкретных товаров или"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00240",
+      "type": "paragraph",
+      "order": 240,
+      "text": "услуг."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00241",
+      "type": "paragraph",
+      "order": 241,
+      "text": "Все перечисленные выше ссылки на нормативно-правовые акты содержат"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00242",
+      "type": "paragraph",
+      "order": 242,
+      "text": "сравнение стоимости получаемого некоммерческой организацией поступ-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00243",
+      "type": "paragraph",
+      "order": 243,
+      "text": "ления с рыночной стоимостью переданного взамен встречного предостав-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00244",
+      "type": "paragraph",
+      "order": 244,
+      "text": "ления. Данный критерий является единственным в целях разграничения"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00245",
+      "type": "paragraph",
+      "order": 245,
+      "text": "вида поступления (операции) на обменный или необменные."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00246",
+      "type": "paragraph",
+      "order": 246,
+      "text": "Стандарты госсектора являются применимыми при рассмотрении данного"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00247",
+      "type": "paragraph",
+      "order": 247,
+      "text": "вопроса, так как и у госсектора, и у некоммерческой организации в отличие"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00248",
+      "type": "paragraph",
+      "order": 248,
+      "text": "от коммерческой организации имеют место поступления от необменных"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00249",
+      "type": "paragraph",
+      "order": 249,
+      "text": "операций. В коммерческом секторе все операции по сути являются обмен-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00250",
+      "type": "paragraph",
+      "order": 250,
+      "text": "ными (кроме поступлений от собственников). У обоих видов организаций"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00251",
+      "type": "paragraph",
+      "order": 251,
+      "text": "(госсектора и некоммерческих организаций) этот вид операций является"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00252",
+      "type": "paragraph",
+      "order": 252,
+      "text": "общим. Для госсектора основным примером необменной операции явля-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00253",
+      "type": "paragraph",
+      "order": 253,
+      "text": "ются налоговые поступления. Такие поступления надо учитывать отдельно"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00254",
+      "type": "paragraph",
+      "order": 254,
+      "text": "от поступлений, которые идут от коммерческих (обменных) поступлений."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00255",
+      "type": "paragraph",
+      "order": 255,
+      "text": "И поэтому, в целях решения именно этого вопроса, используются одина-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00256",
+      "type": "paragraph",
+      "order": 256,
+      "text": "ковые определения в обоих наборах стандартов. Критерий «примерно рав-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00257",
+      "type": "paragraph",
+      "order": 257,
+      "text": "ной стоимости» не просто необходим, а является единственным критерием"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00258",
+      "type": "paragraph",
+      "order": 258,
+      "text": "в целях квалификации поступлений в некоммерческой организации."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00259",
+      "type": "paragraph",
+      "order": 259,
+      "text": "10"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00260",
+      "type": "paragraph",
+      "order": 260,
+      "text": "Все поступления финансирования некоммерческой организации подлежат"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00261",
+      "type": "paragraph",
+      "order": 261,
+      "text": "отражению в финансовой отчетности организации с подразделением на по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00262",
+      "type": "paragraph",
+      "order": 262,
+      "text": "ступления с ограничениями и поступления без ограничений. Такое подраз-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00263",
+      "type": "paragraph",
+      "order": 263,
+      "text": "деление поступлений необходимо для демонстрации пользователям отчет-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00264",
+      "type": "paragraph",
+      "order": 264,
+      "text": "ности соотношения средств, которыми организация может распоряжаться"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00265",
+      "type": "paragraph",
+      "order": 265,
+      "text": "свободно по своему усмотрению в пределах уставных целей и средств, ко-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00266",
+      "type": "paragraph",
+      "order": 266,
+      "text": "торые имеют целевое назначение, установленное ресурсодателем, и кото-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00267",
+      "type": "paragraph",
+      "order": 267,
+      "text": "рые, в таком случае не могут быть использованы организацией по своему"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00268",
+      "type": "paragraph",
+      "order": 268,
+      "text": "усмотрению."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00269",
+      "type": "paragraph",
+      "order": 269,
+      "text": "Аналогичные подходы содержатся в практике других государств. Напри-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00270",
+      "type": "paragraph",
+      "order": 270,
+      "text": "мер, в соответствии с ASC 958-605-45-3 «Contributions Received»:"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00271",
+      "type": "paragraph",
+      "order": 271,
+      "text": "A not-for-profit entity (NFP) shall dis-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00272",
+      "type": "paragraph",
+      "order": 272,
+      "text": "Некоммерческая организация"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00273",
+      "type": "paragraph",
+      "order": 273,
+      "text": "tinguish between contributions re-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00274",
+      "type": "paragraph",
+      "order": 274,
+      "text": "(НКО) должна проводить разграни-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00275",
+      "type": "paragraph",
+      "order": 275,
+      "text": "ceived with donor-imposed re-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00276",
+      "type": "paragraph",
+      "order": 276,
+      "text": "чения между поступлениями (взно-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00277",
+      "type": "paragraph",
+      "order": 277,
+      "text": "strictions and those received without"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00278",
+      "type": "paragraph",
+      "order": 278,
+      "text": "сами), полученными с установлен-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00279",
+      "type": "paragraph",
+      "order": 279,
+      "text": "donor-imposed restrictions. The for-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00280",
+      "type": "paragraph",
+      "order": 280,
+      "text": "ными донорами ограничениями, и"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00281",
+      "type": "paragraph",
+      "order": 281,
+      "text": "mer shall be reported as donor-re-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00282",
+      "type": "paragraph",
+      "order": 282,
+      "text": "поступлениями (взносами), полу-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00283",
+      "type": "paragraph",
+      "order": 283,
+      "text": "stricted support that increases net as-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00284",
+      "type": "paragraph",
+      "order": 284,
+      "text": "ченными без установленных доно-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00285",
+      "type": "paragraph",
+      "order": 285,
+      "text": "sets with donor restrictions. The latter"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00286",
+      "type": "paragraph",
+      "order": 286,
+      "text": "рами ограничений. Первые должны"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00287",
+      "type": "paragraph",
+      "order": 287,
+      "text": "shall be reported as support that in-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00288",
+      "type": "paragraph",
+      "order": 288,
+      "text": "быть представлены как ограничен-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00289",
+      "type": "paragraph",
+      "order": 289,
+      "text": "creases net assets without donor re-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00290",
+      "type": "paragraph",
+      "order": 290,
+      "text": "ные донором поступления, кото-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00291",
+      "type": "paragraph",
+      "order": 291,
+      "text": "strictions."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00292",
+      "type": "paragraph",
+      "order": 292,
+      "text": "рые увеличивают чистые активы с"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00293",
+      "type": "paragraph",
+      "order": 293,
+      "text": "ограничениями. Последние"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00294",
+      "type": "paragraph",
+      "order": 294,
+      "text": "должны быть представлены как по-"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00295",
+      "type": "paragraph",
+      "order": 295,
+      "text": "ступления, увеличивающие чистые"
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00296",
+      "type": "paragraph",
+      "order": 296,
+      "text": "активы без ограничений."
+    },
+    {
+      "id": "bmc_r_103_a_0001_b_00297",
+      "type": "paragraph",
+      "order": 297,
+      "text": "11"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "РЕГУЛЯТОР БУХГАЛТЕРСКОГО УЧЕТА",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "«БУХГАЛТЕРСКИЙ МЕТОДОЛОГИЧЕСКИЙ ЦЕНТР»",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "(ФОНД «НРБУ «БМЦ»)",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Принята",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "отраслевым комитетом по бухгалтерскому учету",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "в некоммерческих организациях (ОК НКО)",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "2019-08-05",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕКОМЕНДАЦИЯ Р-103/2019-ОК НКО",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "«ПРЕДСТАВЛЕНИЕ В БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "ИНФОРМАЦИИ О ФИНАНСИРОВАНИИ»",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Поступления средств представляются в бухгалтерской отчетности по ви-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "дам поступлений. При этом должно быть обеспечено отдельное пред-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "ставление:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": " поступлений от обменных операций и от необменных операций;",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": " поступлений средств с ограничениями и средств без ограничений;",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": " поступлений денежных средств и поступлений неденежного иму-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "щества (имущественных прав).",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Любое поступление средств должно быть квалифицировано либо как",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "обменная, либо как необменная операция.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Обменные операции – операции, в которых одна сторона получает ак-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "тивы, результаты работ, услуг или освобождение от своих обязательств",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "и передает в обмен другой стороне активы, результаты работ, услуг или",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "освобождает от обязательств примерно равной стоимости.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "1",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 1
+      },
+      "id": "bmc_r_103_a_0001_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Необменные операции – операции, не являющиеся обменными. В рам-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "ках необменных операций организация получает активы, результаты ра-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "бот, услуг или освобождение от своих обязательств без обязательного",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "предоставления в обмен другой стороне активов, результатов работ,",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "услуг примерно равной стоимости. В том числе к необменным опера-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "циям относятся операции по получению активов, результатов работ,",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "услуг безвозмездно или по незначимым ценам по отношению к их ры-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "ночной цене.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "5. В рамках необменной операции выгоды, получаемые ресурсодателем,",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "второстепенны по отношению к потенциальным общественным выго-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "дам. В рамках обменной операции потенциальные общественные вы-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "годы вторичны по отношению к потенциальным выгодам ресурсода-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "теля. Наличие выгоды у ресурсодателя не является признаком квалифи-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "кации операции в качестве обменной или необменной.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Средства, полученные в рамках как необменных, так и обменных опе-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "раций подлежат подразделению на ограниченные и неограниченные в",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "использовании. В бухгалтерской отчетности представляются остатки",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "средств (чистых активов) некоммерческой организации с ограничени-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "ями и без ограничений на начало и конец отчетного периода и каждого",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "из представленных сравнительных периодов.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Любое поступление средств должно быть квалифицировано либо как",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "поступление средств с ограничениями, либо как без ограничений.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Ограниченные в использовании средства – это средства, имеющие огра-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "ничения в использовании, установленные ресурсодателем и (или) упол-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "номоченными органами государственной власти, иными структурами,",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "2",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 2
+      },
+      "id": "bmc_r_103_a_0001_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "признаваемыми некоммерческой организацией правомочными на при-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "нятие таких решений и/или характером предоставленного финансиро-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "вания.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Ограничениями в использовании считаются такие ограничения, кото-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "рые организация не может изменить решением своего высшего либо по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "стоянно действующего коллегиального выборного и/или единоличного",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "исполнительного органа. Средства признаются ограниченными в ис-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "пользовании, если ограничения установлены ресурсодателем более",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "строго по сравнению с имеющимися ограничениями в силу таких фак-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "торов как характер деятельности некоммерческой организации (НКО),",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "условия ее деятельности, цели, указанные в ее учредительном договоре,",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "уставе или аналогичных документах.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Неограниченные в использовании средства – это средства, не являющи-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "еся ограниченными в использовании.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Ограничения по отношению к средствам могут носить постоянный или",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "временный характер. При прекращении фактора, обусловливающего",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "временный характер ограничений, средства подлежат переквалифика-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "ции в неограниченные в использовании.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "12. Организация в пояснениях к бухгалтерскому балансу и отчету об ис-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "пользовании средств финансирования должна раскрыть факторы, огра-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "ничивающие использование финансирования.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00071",
+      "order": 71
+    },
+    {
+      "type": "paragraph",
+      "text": "ОСНОВА ДЛЯ ВЫВОДОВ",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Определение понятий «обменная операция» и «необменная операция»",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "дано в Федеральном стандарте бухгалтерского учета для организаций",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "3",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 3
+      },
+      "id": "bmc_r_103_a_0001_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "государственного сектора «Основные средства». Утвержден приказом",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "Минфина России от 31 декабря 2016 г. № 257н (далее – СГС «Основные",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "средства»).",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "7. В настоящем Стандарте используются следующие термины в указан-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "ных значениях.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "…",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00081",
+      "order": 81
+    },
+    {
+      "type": "paragraph",
+      "text": "Обменные операции – операции, в ходе которых субъект учета передает",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "(получает) активы на условии получения (передачи) активов, сопоставимых по",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "денежной величине (стоимости), преимущественно в форме денежных средств",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "(их эквивалентов) и (или) иных материальных ценностей, работ, услуг, прав",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "на пользование имуществом.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00086",
+      "order": 86
+    },
+    {
+      "type": "paragraph",
+      "text": "Необменные операции – операции, в ходе которых субъект учета полу-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "чает (передает) активы без непосредственного предоставления (получения) в",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "обмен активов, сопоставимых по денежной величине (денежным эквивален-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "там). К необменным операциям относятся операции по передаче (получению)",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "активов безвозмездно (без взимания платы) или по незначимым ценам по от-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "ношению к рыночной цене обменной операции с подобными активами.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "В международных стандартах для общественного (государственного) сек-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "тора определение понятий «обменная операция» и «необменная операция»",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "дано в International Public Sector Accounting Standard (IPSAS) 9 “Revenue",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00095",
+      "order": 95
+    },
+    {
+      "type": "paragraph",
+      "text": "From Exchange Transactions”",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Definitions",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": "11. The following terms are used in this Standard with the meanings specified:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00098",
+      "order": 98
+    },
+    {
+      "type": "paragraph",
+      "text": "Exchange transactions are transactions in which one entity receives assets or",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "services, or has liabilities extinguished, and directly gives approximately equal value",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "4",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 4
+      },
+      "id": "bmc_r_103_a_0001_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "(primarily in the form of cash, goods, services, or use of assets) to another entity in",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "exchange.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "Обменные операции – это операции, при которых организация получает",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00104",
+      "order": 104
+    },
+    {
+      "type": "paragraph",
+      "text": "активы или услуги или погашает обязательства и передает в обмен непосред-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "ственно другой организации приблизительно равную стоимость (в основном в",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "виде товаров, услуг или возможности использования активов).",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "…",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "Non-exchange transactions are transactions that are not exchange transac-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "tions. In a non-exchange transaction, an entity either receives value from another",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "entity without directly giving approximately equal value in exchange, or gives value",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00111",
+      "order": 111
+    },
+    {
+      "type": "paragraph",
+      "text": "to another entity without directly receiving approximately equal value in exchange.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "Необменные операции – это операции, не являющиеся обменными. При",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "осуществлении необменной операции организация либо получает стоимость",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "от другой организации без непосредственной передачи в обмен приблизи-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00115",
+      "order": 115
+    },
+    {
+      "type": "paragraph",
+      "text": "тельно равной стоимости, либо передает стоимость другой стороне без непо-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "средственного получения в обмен приблизительно равной стоимости.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": "В российском аналоге IPSAS 9, Федеральном стандарте бухгалтерского",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "учета для организаций государственного сектора \"Доходы\" (далее – СГС",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "«Доходы»), утвержденном приказом Минфина от 27.02.2018 N 32н, в пункте",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "6 дается определение «учетной группы доходов» и выделяется два вида учет-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "ных групп доходов: доходы от необменных операций и доходы от обменных",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00122",
+      "order": 122
+    },
+    {
+      "type": "paragraph",
+      "text": "операций.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с пунктом 5 СГС «Доходы»:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Термины, определения которым даны в других нормативных правовых",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "актах, регулирующих ведение бухгалтерского учета и составление бухгалтер-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00126",
+      "order": 126
+    },
+    {
+      "type": "paragraph",
+      "text": "ской (финансовой) отчетности, используются в настоящем Стандарте в том же",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "значении, в каком они используются в этих нормативных правовых актах.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "5",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 5
+      },
+      "id": "bmc_r_103_a_0001_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "На основании вышеизложенного при учете доходов от обменных и необ-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "менных операций необходимо использовать определение обменных и необме-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "нных операций, данное в СГС «Основные средства».",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00132",
+      "order": 132
+    },
+    {
+      "type": "paragraph",
+      "text": "US GAAP 958-20-20. Глоссарий",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "Взнос. Безусловная передача денежных средств или прочих активов в",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "пользу организации либо погашение или отмена ее обязательств на добро-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "вольной безвозмездной основе другой организацией, не являющейся соб-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "ственником. Эти характеристики отличают взносы от обменных операций,",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "которые представляют собой возмездную передачу активов, в рамках ко-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00138",
+      "order": 138
+    },
+    {
+      "type": "paragraph",
+      "text": "торой каждая из сторон получает и передает активы примерно одинаковой",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "стоимости; от инвестиций собственников и выплат собственникам, кото-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": "рые представляют собой безвозмездную передачу активов в рамках отно-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00141",
+      "order": 141
+    },
+    {
+      "type": "paragraph",
+      "text": "шений между организацией и ее собственниками; от других случаев без-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "возмездной передачи активов, таких как налоговые платежи или выплаты",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "по решению суда, штрафы и кражи, когда передача активов не является",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "добровольной. В рамках операции по внесению взноса возмещение, полу-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "чаемое ресурсодателем (если таковое предусмотрено), второстепенно по",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "отношению к потенциальным общественным выгодам. В рамках обменной",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "операции потенциальные общественные выгоды вторичны по отношению",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "к потенциальным частным выгодам для ресурсодателя. Термин «доход в",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00149",
+      "order": 149
+    },
+    {
+      "type": "paragraph",
+      "text": "форме взноса» используется применительно к операциям, которые осу-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "ществляются в рамках текущих наиболее важных или основных видов де-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "ятельности (доходы) или которые являются второстепенными или непро-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "фильными для организации (внереализационная прибыль). См. также",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "определение понятия «операция, приравниваемая к взносу».",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00154",
+      "order": 154
+    },
+    {
+      "type": "paragraph",
+      "text": "6",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 6
+      },
+      "id": "bmc_r_103_a_0001_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "Операция, приравниваемая к взносу. Внесение взноса организацией по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00156",
+      "order": 156
+    },
+    {
+      "type": "paragraph",
+      "text": "средством добровольной передачи активов (или чистых активов) или ока-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "зания услуг другой организации без обмена на какие-либо активы или с",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "обменом на активы значительно более низкой стоимости и без получения",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "каких-либо прав или привилегий соразмерной стоимости.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "Contribution",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00161",
+      "order": 161
+    },
+    {
+      "type": "paragraph",
+      "text": "An unconditional transfer of cash or other assets to an entity or a settlement or",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "cancellation of its liabilities in a voluntary nonreciprocal transfer by another en-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "tity acting other than as an owner. Those characteristics distinguish contributions",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "from exchange transactions, which are reciprocal transfers in which each party",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "receives and sacrifices approximately equal value; from investments by owners",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00166",
+      "order": 166
+    },
+    {
+      "type": "paragraph",
+      "text": "and distributions to owners, which are nonreciprocal transfers between an entity",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "and its owners; and from other nonreciprocal transfers, such as impositions of",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "taxes or legal judgments, fines, and thefts, which are not voluntary transfers. In",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "a contribution transaction, the value, if any, returned to the resource provider is",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "incidental to potential public benefits. In an exchange transaction, the potential",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00171",
+      "order": 171
+    },
+    {
+      "type": "paragraph",
+      "text": "public benefits are secondary to the potential proprietary benefits to the resource",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00172",
+      "order": 172
+    },
+    {
+      "type": "paragraph",
+      "text": "provider. The term contribution revenue is used to apply to transactions that are",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00173",
+      "order": 173
+    },
+    {
+      "type": "paragraph",
+      "text": "part of the entity's ongoing major or central activities (revenues), or are periph-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00174",
+      "order": 174
+    },
+    {
+      "type": "paragraph",
+      "text": "eral or incidental to the entity (gains). See also Inherent Contribution.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00175",
+      "order": 175
+    },
+    {
+      "type": "paragraph",
+      "text": "Inherent Contribution",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00176",
+      "order": 176
+    },
+    {
+      "type": "paragraph",
+      "text": "A contribution that results if an entity voluntarily transfers assets (or net assets)",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00177",
+      "order": 177
+    },
+    {
+      "type": "paragraph",
+      "text": "or performs services for another entity in exchange for either no assets or for",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00178",
+      "order": 178
+    },
+    {
+      "type": "paragraph",
+      "text": "assets of substantially lower value and unstated rights or privileges of a com-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00179",
+      "order": 179
+    },
+    {
+      "type": "paragraph",
+      "text": "mensurate value are not involved.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00180",
+      "order": 180
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с австралийским стандартом Accounting Standard",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00181",
+      "order": 181
+    },
+    {
+      "type": "paragraph",
+      "text": "AASB 1058 «Income of Not-for-Profit Entities»:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00182",
+      "order": 182
+    },
+    {
+      "type": "paragraph",
+      "text": "7",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 7
+      },
+      "id": "bmc_r_103_a_0001_b_00183",
+      "order": 183
+    },
+    {
+      "type": "paragraph",
+      "text": "Objective",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00184",
+      "order": 184
+    },
+    {
+      "type": "paragraph",
+      "text": "Цель",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00185",
+      "order": 185
+    },
+    {
+      "type": "paragraph",
+      "text": "1 This Standard establishes principles",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00186",
+      "order": 186
+    },
+    {
+      "type": "paragraph",
+      "text": "1 Настоящий стандарт устанавли-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00187",
+      "order": 187
+    },
+    {
+      "type": "paragraph",
+      "text": "for not-for-profit entities that apply to:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00188",
+      "order": 188
+    },
+    {
+      "type": "paragraph",
+      "text": "вает принципы для некоммерче-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00189",
+      "order": 189
+    },
+    {
+      "type": "paragraph",
+      "text": "ских организаций, которые приме-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00190",
+      "order": 190
+    },
+    {
+      "type": "paragraph",
+      "text": "(a) transactions where the considera-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00191",
+      "order": 191
+    },
+    {
+      "type": "paragraph",
+      "text": "няются к:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00192",
+      "order": 192
+    },
+    {
+      "type": "paragraph",
+      "text": "tion to acquire an asset is signifi-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00193",
+      "order": 193
+    },
+    {
+      "type": "paragraph",
+      "text": "cantly less than fair value princi-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00194",
+      "order": 194
+    },
+    {
+      "type": "paragraph",
+      "text": "(a) операциям, в которых возна-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00195",
+      "order": 195
+    },
+    {
+      "type": "paragraph",
+      "text": "pally to enable a not-for-profit en-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00196",
+      "order": 196
+    },
+    {
+      "type": "paragraph",
+      "text": "граждение за приобретение актива",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00197",
+      "order": 197
+    },
+    {
+      "type": "paragraph",
+      "text": "tity to further its objectives;",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00198",
+      "order": 198
+    },
+    {
+      "type": "paragraph",
+      "text": "значительно меньше справедли-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00199",
+      "order": 199
+    },
+    {
+      "type": "paragraph",
+      "text": "(b) the receipt of volunteer services.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00200",
+      "order": 200
+    },
+    {
+      "type": "paragraph",
+      "text": "вой стоимости, и которые осу-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00201",
+      "order": 201
+    },
+    {
+      "type": "paragraph",
+      "text": "ществляются главным образом",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00202",
+      "order": 202
+    },
+    {
+      "type": "paragraph",
+      "text": "для того, чтобы некоммерческая",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00203",
+      "order": 203
+    },
+    {
+      "type": "paragraph",
+      "text": "организация могла достичь своих",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00204",
+      "order": 204
+    },
+    {
+      "type": "paragraph",
+      "text": "целей;",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00205",
+      "order": 205
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с пунктами 5.3. – 5.5. UK FRS 102 «Accounting and Report-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00206",
+      "order": 206
+    },
+    {
+      "type": "paragraph",
+      "text": "ing by Charities»:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00207",
+      "order": 207
+    },
+    {
+      "type": "paragraph",
+      "text": "5.3. There are two broad categories of",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00208",
+      "order": 208
+    },
+    {
+      "type": "paragraph",
+      "text": "5.3. Выделяются две широкие кате-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00209",
+      "order": 209
+    },
+    {
+      "type": "paragraph",
+      "text": "income: income from exchange trans-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00210",
+      "order": 210
+    },
+    {
+      "type": "paragraph",
+      "text": "гории поступлений (доходов): по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00211",
+      "order": 211
+    },
+    {
+      "type": "paragraph",
+      "text": "actions (contract income) and income",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00212",
+      "order": 212
+    },
+    {
+      "type": "paragraph",
+      "text": "ступления (доходы) от обменных",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00213",
+      "order": 213
+    },
+    {
+      "type": "paragraph",
+      "text": "from non-exchange transactions",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00214",
+      "order": 214
+    },
+    {
+      "type": "paragraph",
+      "text": "операций (доходы по контрактам) и",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00215",
+      "order": 215
+    },
+    {
+      "type": "paragraph",
+      "text": "(gifts). It is important for charities to",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00216",
+      "order": 216
+    },
+    {
+      "type": "paragraph",
+      "text": "поступления (доходы) от не обмен-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00217",
+      "order": 217
+    },
+    {
+      "type": "paragraph",
+      "text": "distinguish between the two as they",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00218",
+      "order": 218
+    },
+    {
+      "type": "paragraph",
+      "text": "ных операций (пожертвования, по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00219",
+      "order": 219
+    },
+    {
+      "type": "paragraph",
+      "text": "are recognised differently in a char-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00220",
+      "order": 220
+    },
+    {
+      "type": "paragraph",
+      "text": "дарки). Для благотворительных ор-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00221",
+      "order": 221
+    },
+    {
+      "type": "paragraph",
+      "text": "ity’s accounts.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00222",
+      "order": 222
+    },
+    {
+      "type": "paragraph",
+      "text": "ганизаций важно проводить разли-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00223",
+      "order": 223
+    },
+    {
+      "type": "paragraph",
+      "text": "чие между ними, поскольку они по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00224",
+      "order": 224
+    },
+    {
+      "type": "paragraph",
+      "text": "8",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 8
+      },
+      "id": "bmc_r_103_a_0001_b_00225",
+      "order": 225
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "разному признаются в счетах бла- готворительной организации."
+        ],
+        [
+          "5.4. Income from exchange transac- tions is received by the charity for goods or services supplied under con- tract. The income the charity receives is approximately equal in value to the goods or services supplied by the charity to the purchaser. The essential feature of income from a non-ex- change transaction is that the charity receives value from the donor without providing equal value in exchange.",
+          "5.4. Поступления (доход) от обмен- ных операций некоммерческая ор- ганизация получает за поставляе- мые по договору товары или услуги. Такие поступления при- близительно равны стоимости това- ров или услуг, предоставляемых некоммерческой организацией в рамках договоров купли-продажи. Существенной особенностью по- ступлений (дохода) от необменной операции является то, что неком- мерческая организация получает ценности (стоимость) от донора (ресурсодателя) без предоставле- ния равной стоимости в обмен."
+        ],
+        [
+          "5.5. Income from non-exchange trans- actions (gifts) are donations of money, goods, facilities or services which are given freely to the charity by a donor. Grants are a form of non- exchange transaction where the grant- maker awards a grant without receiv- ing equal value in exchange. How- ever, even though grants are classified",
+          "5.5. Доходом от необменных опера- ций могут выступать пожертвова- ния денег, товаров, услуг или услуг, которые безвозмездно предостав- ляются некоммерческой организа- ции донором. Гранты-это форма не- обменной операции, когда гранто- датель присуждает грант без полу- чения в обмен равной стоимости."
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "text": " | разному признаются в счетах бла- готворительной организации.\n5.4. Income from exchange transac- tions is received by the charity for goods or services supplied under con- tract. The income the charity receives is approximately equal in value to the goods or services supplied by the charity to the purchaser. The essential feature of income from a non-ex- change transaction is that the charity receives value from the donor without providing equal value in exchange. | 5.4. Поступления (доход) от обмен- ных операций некоммерческая ор- ганизация получает за поставляе- мые по договору товары или услуги. Такие поступления при- близительно равны стоимости това- ров или услуг, предоставляемых некоммерческой организацией в рамках договоров купли-продажи. Существенной особенностью по- ступлений (дохода) от необменной операции является то, что неком- мерческая организация получает ценности (стоимость) от донора (ресурсодателя) без предоставле- ния равной стоимости в обмен.\n5.5. Income from non-exchange trans- actions (gifts) are donations of money, goods, facilities or services which are given freely to the charity by a donor. Grants are a form of non- exchange transaction where the grant- maker awards a grant without receiv- ing equal value in exchange. How- ever, even though grants are classified | 5.5. Доходом от необменных опера- ций могут выступать пожертвова- ния денег, товаров, услуг или услуг, которые безвозмездно предостав- ляются некоммерческой организа- ции донором. Гранты-это форма не- обменной операции, когда гранто- датель присуждает грант без полу- чения в обмен равной стоимости.",
+      "sourceFormat": "pdf",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 9
+      },
+      "id": "bmc_r_103_a_0001_b_00226",
+      "order": 226
+    },
+    {
+      "type": "paragraph",
+      "text": "9",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 9
+      },
+      "id": "bmc_r_103_a_0001_b_00227",
+      "order": 227
+    },
+    {
+      "type": "paragraph",
+      "text": "as non-exchange transactions, a grant",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00228",
+      "order": 228
+    },
+    {
+      "type": "paragraph",
+      "text": "Однако, даже если гранты класси-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00229",
+      "order": 229
+    },
+    {
+      "type": "paragraph",
+      "text": "may be presented as income from",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00230",
+      "order": 230
+    },
+    {
+      "type": "paragraph",
+      "text": "фицируются как необменные опе-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00231",
+      "order": 231
+    },
+    {
+      "type": "paragraph",
+      "text": "charitable activities where the pay-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00232",
+      "order": 232
+    },
+    {
+      "type": "paragraph",
+      "text": "рации, грант может быть представ-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00233",
+      "order": 233
+    },
+    {
+      "type": "paragraph",
+      "text": "ment is made to secure the provision",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00234",
+      "order": 234
+    },
+    {
+      "type": "paragraph",
+      "text": "лен как поступление от некоммер-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00235",
+      "order": 235
+    },
+    {
+      "type": "paragraph",
+      "text": "of particular goods or services.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00236",
+      "order": 236
+    },
+    {
+      "type": "paragraph",
+      "text": "ческой деятельности, где оплата",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00237",
+      "order": 237
+    },
+    {
+      "type": "paragraph",
+      "text": "производится для обеспечения за-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00238",
+      "order": 238
+    },
+    {
+      "type": "paragraph",
+      "text": "щиты конкретных товаров или",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00239",
+      "order": 239
+    },
+    {
+      "type": "paragraph",
+      "text": "услуг.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00240",
+      "order": 240
+    },
+    {
+      "type": "paragraph",
+      "text": "Все перечисленные выше ссылки на нормативно-правовые акты содержат",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00241",
+      "order": 241
+    },
+    {
+      "type": "paragraph",
+      "text": "сравнение стоимости получаемого некоммерческой организацией поступ-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00242",
+      "order": 242
+    },
+    {
+      "type": "paragraph",
+      "text": "ления с рыночной стоимостью переданного взамен встречного предостав-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00243",
+      "order": 243
+    },
+    {
+      "type": "paragraph",
+      "text": "ления. Данный критерий является единственным в целях разграничения",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00244",
+      "order": 244
+    },
+    {
+      "type": "paragraph",
+      "text": "вида поступления (операции) на обменный или необменные.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00245",
+      "order": 245
+    },
+    {
+      "type": "paragraph",
+      "text": "Стандарты госсектора являются применимыми при рассмотрении данного",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00246",
+      "order": 246
+    },
+    {
+      "type": "paragraph",
+      "text": "вопроса, так как и у госсектора, и у некоммерческой организации в отличие",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00247",
+      "order": 247
+    },
+    {
+      "type": "paragraph",
+      "text": "от коммерческой организации имеют место поступления от необменных",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00248",
+      "order": 248
+    },
+    {
+      "type": "paragraph",
+      "text": "операций. В коммерческом секторе все операции по сути являются обмен-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00249",
+      "order": 249
+    },
+    {
+      "type": "paragraph",
+      "text": "ными (кроме поступлений от собственников). У обоих видов организаций",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00250",
+      "order": 250
+    },
+    {
+      "type": "paragraph",
+      "text": "(госсектора и некоммерческих организаций) этот вид операций является",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00251",
+      "order": 251
+    },
+    {
+      "type": "paragraph",
+      "text": "общим. Для госсектора основным примером необменной операции явля-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00252",
+      "order": 252
+    },
+    {
+      "type": "paragraph",
+      "text": "ются налоговые поступления. Такие поступления надо учитывать отдельно",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00253",
+      "order": 253
+    },
+    {
+      "type": "paragraph",
+      "text": "от поступлений, которые идут от коммерческих (обменных) поступлений.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00254",
+      "order": 254
+    },
+    {
+      "type": "paragraph",
+      "text": "И поэтому, в целях решения именно этого вопроса, используются одина-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00255",
+      "order": 255
+    },
+    {
+      "type": "paragraph",
+      "text": "ковые определения в обоих наборах стандартов. Критерий «примерно рав-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00256",
+      "order": 256
+    },
+    {
+      "type": "paragraph",
+      "text": "ной стоимости» не просто необходим, а является единственным критерием",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00257",
+      "order": 257
+    },
+    {
+      "type": "paragraph",
+      "text": "в целях квалификации поступлений в некоммерческой организации.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00258",
+      "order": 258
+    },
+    {
+      "type": "paragraph",
+      "text": "10",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 10
+      },
+      "id": "bmc_r_103_a_0001_b_00259",
+      "order": 259
+    },
+    {
+      "type": "paragraph",
+      "text": "Все поступления финансирования некоммерческой организации подлежат",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00260",
+      "order": 260
+    },
+    {
+      "type": "paragraph",
+      "text": "отражению в финансовой отчетности организации с подразделением на по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00261",
+      "order": 261
+    },
+    {
+      "type": "paragraph",
+      "text": "ступления с ограничениями и поступления без ограничений. Такое подраз-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00262",
+      "order": 262
+    },
+    {
+      "type": "paragraph",
+      "text": "деление поступлений необходимо для демонстрации пользователям отчет-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00263",
+      "order": 263
+    },
+    {
+      "type": "paragraph",
+      "text": "ности соотношения средств, которыми организация может распоряжаться",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00264",
+      "order": 264
+    },
+    {
+      "type": "paragraph",
+      "text": "свободно по своему усмотрению в пределах уставных целей и средств, ко-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00265",
+      "order": 265
+    },
+    {
+      "type": "paragraph",
+      "text": "торые имеют целевое назначение, установленное ресурсодателем, и кото-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00266",
+      "order": 266
+    },
+    {
+      "type": "paragraph",
+      "text": "рые, в таком случае не могут быть использованы организацией по своему",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00267",
+      "order": 267
+    },
+    {
+      "type": "paragraph",
+      "text": "усмотрению.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00268",
+      "order": 268
+    },
+    {
+      "type": "paragraph",
+      "text": "Аналогичные подходы содержатся в практике других государств. Напри-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00269",
+      "order": 269
+    },
+    {
+      "type": "paragraph",
+      "text": "мер, в соответствии с ASC 958-605-45-3 «Contributions Received»:",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00270",
+      "order": 270
+    },
+    {
+      "type": "paragraph",
+      "text": "A not-for-profit entity (NFP) shall dis-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00271",
+      "order": 271
+    },
+    {
+      "type": "paragraph",
+      "text": "Некоммерческая организация",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00272",
+      "order": 272
+    },
+    {
+      "type": "paragraph",
+      "text": "tinguish between contributions re-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00273",
+      "order": 273
+    },
+    {
+      "type": "paragraph",
+      "text": "(НКО) должна проводить разграни-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00274",
+      "order": 274
+    },
+    {
+      "type": "paragraph",
+      "text": "ceived with donor-imposed re-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00275",
+      "order": 275
+    },
+    {
+      "type": "paragraph",
+      "text": "чения между поступлениями (взно-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00276",
+      "order": 276
+    },
+    {
+      "type": "paragraph",
+      "text": "strictions and those received without",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00277",
+      "order": 277
+    },
+    {
+      "type": "paragraph",
+      "text": "сами), полученными с установлен-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00278",
+      "order": 278
+    },
+    {
+      "type": "paragraph",
+      "text": "donor-imposed restrictions. The for-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00279",
+      "order": 279
+    },
+    {
+      "type": "paragraph",
+      "text": "ными донорами ограничениями, и",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00280",
+      "order": 280
+    },
+    {
+      "type": "paragraph",
+      "text": "mer shall be reported as donor-re-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00281",
+      "order": 281
+    },
+    {
+      "type": "paragraph",
+      "text": "поступлениями (взносами), полу-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00282",
+      "order": 282
+    },
+    {
+      "type": "paragraph",
+      "text": "stricted support that increases net as-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00283",
+      "order": 283
+    },
+    {
+      "type": "paragraph",
+      "text": "ченными без установленных доно-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00284",
+      "order": 284
+    },
+    {
+      "type": "paragraph",
+      "text": "sets with donor restrictions. The latter",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00285",
+      "order": 285
+    },
+    {
+      "type": "paragraph",
+      "text": "рами ограничений. Первые должны",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00286",
+      "order": 286
+    },
+    {
+      "type": "paragraph",
+      "text": "shall be reported as support that in-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00287",
+      "order": 287
+    },
+    {
+      "type": "paragraph",
+      "text": "быть представлены как ограничен-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00288",
+      "order": 288
+    },
+    {
+      "type": "paragraph",
+      "text": "creases net assets without donor re-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00289",
+      "order": 289
+    },
+    {
+      "type": "paragraph",
+      "text": "ные донором поступления, кото-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00290",
+      "order": 290
+    },
+    {
+      "type": "paragraph",
+      "text": "strictions.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00291",
+      "order": 291
+    },
+    {
+      "type": "paragraph",
+      "text": "рые увеличивают чистые активы с",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00292",
+      "order": 292
+    },
+    {
+      "type": "paragraph",
+      "text": "ограничениями. Последние",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00293",
+      "order": 293
+    },
+    {
+      "type": "paragraph",
+      "text": "должны быть представлены как по-",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00294",
+      "order": 294
+    },
+    {
+      "type": "paragraph",
+      "text": "ступления, увеличивающие чистые",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00295",
+      "order": 295
+    },
+    {
+      "type": "paragraph",
+      "text": "активы без ограничений.",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00296",
+      "order": 296
+    },
+    {
+      "type": "paragraph",
+      "text": "11",
+      "source": {
+        "sha256": "4f00ce814e932a61dd42885bf9a3b2016404f358c364c4d96a55cf35ed74ce53",
+        "page": 11
+      },
+      "id": "bmc_r_103_a_0001_b_00297",
+      "order": 297
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": ""
+  }
+}

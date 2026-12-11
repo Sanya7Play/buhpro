@@ -1,0 +1,64 @@
+{
+  "article": {
+    "id": "other_other_2000_08_05_117_fz_rtf_a_0370",
+    "documentId": "other_other_2000_08_05_117_fz_rtf",
+    "documentTitle": "Документ №117-ФЗ.rtf",
+    "number": "342.9.",
+    "title": "Статья 342.9. Порядок определения и применения коэффициента (в ред. Федерального закона от 29.11.2021 N 382-ФЗ)",
+    "versionId": "other_other_2000_08_05_117_fz_rtf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2000-08-05",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": "342.9."
+  },
+  "content": [
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0370_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Статья 342.9. Порядок определения и применения коэффициента (в ред. Федерального закона от 29.11.2021 N 382-ФЗ)"
+    },
+    {
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0370_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "[Иллюстрация из исходного документа]"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Статья 342.9. Порядок определения и применения коэффициента (в ред. Федерального закона от 29.11.2021 N 382-ФЗ)",
+      "style": "Normal",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 15515
+      },
+      "numberingPrefix": "",
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0370_b_00001",
+      "order": 1
+    },
+    {
+      "type": "image",
+      "assetPath": "assets/images/reparsed/15e1c898b3235908d40ec72e7133819f93853b9128211646c7120f5cc93aa744.jpeg",
+      "src": "/api/client/files/assets/images/reparsed/15e1c898b3235908d40ec72e7133819f93853b9128211646c7120f5cc93aa744.jpeg",
+      "mimeType": "image/jpeg",
+      "width": 28,
+      "height": 15,
+      "alt": "Иллюстрация из исходного документа",
+      "caption": "",
+      "source": {
+        "sha256": "19836796bc101b799da98f1eac21c9f69fb091e835c272d8ab7b598b3f572ff5",
+        "paragraph": 15515
+      },
+      "id": "other_other_2000_08_05_117_fz_rtf_a_0370_b_00002",
+      "order": 2
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_2000_08_05_117_fz_rtf_a_0369",
+    "nextArticleId": "other_other_2000_08_05_117_fz_rtf_a_0371"
+  }
+}

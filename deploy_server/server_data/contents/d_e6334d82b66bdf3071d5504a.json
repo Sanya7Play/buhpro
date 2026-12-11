@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2019_10_28_02_06_0784752",
+    "title": "Письмо Минфин №02-06-0784752",
+    "shortTitle": "О Методических рекомендациях по применению СГС",
+    "fullTitle": "О Методических рекомендациях по применению СГС",
+    "currentVersionId": "minfin_letter_2019_10_28_02_06_0784752_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2019_10_28_02_06_0784752_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2019_10_28_02_06_0784752_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2019_10_28_02_06_0784752_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

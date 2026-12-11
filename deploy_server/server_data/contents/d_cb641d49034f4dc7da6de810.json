@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_130",
+    "title": "БМЦ Р-130/2021 «АРЕНДНЫЙ И НЕАРЕНДНЫЙ…»",
+    "shortTitle": "АРЕНДНЫЙ И НЕАРЕНДНЫЙ КОМПОНЕНТЫ ДОГОВОРА",
+    "fullTitle": "Р-130-Арендный и неарендный компоненты договора",
+    "currentVersionId": "bmc_r_130_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_130_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_130_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

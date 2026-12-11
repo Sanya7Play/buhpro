@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "cbr_instruction_2025_03_31_7025_u",
+    "title": "Указание ЦБ №7025-У",
+    "shortTitle": "О порядке отражения на счетах бухгалтерского учета вознаграждений работникам некредитными финансовыми организациями, бюро кредитных историй, кредитными рейтинговыми агентствами",
+    "fullTitle": "О ПОРЯДКЕ ОТРАЖЕНИЯ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА ВОЗНАГРАЖДЕНИЙ РАБОТНИКАМ НЕКРЕДИТНЫМИ ФИНАНСОВЫМИ ОРГАНИЗАЦИЯМИ, БЮРО КРЕДИТНЫХ ИСТОРИЙ, КРЕДИТНЫМИ РЕЙТИНГОВЫМИ АГЕНТСТВАМИ",
+    "currentVersionId": "cbr_instruction_2025_03_31_7025_u_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_instruction_2025_03_31_7025_u_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Отражение на счетах бухгалтерского учета краткосрочных вознаграждений работникам",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Отражение на счетах бухгалтерского учета вознаграждений работникам по окончании трудовой деятельности",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Отражение на счетах бухгалтерского учета прочих долгосрочных вознаграждений работникам",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Отражение на счетах бухгалтерского учета выходных пособий",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Глава 6. Заключительные положения",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2025_03_31_7025_u_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

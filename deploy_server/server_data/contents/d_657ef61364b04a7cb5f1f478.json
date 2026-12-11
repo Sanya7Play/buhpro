@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_pz_152022_pz_152022",
+    "title": "Минфин ПЗ-152022",
+    "shortTitle": "О ведении бухгалтерского учета на территориях новых субъектов российской федерации",
+    "fullTitle": "О ВЕДЕНИИ БУХГАЛТЕРСКОГО УЧЕТА НА ТЕРРИТОРИЯХ НОВЫХ СУБЪЕКТОВ РОССИЙСКОЙ ФЕДЕРАЦИИ",
+    "currentVersionId": "minfin_pz_152022_pz_152022_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_pz_152022_pz_152022_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_pz_152022_pz_152022_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Утверждаю"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Заместитель Министра"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "сельского хозяйства"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "В.И.АЛГИНИН"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ПО БУХГАЛТЕРСКОМУ УЧЕТУ И ОТЧЕТНОСТИ НА ХЛЕБОПРИЕМНЫХ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "И ЗЕРНОПЕРЕРАБАТЫВАЮЩИХ ПРЕДПРИЯТИЯХ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Настоящие Методические рекомендации подготовлены в соответствии с государственными нормативными актами, касающимися вопросов бухгалтерского учета, учетной политики, на основании Налогового кодекса РФ (с учетом поправок к главе 25) и имеют целью максимально осветить отраслевые моменты бухгалтерского учета на принципах, установленных отечественным финансово-экономическим законодательством."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Отраслевое пособие подготовлено Экономическим Центром \"Руссия\" под редакцией заслуженного экономиста РФ, к.э.н. В.Ш. Аншба. Издание второе дополненное."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "ВВЕДЕНИЕ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Основные задачи бухгалтерского учета - формирование полной, достоверной информации о хозяйственных процессах и результатах деятельности предприятия, контроль за соблюдением законодательства, за наличием и движением имущества, использованием материальных, трудовых и финансовых ресурсов, правильное исчисление и перечисление в бюджет налоговых платежей. Переход к рыночным отношениям и международным стандартам учета, отчетности и налогообложения потребовал введения современных принципов организации учетной политики, нового Плана счетов, отражающих современный уровень бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Типовыми и нормативными актами по вопросам бухгалтерского учета не всегда конкретизированы и разъяснены отраслевые особенности ведения бухгалтерского учета при многообразии условий деятельности хлебоприемных и зерноперерабатывающих предприятий системы хлебопродуктов. Настоящие Методические рекомендации подготовлены с учетом отраслевых особенностей предприятий и организаций системы хлебопродуктов в соответствии с программой реформирования бухгалтерского учета и международными стандартами финансовой отчетности с учетом новейших изменений, которые произошли в бухгалтерском учете и отчетности за последние годы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "При разработке методических рекомендаций особое внимание было уделено современным принципам организации бухгалтерского учета и прежде всего:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "- организации и формированию учетной политики предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "- методическим подходам к учету и системе отражения операций в соответствии с международными стандартами финансовой отчетности;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "- Налоговому кодексу РФ, новому Плану счетов и современной системе отражения хозяйственных операций;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "- отраслевым особенностям бухгалтерского учета и организации учета и отчетности и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Для ведения бухгалтерского учета на предприятии формируется учетная политика, предполагающая имущественную обособленность и непрерывность деятельности предприятия, последовательность (от одного отчетного года к другому) применения методов бухгалтерского учета, а также временную определенность факторов хозяйственной деятельности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Развитие международных экономических связей, возникновение мирового рынка, появление совместных предприятий, инвестирование свободных капиталов в экономику как своей страны, так и за рубеж, стали предпосылками международной стандартизации бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Потребовалась разработка единых подходов формирования экономических показателей, которые бы точно отражали состояние дел в народном хозяйстве страны, а также финансовое положение и результаты производственно-хозяйственной деятельности предприятий. А это в свою очередь потребовало унификации применяемых на мировом рынке форм, методов учета и финансовой отчетности. У российских предприятий появляется возможность приобщения к международному рынку капитала. Большинство банковских организаций, а также бирж для котировки акций требует от своих клиентов отчеты, составленные по международным стандартам финансовой отчетности. Эти вопросы находят отражение в настоящих Методических рекомендациях."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "В соответствии с программой реформирования бухгалтерского учета и приведением ее к международным стандартам финансовой отчетности в нашей стране осуществлен переход на новый План счетов (см. Приложение 1). Единый подход к применению Плана счетов бухгалтерского учета для предприятий агропромышленного комплекса установлен Методическими рекомендациями по применению Плана счетов бухгалтерского учета финансово-хозяйственной деятельности агропромышленных организаций, которые утверждены Приказом Министерства сельского хозяйства РФ от 13.06.2001 N 654. В настоящих Методических рекомендациях учитываются отраслевые особенности, действующие для всего агропромышленного комплекса."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Внедрение новых методических приемов ведения бухгалтерского учета в системе хлебопродуктов коренным образом изменяет старую методологию. Налоговым кодексом РФ установлены новые принципы налогообложения и учета. Изменился порядок отражения на счетах бухгалтерского учета реализации хлебопродуктов. Коренным образом меняется принцип хозяйственного расчета и формирования прибыли. Появляются новые формы отчетности, вытекающие из внедрения новых методов отражения хозяйственных операций на счетах бухгалтерского учета."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "В настоящих Методических рекомендациях освещаются особенности методики ведения бухгалтерского учета в организациях системы хлебопродуктов, которые не освещены в методических указаниях Минфина и Минсельхоза Российской Федерации. В частности, такие, как порядок закупки и учета зерна и продуктов его переработки; учет затрат на приемку, хранение, сушку, очистку; вопросы реализации хлебопродуктов и учет оказываемых услуг на хлебоприемных предприятиях; формирование и учет затрат на производство и калькулирование себестоимости готовой продукции и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Методические рекомендации подготовлены с ориентацией на отраслевые особенности ведения хозяйственной деятельности предприятий в соответствии с программой реформирования бухгалтерского учета и международными стандартами финансовой отчетности, с учетом новейших изменений, которые произошли в бухгалтерском учете и отчетности за последние годы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "В них включены основные нормативные и отраслевые документы, на основании которых строятся учетная политика и бухгалтерский учет в Российской Федерации. Методические рекомендации предназначены для бухгалтеров, специалистов и руководителей предприятий. Они рассчитаны как для самостоятельно изучающих бухгалтерский учет, так и для студентов ВУЗов и техникумов, слушателей курсов бухучета."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Утверждаю",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 3
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Заместитель Министра",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 4
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "сельского хозяйства",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "В.И.АЛГИНИН",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "МЕТОДИЧЕСКИЕ РЕКОМЕНДАЦИИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО БУХГАЛТЕРСКОМУ УЧЕТУ И ОТЧЕТНОСТИ НА ХЛЕБОПРИЕМНЫХ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "И ЗЕРНОПЕРЕРАБАТЫВАЮЩИХ ПРЕДПРИЯТИЯХ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Настоящие Методические рекомендации подготовлены в соответствии с государственными нормативными актами, касающимися вопросов бухгалтерского учета, учетной политики, на основании Налогового кодекса РФ (с учетом поправок к главе 25) и имеют целью максимально осветить отраслевые моменты бухгалтерского учета на принципах, установленных отечественным финансово-экономическим законодательством.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 13
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Отраслевое пособие подготовлено Экономическим Центром \"Руссия\" под редакцией заслуженного экономиста РФ, к.э.н. В.Ш. Аншба. Издание второе дополненное.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "ВВЕДЕНИЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные задачи бухгалтерского учета - формирование полной, достоверной информации о хозяйственных процессах и результатах деятельности предприятия, контроль за соблюдением законодательства, за наличием и движением имущества, использованием материальных, трудовых и финансовых ресурсов, правильное исчисление и перечисление в бюджет налоговых платежей. Переход к рыночным отношениям и международным стандартам учета, отчетности и налогообложения потребовал введения современных принципов организации учетной политики, нового Плана счетов, отражающих современный уровень бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 18
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Типовыми и нормативными актами по вопросам бухгалтерского учета не всегда конкретизированы и разъяснены отраслевые особенности ведения бухгалтерского учета при многообразии условий деятельности хлебоприемных и зерноперерабатывающих предприятий системы хлебопродуктов. Настоящие Методические рекомендации подготовлены с учетом отраслевых особенностей предприятий и организаций системы хлебопродуктов в соответствии с программой реформирования бухгалтерского учета и международными стандартами финансовой отчетности с учетом новейших изменений, которые произошли в бухгалтерском учете и отчетности за последние годы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "При разработке методических рекомендаций особое внимание было уделено современным принципам организации бухгалтерского учета и прежде всего:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "- организации и формированию учетной политики предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 21
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "- методическим подходам к учету и системе отражения операций в соответствии с международными стандартами финансовой отчетности;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 22
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "- Налоговому кодексу РФ, новому Плану счетов и современной системе отражения хозяйственных операций;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 23
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "- отраслевым особенностям бухгалтерского учета и организации учета и отчетности и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 24
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Для ведения бухгалтерского учета на предприятии формируется учетная политика, предполагающая имущественную обособленность и непрерывность деятельности предприятия, последовательность (от одного отчетного года к другому) применения методов бухгалтерского учета, а также временную определенность факторов хозяйственной деятельности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 25
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Развитие международных экономических связей, возникновение мирового рынка, появление совместных предприятий, инвестирование свободных капиталов в экономику как своей страны, так и за рубеж, стали предпосылками международной стандартизации бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 26
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Потребовалась разработка единых подходов формирования экономических показателей, которые бы точно отражали состояние дел в народном хозяйстве страны, а также финансовое положение и результаты производственно-хозяйственной деятельности предприятий. А это в свою очередь потребовало унификации применяемых на мировом рынке форм, методов учета и финансовой отчетности. У российских предприятий появляется возможность приобщения к международному рынку капитала. Большинство банковских организаций, а также бирж для котировки акций требует от своих клиентов отчеты, составленные по международным стандартам финансовой отчетности. Эти вопросы находят отражение в настоящих Методических рекомендациях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 27
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с программой реформирования бухгалтерского учета и приведением ее к международным стандартам финансовой отчетности в нашей стране осуществлен переход на новый План счетов (см. Приложение 1). Единый подход к применению Плана счетов бухгалтерского учета для предприятий агропромышленного комплекса установлен Методическими рекомендациями по применению Плана счетов бухгалтерского учета финансово-хозяйственной деятельности агропромышленных организаций, которые утверждены Приказом Министерства сельского хозяйства РФ от 13.06.2001 N 654. В настоящих Методических рекомендациях учитываются отраслевые особенности, действующие для всего агропромышленного комплекса.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 28
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Внедрение новых методических приемов ведения бухгалтерского учета в системе хлебопродуктов коренным образом изменяет старую методологию. Налоговым кодексом РФ установлены новые принципы налогообложения и учета. Изменился порядок отражения на счетах бухгалтерского учета реализации хлебопродуктов. Коренным образом меняется принцип хозяйственного расчета и формирования прибыли. Появляются новые формы отчетности, вытекающие из внедрения новых методов отражения хозяйственных операций на счетах бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 29
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "В настоящих Методических рекомендациях освещаются особенности методики ведения бухгалтерского учета в организациях системы хлебопродуктов, которые не освещены в методических указаниях Минфина и Минсельхоза Российской Федерации. В частности, такие, как порядок закупки и учета зерна и продуктов его переработки; учет затрат на приемку, хранение, сушку, очистку; вопросы реализации хлебопродуктов и учет оказываемых услуг на хлебоприемных предприятиях; формирование и учет затрат на производство и калькулирование себестоимости готовой продукции и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 30
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Методические рекомендации подготовлены с ориентацией на отраслевые особенности ведения хозяйственной деятельности предприятий в соответствии с программой реформирования бухгалтерского учета и международными стандартами финансовой отчетности, с учетом новейших изменений, которые произошли в бухгалтерском учете и отчетности за последние годы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 31
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "В них включены основные нормативные и отраслевые документы, на основании которых строятся учетная политика и бухгалтерский учет в Российской Федерации. Методические рекомендации предназначены для бухгалтеров, специалистов и руководителей предприятий. Они рассчитаны как для самостоятельно изучающих бухгалтерский учет, так и для студентов ВУЗов и техникумов, слушателей курсов бухучета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 32
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0001_b_00026",
+      "order": 26
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0002"
+  }
+}

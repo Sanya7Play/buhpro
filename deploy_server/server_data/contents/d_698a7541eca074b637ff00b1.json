@@ -1,0 +1,203 @@
+{
+  "document": {
+    "id": "minfin_order_2024_09_30_144n",
+    "title": "Приказ Минфин №144н",
+    "shortTitle": "О внесении изменений в приложения n 1, 2, 4 и 5 к приказу министерства финансов российской федерации от 15 апреля 2021 г. n 61н \"об утверждении унифицированных форм электронных документов бухгалтерского учета, применяемых при ведении бюджетного учета, бухгалтерского учета государственных (муниципальных) учреждений, и методических указаний по их формированию и применению\"",
+    "fullTitle": "О ВНЕСЕНИИ ИЗМЕНЕНИЙ В ПРИЛОЖЕНИЯ N 1, 2, 4 И 5 К ПРИКАЗУ МИНИСТЕРСТВА ФИНАНСОВ РОССИЙСКОЙ ФЕДЕРАЦИИ ОТ 15 АПРЕЛЯ 2021 Г. N 61Н \"ОБ УТВЕРЖДЕНИИ УНИФИЦИРОВАННЫХ ФОРМ ЭЛЕКТРОННЫХ ДОКУМЕНТОВ БУХГАЛТЕРСКОГО УЧЕТА, ПРИМЕНЯЕМЫХ ПРИ ВЕДЕНИИ БЮДЖЕТНОГО УЧЕТА, БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ (МУНИЦИПАЛЬНЫХ) УЧРЕЖДЕНИЙ, И МЕТОДИЧЕСКИХ УКАЗАНИЙ ПО ИХ ФОРМИРОВАНИЮ И ПРИМЕНЕНИЮ\"",
+    "currentVersionId": "minfin_order_2024_09_30_144n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2024_09_30_144n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0019",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0020",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0021",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 3",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0022",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 4",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0023",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 5",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0024",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 6",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0025",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 7",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0026",
+          "type": "article",
+          "number": "9",
+          "title": "Приложение № 8",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0027",
+          "type": "article",
+          "number": "10",
+          "title": "Приложение № 9",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0028",
+          "type": "article",
+          "number": "11",
+          "title": "Приложение № 1",
+          "order": 11,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0029",
+          "type": "article",
+          "number": "12",
+          "title": "Приложение № 2",
+          "order": 12,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0030",
+          "type": "article",
+          "number": "13",
+          "title": "Приложение № 3",
+          "order": 13,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0031",
+          "type": "article",
+          "number": "14",
+          "title": "Приложение № 4",
+          "order": 14,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0032",
+          "type": "article",
+          "number": "15",
+          "title": "Приложение № 5",
+          "order": 15,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0033",
+          "type": "article",
+          "number": "16",
+          "title": "Приложение № 6",
+          "order": 16,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0034",
+          "type": "article",
+          "number": "17",
+          "title": "Приложение № 7",
+          "order": 17,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0035",
+          "type": "article",
+          "number": "18",
+          "title": "Приложение № 8",
+          "order": 18,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0036",
+          "type": "article",
+          "number": "19",
+          "title": "Приложение № 9",
+          "order": 19,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0037",
+          "type": "article",
+          "number": "20",
+          "title": "Приложение № 10",
+          "order": 20,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0038",
+          "type": "article",
+          "number": "21",
+          "title": "Приложение № 11",
+          "order": 21,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0039",
+          "type": "article",
+          "number": "22",
+          "title": "Приложение № 12",
+          "order": 22,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_09_30_144n_a_0040",
+          "type": "article",
+          "number": "23",
+          "title": "Приложение № 13",
+          "order": 23,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

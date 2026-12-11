@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_pz_32015_pz_32015",
+    "title": "Минфин ПЗ-32015",
+    "shortTitle": "Об упрощенной системе бухгалтерского учета и бухгалтерской отчетности",
+    "fullTitle": "ОБ УПРОЩЕННОЙ СИСТЕМЕ БУХГАЛТЕРСКОГО УЧЕТА И БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ",
+    "currentVersionId": "minfin_pz_32015_pz_32015_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_pz_32015_pz_32015_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_pz_32015_pz_32015_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

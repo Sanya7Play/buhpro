@@ -1,0 +1,122 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011",
+    "documentId": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3",
+    "documentTitle": "МР «Основные положения по планированию, учету и калькулированию с…»",
+    "number": "11",
+    "title": "Приложение № 6",
+    "versionId": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 6"
+    },
+    {
+      "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "НОМЕНКЛАТУРА СТАТЕЙ НЕПРОИЗВОДСТВЕННЫХ РАСХОДОВ"
+    },
+    {
+      "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "N п/п | Номенклатура статей расходов | Содержание и характеристика расходов\n1 | Расходы на тару и упаковку изделий на складах готовой продукции | а) услуги своих вспомогательных цехов, связанные с изготовлением тары и упаковки;\n |  | б) стоимость тары, приобретаемой на стороне;\n |  | в) оплата затаривания и упаковки изделий сторонним организациям\n2 | Расходы на транспортировку продукции | а) расходы на доставку продукции на станцию или пристань отправления, погрузку ее в вагоны и суда;\n |  | б) оплата услуг специализированных транспортно - экспедиционных контор\n3 | Комиссионные сборы | Отчисления, уплачиваемые сбытовым организациям в соответствии с установленными нормами и договорами\n4 | Прочие расходы по сбыту | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 6",
+      "style": "Normal",
+      "source": {
+        "sha256": "5acab3cafa17c987732f44146f1b9412037f08ce5e53df208051ba479f63ce57",
+        "paragraph": 1270
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА СТАТЕЙ НЕПРОИЗВОДСТВЕННЫХ РАСХОДОВ",
+      "style": "Normal",
+      "source": {
+        "sha256": "5acab3cafa17c987732f44146f1b9412037f08ce5e53df208051ba479f63ce57",
+        "paragraph": 1272
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Номенклатура статей расходов",
+          "Содержание и характеристика расходов"
+        ],
+        [
+          "1",
+          "Расходы на тару и упаковку изделий на складах готовой продукции",
+          "а) услуги своих вспомогательных цехов, связанные с изготовлением тары и упаковки;"
+        ],
+        [
+          "",
+          "",
+          "б) стоимость тары, приобретаемой на стороне;"
+        ],
+        [
+          "",
+          "",
+          "в) оплата затаривания и упаковки изделий сторонним организациям"
+        ],
+        [
+          "2",
+          "Расходы на транспортировку продукции",
+          "а) расходы на доставку продукции на станцию или пристань отправления, погрузку ее в вагоны и суда;"
+        ],
+        [
+          "",
+          "",
+          "б) оплата услуг специализированных транспортно - экспедиционных контор"
+        ],
+        [
+          "3",
+          "Комиссионные сборы",
+          "Отчисления, уплачиваемые сбытовым организациям в соответствии с установленными нормами и договорами"
+        ],
+        [
+          "4",
+          "Прочие расходы по сбыту",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N п/п | Номенклатура статей расходов | Содержание и характеристика расходов\n1 | Расходы на тару и упаковку изделий на складах готовой продукции | а) услуги своих вспомогательных цехов, связанные с изготовлением тары и упаковки;\n |  | б) стоимость тары, приобретаемой на стороне;\n |  | в) оплата затаривания и упаковки изделий сторонним организациям\n2 | Расходы на транспортировку продукции | а) расходы на доставку продукции на станцию или пристань отправления, погрузку ее в вагоны и суда;\n |  | б) оплата услуг специализированных транспортно - экспедиционных контор\n3 | Комиссионные сборы | Отчисления, уплачиваемые сбытовым организациям в соответствии с установленными нормами и договорами\n4 | Прочие расходы по сбыту | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "5acab3cafa17c987732f44146f1b9412037f08ce5e53df208051ba479f63ce57",
+        "paragraph": 1298
+      },
+      "id": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0011_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0010",
+    "nextArticleId": "other_methodology_unknown_osnovnye_polozheniya_po_planirovaniyu__5acab3_a_0012"
+  }
+}

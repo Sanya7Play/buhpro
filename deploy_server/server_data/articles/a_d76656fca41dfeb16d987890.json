@@ -1,0 +1,317 @@
+{
+  "article": {
+    "id": "minfin_order_2023_10_04_157n_a_0007",
+    "documentId": "minfin_order_2023_10_04_157n",
+    "documentTitle": "ФСБУ 4/2023 «БУХГАЛТЕРСКАЯ (ФИНАНСОВАЯ) ОТЧЕТНОСТЬ»",
+    "number": "7",
+    "title": "Приложение № 1",
+    "versionId": "minfin_order_2023_10_04_157n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2023-10-04",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 1"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Федеральному стандарту"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "бухгалтерского учета ФСБУ 4/2023"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "\"Бухгалтерская (финансовая)"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "отчетность\", утвержденному"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "приказом Министерства финансов"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "ОБРАЗЕЦ ЗАГОЛОВОЧНОЙ ЧАСТИ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Бухгалтерская отчетность"
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "за ________________ 20__ г."
+    },
+    {
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Организация |  |  |  | \nИдентификационный номер налогоплательщика |  |  |  | \nОрганизационно-правовая форма |  |  |  | \n |  |  |  | \nАдрес в пределах места нахождения |  |  |  | \n |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 296
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Федеральному стандарту",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 297
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "бухгалтерского учета ФСБУ 4/2023",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 298
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "\"Бухгалтерская (финансовая)",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 299
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "отчетность\", утвержденному",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 300
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "приказом Министерства финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 301
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 302
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "ОБРАЗЕЦ ЗАГОЛОВОЧНОЙ ЧАСТИ БУХГАЛТЕРСКОЙ (ФИНАНСОВОЙ) ОТЧЕТНОСТИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 305
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Бухгалтерская отчетность",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 306
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "за ________________ 20__ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 307
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00010",
+      "order": 10
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Организация",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Идентификационный номер налогоплательщика",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Организационно-правовая форма",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Адрес в пределах места нахождения",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 5,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "columnSpan": 4,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "columnSpan": 5,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 4,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "columnSpan": 5,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Организация |  |  |  | \nИдентификационный номер налогоплательщика |  |  |  | \nОрганизационно-правовая форма |  |  |  | \n |  |  |  | \nАдрес в пределах места нахождения |  |  |  | \n |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "be083c90df2b7355255c9c315991b9445832988e9b144f70b77fbe34ebab808f",
+        "paragraph": 318
+      },
+      "id": "minfin_order_2023_10_04_157n_a_0007_b_00011",
+      "order": 11
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_2023_10_04_157n_a_0006",
+    "nextArticleId": "minfin_order_2023_10_04_157n_a_0008"
+  }
+}

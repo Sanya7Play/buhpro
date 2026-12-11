@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_9_2017_08_02_is_uchet_9",
+    "title": "Минфин ИС-учет-9",
+    "shortTitle": "Изменения в ПБУ 1/2008 вступают в силу с 6 августа 2017 г.",
+    "fullTitle": "Информационное сообщение Минфина РФ от 02.08.2017 N ИС УЧЕТ-9 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_9_2017_08_02_is_uchet_9_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_9_2017_08_02_is_uchet_9_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_9_2017_08_02_is_uchet_9_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

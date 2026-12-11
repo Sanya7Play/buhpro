@@ -1,0 +1,395 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002",
+    "documentId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9",
+    "documentTitle": "МР «Методические положения по планированию, учету и калькулирован…»",
+    "number": "2",
+    "title": "Приложение № 1",
+    "versionId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ПЛАНОВАЯ СЕБЕСТОИМОСТЬ"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ОТПУЩЕННОГО ПРИРОДНОГО ГАЗА"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "НА 19 _____ ГОД"
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Наименование показателей | Шифр (N строки) | Единица измерения | 19... г. |  | План на 19... г. |  |  |  | \n |  |  | план | ожидаемое выполнение | всего | в том числе по кварталам |  |  | \n |  |  |  |  |  | I | II | III | IV\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\nОплата полученного газа | 010 |  |  |  |  |  |  |  | \nМатериальные затраты (без оплаты полученного газа) | 020 |  |  |  |  |  |  |  | \nРасходы на оплату труда | 030 |  |  |  |  |  |  |  | \nОтчисления на основные нужды | 040 |  |  |  |  |  |  |  | \nАмортизация основных фондов | 050 |  |  |  |  |  |  |  | \nПрочие расходы | 060 |  |  |  |  |  |  |  | \nв т.ч. отчисления во внебюджетные фонды | 061 |  |  |  |  |  |  |  | \nВсего расходов (сумма стр. 010 - 060) | 070 |  |  |  |  |  |  |  | \nВсего доходов по собственным тарифам | 080 |  |  |  |  |  |  |  | \nв том числе от населения | 081 |  |  |  |  |  |  |  | \nот других потребителей | 082 |  |  |  |  |  |  |  | \nПолная себестоимость 1000 куб. м отпускного газа, руб. | 090 |  |  |  |  |  |  |  | \nСредний тариф (отпускная цена) на 1000 куб. м отпущенного газа, руб. для предприятия | 100 |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Начальник планового отдела (экономист)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 565
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ПЛАНОВАЯ СЕБЕСТОИМОСТЬ",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 567
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ОТПУЩЕННОГО ПРИРОДНОГО ГАЗА",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 568
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "НА 19 _____ ГОД",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 569
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование показателей",
+          "Шифр (N строки)",
+          "Единица измерения",
+          "19... г.",
+          "",
+          "План на 19... г.",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "план",
+          "ожидаемое выполнение",
+          "всего",
+          "в том числе по кварталам",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "I",
+          "II",
+          "III",
+          "IV"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "Оплата полученного газа",
+          "010",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Материальные затраты (без оплаты полученного газа)",
+          "020",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Расходы на оплату труда",
+          "030",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Отчисления на основные нужды",
+          "040",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Амортизация основных фондов",
+          "050",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Прочие расходы",
+          "060",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "в т.ч. отчисления во внебюджетные фонды",
+          "061",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Всего расходов (сумма стр. 010 - 060)",
+          "070",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Всего доходов по собственным тарифам",
+          "080",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "в том числе от населения",
+          "081",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "от других потребителей",
+          "082",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Полная себестоимость 1000 куб. м отпускного газа, руб.",
+          "090",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Средний тариф (отпускная цена) на 1000 куб. м отпущенного газа, руб. для предприятия",
+          "100",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 5,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "columnSpan": 4,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Наименование показателей | Шифр (N строки) | Единица измерения | 19... г. |  | План на 19... г. |  |  |  | \n |  |  | план | ожидаемое выполнение | всего | в том числе по кварталам |  |  | \n |  |  |  |  |  | I | II | III | IV\n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\nОплата полученного газа | 010 |  |  |  |  |  |  |  | \nМатериальные затраты (без оплаты полученного газа) | 020 |  |  |  |  |  |  |  | \nРасходы на оплату труда | 030 |  |  |  |  |  |  |  | \nОтчисления на основные нужды | 040 |  |  |  |  |  |  |  | \nАмортизация основных фондов | 050 |  |  |  |  |  |  |  | \nПрочие расходы | 060 |  |  |  |  |  |  |  | \nв т.ч. отчисления во внебюджетные фонды | 061 |  |  |  |  |  |  |  | \nВсего расходов (сумма стр. 010 - 060) | 070 |  |  |  |  |  |  |  | \nВсего доходов по собственным тарифам | 080 |  |  |  |  |  |  |  | \nв том числе от населения | 081 |  |  |  |  |  |  |  | \nот других потребителей | 082 |  |  |  |  |  |  |  | \nПолная себестоимость 1000 куб. м отпускного газа, руб. | 090 |  |  |  |  |  |  |  | \nСредний тариф (отпускная цена) на 1000 куб. м отпущенного газа, руб. для предприятия | 100 |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 733
+      },
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Начальник планового отдела (экономист)",
+      "style": "Normal",
+      "source": {
+        "sha256": "b5e6c9187fb7b77a259ecb8f88f863a209fe01d8d4f89de1875be309cb76ba0e",
+        "paragraph": 735
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0002_b_00006",
+      "order": 6
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0001",
+    "nextArticleId": "other_methodology_unknown_metodicheskie_polozheniya_po_planirova_b5e6c9_a_0003"
+  }
+}

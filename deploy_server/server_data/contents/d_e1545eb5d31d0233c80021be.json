@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_order_1993_01_21_26",
+    "title": "Приказ №26",
+    "shortTitle": "Об утверждении инструкции по учету добычи угля (сланца) и продуктов обогащения",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ ПО УЧЕТУ ДОБЫЧИ УГЛЯ (СЛАНЦА) И ПРОДУКТОВ ОБОГАЩЕНИЯ",
+    "currentVersionId": "other_order_1993_01_21_26_v1"
+  },
+  "contents": [
+    {
+      "id": "other_order_1993_01_21_26_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_order_1993_01_21_26_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_order_1993_01_21_26_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

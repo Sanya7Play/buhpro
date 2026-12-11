@@ -1,0 +1,382 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "3",
+    "title": "Приложение № 2",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Форма N 2-ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "АКТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "приема ГСМ из авто и ж.д. цистерн(ы) партией"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "(поставщик)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ".2105263157895.421052631579.6315789473683.842105263158.0526315789475.2631578947367.4736842105262.684210526316.8947368421054.105263157895.315789473684.526315789473.736842105263.9473684210525.1578947368425.368421052632.578947368421.789473684211.0"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Станция отправления, дата отгрузки | Наименование ГСМ | N паспорта | N ж.д. цистерны | Тип цистерны | Высота налива | Плотность, г/см3, кг/дм3, т/м3 | Температура, °C | Фактическое количество, л | Масса, кг | Масса воды, кг | Пломба отправителя | Недостача ГСМ |  |  |  |  |  | \n |  |  |  |  | по накладной | фактически | по накладной | фактически | по накладной | фактически |  | по накладной | фактически |  |  | всего, кг | в т.ч. | \n |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | по норме | сверх нормы\n |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Слив (разгрузка) продолжается ________________ ч __________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "простой ___________________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Причины простоя ___________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Составлен \"__\" ________________ 200_ г. комиссией в составе:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "председателя ______________, членов: ______________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "ГСМ в количестве ____________ принял начальник (кладовщик) ______ (подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "(подпись) (подпись) (подпись) (подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Учетный номер по складской карточке _____________________________"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2550
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Форма N 2-ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2552
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "АКТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2554
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "приема ГСМ из авто и ж.д. цистерн(ы) партией",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2555
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "(поставщик)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2557
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ".2105263157895.421052631579.6315789473683.842105263158.0526315789475.2631578947367.4736842105262.684210526316.8947368421054.105263157895.315789473684.526315789473.736842105263.9473684210525.1578947368425.368421052632.578947368421.789473684211.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2558
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Станция отправления, дата отгрузки",
+          "Наименование ГСМ",
+          "N паспорта",
+          "N ж.д. цистерны",
+          "Тип цистерны",
+          "Высота налива",
+          "Плотность, г/см3, кг/дм3, т/м3",
+          "Температура, °C",
+          "Фактическое количество, л",
+          "Масса, кг",
+          "Масса воды, кг",
+          "Пломба отправителя",
+          "Недостача ГСМ",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "по накладной",
+          "фактически",
+          "по накладной",
+          "фактически",
+          "по накладной",
+          "фактически",
+          "",
+          "по накладной",
+          "фактически",
+          "",
+          "",
+          "всего, кг",
+          "в т.ч.",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "по норме",
+          "сверх нормы"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 19,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Станция отправления, дата отгрузки | Наименование ГСМ | N паспорта | N ж.д. цистерны | Тип цистерны | Высота налива | Плотность, г/см3, кг/дм3, т/м3 | Температура, °C | Фактическое количество, л | Масса, кг | Масса воды, кг | Пломба отправителя | Недостача ГСМ |  |  |  |  |  | \n |  |  |  |  | по накладной | фактически | по накладной | фактически | по накладной | фактически |  | по накладной | фактически |  |  | всего, кг | в т.ч. | \n |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | по норме | сверх нормы\n |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2702
+      },
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Слив (разгрузка) продолжается ________________ ч __________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2705
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "простой ___________________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2706
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Причины простоя ___________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2707
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Составлен \"__\" ________________ 200_ г. комиссией в составе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2710
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "председателя ______________, членов: ______________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2711
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "ГСМ в количестве ____________ принял начальник (кладовщик) ______ (подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2712
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "(подпись) (подпись) (подпись) (подпись)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2715
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Учетный номер по складской карточке _____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 2717
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0003_b_00015",
+      "order": 15
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0002",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0004"
+  }
+}

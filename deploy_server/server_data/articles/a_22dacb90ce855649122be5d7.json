@@ -1,0 +1,384 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032",
+    "documentId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721",
+    "documentTitle": "МР «Инструкция о порядке ведения учета отчетности и расходования…»",
+    "number": "32",
+    "title": "Приложение № 31",
+    "versionId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 31"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "РАСЧЕТ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ДОПУСТИМОГО РАСХОЖДЕНИЯ МАССЫ ГСМ ПРИ ПРИЕМЕ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ИЗ ЖЕЛЕЗНОДОРОЖНОЙ ЦИСТЕРНЫ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "При приеме ГСМ из железнодорожной цистерны значение допустимого расхождения масс ГСМ по накладной и фактически измеренной рассчитывают по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": ","
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "где -допустимая погрешность измерения массы ГСМ потребителем, кг;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "V - объем наполнения, определенный по измеренной высоте наполнения, в градуировочной таблице, м3;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "- объем наполнения на 1 мм высоты взлива при измеренной высоте наполнения, м3/мм;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "- измеренная плотность ГСМ в пробе при температуре, кг/м3;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "3 - допустимая погрешность измерения высоты наполнения метроштоком, мм;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "- допустимая погрешность измерения плотности ГСМ, равная не более 0,5 кг/м3;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Е - естественная убыль ГСМ при наливе, транспортировке и сливе, кг."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Если температура ГСМ в резервуаре в начальный момент () перед приемом ГСМ отличается от температуры в резервуаре после приема ГСМ (), то рассчитывают исправленный начальный объем ГСМ в резервуаре по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": ","
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "где - исправленный на конечную температуру () начальный объем ГСМ в резервуаре;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "- определенная начальная масса ГСМ в резервуаре при температуре;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "- плотность ГСМ после приема при температуре"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Массу принятого ГСМ рассчитывают по формуле:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 31",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "РАСЧЕТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5659
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ДОПУСТИМОГО РАСХОЖДЕНИЯ МАССЫ ГСМ ПРИ ПРИЕМЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5660
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ИЗ ЖЕЛЕЗНОДОРОЖНОЙ ЦИСТЕРНЫ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5661
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "При приеме ГСМ из железнодорожной цистерны значение допустимого расхождения масс ГСМ по накладной и фактически измеренной рассчитывают по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5663
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5665
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "где -допустимая погрешность измерения массы ГСМ потребителем, кг;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5667
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "V - объем наполнения, определенный по измеренной высоте наполнения, в градуировочной таблице, м3;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5668
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "- объем наполнения на 1 мм высоты взлива при измеренной высоте наполнения, м3/мм;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5669
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "- измеренная плотность ГСМ в пробе при температуре, кг/м3;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5670
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "3 - допустимая погрешность измерения высоты наполнения метроштоком, мм;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5671
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "- допустимая погрешность измерения плотности ГСМ, равная не более 0,5 кг/м3;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5672
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Е - естественная убыль ГСМ при наливе, транспортировке и сливе, кг.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5673
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Если температура ГСМ в резервуаре в начальный момент () перед приемом ГСМ отличается от температуры в резервуаре после приема ГСМ (), то рассчитывают исправленный начальный объем ГСМ в резервуаре по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": ",",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "где - исправленный на конечную температуру () начальный объем ГСМ в резервуаре;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "- определенная начальная масса ГСМ в резервуаре при температуре;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "- плотность ГСМ после приема при температуре",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5680
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Массу принятого ГСМ рассчитывают по формуле:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5681
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": ".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d6072199b4cf667a33098cabbd6b1d4f3ac92912406267a94e05b038cc9c80bc",
+        "paragraph": 5683
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0032_b_00020",
+      "order": 20
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0031",
+    "nextArticleId": "other_methodology_unknown_instrukciya_o_poryadke_vedeniya_ucheta_d60721_a_0033"
+  }
+}

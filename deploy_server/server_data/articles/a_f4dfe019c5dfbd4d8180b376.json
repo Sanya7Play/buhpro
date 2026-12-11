@@ -1,0 +1,127 @@
+{
+  "article": {
+    "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001",
+    "documentId": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84",
+    "documentTitle": "Бухгалтерский-учет-в-сельскохозяйственном-потребительском-кооперативе",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "\n\"Рекомендации по ведению бухгалтерского учета и отчетности в сельскохозяйственных потребительских кооперативах\"\n(утв. Минсельхозом РФ 25.01.2001)\nДокумент предоставлен КонсультантПлюс\n\nwww.consultant.ru\n\nДата сохранения: 31.01.2025"
+    },
+    {
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "УПРАВЛЕНИЕ БУХГАЛТЕРСКОГО УЧЕТА И ОТЧЕТНОСТИ"
+    },
+    {
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "РЕКОМЕНДАЦИИ"
+    },
+    {
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "ПО ВЕДЕНИЮ БУХГАЛТЕРСКОГО УЧЕТА И ОТЧЕТНОСТИ"
+    },
+    {
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "В СЕЛЬСКОХОЗЯЙСТВЕННЫХ ПОТРЕБИТЕЛЬСКИХ КООПЕРАТИВАХ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "\"Рекомендации по ведению бухгалтерского учета и отчетности в сельскохозяйственных потребительских кооперативах\"\n(утв. Минсельхозом РФ 25.01.2001)"
+        ],
+        [
+          "Документ предоставлен КонсультантПлюс\n\nwww.consultant.ru\n\nДата сохранения: 31.01.2025"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n\"Рекомендации по ведению бухгалтерского учета и отчетности в сельскохозяйственных потребительских кооперативах\"\n(утв. Минсельхозом РФ 25.01.2001)\nДокумент предоставлен КонсультантПлюс\n\nwww.consultant.ru\n\nДата сохранения: 31.01.2025",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "1b9c849db36d70c970d53cd83e7e54658ea7897dfe0c5d8b38cd98d9146481c1",
+        "paragraph": 3
+      },
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "УПРАВЛЕНИЕ БУХГАЛТЕРСКОГО УЧЕТА И ОТЧЕТНОСТИ",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "1b9c849db36d70c970d53cd83e7e54658ea7897dfe0c5d8b38cd98d9146481c1",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "РЕКОМЕНДАЦИИ",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "1b9c849db36d70c970d53cd83e7e54658ea7897dfe0c5d8b38cd98d9146481c1",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "ПО ВЕДЕНИЮ БУХГАЛТЕРСКОГО УЧЕТА И ОТЧЕТНОСТИ",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "1b9c849db36d70c970d53cd83e7e54658ea7897dfe0c5d8b38cd98d9146481c1",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "В СЕЛЬСКОХОЗЯЙСТВЕННЫХ ПОТРЕБИТЕЛЬСКИХ КООПЕРАТИВАХ",
+      "style": "ConsPlusTitle",
+      "source": {
+        "sha256": "1b9c849db36d70c970d53cd83e7e54658ea7897dfe0c5d8b38cd98d9146481c1",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0001_b_00005",
+      "order": 5
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "other_other_unknown_buhgalterskiy_uchet_v_selskohozyaystve_1b9c84_a_0002"
+  }
+}

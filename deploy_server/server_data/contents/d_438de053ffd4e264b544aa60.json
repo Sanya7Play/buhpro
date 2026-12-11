@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_47_2023_09_18_is_uchet_47",
+    "title": "Минфин ИС-учет-47",
+    "shortTitle": "Бухгалтерский учет операций с цифровым рублем",
+    "fullTitle": "Информационное сообщение Минфина РФ от 18.09.2023 N ИС УЧЕТ-47 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_47_2023_09_18_is_uchet_47_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_47_2023_09_18_is_uchet_47_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_47_2023_09_18_is_uchet_47_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

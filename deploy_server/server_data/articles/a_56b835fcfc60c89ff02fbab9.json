@@ -1,0 +1,78 @@
+{
+  "article": {
+    "id": "minfin_letter_1993_10_29_118_a_0001",
+    "documentId": "minfin_letter_1993_10_29_118",
+    "documentTitle": "Письмо Минфин №118",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_letter_1993_10_29_118_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "1993-10-29",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_letter_1993_10_29_118_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ ОТРАЖЕНИИ В БУХГАЛТЕРСКОМ УЧЕТЕ ОТДЕЛЬНЫХ ОПЕРАЦИЙ В ЖИЛИЩНО-КОММУНАЛЬНОМ ХОЗЯЙСТВЕ"
+    },
+    {
+      "id": "minfin_letter_1993_10_29_118_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "(в ред. письма Минфина РФ от 03.04.96 N 37)"
+    },
+    {
+      "id": "minfin_letter_1993_10_29_118_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "В связи с поступающими запросами об отражении в бухгалтерском учете отдельных операций в жилищно-коммунальном хозяйстве Министерство финансов Российской Федерации сообщает следующее."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ ОТРАЖЕНИИ В БУХГАЛТЕРСКОМ УЧЕТЕ ОТДЕЛЬНЫХ ОПЕРАЦИЙ В ЖИЛИЩНО-КОММУНАЛЬНОМ ХОЗЯЙСТВЕ",
+      "style": "Normal",
+      "source": {
+        "sha256": "4947964e500b53f8ded707ee961b86d8d15905108e082e648b2d23d046c69b7b",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_1993_10_29_118_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "(в ред. письма Минфина РФ от 03.04.96 N 37)",
+      "style": "Normal",
+      "source": {
+        "sha256": "4947964e500b53f8ded707ee961b86d8d15905108e082e648b2d23d046c69b7b",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_1993_10_29_118_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "В связи с поступающими запросами об отражении в бухгалтерском учете отдельных операций в жилищно-коммунальном хозяйстве Министерство финансов Российской Федерации сообщает следующее.",
+      "style": "Normal",
+      "source": {
+        "sha256": "4947964e500b53f8ded707ee961b86d8d15905108e082e648b2d23d046c69b7b",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "minfin_letter_1993_10_29_118_a_0001_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_letter_1993_10_29_118_a_0002"
+  }
+}

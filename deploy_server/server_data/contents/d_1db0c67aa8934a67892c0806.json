@@ -1,0 +1,107 @@
+{
+  "document": {
+    "id": "minfin_order_2020_129n",
+    "title": "СГС «Финансовые инструменты»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов \"финансовые инструменты\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ГОСУДАРСТВЕННЫХ ФИНАНСОВ \"ФИНАНСОВЫЕ ИНСТРУМЕНТЫ\"",
+    "currentVersionId": "minfin_order_2020_129n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2020_129n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2020_129n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Признание (принятие к бухгалтерскому учету) финансовых активов",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Реклассификация финансовых активов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "V. Обесценение финансовых активов",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0008",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Прекращение признания (выбытие с бухгалтерского учета) финансовых активов",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0009",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Признание (принятие к бухгалтерскому учету) финансовых обязательств",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0010",
+          "type": "article",
+          "number": "9",
+          "title": "VIII. Прекращение признания (выбытие с бухгалтерского учета) финансовых обязательств",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0011",
+          "type": "article",
+          "number": "10",
+          "title": "IX. Раскрытие информации о финансовых активах и финансовых обязательствах (финансовых результатах операций с финансовыми инструментами) в бухгалтерской (финансовой) отчетности",
+          "order": 10,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2020_129n_a_0012",
+          "type": "article",
+          "number": "11",
+          "title": "X. Переходные положения Стандарта при его первом применении",
+          "order": 11,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

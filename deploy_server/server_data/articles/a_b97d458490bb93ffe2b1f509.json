@@ -1,0 +1,186 @@
+{
+  "article": {
+    "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005",
+    "documentId": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o",
+    "documentTitle": "Письмо Минфин №БФ-90712_О",
+    "number": "5",
+    "title": "Приложение № 3",
+    "versionId": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "1992-10-30",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 3"
+    },
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Методическим рекомендациям по"
+    },
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "расчету величины накладных расходов"
+    },
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "при определении стоимости"
+    },
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "строительной продукции"
+    },
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "УКРУПНЕННЫЕ НОРМАТИВЫ НАКЛАДНЫХ РАСХОДОВ ПО ОСНОВНЫМ ВИДАМ СТРОИТЕЛЬСТВА"
+    },
+    {
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Виды строительства | В процентах от суммы фактической величины средств на оплату труда рабочих основного производства и механизаторов\n1 | 2\nПромышленное | 102\nЖилищно - гражданское | 106\nСельскохозяйственное | 105\nТранспортное | 97\nВодохозяйственное | 93\nЭнергетическое | 104"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 407
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Методическим рекомендациям по",
+      "style": "Normal",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 408
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "расчету величины накладных расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 409
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "при определении стоимости",
+      "style": "Normal",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 410
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "строительной продукции",
+      "style": "Normal",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 411
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "УКРУПНЕННЫЕ НОРМАТИВЫ НАКЛАДНЫХ РАСХОДОВ ПО ОСНОВНЫМ ВИДАМ СТРОИТЕЛЬСТВА",
+      "style": "Normal",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 413
+      },
+      "numberingPrefix": "",
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Виды строительства",
+          "В процентах от суммы фактической величины средств на оплату труда рабочих основного производства и механизаторов"
+        ],
+        [
+          "1",
+          "2"
+        ],
+        [
+          "Промышленное",
+          "102"
+        ],
+        [
+          "Жилищно - гражданское",
+          "106"
+        ],
+        [
+          "Сельскохозяйственное",
+          "105"
+        ],
+        [
+          "Транспортное",
+          "97"
+        ],
+        [
+          "Водохозяйственное",
+          "93"
+        ],
+        [
+          "Энергетическое",
+          "104"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Виды строительства | В процентах от суммы фактической величины средств на оплату труда рабочих основного производства и механизаторов\n1 | 2\nПромышленное | 102\nЖилищно - гражданское | 106\nСельскохозяйственное | 105\nТранспортное | 97\nВодохозяйственное | 93\nЭнергетическое | 104",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "7371ed2842860999dac7e5cfaacfeb3b6b0de878d53ace87cf9a7004bc1b4c60",
+        "paragraph": 431
+      },
+      "id": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0005_b_00007",
+      "order": 7
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0004",
+    "nextArticleId": "pismo_minfin_bf_90712_o_1992_10_30_bf_90712_o_a_0006"
+  }
+}

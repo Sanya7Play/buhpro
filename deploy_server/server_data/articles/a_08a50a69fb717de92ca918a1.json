@@ -1,0 +1,96 @@
+{
+  "article": {
+    "id": "other_other_unknown_2024_2027_4afd68_a_0001",
+    "documentId": "other_other_unknown_2024_2027_4afd68",
+    "documentTitle": "Åα¿¬áº πΓóÑαñ¿Γ∞ »α«úαá¼¼π 2024-2027",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "other_other_unknown_2024_2027_4afd68_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Об утверждении программы разработки федеральных стандартов бухгалтерского учета государственных финансов на 2024 - 2027 гг."
+    },
+    {
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "В соответствии с пунктом 1 части 1 статьи 23, частями 3 и 4 статьи 26 Федерального закона от 6 декабря 2011 г. № 402-ФЗ «О бухгалтерском учете» и подпунктом 5.2.21³ Положения о Министерстве финансов Российской Федерации, утвержденного постановлением Правительства Российской Федерации от 30 июня 2004 г. № 329, п р и к а з ы в а ю:"
+    },
+    {
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Утвердить прилагаемую программу разработки федеральных стандартов бухгалтерского учета государственных финансов на 2024 – 2027 гг."
+    },
+    {
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Министр А.Г. Силуанов"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Об утверждении программы разработки федеральных стандартов бухгалтерского учета государственных финансов на 2024 - 2027 гг.",
+      "style": "",
+      "source": {
+        "sha256": "4afd6867f98b39323b5221349f00a5dfebb57fd13cf19518d1ce5b4e595c0fe6",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "В соответствии с пунктом 1 части 1 статьи 23, частями 3 и 4 статьи 26 Федерального закона от 6 декабря 2011 г. № 402-ФЗ «О бухгалтерском учете» и подпунктом 5.2.21³ Положения о Министерстве финансов Российской Федерации, утвержденного постановлением Правительства Российской Федерации от 30 июня 2004 г. № 329, п р и к а з ы в а ю:",
+      "style": "",
+      "source": {
+        "sha256": "4afd6867f98b39323b5221349f00a5dfebb57fd13cf19518d1ce5b4e595c0fe6",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Утвердить прилагаемую программу разработки федеральных стандартов бухгалтерского учета государственных финансов на 2024 – 2027 гг.",
+      "style": "",
+      "source": {
+        "sha256": "4afd6867f98b39323b5221349f00a5dfebb57fd13cf19518d1ce5b4e595c0fe6",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Министр А.Г. Силуанов",
+      "style": "ConsPlusNormal",
+      "source": {
+        "sha256": "4afd6867f98b39323b5221349f00a5dfebb57fd13cf19518d1ce5b4e595c0fe6",
+        "paragraph": 21
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_2024_2027_4afd68_a_0001_b_00004",
+      "order": 4
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": ""
+  }
+}

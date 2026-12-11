@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_85",
+    "title": "БМЦ Р-85/2017 «КАТАЛИЗАТОРЫ, ЯДЕРНОЕ…»",
+    "shortTitle": "КАТАЛИЗАТОРЫ, ЯДЕРНОЕ ТОПЛИВО, СПЕЦОСНАСТКА С ДЛИТЕЛЬНЫМ СРОКОМ ИСПОЛЬЗОВАНИЯ",
+    "fullTitle": "Р-85-2017 КпР Запасы с длительным сроком использования",
+    "currentVersionId": "bmc_r_85_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_85_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_85_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

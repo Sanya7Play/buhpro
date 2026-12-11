@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_deystviyah_auditora_v_otnoshenii_ispra_cb46b6",
+    "title": "МР «действиях аудитора в отношении исправленной бухгалтерской фин…»",
+    "shortTitle": "О действиях аудитора в отношении исправленной бухгалтерской",
+    "fullTitle": "О ДЕЙСТВИЯХ АУДИТОРА В ОТНОШЕНИИ ИСПРАВЛЕННОЙ БУХГАЛТЕРСКОЙ",
+    "currentVersionId": "other_methodology_unknown_deystviyah_auditora_v_otnoshenii_ispra_cb46b6_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_deystviyah_auditora_v_otnoshenii_ispra_cb46b6_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_deystviyah_auditora_v_otnoshenii_ispra_cb46b6_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

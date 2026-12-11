@@ -1,0 +1,708 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "12",
+    "title": "Приложение № 2",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 2"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "КЛАССИФИКАЦИЯ ОБЪЕКТОВ БУХГАЛТЕРСКОГО УЧЕТА"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "По составу и функциональной роли имущество организации (активный капитал) подразделяют на две группы:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "основной капитал (внеоборотные активы);"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "оборотный капитал (оборотные активы)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "В свою очередь, в основной капитал входят:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Основные средства - здания, машины, оборудование, транспортные средства, инвентарь и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Они действуют и используются в хозяйственной деятельности длительное время, не изменяя своего внешнего вида, изнашиваются постепенно. Это позволяет предприятию стоимость основных средств включать в себестоимость продукции, работ, услуг частями, в течение нормативного срока их службы путем начисления амортизации (износа) по установленным нормам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Нематериальные активы - право на пользование землей, водой и прочими природными ресурсами; патенты, изобретения, а также иные имущественные права, в том числе на промышленную и интеллектуальную собственность. Объекты долгосрочного вложения, имеющие стоимостную оценку, но не являющиеся вещественными ценностями."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Нематериальные активы, как и основные средства, переносят свою первоначальную стоимость на затраты производства в течение нормативного срока их службы путем начисления износа (амортизации) по установленным нормам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Капитальные вложения - затраты на проектно-изыскательские работы, затраты по отводу земельных участков, на подготовку кадров для вновь строящихся организаций и др.; затраты на строительно-монтажные работы, приобретение зданий, оборудования, транспортных средств, инструмента, инвентаря, иных материальных объектов длительного пользования, прочие капитальные работы, не оформленные актами приемки-передачи основных средств."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Эти затраты на приобретение и строительство основных средств уже изъяты из оборотного капитала, но еще не превратились в основные средства, поэтому не могут подвергаться амортизации и учитываются на обособленных счетах бухгалтерского учета \"Вложения во внеоборотные активы\" и \"Оборудование к установке\"."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Долгосрочные финансовые вложения - финансовые вложения на срок более одного года: в долевое участие в уставном капитале других организаций; предоставление займов другим организациям под долговые обязательства; приобретение ценных бумаг (акций, облигаций и др.) на долговременной основе."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "В оборотный капитал входят."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Материальные оборотные средства:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "производственные запасы: сырье, основные и вспомогательные материалы, топливо, малоценные и быстроизнашивающиеся предметы, покупные полуфабрикаты и комплектующие изделия, тара, используемая для упаковки и транспортировки продукции (товаров) и т.п. - участвуют только в одном производственном цикле, изменяя свою форму, вид и полностью перенося свою стоимость на изготовленную продукцию;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "незавершенное производство: продукция (работы), не прошедшая всех стадий (фаз, переделов), предусмотренных технологическим процессом, а также изделия неукомплектованные, не прошедшие испытания и техническую приемку;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "готовая продукция, товары и прочие запасы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "Денежные средства - сумма наличных денежных средств в кассе предприятия, свободные денежные средства, хранящиеся на расчетном, валютном и прочих счетах в банке, а также ценные бумаги (акции, облигации, сберегательные сертификаты, векселя) и прочие денежные средства предприятия."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "Средства в расчетах - дебиторская задолженность за товары и услуги, продукцию по выданным авансам, по полученным векселям, суммы за подотчетными лицами и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Краткосрочные финансовые вложения - краткосрочные (на срок не более одного года) финансовые вложения предприятия в доходные активы (акции, облигации и другие ценные бумаги) других предприятий, объединений и организаций, денежные средства на срочных депозитных счетах банков, процентные облигации государственных и местных займов и др. - являются наиболее легко реализуемыми активами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Собственный капитал зависит от организационно-правовой формы организации и состоит из уставного, добавочного и резервного капитала, а также целевых (резервных) фондов и нераспределенной прибыли."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Собственный капитал организации как юридического лица определяется разностью между стоимостью имущества, принадлежащего организации, и ее обязательствами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Источники собственных средств"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Уставный капитал (фонд) - совокупность в денежном выражении вкладов учредителей (собственников) в имущество (стоимость основных средств, нематериальных активов, оборотных и денежных средств) при создании предприятия для обеспечения его деятельности в размерах, определенных учредительными документами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Добавочный капитал - образуется за счет прироста стоимости внеоборотных активов: при переоценке основных фондов в сторону увеличения; при поступлении различных активов от юридических и физических лиц (не подлежащих возврату), а также за счет эмиссионного дохода."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Резервный капитал - создается за счет ежегодных отчислений от чистой прибыли, предназначен для покрытия убытков, а также для облигаций общества и выкупа акций общества в случае иных средств. Величина резервного капитала и размер обязательных отчислений в него определяются уставом или учредительными документами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Резервный капитал создается у хозяйствующих субъектов как гарантия повышения ответственности по их обязательствам."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Нераспределенная прибыль - чистая прибыль или ее часть, не распределенная в виде дивидендов между акционерами (учредителями), а направленная на накопление имущества торговой организации или пополнение ее оборотных средств в виде свободных денежных сумм, которые в любой момент могут быть использованы для нового оборота."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Целевое финансирование - это средства, поступившие от других предприятий, государственных и муниципальных органов и предназначенные для осуществления мероприятий целевого назначения. Особенностью такого вида финансирования может быть то, что капитальные вложения могут осуществляться в рамках совместной деятельности."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Финансирование государственных централизованных капитальных вложений за счет средств федерального бюджета, предоставляемых на безвозвратной основе, осуществляется в соответствии с утвержденным перечнем строек и объектов для государственных нужд при отсутствии других источников или в порядке государственной поддержки строительства приоритетных объектов производственного назначения при максимальном привлечении собственных, заемных и других средств."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Резервы - создаются в организациях в целях равномерного включения предстоящих расходов в издержки производства или обращения. Организация может создавать резервы: на предстоящую оплату отпусков работникам; выплату ежегодного вознаграждения за выслугу лет; выплату вознаграждений по итогам работы за год; ремонт основных средств; покрытие иных предвиденных затрат и другие цели, предусмотренные законодательством Российской Федерации, нормативными правовыми актами Министерства финансов Российской Федерации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Целевые фонды. Перечень и порядок образования целевых фондов (фондов специального назначения) регулируются учредительными документами и принятой учетной политикой."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "К специальным фондам относятся: фонд накопления, фонд потребления, фонд социальной сферы и другие аналогичные фонды, формируемые организацией из прибыли, остающейся в распоряжении организации после налогообложения."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Источники заемных средств"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "Кредиты банка - суммы полученных краткосрочных и долгосрочных ссуд банка (непогашенные)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "Заемные средства - суммы выпущенных и проданных предприятием акций трудового коллектива, акций предприятия и облигаций, краткосрочные и долгосрочные займы и др."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Расчеты и прочая кредиторская задолженность - суммы задолженности поставщикам за товары и услуги по выданным векселям, по авансам полученным, по оплате труда, по страхованию, бюджету и др."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10745
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "КЛАССИФИКАЦИЯ ОБЪЕКТОВ БУХГАЛТЕРСКОГО УЧЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10747
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "По составу и функциональной роли имущество организации (активный капитал) подразделяют на две группы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10749
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "основной капитал (внеоборотные активы);",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10750
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "оборотный капитал (оборотные активы).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10751
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "В свою очередь, в основной капитал входят:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10752
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные средства - здания, машины, оборудование, транспортные средства, инвентарь и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10753
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "Они действуют и используются в хозяйственной деятельности длительное время, не изменяя своего внешнего вида, изнашиваются постепенно. Это позволяет предприятию стоимость основных средств включать в себестоимость продукции, работ, услуг частями, в течение нормативного срока их службы путем начисления амортизации (износа) по установленным нормам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10754
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Нематериальные активы - право на пользование землей, водой и прочими природными ресурсами; патенты, изобретения, а также иные имущественные права, в том числе на промышленную и интеллектуальную собственность. Объекты долгосрочного вложения, имеющие стоимостную оценку, но не являющиеся вещественными ценностями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10755
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "Нематериальные активы, как и основные средства, переносят свою первоначальную стоимость на затраты производства в течение нормативного срока их службы путем начисления износа (амортизации) по установленным нормам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10756
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Капитальные вложения - затраты на проектно-изыскательские работы, затраты по отводу земельных участков, на подготовку кадров для вновь строящихся организаций и др.; затраты на строительно-монтажные работы, приобретение зданий, оборудования, транспортных средств, инструмента, инвентаря, иных материальных объектов длительного пользования, прочие капитальные работы, не оформленные актами приемки-передачи основных средств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10757
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Эти затраты на приобретение и строительство основных средств уже изъяты из оборотного капитала, но еще не превратились в основные средства, поэтому не могут подвергаться амортизации и учитываются на обособленных счетах бухгалтерского учета \"Вложения во внеоборотные активы\" и \"Оборудование к установке\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10758
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Долгосрочные финансовые вложения - финансовые вложения на срок более одного года: в долевое участие в уставном капитале других организаций; предоставление займов другим организациям под долговые обязательства; приобретение ценных бумаг (акций, облигаций и др.) на долговременной основе.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10759
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "В оборотный капитал входят.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10760
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Материальные оборотные средства:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10761
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "производственные запасы: сырье, основные и вспомогательные материалы, топливо, малоценные и быстроизнашивающиеся предметы, покупные полуфабрикаты и комплектующие изделия, тара, используемая для упаковки и транспортировки продукции (товаров) и т.п. - участвуют только в одном производственном цикле, изменяя свою форму, вид и полностью перенося свою стоимость на изготовленную продукцию;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10762
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "незавершенное производство: продукция (работы), не прошедшая всех стадий (фаз, переделов), предусмотренных технологическим процессом, а также изделия неукомплектованные, не прошедшие испытания и техническую приемку;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10763
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "готовая продукция, товары и прочие запасы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10764
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "Денежные средства - сумма наличных денежных средств в кассе предприятия, свободные денежные средства, хранящиеся на расчетном, валютном и прочих счетах в банке, а также ценные бумаги (акции, облигации, сберегательные сертификаты, векселя) и прочие денежные средства предприятия.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10765
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "Средства в расчетах - дебиторская задолженность за товары и услуги, продукцию по выданным авансам, по полученным векселям, суммы за подотчетными лицами и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10766
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Краткосрочные финансовые вложения - краткосрочные (на срок не более одного года) финансовые вложения предприятия в доходные активы (акции, облигации и другие ценные бумаги) других предприятий, объединений и организаций, денежные средства на срочных депозитных счетах банков, процентные облигации государственных и местных займов и др. - являются наиболее легко реализуемыми активами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10767
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Собственный капитал зависит от организационно-правовой формы организации и состоит из уставного, добавочного и резервного капитала, а также целевых (резервных) фондов и нераспределенной прибыли.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10768
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Собственный капитал организации как юридического лица определяется разностью между стоимостью имущества, принадлежащего организации, и ее обязательствами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10769
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Источники собственных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10771
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Уставный капитал (фонд) - совокупность в денежном выражении вкладов учредителей (собственников) в имущество (стоимость основных средств, нематериальных активов, оборотных и денежных средств) при создании предприятия для обеспечения его деятельности в размерах, определенных учредительными документами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10773
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Добавочный капитал - образуется за счет прироста стоимости внеоборотных активов: при переоценке основных фондов в сторону увеличения; при поступлении различных активов от юридических и физических лиц (не подлежащих возврату), а также за счет эмиссионного дохода.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10774
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервный капитал - создается за счет ежегодных отчислений от чистой прибыли, предназначен для покрытия убытков, а также для облигаций общества и выкупа акций общества в случае иных средств. Величина резервного капитала и размер обязательных отчислений в него определяются уставом или учредительными документами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10775
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервный капитал создается у хозяйствующих субъектов как гарантия повышения ответственности по их обязательствам.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10776
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Нераспределенная прибыль - чистая прибыль или ее часть, не распределенная в виде дивидендов между акционерами (учредителями), а направленная на накопление имущества торговой организации или пополнение ее оборотных средств в виде свободных денежных сумм, которые в любой момент могут быть использованы для нового оборота.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10777
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Целевое финансирование - это средства, поступившие от других предприятий, государственных и муниципальных органов и предназначенные для осуществления мероприятий целевого назначения. Особенностью такого вида финансирования может быть то, что капитальные вложения могут осуществляться в рамках совместной деятельности.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10778
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Финансирование государственных централизованных капитальных вложений за счет средств федерального бюджета, предоставляемых на безвозвратной основе, осуществляется в соответствии с утвержденным перечнем строек и объектов для государственных нужд при отсутствии других источников или в порядке государственной поддержки строительства приоритетных объектов производственного назначения при максимальном привлечении собственных, заемных и других средств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10779
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервы - создаются в организациях в целях равномерного включения предстоящих расходов в издержки производства или обращения. Организация может создавать резервы: на предстоящую оплату отпусков работникам; выплату ежегодного вознаграждения за выслугу лет; выплату вознаграждений по итогам работы за год; ремонт основных средств; покрытие иных предвиденных затрат и другие цели, предусмотренные законодательством Российской Федерации, нормативными правовыми актами Министерства финансов Российской Федерации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10780
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Целевые фонды. Перечень и порядок образования целевых фондов (фондов специального назначения) регулируются учредительными документами и принятой учетной политикой.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10781
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "К специальным фондам относятся: фонд накопления, фонд потребления, фонд социальной сферы и другие аналогичные фонды, формируемые организацией из прибыли, остающейся в распоряжении организации после налогообложения.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10782
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Источники заемных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10784
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "Кредиты банка - суммы полученных краткосрочных и долгосрочных ссуд банка (непогашенные).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10786
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "Заемные средства - суммы выпущенных и проданных предприятием акций трудового коллектива, акций предприятия и облигаций, краткосрочные и долгосрочные займы и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10787
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты и прочая кредиторская задолженность - суммы задолженности поставщикам за товары и услуги по выданным векселям, по авансам полученным, по оплате труда, по страхованию, бюджету и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 10788
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0012_b_00038",
+      "order": 38
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0011",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0013"
+  }
+}

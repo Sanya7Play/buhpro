@@ -1,0 +1,132 @@
+{
+  "article": {
+    "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006",
+    "documentId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108",
+    "documentTitle": "о порядке бухгалтерского учета отложенных налоговых обязательств и отложенных…",
+    "number": "6",
+    "title": "Глава 5. Заключительные положения",
+    "versionId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Глава 5. Заключительные положения"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "5.1. При применении настоящего Положения кредитные организации руководствуются Международными стандартами финансовой отчетности (далее - МСФО) и Разъяснениями МСФО, принимаемыми Фондом МСФО, введенными в действие на территории Российской Федерации, и в соответствии с частью 12 статьи 21 Федерального закона от 6 декабря 2011 года N 402-ФЗ \"О бухгалтерском учете\" (Собрание законодательства Российской Федерации, 2011, N 50, ст. 7344; 2013, N 26, ст. 3207; N 27, ст. 3477; N 30, ст. 4084; N 44, ст. 5631) определяют особенности ведения бухгалтерского учета отложенных налоговых обязательств и отложенных налоговых активов в собственных стандартах экономического субъекта."
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "5.2. Настоящее Положение вступает в силу по истечении 10 дней после дня его официального опубликования в \"Вестнике Банка России\"."
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Председатель Центрального банка"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Э.С.НАБИУЛЛИНА"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Глава 5. Заключительные положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 187
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "5.1. При применении настоящего Положения кредитные организации руководствуются Международными стандартами финансовой отчетности (далее - МСФО) и Разъяснениями МСФО, принимаемыми Фондом МСФО, введенными в действие на территории Российской Федерации, и в соответствии с частью 12 статьи 21 Федерального закона от 6 декабря 2011 года N 402-ФЗ \"О бухгалтерском учете\" (Собрание законодательства Российской Федерации, 2011, N 50, ст. 7344; 2013, N 26, ст. 3207; N 27, ст. 3477; N 30, ст. 4084; N 44, ст. 5631) определяют особенности ведения бухгалтерского учета отложенных налоговых обязательств и отложенных налоговых активов в собственных стандартах экономического субъекта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 188
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "5.2. Настоящее Положение вступает в силу по истечении 10 дней после дня его официального опубликования в \"Вестнике Банка России\".",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 189
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Председатель Центрального банка",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 192
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 193
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Э.С.НАБИУЛЛИНА",
+      "style": "Normal",
+      "source": {
+        "sha256": "5bb1082d9be3f9dcb1ba0cadab04e347c4875130c3cbd357600673500d971a08",
+        "paragraph": 194
+      },
+      "numberingPrefix": "",
+      "id": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0006_b_00006",
+      "order": 6
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_regulation_unknown_o_poryadke_buhgalterskogo_ucheta_otloz_5bb108_a_0005",
+    "nextArticleId": ""
+  }
+}

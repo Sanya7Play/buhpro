@@ -1,0 +1,12 @@
+{
+  "articleId": "bmc_r_126_a_0001",
+  "versions": [
+    {
+      "id": "bmc_r_126_v1",
+      "title": "Редакция из предоставленного исходника",
+      "createdAt": "2021-03-29",
+      "effectiveFrom": "",
+      "isCurrent": true
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0005",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796",
+    "documentTitle": "МР «бухгалтерскому учету затрат и исчислению себестоимости продук…»",
+    "number": "5",
+    "title": "I. Затраты на производство продукции овцеводства (дебет субсчета 20-2 \"Животноводство\", аналитического счета по овцеводству);",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0005_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "I. Затраты на производство продукции овцеводства (дебет субсчета 20-2 \"Животноводство\", аналитического счета по овцеводству);"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "I. Затраты на производство продукции овцеводства (дебет субсчета 20-2 \"Животноводство\", аналитического счета по овцеводству);",
+      "style": "Normal",
+      "source": {
+        "sha256": "170796c44e9ad0e721ed9c6c13b5cc4a81fef657362e33799ac6731f3fd130c4",
+        "paragraph": 379
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0005_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0004",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_i_ischisl_170796_a_0006"
+  }
+}

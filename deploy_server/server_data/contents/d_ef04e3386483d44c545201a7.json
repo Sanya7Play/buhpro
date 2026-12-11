@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o",
+    "title": "Письмо Минфин №ПЗ-72011_О",
+    "shortTitle": "О бухгалтерском учете, формировании и раскрытии в бухгалтерской отчетности информации об экологической деятельности организации",
+    "fullTitle": "О БУХГАЛТЕРСКОМ УЧЕТЕ, ФОРМИРОВАНИИ И РАСКРЫТИИ В БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ ИНФОРМАЦИИ ОБ ЭКОЛОГИЧЕСКОЙ ДЕЯТЕЛЬНОСТИ ОРГАНИЗАЦИИ",
+    "currentVersionId": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_v1"
+  },
+  "contents": [
+    {
+      "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Капитальные вложения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Текущие расходы",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Оценочные обязательства",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Финансирование экологической деятельности",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "pismo_minfin_pz_72011_o_1999_07_06_pz_72011_o_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Прочая информации об экологической деятельности",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

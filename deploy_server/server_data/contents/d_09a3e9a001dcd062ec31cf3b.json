@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2018_08_31_02_06_0762483",
+    "title": "Письмо Минфин №02-06-0762483",
+    "shortTitle": "Методических рекомендаций по",
+    "fullTitle": "Методических рекомендаций по",
+    "currentVersionId": "minfin_letter_2018_08_31_02_06_0762483_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2018_08_31_02_06_0762483_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2018_08_31_02_06_0762483_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2018_08_31_02_06_0762483_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

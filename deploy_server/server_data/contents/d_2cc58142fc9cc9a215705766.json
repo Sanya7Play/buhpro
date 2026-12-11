@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_38",
+    "title": "БМЦ Р-38/2013 «РЕГИСТРЫ БУХГАЛТЕРСКОГО УЧЕТА»",
+    "shortTitle": "РЕГИСТРЫ БУХГАЛТЕРСКОГО УЧЕТА",
+    "fullTitle": "Р-38-2013-КпР Регистры бухгалтерского учета",
+    "currentVersionId": "bmc_r_38_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_38_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_38_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

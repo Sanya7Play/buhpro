@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_157",
+    "title": "БМЦ Р-157/2024 «О бухгалтерском учете»",
+    "shortTitle": "О бухгалтерском учете",
+    "fullTitle": "О бухгалтерском учете",
+    "currentVersionId": "bmc_r_157_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_157_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_157_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

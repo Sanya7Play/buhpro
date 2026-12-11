@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "cbr_letter_2022_10_07_17_1_5588",
+    "title": "Письмо ЦБ №17-1-5588",
+    "shortTitle": "О бухгалтерском учете заблокированных выплат по ценным бумагам",
+    "fullTitle": "О БУХГАЛТЕРСКОМ УЧЕТЕ ЗАБЛОКИРОВАННЫХ ВЫПЛАТ ПО ЦЕННЫМ БУМАГАМ",
+    "currentVersionId": "cbr_letter_2022_10_07_17_1_5588_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_letter_2022_10_07_17_1_5588_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_letter_2022_10_07_17_1_5588_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

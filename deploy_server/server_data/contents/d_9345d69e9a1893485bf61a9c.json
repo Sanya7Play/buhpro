@@ -1,0 +1,67 @@
+{
+  "document": {
+    "id": "minfin_order_1999_05_06_33n",
+    "title": "ПБУ 10/99 «Расходы»",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"расходы организации\" пбу 10/99",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"РАСХОДЫ ОРГАНИЗАЦИИ\" ПБУ 10/99",
+    "currentVersionId": "minfin_order_1999_05_06_33n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_1999_05_06_33n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_1999_05_06_33n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_33n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_33n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Расходы по обычным видам деятельности",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_33n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Прочие расходы",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_33n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Признание расходов",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_1999_05_06_33n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в бухгалтерской отчетности",
+          "order": 6,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

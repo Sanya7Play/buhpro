@@ -1,0 +1,438 @@
+{
+  "article": {
+    "id": "uproschennyy_buhuchet_obschie_principy_a_0001",
+    "documentId": "uproschennyy_buhuchet_obschie_principy",
+    "documentTitle": "Упрощённый бухучёт: общие принципы",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "uproschennyy_buhuchet_obschie_principy_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Одобрены"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Экспертной группой по вопросам"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "ведения бухгалтерского учета"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "и отчетности субъектами"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "малого предпринимательства"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "25 ноября 2015 г., протокол N 7"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ОБЩИЕ ПРИНЦИПЫ УСТАНОВЛЕНИЯ УПРОЩЕННЫХ СПОСОБОВ ВЕДЕНИЯ БУХГАЛТЕРСКОГО УЧЕТА"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "1. В соответствии с Федеральным законом \"О бухгалтерском учете\" устанавливаются упрощенные способы ведения бухгалтерского учета, включая упрощенную бухгалтерскую (финансовую) отчетность."
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "2. Упрощенные способы ведения бухгалтерского учета представляют собой такие способы формирования документированной систематизированной информации об объектах, предусмотренных Федеральным законом \"О бухгалтерском учете\", и составления на ее основе бухгалтерской (финансовой) отчетности, применение которых обеспечивает снижение финансовой и административной нагрузки на экономические субъекты."
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "3. Основными принципами установления упрощенных способов ведения бухгалтерского учета являются:"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "а) соответствие способов ведения бухгалтерского учета размеру, масштабам и общественной значимости деятельности экономического субъекта;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "б) единство методологических основ упрощенных способов ведения бухгалтерского учета, установленных для отдельных экономических субъектов, и способов ведения бухгалтерского учета, установленных для всех экономических субъектов;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "в) приоритет информационной функции бухгалтерского учета над его контрольной функцией;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "г) обеспечение качества и надежности формируемой в бухгалтерском учете информации, ценности ее для заинтересованных пользователей при применении упрощенных способов ведения бухгалтерского учета;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "д) исключение рисков злоупотреблений и мошенничества при применении упрощенных способов ведения бухгалтерского учета;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "е) сопоставимость финансовой информации, сформированной упрощенными способами ведения бухгалтерского учета, с финансовой информацией, сформированной общими способами ведения бухгалтерского учета."
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "4. При организации работы по установлению упрощенных способов ведения бухгалтерского учета используются следующие подходы:"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "а) право экономического субъекта самостоятельно определять целесообразность применения каждого упрощенного способа ведения бухгалтерского учета независимо от применения других упрощенных способов;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "б) последовательность в установлении упрощенных способов ведения бухгалтерского учета;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "в) применение способов учета доходов и расходов, установленных налоговым законодательством, для целей бухгалтерского учета в случаях, когда применение таких способов не снижает качества формируемой информации;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "г) своевременность информирования экономических субъектов о возможностях применения упрощенных способов ведения бухгалтерского учета;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "д) доступность информации о возможностях применения упрощенных способов ведения бухгалтерского учета;"
+    },
+    {
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "е) систематическое обобщение информации о допустимых упрощенных способах ведения бухгалтерского учета."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Одобрены",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 2
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Экспертной группой по вопросам",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 3
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "ведения бухгалтерского учета",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 4
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "и отчетности субъектами",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 5
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "малого предпринимательства",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 6
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "25 ноября 2015 г., протокол N 7",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 7
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ОБЩИЕ ПРИНЦИПЫ УСТАНОВЛЕНИЯ УПРОЩЕННЫХ СПОСОБОВ ВЕДЕНИЯ БУХГАЛТЕРСКОГО УЧЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "1. В соответствии с Федеральным законом \"О бухгалтерском учете\" устанавливаются упрощенные способы ведения бухгалтерского учета, включая упрощенную бухгалтерскую (финансовую) отчетность.",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Упрощенные способы ведения бухгалтерского учета представляют собой такие способы формирования документированной систематизированной информации об объектах, предусмотренных Федеральным законом \"О бухгалтерском учете\", и составления на ее основе бухгалтерской (финансовой) отчетности, применение которых обеспечивает снижение финансовой и административной нагрузки на экономические субъекты.",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Основными принципами установления упрощенных способов ведения бухгалтерского учета являются:",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "а) соответствие способов ведения бухгалтерского учета размеру, масштабам и общественной значимости деятельности экономического субъекта;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 13
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "б) единство методологических основ упрощенных способов ведения бухгалтерского учета, установленных для отдельных экономических субъектов, и способов ведения бухгалтерского учета, установленных для всех экономических субъектов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "в) приоритет информационной функции бухгалтерского учета над его контрольной функцией;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "г) обеспечение качества и надежности формируемой в бухгалтерском учете информации, ценности ее для заинтересованных пользователей при применении упрощенных способов ведения бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "д) исключение рисков злоупотреблений и мошенничества при применении упрощенных способов ведения бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "е) сопоставимость финансовой информации, сформированной упрощенными способами ведения бухгалтерского учета, с финансовой информацией, сформированной общими способами ведения бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 18
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "4. При организации работы по установлению упрощенных способов ведения бухгалтерского учета используются следующие подходы:",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "а) право экономического субъекта самостоятельно определять целесообразность применения каждого упрощенного способа ведения бухгалтерского учета независимо от применения других упрощенных способов;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "б) последовательность в установлении упрощенных способов ведения бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 21
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "в) применение способов учета доходов и расходов, установленных налоговым законодательством, для целей бухгалтерского учета в случаях, когда применение таких способов не снижает качества формируемой информации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 22
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "г) своевременность информирования экономических субъектов о возможностях применения упрощенных способов ведения бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 23
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "д) доступность информации о возможностях применения упрощенных способов ведения бухгалтерского учета;",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 24
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "е) систематическое обобщение информации о допустимых упрощенных способах ведения бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "0cd598e0645f95fa495038a163805a6181530b7a32c11cceb88eb1e7a3232c22",
+        "paragraph": 25
+      },
+      "numberingPrefix": "",
+      "id": "uproschennyy_buhuchet_obschie_principy_a_0001_b_00023",
+      "order": 23
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": ""
+  }
+}

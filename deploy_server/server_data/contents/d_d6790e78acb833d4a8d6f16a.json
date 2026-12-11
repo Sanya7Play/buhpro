@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_letter_2018_07_31_02_06_0755005",
+    "title": "Письмо Минфин №02-06-0755005",
+    "shortTitle": "Методических указаний по применению",
+    "fullTitle": "Методических указаний по применению",
+    "currentVersionId": "minfin_letter_2018_07_31_02_06_0755005_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2018_07_31_02_06_0755005_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2018_07_31_02_06_0755005_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_letter_2018_07_31_02_06_0755005_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

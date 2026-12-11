@@ -1,0 +1,131 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004",
+    "documentId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba",
+    "documentTitle": "МР «. По вопросам планирования и учета затрат на производство и р…»",
+    "number": "4",
+    "title": "Приложение № 3",
+    "versionId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 3"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "БЮДЖЕТ ФОНДА ОПЛАТЫ ТРУДА"
+    },
+    {
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Фонд оплаты труда | Бюджет ФОТ затрат на месяц |  | \n | план | факт | отклонение (+, -)\nОсновная зарплата |  |  | \nДополнительная зарплата |  |  | \nПремиальные выплаты |  |  | \nИтого |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 723
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "БЮДЖЕТ ФОНДА ОПЛАТЫ ТРУДА",
+      "style": "Normal",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 725
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Фонд оплаты труда",
+          "Бюджет ФОТ затрат на месяц",
+          "",
+          ""
+        ],
+        [
+          "",
+          "план",
+          "факт",
+          "отклонение (+, -)"
+        ],
+        [
+          "Основная зарплата",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Дополнительная зарплата",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Премиальные выплаты",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Итого",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Фонд оплаты труда | Бюджет ФОТ затрат на месяц |  | \n | план | факт | отклонение (+, -)\nОсновная зарплата |  |  | \nДополнительная зарплата |  |  | \nПремиальные выплаты |  |  | \nИтого |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f3febab1c0e7ef39d934c297917e0af457655cf3fa7b2f7176ff8f0c7c60fe7e",
+        "paragraph": 749
+      },
+      "id": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0004_b_00003",
+      "order": 3
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0003",
+    "nextArticleId": "other_methodology_unknown_po_voprosam_planirovaniya_i_ucheta_zat_f3feba_a_0005"
+  }
+}

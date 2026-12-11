@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_61",
+    "title": "БМЦ Р-61/2015 «КУРСОВЫЕ РАЗНИЦЫ ПО…»",
+    "shortTitle": "КУРСОВЫЕ РАЗНИЦЫ ПО ИНСТРУМЕНТАМ ХЕДЖИРОВАНИЯ ДЕНЕЖНЫХ ПОТОКОВ",
+    "fullTitle": "Р-61-2015 КпР Курсовые разницы по инструментам хеджирования",
+    "currentVersionId": "bmc_r_61_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_61_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_61_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

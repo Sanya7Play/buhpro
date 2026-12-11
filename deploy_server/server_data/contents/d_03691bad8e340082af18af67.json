@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_122",
+    "title": "БМЦ Р-122/2020 «СПЕЦИАЛЬНЫЕ СРЕДСТВА…»",
+    "shortTitle": "СПЕЦИАЛЬНЫЕ СРЕДСТВА ПРОИЗВОДСТВА",
+    "fullTitle": "Р-122-Специальные средства производства",
+    "currentVersionId": "bmc_r_122_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_122_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_122_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

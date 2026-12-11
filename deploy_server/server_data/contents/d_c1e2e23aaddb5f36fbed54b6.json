@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_42_2022_11_03_is_uchet_42",
+    "title": "Минфин ИС-учет-42",
+    "shortTitle": "Ограничение доступа к ГИРБО",
+    "fullTitle": "Информационное сообщение Минфина РФ от 03.11.2022 N ИС УЧЕТ-42 Новое в бухгалтерском",
+    "currentVersionId": "minfin_is_uchet_42_2022_11_03_is_uchet_42_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_42_2022_11_03_is_uchet_42_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_42_2022_11_03_is_uchet_42_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

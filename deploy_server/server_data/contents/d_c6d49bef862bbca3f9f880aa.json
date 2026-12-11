@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_26",
+    "title": "БМЦ Р-26/2012 «ТАМОЖЕННЫЕ ПОШЛИНЫ»",
+    "shortTitle": "ТАМОЖЕННЫЕ ПОШЛИНЫ",
+    "fullTitle": "Р-26-2012-КпР Таможенные пошлины",
+    "currentVersionId": "bmc_r_26_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_26_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_26_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

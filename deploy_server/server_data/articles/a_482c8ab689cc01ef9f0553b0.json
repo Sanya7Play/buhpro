@@ -1,0 +1,348 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003",
+    "documentId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd",
+    "documentTitle": "МР «Инструкция по планированию, учету и калькулированию себестоим…»",
+    "number": "3",
+    "title": "Приложение № 2",
+    "versionId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 2"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "НОМЕНКЛАТУРА"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "СТАТЕЙ РАСХОДОВ НА СОДЕРЖАНИЕ И ЭКСПЛУАТАЦИЮ ОБОРУДОВАНИЯ"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "1. Амортизация оборудования и транспортных средств на полное восстановление."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Амортизационные отчисления по действующим нормам на производственное оборудование, транспортные средства и ценный инструмент."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "2. Ремонт оборудования и транспортных средств. Отчисления в ремонтный фонд (если он образуется) производятся по нормативам, определенным самим предприятием, или по смете на ремонт оборудования."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Затраты на ремонт производственного оборудования, ценных инструментов и транспортных средств включают в стоимость запасных частей и других материалов, расходуемых при ремонте производственного оборудования, транспортных средств и ценных инструментов; оплату труда с отчислениями на социальные нужды ремонтных рабочих (слесарей, станочников и др.), занятых на работах по ремонту; стоимость услуг ремонтных цехов и других вспомогательных производств и сторонних организаций по ремонту оборудования, транспортных средств, ценных инструментов и т.п."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "3. Эксплуатация оборудования (кроме ремонта)."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Стоимость смазочных, обтирочных материалов, эмульсии для охлаждения и прочих вспомогательных материалов, необходимых для ухода за оборудованием и содержанием его в рабочем состоянии; оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды вспомогательных рабочих, обслуживающих оборудование (наладчиков, смазчиков, электромонтеров, дежурных слесарей, электрослесарей и других вспомогательных рабочих, обслуживающих производственное оборудование); стоимость потребленных топлива, электроэнергии, воды, пара, сжатого воздуха и других видов энергии на приведение в движение станков, кранов, насосов, подъемников, прессов и других производственных механизмов; наладка, регулировка, технический осмотр и проверка автоматики и КИП в процессе эксплуатации, выполняемые другими цехами и сторонними организациями по договорам; стоимость услуг вспомогательных производств, связанных с содержанием оборудования, и тому подобные расходы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "4. Внутризаводское перемещение грузов."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Расходы на содержание и эксплуатацию собственных и привлеченных со стороны транспортных средств (грузовых автомашин, авто- и электрокаров и пр.), используемых для перемещения сырья, материалов, инструментов, деталей, заготовок и т.п. с базисного склада в цехи и для поставки готовой продукции на склады хранения; стоимость смазочных и обтирочных материалов, горючего, запасных частей для замены и других материалов, израсходованных в связи с эксплуатацией указанных транспортных средств; оплата труда рабочих с отчислениями на социальные нужды (водителей авто- и электрокаров и т.п.), занятых перемещением грузов, подвозкой в цех, выгрузкой материалов, инструментов и деталей к рабочим местам и уборкой их от станков и других рабочих мест и доставкой готовой продукции на склады хранения; стоимость транспортных услуг, оказанных вспомогательными цехами и хозяйствами и сторонними организациями."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "5. Износ малоценных и быстроизнашивающихся инструментов и приспособлений, сменного оборудования."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Сумма износа малоценных и быстроизнашивающихся инструментов и приспособлений, стоимость их заточки и ремонта, выполняемых другими цехами и сторонними организациями, и др. Стоимость малоценных и быстроизнашивающихся инструментов стоимостью до 300 руб. за единицу при передаче их со склада в эксплуатацию. Сумма износа сменного оборудования."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "6. Прочие расходы."
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Другие расходы, не перечисленные в предыдущих статьях, связанные с содержанием и эксплуатацией оборудования, в частности:"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "вознаграждение за выслугу лет и по итогам года с отчислениями на социальные нужды персоналу, занятому на обслуживании оборудования;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "расходы на изготовление технической документации и технических журналов, ведение которых предусмотрено правилами технической эксплуатации по агрегатам, работающим под напряжением, в режиме давления и вакуума;"
+    },
+    {
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "отклонения от учетных цен на материалы, списанные на отдельные статьи расходов по содержанию и эксплуатации оборудования и др."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 808
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "НОМЕНКЛАТУРА",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 810
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "СТАТЕЙ РАСХОДОВ НА СОДЕРЖАНИЕ И ЭКСПЛУАТАЦИЮ ОБОРУДОВАНИЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 811
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Амортизация оборудования и транспортных средств на полное восстановление.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 812
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Амортизационные отчисления по действующим нормам на производственное оборудование, транспортные средства и ценный инструмент.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 813
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Ремонт оборудования и транспортных средств. Отчисления в ремонтный фонд (если он образуется) производятся по нормативам, определенным самим предприятием, или по смете на ремонт оборудования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 814
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Затраты на ремонт производственного оборудования, ценных инструментов и транспортных средств включают в стоимость запасных частей и других материалов, расходуемых при ремонте производственного оборудования, транспортных средств и ценных инструментов; оплату труда с отчислениями на социальные нужды ремонтных рабочих (слесарей, станочников и др.), занятых на работах по ремонту; стоимость услуг ремонтных цехов и других вспомогательных производств и сторонних организаций по ремонту оборудования, транспортных средств, ценных инструментов и т.п.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 815
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Эксплуатация оборудования (кроме ремонта).",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 816
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "Стоимость смазочных, обтирочных материалов, эмульсии для охлаждения и прочих вспомогательных материалов, необходимых для ухода за оборудованием и содержанием его в рабочем состоянии; оплата труда (в том числе компенсации в связи с повышением и индексацией цен в пределах норм, предусмотренных законодательством) с отчислениями на социальные нужды вспомогательных рабочих, обслуживающих оборудование (наладчиков, смазчиков, электромонтеров, дежурных слесарей, электрослесарей и других вспомогательных рабочих, обслуживающих производственное оборудование); стоимость потребленных топлива, электроэнергии, воды, пара, сжатого воздуха и других видов энергии на приведение в движение станков, кранов, насосов, подъемников, прессов и других производственных механизмов; наладка, регулировка, технический осмотр и проверка автоматики и КИП в процессе эксплуатации, выполняемые другими цехами и сторонними организациями по договорам; стоимость услуг вспомогательных производств, связанных с содержанием оборудования, и тому подобные расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 817
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Внутризаводское перемещение грузов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 818
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы на содержание и эксплуатацию собственных и привлеченных со стороны транспортных средств (грузовых автомашин, авто- и электрокаров и пр.), используемых для перемещения сырья, материалов, инструментов, деталей, заготовок и т.п. с базисного склада в цехи и для поставки готовой продукции на склады хранения; стоимость смазочных и обтирочных материалов, горючего, запасных частей для замены и других материалов, израсходованных в связи с эксплуатацией указанных транспортных средств; оплата труда рабочих с отчислениями на социальные нужды (водителей авто- и электрокаров и т.п.), занятых перемещением грузов, подвозкой в цех, выгрузкой материалов, инструментов и деталей к рабочим местам и уборкой их от станков и других рабочих мест и доставкой готовой продукции на склады хранения; стоимость транспортных услуг, оказанных вспомогательными цехами и хозяйствами и сторонними организациями.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 819
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Износ малоценных и быстроизнашивающихся инструментов и приспособлений, сменного оборудования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 820
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Сумма износа малоценных и быстроизнашивающихся инструментов и приспособлений, стоимость их заточки и ремонта, выполняемых другими цехами и сторонними организациями, и др. Стоимость малоценных и быстроизнашивающихся инструментов стоимостью до 300 руб. за единицу при передаче их со склада в эксплуатацию. Сумма износа сменного оборудования.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 821
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Прочие расходы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 822
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "Другие расходы, не перечисленные в предыдущих статьях, связанные с содержанием и эксплуатацией оборудования, в частности:",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 823
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "вознаграждение за выслугу лет и по итогам года с отчислениями на социальные нужды персоналу, занятому на обслуживании оборудования;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 824
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "расходы на изготовление технической документации и технических журналов, ведение которых предусмотрено правилами технической эксплуатации по агрегатам, работающим под напряжением, в режиме давления и вакуума;",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 825
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "отклонения от учетных цен на материалы, списанные на отдельные статьи расходов по содержанию и эксплуатации оборудования и др.",
+      "style": "Normal",
+      "source": {
+        "sha256": "34c8cdc3d5c1367e218fe3a1b3824d1e0f8c252401f0e2d2d7e37ded7b33afe5",
+        "paragraph": 826
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0003_b_00018",
+      "order": 18
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0002",
+    "nextArticleId": "other_methodology_unknown_instrukciya_po_planirovaniyu_uchetu_i__34c8cd_a_0004"
+  }
+}

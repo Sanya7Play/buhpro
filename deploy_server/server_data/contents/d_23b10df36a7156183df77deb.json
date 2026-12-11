@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906",
+    "title": "МР «расчете величины процентного риска по активам требованиям и о…»",
+    "shortTitle": "О расчете величины процентного риска по активам",
+    "fullTitle": "О РАСЧЕТЕ ВЕЛИЧИНЫ ПРОЦЕНТНОГО РИСКА ПО АКТИВАМ",
+    "currentVersionId": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Рекомендации по распределению потоков денежных средств по балансовым и внебалансовым инструментам, чувствительным к изменению процентных ставок, по временным интервалам",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Рекомендуемые сценарии изменения процентных ставок",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "Глава 4. Рекомендации по расчету величины ПРБП",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "Глава 5. Заключительные положения",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_raschete_velichiny_procentnogo_riska_p_08e906_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

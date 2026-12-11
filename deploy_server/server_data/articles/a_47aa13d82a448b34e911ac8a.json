@@ -1,0 +1,4998 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006",
+    "documentId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5",
+    "documentTitle": "МР «разработке учетной политики в сельскохозяйственных организаци…»",
+    "number": "6",
+    "title": "Приложение № 4",
+    "versionId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 4"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "ПРИМЕРНЫЙ РАБОЧИЙ ПЛАН СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n1 | 2 | 3\nРаздел 1. Внеоборотные активы |  | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Основные средства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "01"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "1. Производственные основные средства основной деятельности (кроме скота, насаждений, инвентаря, земельных участков и объектов природопользования)"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "2. Прочие производственные основные средства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "3. Непроизводственные основные средства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "4. Скот рабочий и продуктивный"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "5. Многолетние насаждения"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "6. Земельные участки и объекты природопользования"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "7. Объекты неинвентарного характера"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "8. Инвентарь и хозяйственные принадлежности"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "9. Основные средства, полученные по лизингу и в аренду"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "10. Прочие объекты основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "11. Выбытие основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "Амортизация основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "02"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "1. Амортизация собственных основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "2. Амортизация арендуемых и полученных по лизингу |  | \nДоходные вложения в материальные ценности | 03 | По видам материальных ценностей\nНематериальные активы | 04 | По видам нематериальных активов\nАмортизация нематериальных активов | 05 | \nОборудование к установке | 07 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Вложения во внеоборотные активы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "08"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "1. Приобретение земельных участков"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "2. Приобретение объектов природопользования"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "3. Строительство объектов основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "4. Приобретение объектов основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "5. Приобретение нематериальных активов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "6. Перевод молодняка животных в основное стадо"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "7. Приобретение взрослых животных"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "8. Закладка и выращивание многолетних насаждений |  | \nОтложенные налоговые активы | 09 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Раздел 2. Производственные запасы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Материалы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "10"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "1. Сырье и материалы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "2. Удобрения, средства защиты растений и животных"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "3. Покупные полуфабрикаты и комплектующие"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "изделия, конструкции и детали"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "4. Топливо"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "5. Тара и тарные материалы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "6. Запасные части"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "7. Корма"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "8. Семена и посадочный материал"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "9. Материалы и сырье переданные в переработку на сторону"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "10. Строительные материалы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "11. Инвентарь и хозяйственные принадлежности"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "12. Прочие материалы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "Животные на выращивании и откорме"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "11"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "1. Молодняк животных"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "2. Животные на откорме"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "3. Птица"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "4. Звери"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "5. Кролики"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "6. Семьи пчел"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "7. Молодняк животных, переданный гражданам на выращивание по договорам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "8. Скот, принятый от населения для продажи"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "9. Скот, переданный в переработку на сторону |  | \nРезервы под снижение стоимости материальных ценностей | 14 | \nЗаготовление и приобретение материальных ценностей | 15 | \nОтклонение в стоимости материальных ценностей | 16 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Налог на добавленную стоимость по приобретенным ценностям"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "19"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "1. Налог на добавленную стоимость при приобретении основных средств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "2. Налог на добавленную стоимость по приобретенным нематериальным активам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "3. Налог на добавленную стоимость по приобретенным материально-производственным запасам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "Раздел 3. Затраты на производство"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Основное производство"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "20"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "1. Растениеводство"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00070",
+      "type": "paragraph",
+      "order": 70,
+      "text": "2. Животноводство"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00071",
+      "type": "paragraph",
+      "order": 71,
+      "text": "3. Промышленные производства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00072",
+      "type": "paragraph",
+      "order": 72,
+      "text": "4. Прочие основные производства |  | \nПолуфабрикаты собственного производства | 21 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00073",
+      "type": "paragraph",
+      "order": 73,
+      "text": "Вспомогательные производства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00074",
+      "type": "paragraph",
+      "order": 74,
+      "text": "23"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00075",
+      "type": "paragraph",
+      "order": 75,
+      "text": "1. Ремонтные мастерские"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00076",
+      "type": "paragraph",
+      "order": 76,
+      "text": "2. Ремонт зданий и сооружений"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00077",
+      "type": "paragraph",
+      "order": 77,
+      "text": "3. Машинно-тракторный парк"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00078",
+      "type": "paragraph",
+      "order": 78,
+      "text": "4. Автомобильный транспорт"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00079",
+      "type": "paragraph",
+      "order": 79,
+      "text": "5. Энергетические производства (хозяйства)"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00080",
+      "type": "paragraph",
+      "order": 80,
+      "text": "6. Водоснабжение"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00081",
+      "type": "paragraph",
+      "order": 81,
+      "text": "7. Гужевой транспорт"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00082",
+      "type": "paragraph",
+      "order": 82,
+      "text": "8. Прочие вспомогательные производства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00083",
+      "type": "paragraph",
+      "order": 83,
+      "text": "Общепроизводственные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00084",
+      "type": "paragraph",
+      "order": 84,
+      "text": "25"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00085",
+      "type": "paragraph",
+      "order": 85,
+      "text": "1. Растениеводства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00086",
+      "type": "paragraph",
+      "order": 86,
+      "text": "2. Животноводства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00087",
+      "type": "paragraph",
+      "order": 87,
+      "text": "3. Промышленных производств |  | \nОбщехозяйственные расходы | 26 | \nБрак в производстве | 28 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00088",
+      "type": "paragraph",
+      "order": 88,
+      "text": "Обслуживающие производства и хозяйства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00089",
+      "type": "paragraph",
+      "order": 89,
+      "text": "29"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00090",
+      "type": "paragraph",
+      "order": 90,
+      "text": "1. Жилищно-коммунальное хозяйство"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00091",
+      "type": "paragraph",
+      "order": 91,
+      "text": "2. Производства бытового обслуживания населения"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00092",
+      "type": "paragraph",
+      "order": 92,
+      "text": "3. Производства общественного питания"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00093",
+      "type": "paragraph",
+      "order": 93,
+      "text": "4. Детские дошкольные учреждения"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00094",
+      "type": "paragraph",
+      "order": 94,
+      "text": "5. Учреждения культурно-бытового назначения"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00095",
+      "type": "paragraph",
+      "order": 95,
+      "text": "6. Прочие производства и хозяйства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00096",
+      "type": "paragraph",
+      "order": 96,
+      "text": "7. Некоммерческая деятельность"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00097",
+      "type": "paragraph",
+      "order": 97,
+      "text": "Раздел 4. Готовая продукция и товары"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00098",
+      "type": "paragraph",
+      "order": 98,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00099",
+      "type": "paragraph",
+      "order": 99,
+      "text": "Выпуск продукции (работ, услуг) | 40 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00100",
+      "type": "paragraph",
+      "order": 100,
+      "text": "Товары"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00101",
+      "type": "paragraph",
+      "order": 101,
+      "text": "41"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00102",
+      "type": "paragraph",
+      "order": 102,
+      "text": "1. Товары на складах"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00103",
+      "type": "paragraph",
+      "order": 103,
+      "text": "2. Товары в розничной торговле"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00104",
+      "type": "paragraph",
+      "order": 104,
+      "text": "3. Тара под товаром и порожняя"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00105",
+      "type": "paragraph",
+      "order": 105,
+      "text": "4. Покупные изделия |  | \nТорговая наценка | 42 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00106",
+      "type": "paragraph",
+      "order": 106,
+      "text": "Готовая продукция"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00107",
+      "type": "paragraph",
+      "order": 107,
+      "text": "43"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00108",
+      "type": "paragraph",
+      "order": 108,
+      "text": "1. Растениеводства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00109",
+      "type": "paragraph",
+      "order": 109,
+      "text": "2. Животноводства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00110",
+      "type": "paragraph",
+      "order": 110,
+      "text": "3. Промышленности и подсобных производств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00111",
+      "type": "paragraph",
+      "order": 111,
+      "text": "4. Вспомогательных обслуживающих и других производств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00112",
+      "type": "paragraph",
+      "order": 112,
+      "text": "5. Принятая продукция у населения для продажи"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00113",
+      "type": "paragraph",
+      "order": 113,
+      "text": "Расходы на продажу"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00114",
+      "type": "paragraph",
+      "order": 114,
+      "text": "44"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00115",
+      "type": "paragraph",
+      "order": 115,
+      "text": "1. Коммерческие расходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00116",
+      "type": "paragraph",
+      "order": 116,
+      "text": "2. Издержки обращения |  | \nТовары отгруженные | 45 | \nВыполненные этапы по незавершенным работам | 46 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00117",
+      "type": "paragraph",
+      "order": 117,
+      "text": "Раздел 5. Денежные средства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00118",
+      "type": "paragraph",
+      "order": 118,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00119",
+      "type": "paragraph",
+      "order": 119,
+      "text": "Касса"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00120",
+      "type": "paragraph",
+      "order": 120,
+      "text": "50"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00121",
+      "type": "paragraph",
+      "order": 121,
+      "text": "1. Касса организации"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00122",
+      "type": "paragraph",
+      "order": 122,
+      "text": "2. Операционная касса"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00123",
+      "type": "paragraph",
+      "order": 123,
+      "text": "3. Денежные документы |  | \nРасчетные счета | 51 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00124",
+      "type": "paragraph",
+      "order": 124,
+      "text": "Валютные счета"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00125",
+      "type": "paragraph",
+      "order": 125,
+      "text": "52"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00126",
+      "type": "paragraph",
+      "order": 126,
+      "text": "1. Валютные счета внутри страны"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00127",
+      "type": "paragraph",
+      "order": 127,
+      "text": "2. Валютные счета за рубежом"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00128",
+      "type": "paragraph",
+      "order": 128,
+      "text": "Специальные счета в банках"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00129",
+      "type": "paragraph",
+      "order": 129,
+      "text": "55"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00130",
+      "type": "paragraph",
+      "order": 130,
+      "text": "1. Аккредитивы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00131",
+      "type": "paragraph",
+      "order": 131,
+      "text": "2. Чековые книжки"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00132",
+      "type": "paragraph",
+      "order": 132,
+      "text": "3. Депозитные счета"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00133",
+      "type": "paragraph",
+      "order": 133,
+      "text": "4. Прочие счета |  | \nПереводы в пути | 57 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00134",
+      "type": "paragraph",
+      "order": 134,
+      "text": "Финансовые вложения"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00135",
+      "type": "paragraph",
+      "order": 135,
+      "text": "58"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00136",
+      "type": "paragraph",
+      "order": 136,
+      "text": "1. Паи и акции"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00137",
+      "type": "paragraph",
+      "order": 137,
+      "text": "2. Долговые ценные бумаги"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00138",
+      "type": "paragraph",
+      "order": 138,
+      "text": "3. Предоставленные займы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00139",
+      "type": "paragraph",
+      "order": 139,
+      "text": "4. Вклады по договору простого товарищества |  | \nРезервы под обесценение вложений в ценные бумаги | 59 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00140",
+      "type": "paragraph",
+      "order": 140,
+      "text": "Раздел 6. Расчеты"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00141",
+      "type": "paragraph",
+      "order": 141,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00142",
+      "type": "paragraph",
+      "order": 142,
+      "text": "Расчеты с поставщиками и подрядчиками | 60 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00143",
+      "type": "paragraph",
+      "order": 143,
+      "text": "Расчеты с покупателями заказчиками"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00144",
+      "type": "paragraph",
+      "order": 144,
+      "text": "62"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00145",
+      "type": "paragraph",
+      "order": 145,
+      "text": "1. Расчеты по государственным контрактам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00146",
+      "type": "paragraph",
+      "order": 146,
+      "text": "2. Расчеты с заготовительными и перерабатывающими организациями АПК"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00147",
+      "type": "paragraph",
+      "order": 147,
+      "text": "3. Расчеты по векселям полученным"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00148",
+      "type": "paragraph",
+      "order": 148,
+      "text": "4. Расчеты по авансам полученным"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00149",
+      "type": "paragraph",
+      "order": 149,
+      "text": "5. Расчеты по внутригрупповым взаимосвязанным организациям"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00150",
+      "type": "paragraph",
+      "order": 150,
+      "text": "6. Расчеты с прочими покупателями и заказчиками |  | \nРезервы по сомнительным долгам | 63 | \nРасчеты по краткосрочным кредитам и займам | 66 | По видам кредитов и займов\nРасчеты по долгосрочным кредитам и займам | 67 | По видам кредитов и займов\nРасчеты по налогам и сборам | 68 | По видам налогов и сборов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00151",
+      "type": "paragraph",
+      "order": 151,
+      "text": "Расчеты по социальному страхованию и обеспечению"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00152",
+      "type": "paragraph",
+      "order": 152,
+      "text": "69"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00153",
+      "type": "paragraph",
+      "order": 153,
+      "text": "1. Расчеты по социальному страхованию"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00154",
+      "type": "paragraph",
+      "order": 154,
+      "text": "2. Расчеты по пенсионному обеспечению"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00155",
+      "type": "paragraph",
+      "order": 155,
+      "text": "3. Расчеты по обязательному медицинскому страхованию |  | \nРасчеты с персоналом по оплате труда | 70 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00156",
+      "type": "paragraph",
+      "order": 156,
+      "text": "Расчеты с"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00157",
+      "type": "paragraph",
+      "order": 157,
+      "text": "подотчетными лицами | 71 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00158",
+      "type": "paragraph",
+      "order": 158,
+      "text": "Расчеты с персоналом по прочим операциям"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00159",
+      "type": "paragraph",
+      "order": 159,
+      "text": "73"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00160",
+      "type": "paragraph",
+      "order": 160,
+      "text": "1. Расчеты по предоставленным займам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00161",
+      "type": "paragraph",
+      "order": 161,
+      "text": "2. Расчеты по возмещению материального ущерба"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00162",
+      "type": "paragraph",
+      "order": 162,
+      "text": "3. Прочие расчеты с персоналом"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00163",
+      "type": "paragraph",
+      "order": 163,
+      "text": "Расчеты с учредителями"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00164",
+      "type": "paragraph",
+      "order": 164,
+      "text": "75"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00165",
+      "type": "paragraph",
+      "order": 165,
+      "text": "1. Расчеты по вкладам в уставный (складочный) капитал"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00166",
+      "type": "paragraph",
+      "order": 166,
+      "text": "2. Расчеты по выплате доходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00167",
+      "type": "paragraph",
+      "order": 167,
+      "text": "3. Прочие расчеты с учредителями"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00168",
+      "type": "paragraph",
+      "order": 168,
+      "text": "Расчеты с разными дебиторами и кредиторами"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00169",
+      "type": "paragraph",
+      "order": 169,
+      "text": "76"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00170",
+      "type": "paragraph",
+      "order": 170,
+      "text": "1. Расчеты по имущественному и личному страхованию"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00171",
+      "type": "paragraph",
+      "order": 171,
+      "text": "2. Расчеты по претензиям"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00172",
+      "type": "paragraph",
+      "order": 172,
+      "text": "3. Расчеты по причитающимся дивидендам и другим доходам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00173",
+      "type": "paragraph",
+      "order": 173,
+      "text": "4. Расчеты по депонированным суммам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00174",
+      "type": "paragraph",
+      "order": 174,
+      "text": "5. Расчеты с квартиросъемщиками"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00175",
+      "type": "paragraph",
+      "order": 175,
+      "text": "6. Расчеты с родителями за содержание их детей в детских учреждениях"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00176",
+      "type": "paragraph",
+      "order": 176,
+      "text": "7. Расчеты с гражданами за принятую от них продукцию, скот и птицу для продажи"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00177",
+      "type": "paragraph",
+      "order": 177,
+      "text": "8. Расчеты по лизинговым и арендным обязательствам"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00178",
+      "type": "paragraph",
+      "order": 178,
+      "text": "9. Расчеты по прочим операциям |  | \nОтложенные налоговые обязательства | 77 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00179",
+      "type": "paragraph",
+      "order": 179,
+      "text": "Внутрихозяйственные расчеты"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00180",
+      "type": "paragraph",
+      "order": 180,
+      "text": "79"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00181",
+      "type": "paragraph",
+      "order": 181,
+      "text": "1. Расчеты по выделенному имуществу"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00182",
+      "type": "paragraph",
+      "order": 182,
+      "text": "2. Расчеты по текущим операциям"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00183",
+      "type": "paragraph",
+      "order": 183,
+      "text": "3. Расчеты по договору доверительного управления имуществом"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00184",
+      "type": "paragraph",
+      "order": 184,
+      "text": "Раздел 7. Капитал"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00185",
+      "type": "paragraph",
+      "order": 185,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00186",
+      "type": "paragraph",
+      "order": 186,
+      "text": "Уставный капитал | 80 | \nСобственные акции (доли) | 81 | \nРезервный капитал | 82 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00187",
+      "type": "paragraph",
+      "order": 187,
+      "text": "Добавочный капитал"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00188",
+      "type": "paragraph",
+      "order": 188,
+      "text": "83"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00189",
+      "type": "paragraph",
+      "order": 189,
+      "text": "1. Эмиссионный доход"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00190",
+      "type": "paragraph",
+      "order": 190,
+      "text": "2. Прирост стоимости внеоборотных активов за счет переоценки"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00191",
+      "type": "paragraph",
+      "order": 191,
+      "text": "3. Прирост стоимости внеоборотных активов за счет прибыли"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00192",
+      "type": "paragraph",
+      "order": 192,
+      "text": "4. Капитал, инвестированный в социальную сферу |  | \nНераспределенная прибыль (непокрытый убыток) | 84 | \nЦелевое финансирование | 86 | По видам финансирования"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00193",
+      "type": "paragraph",
+      "order": 193,
+      "text": "Раздел 8. Финансовые результаты"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00194",
+      "type": "paragraph",
+      "order": 194,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00195",
+      "type": "paragraph",
+      "order": 195,
+      "text": "Продажи"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00196",
+      "type": "paragraph",
+      "order": 196,
+      "text": "90"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00197",
+      "type": "paragraph",
+      "order": 197,
+      "text": "Типовой вариант"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00198",
+      "type": "paragraph",
+      "order": 198,
+      "text": "1. Выручка"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00199",
+      "type": "paragraph",
+      "order": 199,
+      "text": "2. Себестоимость продаж"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00200",
+      "type": "paragraph",
+      "order": 200,
+      "text": "3. Налог на добавленную стоимость"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00201",
+      "type": "paragraph",
+      "order": 201,
+      "text": "4. Акцизы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00202",
+      "type": "paragraph",
+      "order": 202,
+      "text": "9. Прибыль (убыток) от продаж"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00203",
+      "type": "paragraph",
+      "order": 203,
+      "text": "Вариант для сельскохозяйственных организаций"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00204",
+      "type": "paragraph",
+      "order": 204,
+      "text": "1. Продукции растениеводства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00205",
+      "type": "paragraph",
+      "order": 205,
+      "text": "2. Продукции животноводства"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00206",
+      "type": "paragraph",
+      "order": 206,
+      "text": "3. Продукции промышленности и подсобных производств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00207",
+      "type": "paragraph",
+      "order": 207,
+      "text": "4. Продукции (услуг) вспомогательных, обслуживающих и других производств"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00208",
+      "type": "paragraph",
+      "order": 208,
+      "text": "5. Строительно-монтажных работ"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00209",
+      "type": "paragraph",
+      "order": 209,
+      "text": "6. Продукции и животных от населения"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00210",
+      "type": "paragraph",
+      "order": 210,
+      "text": "7. Жилых домов работникам организации"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00211",
+      "type": "paragraph",
+      "order": 211,
+      "text": "8. Прочей продукции, товаров, работ и услуг"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00212",
+      "type": "paragraph",
+      "order": 212,
+      "text": "9. Прибыль (убыток) от продаж"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00213",
+      "type": "paragraph",
+      "order": 213,
+      "text": "Прочие доходы и расходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00214",
+      "type": "paragraph",
+      "order": 214,
+      "text": "91"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00215",
+      "type": "paragraph",
+      "order": 215,
+      "text": "1. Прочие доходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00216",
+      "type": "paragraph",
+      "order": 216,
+      "text": "2. Прочие расходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00217",
+      "type": "paragraph",
+      "order": 217,
+      "text": "9. Сальдо прочих доходов и расходов |  | \nНедостачи и потери от порчи ценностей | 94 | "
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00218",
+      "type": "paragraph",
+      "order": 218,
+      "text": "Резервы предстоящих расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00219",
+      "type": "paragraph",
+      "order": 219,
+      "text": "96"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00220",
+      "type": "paragraph",
+      "order": 220,
+      "text": "1. Резерв на оплату отпусков"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00221",
+      "type": "paragraph",
+      "order": 221,
+      "text": "Резервы на выплату вознаграждений за выслугу лет и по итогам работы за год"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00222",
+      "type": "paragraph",
+      "order": 222,
+      "text": "3. Резервы на ремонт и гарантийное обслуживание"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00223",
+      "type": "paragraph",
+      "order": 223,
+      "text": "4. Прочие резервы |  | \nРасходы будущих периодов | 97 | По видам расходов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00224",
+      "type": "paragraph",
+      "order": 224,
+      "text": "Доходы будущих периодов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00225",
+      "type": "paragraph",
+      "order": 225,
+      "text": "98"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00226",
+      "type": "paragraph",
+      "order": 226,
+      "text": "1. Доходы, полученные в счет будущих периодов"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00227",
+      "type": "paragraph",
+      "order": 227,
+      "text": "2. Безвозмездные поступления"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00228",
+      "type": "paragraph",
+      "order": 228,
+      "text": "3. Предстоящие поступления задолженности по недостачам, выявленным за прошлые годы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00229",
+      "type": "paragraph",
+      "order": 229,
+      "text": "4. Разница между суммой, подлежащей взысканию с виновных лиц, и балансовой стоимостью по недостачам ценностей"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00230",
+      "type": "paragraph",
+      "order": 230,
+      "text": "Прибыли и убытки"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00231",
+      "type": "paragraph",
+      "order": 231,
+      "text": "99"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00232",
+      "type": "paragraph",
+      "order": 232,
+      "text": "1. Прибыли и убытки от обычных"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00233",
+      "type": "paragraph",
+      "order": 233,
+      "text": "видов деятельности"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00234",
+      "type": "paragraph",
+      "order": 234,
+      "text": "2. Прибыли и убытки от операционной деятельности"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00235",
+      "type": "paragraph",
+      "order": 235,
+      "text": "3. Прибыли и убытки от внереализационных операций"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00236",
+      "type": "paragraph",
+      "order": 236,
+      "text": "4. Чрезвычайные доходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00237",
+      "type": "paragraph",
+      "order": 237,
+      "text": "5. Чрезвычайные расходы"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00238",
+      "type": "paragraph",
+      "order": 238,
+      "text": "6. Платежи по налогу на прибыль и финансовым санкциям"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00239",
+      "type": "paragraph",
+      "order": 239,
+      "text": "7. Прибыли и убытки отчетного года"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00240",
+      "type": "paragraph",
+      "order": 240,
+      "text": "Забалансовые счета"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00241",
+      "type": "paragraph",
+      "order": 241,
+      "text": ".0.0.0"
+    },
+    {
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00242",
+      "type": "paragraph",
+      "order": 242,
+      "text": "Арендованные основные средства | 001 | \nТоварно-материальные ценности, принятые на ответственное хранение | 002 | \nМатериалы, принятые в переработку | 003 | \nТовары, принятые на комиссию | 004 | \nОборудование, принятое для монтажа | 005 | \nБланки строгой отчетности | 006 | \nСписанная в убыток задолженность неплатежеспособных дебиторов | 007 | \nОбеспечение обязательств и платежей полученные | 008 | \nОбеспечение обязательств и платежей выданные | 009 | \nИзнос основных средств | 010 | \nОсновные средства, сданные в аренду | 011 | \nЗемельные угодья | 012 | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 4",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2292
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРИМЕРНЫЙ РАБОЧИЙ ПЛАН СЧЕТОВ БУХГАЛТЕРСКОГО УЧЕТА",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2294
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2295
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00003",
+      "order": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование счета",
+          "Номер счета",
+          "Номер и наименование субсчета"
+        ],
+        [
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "Раздел 1. Внеоборотные активы",
+          "",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Наименование счета | Номер счета | Номер и наименование субсчета\n1 | 2 | 3\nРаздел 1. Внеоборотные активы |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2310
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2312
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "01",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2314
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Производственные основные средства основной деятельности (кроме скота, насаждений, инвентаря, земельных участков и объектов природопользования)",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2316
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прочие производственные основные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2317
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Непроизводственные основные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2318
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Скот рабочий и продуктивный",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2319
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Многолетние насаждения",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2320
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Земельные участки и объекты природопользования",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2321
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Объекты неинвентарного характера",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2322
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Инвентарь и хозяйственные принадлежности",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2323
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Основные средства, полученные по лизингу и в аренду",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2324
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Прочие объекты основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2325
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00016",
+      "order": 16
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "11. Выбытие основных средств"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "11. Выбытие основных средств",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2326
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "Амортизация основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2328
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "02",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2330
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Амортизация собственных основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2332
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00020",
+      "order": 20
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Амортизация арендуемых и полученных по лизингу",
+          "",
+          ""
+        ],
+        [
+          "Доходные вложения в материальные ценности",
+          "03",
+          "По видам материальных ценностей"
+        ],
+        [
+          "Нематериальные активы",
+          "04",
+          "По видам нематериальных активов"
+        ],
+        [
+          "Амортизация нематериальных активов",
+          "05",
+          ""
+        ],
+        [
+          "Оборудование к установке",
+          "07",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Амортизация арендуемых и полученных по лизингу |  | \nДоходные вложения в материальные ценности | 03 | По видам материальных ценностей\nНематериальные активы | 04 | По видам нематериальных активов\nАмортизация нематериальных активов | 05 | \nОборудование к установке | 07 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2357
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Вложения во внеоборотные активы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2359
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "08",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2361
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Приобретение земельных участков",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2363
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Приобретение объектов природопользования",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2364
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Строительство объектов основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2365
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Приобретение объектов основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2366
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Приобретение нематериальных активов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2367
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Перевод молодняка животных в основное стадо",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2368
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Приобретение взрослых животных",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2369
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00030",
+      "order": 30
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "8. Закладка и выращивание многолетних насаждений",
+          "",
+          ""
+        ],
+        [
+          "Отложенные налоговые активы",
+          "09",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "8. Закладка и выращивание многолетних насаждений |  | \nОтложенные налоговые активы | 09 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2376
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 2. Производственные запасы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2379
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2380
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2381
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "10",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2383
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Сырье и материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2385
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Удобрения, средства защиты растений и животных",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2386
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Покупные полуфабрикаты и комплектующие",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2387
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "изделия, конструкции и детали",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2388
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Топливо",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2389
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Тара и тарные материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2390
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Запасные части",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2391
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Корма",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2392
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Семена и посадочный материал",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2393
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "9. Материалы и сырье переданные в переработку на сторону",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2394
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "10. Строительные материалы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2395
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "11. Инвентарь и хозяйственные принадлежности",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2396
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00047",
+      "order": 47
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "12. Прочие материалы"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "12. Прочие материалы",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2397
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "Животные на выращивании и откорме",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2399
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "11",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2401
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Молодняк животных",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2403
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животные на откорме",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2404
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Птица",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2405
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Звери",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2406
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Кролики",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2407
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Семьи пчел",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2408
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Молодняк животных, переданный гражданам на выращивание по договорам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2409
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Скот, принятый от населения для продажи",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2410
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00058",
+      "order": 58
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Скот, переданный в переработку на сторону",
+          "",
+          ""
+        ],
+        [
+          "Резервы под снижение стоимости материальных ценностей",
+          "14",
+          ""
+        ],
+        [
+          "Заготовление и приобретение материальных ценностей",
+          "15",
+          ""
+        ],
+        [
+          "Отклонение в стоимости материальных ценностей",
+          "16",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "9. Скот, переданный в переработку на сторону |  | \nРезервы под снижение стоимости материальных ценностей | 14 | \nЗаготовление и приобретение материальных ценностей | 15 | \nОтклонение в стоимости материальных ценностей | 16 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2429
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Налог на добавленную стоимость по приобретенным ценностям",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2431
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "19",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2433
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Налог на добавленную стоимость при приобретении основных средств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2435
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Налог на добавленную стоимость по приобретенным нематериальным активам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2436
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00063",
+      "order": 63
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Налог на добавленную стоимость по приобретенным материально-производственным запасам"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Налог на добавленную стоимость по приобретенным материально-производственным запасам",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2437
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 3. Затраты на производство",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2440
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2441
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Основное производство",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2442
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "20",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2444
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Растениеводство",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2446
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00069",
+      "order": 69
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животноводство",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2447
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00070",
+      "order": 70
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Промышленные производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2448
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00071",
+      "order": 71
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прочие основные производства",
+          "",
+          ""
+        ],
+        [
+          "Полуфабрикаты собственного производства",
+          "21",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прочие основные производства |  | \nПолуфабрикаты собственного производства | 21 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2455
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00072",
+      "order": 72
+    },
+    {
+      "type": "paragraph",
+      "text": "Вспомогательные производства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2457
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00073",
+      "order": 73
+    },
+    {
+      "type": "paragraph",
+      "text": "23",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2459
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00074",
+      "order": 74
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Ремонтные мастерские",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2461
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00075",
+      "order": 75
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Ремонт зданий и сооружений",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2462
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00076",
+      "order": 76
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Машинно-тракторный парк",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2463
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00077",
+      "order": 77
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Автомобильный транспорт",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2464
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00078",
+      "order": 78
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Энергетические производства (хозяйства)",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2465
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00079",
+      "order": 79
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Водоснабжение",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2466
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00080",
+      "order": 80
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Гужевой транспорт",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2467
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00081",
+      "order": 81
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "8. Прочие вспомогательные производства"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "8. Прочие вспомогательные производства",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2468
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00082",
+      "order": 82
+    },
+    {
+      "type": "paragraph",
+      "text": "Общепроизводственные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2470
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00083",
+      "order": 83
+    },
+    {
+      "type": "paragraph",
+      "text": "25",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2472
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00084",
+      "order": 84
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Растениеводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2474
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00085",
+      "order": 85
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животноводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2475
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00086",
+      "order": 86
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Промышленных производств",
+          "",
+          ""
+        ],
+        [
+          "Общехозяйственные расходы",
+          "26",
+          ""
+        ],
+        [
+          "Брак в производстве",
+          "28",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Промышленных производств |  | \nОбщехозяйственные расходы | 26 | \nБрак в производстве | 28 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2488
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00087",
+      "order": 87
+    },
+    {
+      "type": "paragraph",
+      "text": "Обслуживающие производства и хозяйства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2490
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00088",
+      "order": 88
+    },
+    {
+      "type": "paragraph",
+      "text": "29",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2492
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00089",
+      "order": 89
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Жилищно-коммунальное хозяйство",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2494
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00090",
+      "order": 90
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Производства бытового обслуживания населения",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2495
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00091",
+      "order": 91
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Производства общественного питания",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2496
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00092",
+      "order": 92
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Детские дошкольные учреждения",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2497
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00093",
+      "order": 93
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Учреждения культурно-бытового назначения",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2498
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00094",
+      "order": 94
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Прочие производства и хозяйства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2499
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00095",
+      "order": 95
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "7. Некоммерческая деятельность"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "7. Некоммерческая деятельность",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2500
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00096",
+      "order": 96
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 4. Готовая продукция и товары",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2503
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00097",
+      "order": 97
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2504
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00098",
+      "order": 98
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Выпуск продукции (работ, услуг)",
+          "40",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Выпуск продукции (работ, услуг) | 40 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2509
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00099",
+      "order": 99
+    },
+    {
+      "type": "paragraph",
+      "text": "Товары",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2511
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00100",
+      "order": 100
+    },
+    {
+      "type": "paragraph",
+      "text": "41",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2513
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00101",
+      "order": 101
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Товары на складах",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2515
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00102",
+      "order": 102
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Товары в розничной торговле",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2516
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00103",
+      "order": 103
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Тара под товаром и порожняя",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2517
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00104",
+      "order": 104
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Покупные изделия",
+          "",
+          ""
+        ],
+        [
+          "Торговая наценка",
+          "42",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Покупные изделия |  | \nТорговая наценка | 42 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2524
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00105",
+      "order": 105
+    },
+    {
+      "type": "paragraph",
+      "text": "Готовая продукция",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2526
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00106",
+      "order": 106
+    },
+    {
+      "type": "paragraph",
+      "text": "43",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2528
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00107",
+      "order": 107
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Растениеводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2530
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00108",
+      "order": 108
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Животноводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2531
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00109",
+      "order": 109
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Промышленности и подсобных производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2532
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00110",
+      "order": 110
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Вспомогательных обслуживающих и других производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2533
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00111",
+      "order": 111
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "5. Принятая продукция у населения для продажи"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "5. Принятая продукция у населения для продажи",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2534
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00112",
+      "order": 112
+    },
+    {
+      "type": "paragraph",
+      "text": "Расходы на продажу",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2536
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00113",
+      "order": 113
+    },
+    {
+      "type": "paragraph",
+      "text": "44",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2538
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00114",
+      "order": 114
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Коммерческие расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2540
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00115",
+      "order": 115
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Издержки обращения",
+          "",
+          ""
+        ],
+        [
+          "Товары отгруженные",
+          "45",
+          ""
+        ],
+        [
+          "Выполненные этапы по незавершенным работам",
+          "46",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "2. Издержки обращения |  | \nТовары отгруженные | 45 | \nВыполненные этапы по незавершенным работам | 46 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2553
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00116",
+      "order": 116
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 5. Денежные средства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2556
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00117",
+      "order": 117
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2557
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00118",
+      "order": 118
+    },
+    {
+      "type": "paragraph",
+      "text": "Касса",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2558
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00119",
+      "order": 119
+    },
+    {
+      "type": "paragraph",
+      "text": "50",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2560
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00120",
+      "order": 120
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Касса организации",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2562
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00121",
+      "order": 121
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Операционная касса",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2563
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00122",
+      "order": 122
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Денежные документы",
+          "",
+          ""
+        ],
+        [
+          "Расчетные счета",
+          "51",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Денежные документы |  | \nРасчетные счета | 51 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2570
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00123",
+      "order": 123
+    },
+    {
+      "type": "paragraph",
+      "text": "Валютные счета",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2572
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00124",
+      "order": 124
+    },
+    {
+      "type": "paragraph",
+      "text": "52",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2574
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00125",
+      "order": 125
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Валютные счета внутри страны",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2576
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00126",
+      "order": 126
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "2. Валютные счета за рубежом"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "2. Валютные счета за рубежом",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2577
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00127",
+      "order": 127
+    },
+    {
+      "type": "paragraph",
+      "text": "Специальные счета в банках",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2579
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00128",
+      "order": 128
+    },
+    {
+      "type": "paragraph",
+      "text": "55",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2581
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00129",
+      "order": 129
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Аккредитивы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2583
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00130",
+      "order": 130
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Чековые книжки",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2584
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00131",
+      "order": 131
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Депозитные счета",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2585
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00132",
+      "order": 132
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прочие счета",
+          "",
+          ""
+        ],
+        [
+          "Переводы в пути",
+          "57",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прочие счета |  | \nПереводы в пути | 57 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2592
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00133",
+      "order": 133
+    },
+    {
+      "type": "paragraph",
+      "text": "Финансовые вложения",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2594
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00134",
+      "order": 134
+    },
+    {
+      "type": "paragraph",
+      "text": "58",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2596
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00135",
+      "order": 135
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Паи и акции",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2598
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00136",
+      "order": 136
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Долговые ценные бумаги",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2599
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00137",
+      "order": 137
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Предоставленные займы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2600
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00138",
+      "order": 138
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Вклады по договору простого товарищества",
+          "",
+          ""
+        ],
+        [
+          "Резервы под обесценение вложений в ценные бумаги",
+          "59",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Вклады по договору простого товарищества |  | \nРезервы под обесценение вложений в ценные бумаги | 59 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2607
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00139",
+      "order": 139
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 6. Расчеты",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2610
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00140",
+      "order": 140
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2611
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00141",
+      "order": 141
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Расчеты с поставщиками и подрядчиками",
+          "60",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Расчеты с поставщиками и подрядчиками | 60 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2616
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00142",
+      "order": 142
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с покупателями заказчиками",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2618
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00143",
+      "order": 143
+    },
+    {
+      "type": "paragraph",
+      "text": "62",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2620
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00144",
+      "order": 144
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по государственным контрактам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2622
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00145",
+      "order": 145
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты с заготовительными и перерабатывающими организациями АПК",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2623
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00146",
+      "order": 146
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Расчеты по векселям полученным",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2624
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00147",
+      "order": 147
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Расчеты по авансам полученным",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2625
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00148",
+      "order": 148
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Расчеты по внутригрупповым взаимосвязанным организациям",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2626
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00149",
+      "order": 149
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "6. Расчеты с прочими покупателями и заказчиками",
+          "",
+          ""
+        ],
+        [
+          "Резервы по сомнительным долгам",
+          "63",
+          ""
+        ],
+        [
+          "Расчеты по краткосрочным кредитам и займам",
+          "66",
+          "По видам кредитов и займов"
+        ],
+        [
+          "Расчеты по долгосрочным кредитам и займам",
+          "67",
+          "По видам кредитов и займов"
+        ],
+        [
+          "Расчеты по налогам и сборам",
+          "68",
+          "По видам налогов и сборов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "6. Расчеты с прочими покупателями и заказчиками |  | \nРезервы по сомнительным долгам | 63 | \nРасчеты по краткосрочным кредитам и займам | 66 | По видам кредитов и займов\nРасчеты по долгосрочным кредитам и займам | 67 | По видам кредитов и займов\nРасчеты по налогам и сборам | 68 | По видам налогов и сборов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2651
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00150",
+      "order": 150
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты по социальному страхованию и обеспечению",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2653
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00151",
+      "order": 151
+    },
+    {
+      "type": "paragraph",
+      "text": "69",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2655
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00152",
+      "order": 152
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по социальному страхованию",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2657
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00153",
+      "order": 153
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по пенсионному обеспечению",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2658
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00154",
+      "order": 154
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Расчеты по обязательному медицинскому страхованию",
+          "",
+          ""
+        ],
+        [
+          "Расчеты с персоналом по оплате труда",
+          "70",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "3. Расчеты по обязательному медицинскому страхованию |  | \nРасчеты с персоналом по оплате труда | 70 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2665
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00155",
+      "order": 155
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2667
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00156",
+      "order": 156
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "подотчетными лицами",
+          "71",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "подотчетными лицами | 71 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2672
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00157",
+      "order": 157
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с персоналом по прочим операциям",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2674
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00158",
+      "order": 158
+    },
+    {
+      "type": "paragraph",
+      "text": "73",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2676
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00159",
+      "order": 159
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по предоставленным займам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2678
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00160",
+      "order": 160
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по возмещению материального ущерба",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2679
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00161",
+      "order": 161
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Прочие расчеты с персоналом"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Прочие расчеты с персоналом",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2680
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00162",
+      "order": 162
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с учредителями",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2682
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00163",
+      "order": 163
+    },
+    {
+      "type": "paragraph",
+      "text": "75",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2684
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00164",
+      "order": 164
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по вкладам в уставный (складочный) капитал",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2686
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00165",
+      "order": 165
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по выплате доходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2687
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00166",
+      "order": 166
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Прочие расчеты с учредителями"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Прочие расчеты с учредителями",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2688
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00167",
+      "order": 167
+    },
+    {
+      "type": "paragraph",
+      "text": "Расчеты с разными дебиторами и кредиторами",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2690
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00168",
+      "order": 168
+    },
+    {
+      "type": "paragraph",
+      "text": "76",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2692
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00169",
+      "order": 169
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по имущественному и личному страхованию",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2694
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00170",
+      "order": 170
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по претензиям",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2695
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00171",
+      "order": 171
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Расчеты по причитающимся дивидендам и другим доходам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2696
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00172",
+      "order": 172
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Расчеты по депонированным суммам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2697
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00173",
+      "order": 173
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Расчеты с квартиросъемщиками",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2698
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00174",
+      "order": 174
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Расчеты с родителями за содержание их детей в детских учреждениях",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2699
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00175",
+      "order": 175
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Расчеты с гражданами за принятую от них продукцию, скот и птицу для продажи",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2700
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00176",
+      "order": 176
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Расчеты по лизинговым и арендным обязательствам",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2701
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00177",
+      "order": 177
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Расчеты по прочим операциям",
+          "",
+          ""
+        ],
+        [
+          "Отложенные налоговые обязательства",
+          "77",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "9. Расчеты по прочим операциям |  | \nОтложенные налоговые обязательства | 77 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2708
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00178",
+      "order": 178
+    },
+    {
+      "type": "paragraph",
+      "text": "Внутрихозяйственные расчеты",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2710
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00179",
+      "order": 179
+    },
+    {
+      "type": "paragraph",
+      "text": "79",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2712
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00180",
+      "order": 180
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Расчеты по выделенному имуществу",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2714
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00181",
+      "order": 181
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Расчеты по текущим операциям",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2715
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00182",
+      "order": 182
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "3. Расчеты по договору доверительного управления имуществом"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "3. Расчеты по договору доверительного управления имуществом",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2716
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00183",
+      "order": 183
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 7. Капитал",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2719
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00184",
+      "order": 184
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2720
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00185",
+      "order": 185
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Уставный капитал",
+          "80",
+          ""
+        ],
+        [
+          "Собственные акции (доли)",
+          "81",
+          ""
+        ],
+        [
+          "Резервный капитал",
+          "82",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Уставный капитал | 80 | \nСобственные акции (доли) | 81 | \nРезервный капитал | 82 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2737
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00186",
+      "order": 186
+    },
+    {
+      "type": "paragraph",
+      "text": "Добавочный капитал",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2739
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00187",
+      "order": 187
+    },
+    {
+      "type": "paragraph",
+      "text": "83",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2741
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00188",
+      "order": 188
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Эмиссионный доход",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2743
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00189",
+      "order": 189
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прирост стоимости внеоборотных активов за счет переоценки",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2744
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00190",
+      "order": 190
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Прирост стоимости внеоборотных активов за счет прибыли",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2745
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00191",
+      "order": 191
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Капитал, инвестированный в социальную сферу",
+          "",
+          ""
+        ],
+        [
+          "Нераспределенная прибыль (непокрытый убыток)",
+          "84",
+          ""
+        ],
+        [
+          "Целевое финансирование",
+          "86",
+          "По видам финансирования"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Капитал, инвестированный в социальную сферу |  | \nНераспределенная прибыль (непокрытый убыток) | 84 | \nЦелевое финансирование | 86 | По видам финансирования",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2758
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00192",
+      "order": 192
+    },
+    {
+      "type": "paragraph",
+      "text": "Раздел 8. Финансовые результаты",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2761
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00193",
+      "order": 193
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2762
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00194",
+      "order": 194
+    },
+    {
+      "type": "paragraph",
+      "text": "Продажи",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2763
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00195",
+      "order": 195
+    },
+    {
+      "type": "paragraph",
+      "text": "90",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2765
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00196",
+      "order": 196
+    },
+    {
+      "type": "paragraph",
+      "text": "Типовой вариант",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2767
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00197",
+      "order": 197
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Выручка",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2768
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00198",
+      "order": 198
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Себестоимость продаж",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2769
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00199",
+      "order": 199
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Налог на добавленную стоимость",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2770
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00200",
+      "order": 200
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Акцизы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2771
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00201",
+      "order": 201
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Прибыль (убыток) от продаж"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "9. Прибыль (убыток) от продаж",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2772
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00202",
+      "order": 202
+    },
+    {
+      "type": "paragraph",
+      "text": "Вариант для сельскохозяйственных организаций",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2778
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00203",
+      "order": 203
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Продукции растениеводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2779
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00204",
+      "order": 204
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Продукции животноводства",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2780
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00205",
+      "order": 205
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Продукции промышленности и подсобных производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2781
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00206",
+      "order": 206
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Продукции (услуг) вспомогательных, обслуживающих и других производств",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2782
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00207",
+      "order": 207
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Строительно-монтажных работ",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2783
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00208",
+      "order": 208
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Продукции и животных от населения",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2784
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00209",
+      "order": 209
+    },
+    {
+      "type": "paragraph",
+      "text": "7. Жилых домов работникам организации",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2785
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00210",
+      "order": 210
+    },
+    {
+      "type": "paragraph",
+      "text": "8. Прочей продукции, товаров, работ и услуг",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2786
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00211",
+      "order": 211
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Прибыль (убыток) от продаж"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "9. Прибыль (убыток) от продаж",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2787
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00212",
+      "order": 212
+    },
+    {
+      "type": "paragraph",
+      "text": "Прочие доходы и расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2789
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00213",
+      "order": 213
+    },
+    {
+      "type": "paragraph",
+      "text": "91",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2791
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00214",
+      "order": 214
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Прочие доходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2793
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00215",
+      "order": 215
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прочие расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2794
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00216",
+      "order": 216
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "9. Сальдо прочих доходов и расходов",
+          "",
+          ""
+        ],
+        [
+          "Недостачи и потери от порчи ценностей",
+          "94",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "9. Сальдо прочих доходов и расходов |  | \nНедостачи и потери от порчи ценностей | 94 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2801
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00217",
+      "order": 217
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервы предстоящих расходов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2803
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00218",
+      "order": 218
+    },
+    {
+      "type": "paragraph",
+      "text": "96",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2805
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00219",
+      "order": 219
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Резерв на оплату отпусков",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2807
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00220",
+      "order": 220
+    },
+    {
+      "type": "paragraph",
+      "text": "Резервы на выплату вознаграждений за выслугу лет и по итогам работы за год",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2808
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00221",
+      "order": 221
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Резервы на ремонт и гарантийное обслуживание",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2809
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00222",
+      "order": 222
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Прочие резервы",
+          "",
+          ""
+        ],
+        [
+          "Расходы будущих периодов",
+          "97",
+          "По видам расходов"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "4. Прочие резервы |  | \nРасходы будущих периодов | 97 | По видам расходов",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2816
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00223",
+      "order": 223
+    },
+    {
+      "type": "paragraph",
+      "text": "Доходы будущих периодов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2818
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00224",
+      "order": 224
+    },
+    {
+      "type": "paragraph",
+      "text": "98",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2820
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00225",
+      "order": 225
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Доходы, полученные в счет будущих периодов",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2822
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00226",
+      "order": 226
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Безвозмездные поступления",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2823
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00227",
+      "order": 227
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Предстоящие поступления задолженности по недостачам, выявленным за прошлые годы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2824
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00228",
+      "order": 228
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "4. Разница между суммой, подлежащей взысканию с виновных лиц, и балансовой стоимостью по недостачам ценностей"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "4. Разница между суммой, подлежащей взысканию с виновных лиц, и балансовой стоимостью по недостачам ценностей",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2825
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00229",
+      "order": 229
+    },
+    {
+      "type": "paragraph",
+      "text": "Прибыли и убытки",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2827
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00230",
+      "order": 230
+    },
+    {
+      "type": "paragraph",
+      "text": "99",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2829
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00231",
+      "order": 231
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Прибыли и убытки от обычных",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2831
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00232",
+      "order": 232
+    },
+    {
+      "type": "paragraph",
+      "text": "видов деятельности",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2832
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00233",
+      "order": 233
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Прибыли и убытки от операционной деятельности",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2833
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00234",
+      "order": 234
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Прибыли и убытки от внереализационных операций",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2834
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00235",
+      "order": 235
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Чрезвычайные доходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2835
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00236",
+      "order": 236
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Чрезвычайные расходы",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2836
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00237",
+      "order": 237
+    },
+    {
+      "type": "paragraph",
+      "text": "6. Платежи по налогу на прибыль и финансовым санкциям",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2837
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00238",
+      "order": 238
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "7. Прибыли и убытки отчетного года"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "7. Прибыли и убытки отчетного года",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2838
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00239",
+      "order": 239
+    },
+    {
+      "type": "paragraph",
+      "text": "Забалансовые счета",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2841
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00240",
+      "order": 240
+    },
+    {
+      "type": "paragraph",
+      "text": ".0.0.0",
+      "style": "Normal",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2842
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00241",
+      "order": 241
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Арендованные основные средства",
+          "001",
+          ""
+        ],
+        [
+          "Товарно-материальные ценности, принятые на ответственное хранение",
+          "002",
+          ""
+        ],
+        [
+          "Материалы, принятые в переработку",
+          "003",
+          ""
+        ],
+        [
+          "Товары, принятые на комиссию",
+          "004",
+          ""
+        ],
+        [
+          "Оборудование, принятое для монтажа",
+          "005",
+          ""
+        ],
+        [
+          "Бланки строгой отчетности",
+          "006",
+          ""
+        ],
+        [
+          "Списанная в убыток задолженность неплатежеспособных дебиторов",
+          "007",
+          ""
+        ],
+        [
+          "Обеспечение обязательств и платежей полученные",
+          "008",
+          ""
+        ],
+        [
+          "Обеспечение обязательств и платежей выданные",
+          "009",
+          ""
+        ],
+        [
+          "Износ основных средств",
+          "010",
+          ""
+        ],
+        [
+          "Основные средства, сданные в аренду",
+          "011",
+          ""
+        ],
+        [
+          "Земельные угодья",
+          "012",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Арендованные основные средства | 001 | \nТоварно-материальные ценности, принятые на ответственное хранение | 002 | \nМатериалы, принятые в переработку | 003 | \nТовары, принятые на комиссию | 004 | \nОборудование, принятое для монтажа | 005 | \nБланки строгой отчетности | 006 | \nСписанная в убыток задолженность неплатежеспособных дебиторов | 007 | \nОбеспечение обязательств и платежей полученные | 008 | \nОбеспечение обязательств и платежей выданные | 009 | \nИзнос основных средств | 010 | \nОсновные средства, сданные в аренду | 011 | \nЗемельные угодья | 012 | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "51bcd5d205823c60b8ba852e143b745548677fe5cb8a1d4b4c0137eb3b6c02ac",
+        "paragraph": 2913
+      },
+      "id": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0006_b_00242",
+      "order": 242
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0005",
+    "nextArticleId": "other_methodology_unknown_razrabotke_uchetnoy_politiki_v_selskoh_51bcd5_a_0007"
+  }
+}

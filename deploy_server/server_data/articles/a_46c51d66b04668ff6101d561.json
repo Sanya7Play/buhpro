@@ -1,0 +1,581 @@
+{
+  "article": {
+    "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002",
+    "documentId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef",
+    "documentTitle": "Методика учета сырья, товаров и производства в предприятиях массового питания…",
+    "number": "2",
+    "title": "Приложение № 1",
+    "versionId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 1"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "Типовая форма N 87"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Организация _____________________________"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Предприятие _____________________________"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "НАКЛАДНАЯ"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "N ______ ОТ _______________ 19___ Г."
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Отпущено из кладовой |  | \n | (буфету, кухне, ларьку) | \n | через | \n |  | (материально ответственное лицо)"
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "N п/п | Наименование | Един. измерения | Сорт | Количество |  | По учетным ценам |  | По розничным ценам | \n |  |  |  | затребовано | отпущено |  |  |  | \n |  |  |  |  |  | цена | сумма | цена | сумма\n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n | Итого |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "Требование составил |  |  | \n |  |  | \nВсего |  | наименование на руб. ________ коп. _____ | \n | (прописью) |  | \n |  |  | \nОтпустил |  | Принял | \n |  |  | Утверждаю:\n |  | Директор | \n(прописью) |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1002
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "Типовая форма N 87",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1004
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Организация _____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1006
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Предприятие _____________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1007
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "НАКЛАДНАЯ",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1009
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "N ______ ОТ _______________ 19___ Г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1010
+      },
+      "numberingPrefix": "",
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Отпущено из кладовой",
+          "",
+          ""
+        ],
+        [
+          "",
+          "(буфету, кухне, ларьку)",
+          ""
+        ],
+        [
+          "",
+          "через",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(материально ответственное лицо)"
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 1,
+          "column": 1,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Отпущено из кладовой |  | \n | (буфету, кухне, ларьку) | \n | через | \n |  | (материально ответственное лицо)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1023
+      },
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Наименование",
+          "Един. измерения",
+          "Сорт",
+          "Количество",
+          "",
+          "По учетным ценам",
+          "",
+          "По розничным ценам",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "затребовано",
+          "отпущено",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "цена",
+          "сумма",
+          "цена",
+          "сумма"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Итого",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "columnSpan": 2,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 2,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "N п/п | Наименование | Един. измерения | Сорт | Количество |  | По учетным ценам |  | По розничным ценам | \n |  |  |  | затребовано | отпущено |  |  |  | \n |  |  |  |  |  | цена | сумма | цена | сумма\n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n |  |  |  |  |  |  |  |  | \n | Итого |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1220
+      },
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00008",
+      "order": 8
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Требование составил",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Всего",
+          "",
+          "наименование на руб. ________ коп. _____",
+          ""
+        ],
+        [
+          "",
+          "(прописью)",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Отпустил",
+          "",
+          "Принял",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "Утверждаю:"
+        ],
+        [
+          "",
+          "",
+          "Директор",
+          ""
+        ],
+        [
+          "(прописью)",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 2,
+          "column": 2,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Требование составил |  |  | \n |  |  | \nВсего |  | наименование на руб. ________ коп. _____ | \n | (прописью) |  | \n |  |  | \nОтпустил |  | Принял | \n |  |  | Утверждаю:\n |  | Директор | \n(прописью) |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "f016efa20f79bc5f66769b290ae1c8157e57e012d53426e63a1e4dca05c90ca5",
+        "paragraph": 1257
+      },
+      "id": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0002_b_00009",
+      "order": 9
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0001",
+    "nextArticleId": "other_other_unknown_metodika_ucheta_syrya_tovarov_i_proizv_f016ef_a_0003"
+  }
+}

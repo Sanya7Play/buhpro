@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_order_2025_12_25_193n",
+    "title": "СГС «План счетов бюджетного учета»",
+    "shortTitle": "Об утверждении инструкции по применению плана счетов бюджетного учета",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ИНСТРУКЦИИ ПО ПРИМЕНЕНИЮ ПЛАНА СЧЕТОВ БЮДЖЕТНОГО УЧЕТА",
+    "currentVersionId": "minfin_order_2025_12_25_193n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2025_12_25_193n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2025_12_25_193n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2025_12_25_193n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

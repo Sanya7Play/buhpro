@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_128",
+    "title": "БМЦ Р-128/2021 «ОБЕСЦЕНЕНИЕ ВНУТРИГРУППОВОЙ…»",
+    "shortTitle": "ОБЕСЦЕНЕНИЕ ВНУТРИГРУППОВОЙ ДЕБИТОРСКОЙ ЗАДОЛЖЕННОСТИ",
+    "fullTitle": "Р-128-Обесценение внутригрупповой дебиторской задолженности",
+    "currentVersionId": "bmc_r_128_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_128_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_128_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

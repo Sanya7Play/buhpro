@@ -1,0 +1,450 @@
+{
+  "article": {
+    "id": "minfin_order_1998_12_21_64n_a_0010",
+    "documentId": "minfin_order_1998_12_21_64n",
+    "documentTitle": "План счетов (Минфин №64н)",
+    "number": "10",
+    "title": "Приложение № 9",
+    "versionId": "minfin_order_1998_12_21_64n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "1998-12-21",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 9"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Типовым рекомендациям,"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "утвержденным Приказом"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "Министерства финансов"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Российской Федерации"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Форма N В-7 по ОКУД"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "ВЕДОМОСТЬ"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "УЧЕТА РАСЧЕТОВ С ПОСТАВЩИКАМИ"
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "ЗА _________________ 19__ Г."
+    },
+    {
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "N п/п | Номер документа, дата | Поставщик, место покупки | Сальдо на начало месяца (задолженность) |  | С кредита счета 60 в дебет счетов (причитается по счету) |  |  |  |  |  | Дебет счета 60 (оплачено) |  |  | Сальдо (задолженность) | \n |  |  |  |  |  |  |  |  |  |  | дата | корреспондирующий счет | сумма |  | \n |  |  |  |  |  |  |  |  |  |  |  |  |  | предприятию | поставщику\n |  |  |  |  |  |  |  |  |  | итого |  |  |  |  | \n |  |  | предприятию | поставщику |  |  |  |  |  |  |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16\n |  |  |  |  |  |  |  |  |  |  |  |  |  |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 9",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1245
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Типовым рекомендациям,",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1246
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "утвержденным Приказом",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1247
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "Министерства финансов",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1248
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "Российской Федерации",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1249
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Форма N В-7 по ОКУД"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Форма N В-7 по ОКУД",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1254
+      },
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "ВЕДОМОСТЬ",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1257
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "УЧЕТА РАСЧЕТОВ С ПОСТАВЩИКАМИ",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1258
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "ЗА _________________ 19__ Г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1259
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N п/п",
+          "Номер документа, дата",
+          "Поставщик, место покупки",
+          "Сальдо на начало месяца (задолженность)",
+          "",
+          "С кредита счета 60 в дебет счетов (причитается по счету)",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "Дебет счета 60 (оплачено)",
+          "",
+          "",
+          "Сальдо (задолженность)",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "дата",
+          "корреспондирующий счет",
+          "сумма",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "предприятию",
+          "поставщику"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "итого",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "предприятию",
+          "поставщику",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 16,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 5
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 5
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 5
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 4
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 6,
+          "rowSpan": 3
+        },
+        {
+          "row": 0,
+          "column": 11,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 14,
+          "columnSpan": 2,
+          "rowSpan": 2
+        },
+        {
+          "row": 1,
+          "column": 11,
+          "columnSpan": 1,
+          "rowSpan": 4
+        },
+        {
+          "row": 1,
+          "column": 12,
+          "columnSpan": 1,
+          "rowSpan": 4
+        },
+        {
+          "row": 1,
+          "column": 13,
+          "columnSpan": 1,
+          "rowSpan": 4
+        },
+        {
+          "row": 2,
+          "column": 14,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 2,
+          "column": 15,
+          "columnSpan": 1,
+          "rowSpan": 3
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 10,
+          "columnSpan": 1,
+          "rowSpan": 2
+        }
+      ],
+      "text": "N п/п | Номер документа, дата | Поставщик, место покупки | Сальдо на начало месяца (задолженность) |  | С кредита счета 60 в дебет счетов (причитается по счету) |  |  |  |  |  | Дебет счета 60 (оплачено) |  |  | Сальдо (задолженность) | \n |  |  |  |  |  |  |  |  |  |  | дата | корреспондирующий счет | сумма |  | \n |  |  |  |  |  |  |  |  |  |  |  |  |  | предприятию | поставщику\n |  |  |  |  |  |  |  |  |  | итого |  |  |  |  | \n |  |  | предприятию | поставщику |  |  |  |  |  |  |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16\n |  |  |  |  |  |  |  |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "a7e429b77a823b03436e4e7c118c7d3ca72eef7cc30d2df3ab2f9fef69bf4442",
+        "paragraph": 1350
+      },
+      "id": "minfin_order_1998_12_21_64n_a_0010_b_00010",
+      "order": 10
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "minfin_order_1998_12_21_64n_a_0009",
+    "nextArticleId": "minfin_order_1998_12_21_64n_a_0011"
+  }
+}

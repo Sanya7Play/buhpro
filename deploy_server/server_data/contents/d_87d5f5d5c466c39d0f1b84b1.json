@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy",
+    "title": "Письмо Минфин №ВД-4-14134@_Государственный",
+    "shortTitle": "Государственный информационный ресурс бухгалтерской",
+    "fullTitle": "Письмо ФНС РФ от 10.03.2020 N ВД-4-14134@ Государственный информационный ресурс бухгалтерской",
+    "currentVersionId": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_v1"
+  },
+  "contents": [
+    {
+      "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "pismo_minfin_vd_4_14134_gosudarstvennyy_2020_03_10_vd_4_14134_gosudarstvennyy_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

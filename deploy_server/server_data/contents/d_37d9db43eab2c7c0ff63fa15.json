@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minfin_order_2003_05_20_44n",
+    "title": "Приказ Минфин №44н",
+    "shortTitle": "Об утверждении методических указаний по формированию бухгалтерской отчетности при осуществлении реорганизации организаций",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ УКАЗАНИЙ ПО ФОРМИРОВАНИЮ БУХГАЛТЕРСКОЙ ОТЧЕТНОСТИ ПРИ ОСУЩЕСТВЛЕНИИ РЕОРГАНИЗАЦИИ ОРГАНИЗАЦИЙ",
+    "currentVersionId": "minfin_order_2003_05_20_44n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2003_05_20_44n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2003_05_20_44n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2003_05_20_44n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

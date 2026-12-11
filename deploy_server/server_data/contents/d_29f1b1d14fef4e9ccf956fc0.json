@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "minfin_order_2024_121n",
+    "title": "СГС «Единый план счетов»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов «Единый план счетов бухгалтерского учета государственных финансов»",
+    "fullTitle": "Об утверждении федерального стандарта бухгалтерского учета государственных финансов «Единый план счетов бухгалтерского учета государственных финансов»",
+    "currentVersionId": "minfin_order_2024_121n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2024_121n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2024_121n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_source_36611ee200b0",
+          "type": "article",
+          "number": "",
+          "title": "2 Стандарт Единый план счетов",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Минимально необходимые требования к бухгалтерскому учету",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Минимально необходимые требования к систематизации и обобщению информации об объектах бухгалтерского учета",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "Приложение № 1",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "Приложение № 2",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2024_121n_source_cd87ce68f409",
+          "type": "article",
+          "number": "",
+          "title": "4. Приложение № 2 к СГС ЕПС",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

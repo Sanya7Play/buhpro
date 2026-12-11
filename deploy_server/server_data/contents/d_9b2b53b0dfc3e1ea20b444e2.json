@@ -1,0 +1,83 @@
+{
+  "document": {
+    "id": "minfin_order_2010_12_13_167n",
+    "title": "Приказ Минфин №167н",
+    "shortTitle": "Об утверждении положения по бухгалтерскому учету \"оценочные обязательства, условные обязательства и условные активы\" (пбу 8/2010)",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"ОЦЕНОЧНЫЕ ОБЯЗАТЕЛЬСТВА, УСЛОВНЫЕ ОБЯЗАТЕЛЬСТВА И УСЛОВНЫЕ АКТИВЫ\" (ПБУ 8/2010)",
+    "currentVersionId": "minfin_order_2010_12_13_167n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2010_12_13_167n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "II. Признание оценочного обязательства, отражение информации об условном обязательстве и условном активе",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "III. Определение величины оценочного обязательства",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0005",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Списание, изменение величины оценочного обязательства",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0006",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в бухгалтерской отчетности",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0007",
+          "type": "article",
+          "number": "7",
+          "title": "Приложение № 1",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2010_12_13_167n_a_0008",
+          "type": "article",
+          "number": "8",
+          "title": "Приложение № 2",
+          "order": 8,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1068 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21",
+    "documentTitle": "МР «бухгалтерскому учету затрат на содержание машинно тракторного…»",
+    "number": "2",
+    "title": "I. Общие положения",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "I. Общие положения"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "1. Настоящие Методические рекомендации определяют порядок организации бухгалтерского учета затрат на содержание машинно-тракторного парка на основе действующей системы нормативного регулирования бухгалтерского учета, включая и его отраслевые особенности в сельском хозяйстве, установленные, в частности, следующими нормативными актами Министерства сельского хозяйства Российской Федерации:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "- Методическими рекомендациями по применению Плана счетов бухгалтерского учета финансово-хозяйственной деятельности агропромышленных организаций;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "- Методическими рекомендациями по применению журнально-ордерной формы бухгалтерского учета в агропромышленных организациях;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "- Методическими рекомендациями по бухгалтерскому учету материально-производственных запасов в сельскохозяйственных организациях;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "- Методическими рекомендациями по учету затрат на производство и калькулированию себестоимости продукции (работ, услуг) в сельскохозяйственных организациях;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "- Методическими рекомендациями по бухгалтерскому учету горюче-смазочных материалов в сельскохозяйственных организациях;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "- Методическими рекомендациями по разработке учетной политики в сельскохозяйственных организациях."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "2. Настоящие Методические рекомендации распространяются на сельскохозяйственные организации всех организационно-правовых форм, за исключением крестьянских (фермерских) хозяйств и иных субъектов малого предпринимательства."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "3. Применительно к порядку, изложенному в настоящих Методических рекомендациях, могут формироваться затраты на содержание машинно-тракторного парка при разработке бизнес-планов, инвестиционных проектов, текущих бюджетов и иных планово-экономических расчетов в сельскохозяйственных организациях."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "4. Используемые в настоящих Методических рекомендациях понятия означают:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "машинно-тракторный парк, связанный с ремонтом, обслуживанием и эксплуатацией тракторов, комбайнов, других самоходных машин (кроме грузовых и легковых автомобилей), прицепных и навесных сельскохозяйственных машин и орудий, а также гаражей, навесов, площадок и других объектов основных средств, предназначенных для этих целей."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Машинно-тракторный агрегат - сочетание энергетической части (трактор, самоходное шасси), передаточный механизм и рабочие машины (орудия)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Применяемые машинно-тракторные агрегаты различают:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "- по способу проведения работы - подвижные, стационарные;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "- по наименованию выполняемой работы - пахотные, посевные, уборочные и т.д.;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "- по способу машин - одномашинные, состоящие из трактора (самоходного шасси) и одной сельскохозяйственной машины; многомашинные - из трактора, сцепки и нескольких однотипных машин; комбинированные - из тракторов, нескольких разнотипных машин, выполняющих одновременно разные виды работ;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "- по сочетанию энергетической части, передаточного механизма и машины (орудия) - прицепные, навесные, полунавесные, самоходные;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "- по способу использования энергии - тяговые, тягово-приводные;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "- по количеству используемых источников энергии - агрегата с единым источником, агрегата с двумя и более источниками энергии."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "Производственный процесс - совокупность последовательных технологических и естественных (биологических) процессов, направленных на получение сельскохозяйственной продукции."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Производственный цикл - период времени, в течение которого выполняется производственный процесс (от начала работ до получения конечной продукции)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "Технологический процесс (применительно к земледелию) - способ или совокупность способов обработки почвы, растений с помощью химических, механических или других физических воздействий с целью направленного изменения их свойств или состояния."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "Технологическая операция (сельскохозяйственная работа) - конкретная реализация технологического процесса тем или иным способом."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Технологическая операция является основной расчетной и учетной единицей при организации выполнения производственного процесса и представляет собой совокупность основной и одной или нескольких вспомогательных операций."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "Основная технологическая операция - часть технологического процесса, имеющая законченное действие, или ряд действий, выполненных одним работником (механизатором) или группой работников на одном рабочем месте (загон, участок, поле и т.д.), в результате которых обрабатываемый материал (семена, почва, растение и т.д.) приобретает новое положение или новые требуемые свойства."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Вспомогательные технологические операции - комплекс работ по обеспечению выполнения основных технологических операций. Они включают в себя подготовительно-заключительные работы (подготовка поля, подготовка агрегата и др.) и сопутствующие работы (технологическое обслуживание, регулировка машин в загоне, контроль и оценка качества работы и т.д.)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Основные и вспомогательные технологические операции при механизированном возделывании сельскохозяйственных культур реализуются с помощью тракторов, сельскохозяйственных машин и орудий с определенным набором сменных рабочих органов или приспособлений; эффективность выполнения операций зависит от технических параметров используемой техники, режимов ее работы и возможности соответствующих ее регулировок применительно к конкретным условиям работы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "Работа - деятельность машинно-тракторного парка, результаты которой имеют материальное выражение (в частности, механизированные полевые работы)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Услуга - деятельность машинно-тракторного парка, результаты которой не имеют материального выражения (в частности, тракторные транспортные работы)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Технология производства сельскохозяйственного продукта (применительно к растениеводству) - совокупность технологических процессов и операций, связанных с выращиванием, уборкой, транспортированием, первичной обработкой, складированием и хранением урожая, обеспечивающих получение запланированного количества и определенного (заданного) качества конечной сельскохозяйственной продукции."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Индустриальная технология - регламентированное выполнение всего комплекса технологических операций оптимальным составом машин в соответствии с зональными научно обоснованными технологиями, которые обеспечивают получение запланированного количества и заданного качества продукции и исключают затраты тяжелого физического труда. Эффективность индустриальной технологии достигается за счет использования факторов интенсификации производства сельскохозяйственной продукции."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Интенсивная технология базируется на комплексе следующих условий:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "- использовании комплекса машин;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "- подборе лучших предшественников, новых высокопродуктивных устойчивых к полеганию и осыпанию сортов и гибридов для конкретных почвенно-климатических зон;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "- обеспечении оптимальной кислотности почвы, сбалансированного наличия в ней питательных веществ;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "- применении регуляторов роста и интегрированной защиты растений от сорняков, вредителей и болезней;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "- предположении дробного внесения высокоэффективных минеральных удобрений в различные фазы развития и роста растений при единовременном внесении высоких доз органических удобрений под основную обработку почвы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "При этом предусматривается своевременное и высококачественное выполнение всего комплекса агротехнических мероприятий."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Технологическая карта - обоснованные основные требования к возделыванию сельскохозяйственных культур в конкретных условиях производства, изложенные в виде таблицы, содержащей:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "- последовательное перечисление работ и объема их выполнения, применяемых материальных ресурсов и норм их использования;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "- основные агротехнические требования, календарные сроки и продолжительность каждой технологической операции;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "- рациональные составы машинных агрегатов и их количество;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "- режимы использования машинных агрегатов, потребность в обслуживающем персонале и его квалификации;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "- количество часов работы и дневную выработку;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "- потребность машин в топливе, затраты труда и прямых издержек на единицу работы и весь объем."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "Операционная технология выполнения сельскохозяйственной работы - совокупность способов, правил выполнения основных и вспомогательных технологических операций, их последовательность и закономерность в зависимости от внешних (производственных, агрометеорологических и др.) условий работы машинно-тракторного агрегата."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "Контроль качества выполнения механизированных работ - система отслеживания соответствия их фактического состояния заданным параметрам в соответствии с принятой технологией производств сельскохозяйственного продукта."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "В зависимости от технологического процесса, трудоемкости контроля, условий эксплуатации техники, наличия специалистов и приборов применяют различные виды контроля качества, но во всех случаях необходимо выбирать такой способ и вид контроля, которые давали бы объективные и достоверные результаты."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "В зависимости от цели контроля различают предупредительный, текущий и приемочный контроль."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Предупредительный контроль - определение качества работы по всем показателям во время первых двух заходов в загон. В ходе предупредительного контроля уточняют технологические регулировки применительно к конкретным условиям работы."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "Текущий контроль - выявление соблюдения агротехнических и технологических условий в ходе выполнения механизированных работ."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Приемочный контроль - проверка качества выполненной работы с целью оценки ее соответствия агротехническим требованиям в ходе приемки."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "5. Рациональная организация бухгалтерского учета затрат на содержание машинно-тракторного парка призвана обеспечить:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "- своевременную и правильную идентификацию при отражении затрат с целью определения результативности и эффективности тракторных работ;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "- системное накопление информации о затратах машинно-тракторного парка для организации оперативного контроля за уровнем потребления используемых ресурсов и анализа формирования себестоимости его работ;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "- накопление системы показателей, необходимых для определения экономической эффективности использования отдельных тракторов, марок и тракторного парка в целом;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "- экономически обоснованное включение затрат машинно-тракторного парка в издержки по производству сельскохозяйственной продукции."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "I. Общие положения",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Настоящие Методические рекомендации определяют порядок организации бухгалтерского учета затрат на содержание машинно-тракторного парка на основе действующей системы нормативного регулирования бухгалтерского учета, включая и его отраслевые особенности в сельском хозяйстве, установленные, в частности, следующими нормативными актами Министерства сельского хозяйства Российской Федерации:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 17
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "- Методическими рекомендациями по применению Плана счетов бухгалтерского учета финансово-хозяйственной деятельности агропромышленных организаций;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 18
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "- Методическими рекомендациями по применению журнально-ордерной формы бухгалтерского учета в агропромышленных организациях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 19
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "- Методическими рекомендациями по бухгалтерскому учету материально-производственных запасов в сельскохозяйственных организациях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 20
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "- Методическими рекомендациями по учету затрат на производство и калькулированию себестоимости продукции (работ, услуг) в сельскохозяйственных организациях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 21
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "- Методическими рекомендациями по бухгалтерскому учету горюче-смазочных материалов в сельскохозяйственных организациях;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 22
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "- Методическими рекомендациями по разработке учетной политики в сельскохозяйственных организациях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 23
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Настоящие Методические рекомендации распространяются на сельскохозяйственные организации всех организационно-правовых форм, за исключением крестьянских (фермерских) хозяйств и иных субъектов малого предпринимательства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 24
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Применительно к порядку, изложенному в настоящих Методических рекомендациях, могут формироваться затраты на содержание машинно-тракторного парка при разработке бизнес-планов, инвестиционных проектов, текущих бюджетов и иных планово-экономических расчетов в сельскохозяйственных организациях.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 25
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "4. Используемые в настоящих Методических рекомендациях понятия означают:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 26
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "машинно-тракторный парк, связанный с ремонтом, обслуживанием и эксплуатацией тракторов, комбайнов, других самоходных машин (кроме грузовых и легковых автомобилей), прицепных и навесных сельскохозяйственных машин и орудий, а также гаражей, навесов, площадок и других объектов основных средств, предназначенных для этих целей.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 27
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "Машинно-тракторный агрегат - сочетание энергетической части (трактор, самоходное шасси), передаточный механизм и рабочие машины (орудия).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 28
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "Применяемые машинно-тракторные агрегаты различают:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 29
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "- по способу проведения работы - подвижные, стационарные;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 30
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "- по наименованию выполняемой работы - пахотные, посевные, уборочные и т.д.;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 31
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "- по способу машин - одномашинные, состоящие из трактора (самоходного шасси) и одной сельскохозяйственной машины; многомашинные - из трактора, сцепки и нескольких однотипных машин; комбинированные - из тракторов, нескольких разнотипных машин, выполняющих одновременно разные виды работ;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 32
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "- по сочетанию энергетической части, передаточного механизма и машины (орудия) - прицепные, навесные, полунавесные, самоходные;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 33
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "- по способу использования энергии - тяговые, тягово-приводные;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 34
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "- по количеству используемых источников энергии - агрегата с единым источником, агрегата с двумя и более источниками энергии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 35
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственный процесс - совокупность последовательных технологических и естественных (биологических) процессов, направленных на получение сельскохозяйственной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 36
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Производственный цикл - период времени, в течение которого выполняется производственный процесс (от начала работ до получения конечной продукции).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 37
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "Технологический процесс (применительно к земледелию) - способ или совокупность способов обработки почвы, растений с помощью химических, механических или других физических воздействий с целью направленного изменения их свойств или состояния.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 38
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "Технологическая операция (сельскохозяйственная работа) - конкретная реализация технологического процесса тем или иным способом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 39
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Технологическая операция является основной расчетной и учетной единицей при организации выполнения производственного процесса и представляет собой совокупность основной и одной или нескольких вспомогательных операций.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 40
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "Основная технологическая операция - часть технологического процесса, имеющая законченное действие, или ряд действий, выполненных одним работником (механизатором) или группой работников на одном рабочем месте (загон, участок, поле и т.д.), в результате которых обрабатываемый материал (семена, почва, растение и т.д.) приобретает новое положение или новые требуемые свойства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 41
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Вспомогательные технологические операции - комплекс работ по обеспечению выполнения основных технологических операций. Они включают в себя подготовительно-заключительные работы (подготовка поля, подготовка агрегата и др.) и сопутствующие работы (технологическое обслуживание, регулировка машин в загоне, контроль и оценка качества работы и т.д.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 42
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Основные и вспомогательные технологические операции при механизированном возделывании сельскохозяйственных культур реализуются с помощью тракторов, сельскохозяйственных машин и орудий с определенным набором сменных рабочих органов или приспособлений; эффективность выполнения операций зависит от технических параметров используемой техники, режимов ее работы и возможности соответствующих ее регулировок применительно к конкретным условиям работы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 43
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "Работа - деятельность машинно-тракторного парка, результаты которой имеют материальное выражение (в частности, механизированные полевые работы).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 44
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Услуга - деятельность машинно-тракторного парка, результаты которой не имеют материального выражения (в частности, тракторные транспортные работы).",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 45
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Технология производства сельскохозяйственного продукта (применительно к растениеводству) - совокупность технологических процессов и операций, связанных с выращиванием, уборкой, транспортированием, первичной обработкой, складированием и хранением урожая, обеспечивающих получение запланированного количества и определенного (заданного) качества конечной сельскохозяйственной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 46
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Индустриальная технология - регламентированное выполнение всего комплекса технологических операций оптимальным составом машин в соответствии с зональными научно обоснованными технологиями, которые обеспечивают получение запланированного количества и заданного качества продукции и исключают затраты тяжелого физического труда. Эффективность индустриальной технологии достигается за счет использования факторов интенсификации производства сельскохозяйственной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 47
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Интенсивная технология базируется на комплексе следующих условий:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 48
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "- использовании комплекса машин;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 49
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "- подборе лучших предшественников, новых высокопродуктивных устойчивых к полеганию и осыпанию сортов и гибридов для конкретных почвенно-климатических зон;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 50
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "- обеспечении оптимальной кислотности почвы, сбалансированного наличия в ней питательных веществ;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 51
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "- применении регуляторов роста и интегрированной защиты растений от сорняков, вредителей и болезней;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 52
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "- предположении дробного внесения высокоэффективных минеральных удобрений в различные фазы развития и роста растений при единовременном внесении высоких доз органических удобрений под основную обработку почвы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 53
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "При этом предусматривается своевременное и высококачественное выполнение всего комплекса агротехнических мероприятий.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 54
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Технологическая карта - обоснованные основные требования к возделыванию сельскохозяйственных культур в конкретных условиях производства, изложенные в виде таблицы, содержащей:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 55
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "- последовательное перечисление работ и объема их выполнения, применяемых материальных ресурсов и норм их использования;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 56
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "- основные агротехнические требования, календарные сроки и продолжительность каждой технологической операции;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 57
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "- рациональные составы машинных агрегатов и их количество;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 58
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "- режимы использования машинных агрегатов, потребность в обслуживающем персонале и его квалификации;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 59
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "- количество часов работы и дневную выработку;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 60
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "- потребность машин в топливе, затраты труда и прямых издержек на единицу работы и весь объем.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 61
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "Операционная технология выполнения сельскохозяйственной работы - совокупность способов, правил выполнения основных и вспомогательных технологических операций, их последовательность и закономерность в зависимости от внешних (производственных, агрометеорологических и др.) условий работы машинно-тракторного агрегата.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 62
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "Контроль качества выполнения механизированных работ - система отслеживания соответствия их фактического состояния заданным параметрам в соответствии с принятой технологией производств сельскохозяйственного продукта.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 63
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "В зависимости от технологического процесса, трудоемкости контроля, условий эксплуатации техники, наличия специалистов и приборов применяют различные виды контроля качества, но во всех случаях необходимо выбирать такой способ и вид контроля, которые давали бы объективные и достоверные результаты.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 64
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "В зависимости от цели контроля различают предупредительный, текущий и приемочный контроль.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 65
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Предупредительный контроль - определение качества работы по всем показателям во время первых двух заходов в загон. В ходе предупредительного контроля уточняют технологические регулировки применительно к конкретным условиям работы.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 66
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "Текущий контроль - выявление соблюдения агротехнических и технологических условий в ходе выполнения механизированных работ.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 67
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Приемочный контроль - проверка качества выполненной работы с целью оценки ее соответствия агротехническим требованиям в ходе приемки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 68
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "5. Рациональная организация бухгалтерского учета затрат на содержание машинно-тракторного парка призвана обеспечить:",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 69
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "- своевременную и правильную идентификацию при отражении затрат с целью определения результативности и эффективности тракторных работ;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 70
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "- системное накопление информации о затратах машинно-тракторного парка для организации оперативного контроля за уровнем потребления используемых ресурсов и анализа формирования себестоимости его работ;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 71
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "- накопление системы показателей, необходимых для определения экономической эффективности использования отдельных тракторов, марок и тракторного парка в целом;",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 72
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "- экономически обоснованное включение затрат машинно-тракторного парка в издержки по производству сельскохозяйственной продукции.",
+      "style": "Normal",
+      "source": {
+        "sha256": "814e213236b385c2cc408907504f0680f06e6c0e639e9e96e18b82dca0e08913",
+        "paragraph": 73
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0002_b_00058",
+      "order": 58
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0001",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_zatrat_na_soderz_814e21_a_0003"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_73",
+    "title": "БМЦ Р-73/2016 «ОТЧЕТНОСТЬ ПРИ РЕОРГАНИЗАЦИИ…»",
+    "shortTitle": "ОТЧЕТНОСТЬ ПРИ РЕОРГАНИЗАЦИИ В ФОРМЕ ПРЕОБРАЗОВАНИЯ",
+    "fullTitle": "Р-73-2016 КпР Отчетность при реорганизации в форме преобразования",
+    "currentVersionId": "bmc_r_73_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_73_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_73_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

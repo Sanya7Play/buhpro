@@ -1,0 +1,99 @@
+{
+  "document": {
+    "id": "minfin_order_2018_34n",
+    "title": "СГС «Непроизведенные активы»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета для организаций государственного сектора \"непроизведенные активы\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ДЛЯ ОРГАНИЗАЦИЙ ГОСУДАРСТВЕННОГО СЕКТОРА \"НЕПРОИЗВЕДЕННЫЕ АКТИВЫ\"",
+    "currentVersionId": "minfin_order_2018_34n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2018_34n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2018_34n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0005",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0006",
+          "type": "article",
+          "number": "3",
+          "title": "II. Термины и их определения",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0007",
+          "type": "article",
+          "number": "4",
+          "title": "III. Признание (принятие к бухгалтерскому учету) объектов непроизведенных активов",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0008",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Оценка объектов непроизведенных активов при их признании (принятии к бухгалтерскому учету)",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0009",
+          "type": "article",
+          "number": "6",
+          "title": "V. Последующая оценка объектов непроизведенных активов",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0010",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Обесценение объектов непроизведенных активов",
+          "order": 7,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0011",
+          "type": "article",
+          "number": "8",
+          "title": "VII. Прекращение признания (выбытие с бухгалтерского учета) объектов непроизведенных активов",
+          "order": 8,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0012",
+          "type": "article",
+          "number": "9",
+          "title": "VIII. Раскрытие информации о непроизведенных активах (результатах операций с ними) в бухгалтерской (финансовой) отчетности",
+          "order": 9,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2018_34n_a_0013",
+          "type": "article",
+          "number": "10",
+          "title": "IX. Переходные положения Стандарта при его первом применении",
+          "order": 10,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "cbr_instruction_2022_09_27_6270_u",
+    "title": "Указание ЦБ №6270-У",
+    "shortTitle": "Об объеме, формах, сроках и порядке составления и представления отчетности специализированного депозитария",
+    "fullTitle": "ОБ ОБЪЕМЕ, ФОРМАХ, СРОКАХ И ПОРЯДКЕ СОСТАВЛЕНИЯ И ПРЕДСТАВЛЕНИЯ ОТЧЕТНОСТИ СПЕЦИАЛИЗИРОВАННОГО ДЕПОЗИТАРИЯ",
+    "currentVersionId": "cbr_instruction_2022_09_27_6270_u_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_instruction_2022_09_27_6270_u_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_instruction_2022_09_27_6270_u_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2022_09_27_6270_u_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2022_09_27_6270_u_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Приложение № 2",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2022_09_27_6270_u_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Приложение № 3",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

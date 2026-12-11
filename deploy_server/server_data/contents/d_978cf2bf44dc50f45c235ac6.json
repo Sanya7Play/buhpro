@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_letter_2025_12_22_02_07_09_124784",
+    "title": "СГС «План счетов бюджетного учета»",
+    "shortTitle": "План счетов бюджетного учета",
+    "fullTitle": "План счетов бюджетного учета",
+    "currentVersionId": "minfin_letter_2025_12_22_02_07_09_124784_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_letter_2025_12_22_02_07_09_124784_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_letter_2025_12_22_02_07_09_124784_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

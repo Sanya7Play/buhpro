@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "minagri_order_2002_06_19_559",
+    "title": "Приказ Минсельхоз №559",
+    "shortTitle": "Об утверждении методических рекомендаций по бухгалтерскому учету основных средств сельскохозяйственных организаций",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО БУХГАЛТЕРСКОМУ УЧЕТУ ОСНОВНЫХ СРЕДСТВ СЕЛЬСКОХОЗЯЙСТВЕННЫХ ОРГАНИЗАЦИЙ",
+    "currentVersionId": "minagri_order_2002_06_19_559_v1"
+  },
+  "contents": [
+    {
+      "id": "minagri_order_2002_06_19_559_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minagri_order_2002_06_19_559_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minagri_order_2002_06_19_559_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Приложение № 1",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

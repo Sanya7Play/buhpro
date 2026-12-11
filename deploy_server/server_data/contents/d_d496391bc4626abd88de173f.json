@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_bas_067e3d",
+    "title": "МР «БАС»",
+    "shortTitle": "БАС",
+    "fullTitle": "БАС",
+    "currentVersionId": "other_methodology_unknown_bas_067e3d_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_bas_067e3d_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_bas_067e3d_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_bas_067e3d_source_5cf2d2c1babb",
+          "type": "article",
+          "number": "",
+          "title": "Приложение АКБ в формах ОБАС",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

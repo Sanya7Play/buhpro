@@ -1,0 +1,1266 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf",
+    "documentTitle": "МР «бухгалтерскому учету и отчетности на хлебоприемных и зернопер…»",
+    "number": "18",
+    "title": "Приложение № 1",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение N 1"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "к Методическим указаниям"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "по инвентаризации имущества"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "и финансовых обязательств,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "утвержденных Приказом Минфина РФ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "ПРИКАЗ N"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "(постановление, распоряжение)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "по _______________________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "(наименование организации)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "от \"__\" _______________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Для проведения инвентаризации в ______________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "назначается инвентаризационная комиссия (постоянно действующая,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "рабочая) в составе:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "1. Председатель (должность, фамилия, имя, отчество) __________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "2. Члены комиссии (должность, фамилия, имя, отчество) ________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00016",
+      "type": "paragraph",
+      "order": 16,
+      "text": "Инвентаризации подлежат ______________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00017",
+      "type": "paragraph",
+      "order": 17,
+      "text": "(имущество и финансовые обязательства)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00018",
+      "type": "paragraph",
+      "order": 18,
+      "text": "К инвентаризации приступить __________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00019",
+      "type": "paragraph",
+      "order": 19,
+      "text": "(дата)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00020",
+      "type": "paragraph",
+      "order": 20,
+      "text": "и окончить ___________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00021",
+      "type": "paragraph",
+      "order": 21,
+      "text": "(дата)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00022",
+      "type": "paragraph",
+      "order": 22,
+      "text": "Причина инвентаризации _______________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00023",
+      "type": "paragraph",
+      "order": 23,
+      "text": "(контрольная проверка,"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00024",
+      "type": "paragraph",
+      "order": 24,
+      "text": "смена материально-ответственных лиц, переоценка и т.д.)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00025",
+      "type": "paragraph",
+      "order": 25,
+      "text": "Материалы по инвентаризации сдать в бухгалтерию ______________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00026",
+      "type": "paragraph",
+      "order": 26,
+      "text": "_______________________ не позднее __________________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00027",
+      "type": "paragraph",
+      "order": 27,
+      "text": "Руководитель _________________________________________________"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00028",
+      "type": "paragraph",
+      "order": 28,
+      "text": "Отсутствие хотя бы одного члена комиссии при проведении инвентаризации служит основанием для признания результатов инвентаризации недействительными."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00029",
+      "type": "paragraph",
+      "order": 29,
+      "text": "До начала проверки фактического наличия имущества инвентаризационной комиссии надлежит получить последние на момент инвентаризации приходные и расходные документы или отчеты о движении материальных ценностей и денежных средств."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00030",
+      "type": "paragraph",
+      "order": 30,
+      "text": "Председатель инвентаризационной комиссии визирует все приходные и расходные документы, приложенные к реестрам (отчетам), с указанием \"до инвентаризации на \"___\" (дата)\", что должно служить бухгалтерии основанием для определения остатков имущества к началу инвентаризации по учетным данным."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00031",
+      "type": "paragraph",
+      "order": 31,
+      "text": "Материально-ответственные лица дают расписки о том, что к началу инвентаризации все расходные и приходные документы на имущество сданы в бухгалтерию или переданы комиссии и все ценности, поступившие на их ответственность, оприходованы, а выбывшие списаны в расход. Аналогичные расписки дают и лица, имеющие подотчетные суммы на приобретение или доверенности на получение имущества."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00032",
+      "type": "paragraph",
+      "order": 32,
+      "text": "Сведения о фактическом наличии имущества и реальности учтенных финансовых обязательств записываются в инвентаризационные описи или акты инвентаризации не менее чем в двух экземплярах."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00033",
+      "type": "paragraph",
+      "order": 33,
+      "text": "Инвентаризационная комиссия обеспечивает полноту и точность внесения в описи данных о фактических остатках основных средств, запасов, товаров, денежных средств, другого имущества и финансовых обязательств, правильность и своевременность оформления материалов инвентаризации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00034",
+      "type": "paragraph",
+      "order": 34,
+      "text": "Фактическое наличие имущества при инвентаризации определяют путем обязательного подсчета, взвешивания, обмера."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00035",
+      "type": "paragraph",
+      "order": 35,
+      "text": "Руководитель организации должен создать условия, обеспечивающие полную и точную проверку фактического наличия имущества в установленные сроки (обеспечить рабочей силой для перевешивания и перемещения грузов, технически исправным весовым хозяйством, измерительными и контрольными приборами, мерной тарой)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00036",
+      "type": "paragraph",
+      "order": 36,
+      "text": "По материалам и товарам, хранящимся в неповрежденной упаковке поставщика, количество этих ценностей может определяться на основании документов при обязательной проверке в натуре (на выборку) части этих ценностей. Определение веса (или объема) навалочных материалов допускается производить на основании обмеров и технических расчетов."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00037",
+      "type": "paragraph",
+      "order": 37,
+      "text": "При инвентаризации большого количества весовых товаров ведомости отвесов ведут раздельно один из членов инвентаризационной комиссии и материально-ответственное лицо. В конце рабочего дня (или по окончании перевески) данные этих ведомостей сличают и выверенный итог вносят в опись. Акты обмеров, технические расчеты и ведомости отвесов прилагают к описи."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00038",
+      "type": "paragraph",
+      "order": 38,
+      "text": "Проверка фактического наличия имущества производится при обязательном участии материально-ответственных лиц."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00039",
+      "type": "paragraph",
+      "order": 39,
+      "text": "Инвентаризационные описи могут быть заполнены как с использованием средств вычислительной и другой организационной техники, так и ручным способом."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00040",
+      "type": "paragraph",
+      "order": 40,
+      "text": "Описи заполняются чернилами или шариковой ручкой четко и ясно, без помарок и подчисток."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00041",
+      "type": "paragraph",
+      "order": 41,
+      "text": "Наименования инвентаризуемых ценностей и объектов, их количество указывают в описях по номенклатуре и в единицах измерения, принятых в учете."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00042",
+      "type": "paragraph",
+      "order": 42,
+      "text": "На каждой странице описи указывают прописью число порядковых номеров материальных ценностей и общий итог количества в натуральных показателях, записанных на данной странице, вне зависимости от того, в каких единицах измерения (штуках, килограммах, метрах и т.д.) эти ценности показаны."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00043",
+      "type": "paragraph",
+      "order": 43,
+      "text": "Исправление ошибок производится во всех экземплярах описей путем зачеркивания неправильных записей и проставления над зачеркнутыми правильных записей. Исправления должны быть оговорены и подписаны всеми членами инвентаризационной комиссии и материально-ответственными лицами."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00044",
+      "type": "paragraph",
+      "order": 44,
+      "text": "В описях не допускается оставлять незаполненные строки. На последних страницах незаполненные строки прочеркиваются."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00045",
+      "type": "paragraph",
+      "order": 45,
+      "text": "На последней странице описи должна быть сделана отметка о проверке цен, таксировки и подсчета итогов за подписями лиц, производивших эту проверку."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00046",
+      "type": "paragraph",
+      "order": 46,
+      "text": "Описи подписывают все члены инвентаризационной комиссии и материально-ответственные лица. В конце описи материально-ответственные лица дают расписку, подтверждающую проверку комиссией имущества в их присутствии, об отсутствии к членам комиссии каких-либо претензий и принятии перечисленного в описи имущества на ответственное хранение."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00047",
+      "type": "paragraph",
+      "order": 47,
+      "text": "При проверке фактического наличия имущества в случае смены материально-ответственных лиц принявший имущество расписывается в описи в получении, а сдавший - в сдаче этого имущества."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00048",
+      "type": "paragraph",
+      "order": 48,
+      "text": "На имущество, находящееся на ответственном хранении, арендованное или полученное для переработки, составляются отдельные описи."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00049",
+      "type": "paragraph",
+      "order": 49,
+      "text": "Если инвентаризация имущества проводится в течение нескольких дней, то помещения, где хранятся материальные ценности, при уходе инвентаризационной комиссии должны быть опечатаны. Во время перерывов в работе инвентаризационных комиссий (в обеденный перерыв, в ночное время, по другим причинам) описи должны храниться в ящике (шкафу, сейфе) в закрытом помещении, где проводится инвентаризация."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00050",
+      "type": "paragraph",
+      "order": 50,
+      "text": "В тех случаях, когда материально-ответственные лица обнаружат после инвентаризации ошибки в описях, они должны немедленно (до открытия склада, кладовой, секции и т.п.) заявить об этом председателю инвентаризационной комиссии. Инвентаризационная комиссия осуществляет проверку указанных фактов и в случае их подтверждения производит исправление выявленных ошибок в установленном порядке."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00051",
+      "type": "paragraph",
+      "order": 51,
+      "text": "Для оформления инвентаризации необходимо применять формы первичной учетной документации по инвентаризации имущества и финансовых обязательств."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00052",
+      "type": "paragraph",
+      "order": 52,
+      "text": "По окончании инвентаризации могут проводиться контрольные проверки правильности проведения инвентаризации. Их следует проводить с участием членов инвентаризационных комиссий и материально-ответственных лиц обязательно до открытия склада, кладовой, секции и т.п., где проводилась инвентаризация."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00053",
+      "type": "paragraph",
+      "order": 53,
+      "text": "Результаты контрольных проверок правильности проведения инвентаризаций оформляются актом и регистрируются в книге учета контрольных проверок правильности проведения инвентаризаций."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00054",
+      "type": "paragraph",
+      "order": 54,
+      "text": "В межинвентаризационный период в организациях с большой номенклатурой ценностей могут проводиться выборочные инвентаризации материальных ценностей в местах их хранения и переработки."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00055",
+      "type": "paragraph",
+      "order": 55,
+      "text": "Контрольные проверки правильности проведения инвентаризаций и выборочные инвентаризации, проводимые в межинвентаризационный период, осуществляются инвентаризационными комиссиями по распоряжению руководителя организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00056",
+      "type": "paragraph",
+      "order": 56,
+      "text": "Порядок оформления результатов инвентаризации"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00057",
+      "type": "paragraph",
+      "order": 57,
+      "text": "Выявленные при инвентаризации расхождения фактического наличия имущества с данными бухгалтерского учета регулируются в соответствии с Положением о бухгалтерском учете и отчетности в Российской Федерации в следующем порядке:"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00058",
+      "type": "paragraph",
+      "order": 58,
+      "text": "- излишек имущества приходуется по рыночной стоимости на дату проведения инвентаризации, и соответствующая сумма зачисляется на финансовые результаты хлебопекарного предприятия;"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00059",
+      "type": "paragraph",
+      "order": 59,
+      "text": "- недостача имущества и его порча в пределах норм естественной убыли относятся на издержки производства, сверх норм - на счет виновных лиц. Если виновные лица не установлены или суд отказал во взыскании убытков с них, то убытки от недостачи имущества и его порчи списываются на финансовые результаты организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00060",
+      "type": "paragraph",
+      "order": 60,
+      "text": "Нормы убыли могут применяться лишь в случаях выявления фактических недостач."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00061",
+      "type": "paragraph",
+      "order": 61,
+      "text": "Убыль ценностей в пределах установленных норм определяется после зачета недостач ценностей излишками по пересортице. В том случае, если после зачета по пересортице, проведенного в установленном порядке, все же оказалась недостача ценностей, то нормы естественной убыли должны применяться только по тому наименованию ценностей, по которому установлена недостача. При отсутствии норм убыль рассматривается как недостача сверх норм."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00062",
+      "type": "paragraph",
+      "order": 62,
+      "text": "В документах, представляемых для оформления списания недостач ценностей и порчи сверх норм естественной убыли, должны быть решения следственных или судебных органов, подтверждающие отсутствие виновных лиц, либо отказ на взыскание ущерба с виновных лиц, либо заключение о факте порчи ценностей, полученное от отдела технического контроля или соответствующих специализированных организаций (инспекции по качеству и др.)."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00063",
+      "type": "paragraph",
+      "order": 63,
+      "text": "Взаимный зачет излишков и недостач в результате пересортицы может быть допущен только в виде исключения за один и тот же проверяемый период, у одного и того же проверяемого лица, в отношении товарно-материальных ценностей одного и того же наименования и в тождественных количествах."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00064",
+      "type": "paragraph",
+      "order": 64,
+      "text": "О допущенной пересортице материально-ответственные лица представляют подробные объяснения инвентаризационной комиссии."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00065",
+      "type": "paragraph",
+      "order": 65,
+      "text": "В том случае, когда при зачете недостач излишками по пересортице стоимость недостающих ценностей выше стоимости ценностей, оказавшихся в излишке, эта разница в стоимости относится на виновных лиц. Если конкретные виновники пересортицы не установлены, то суммовые разницы рассматриваются как недостачи сверх норм убыли и списываются в организациях на издержки производства."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00066",
+      "type": "paragraph",
+      "order": 66,
+      "text": "На разницу в стоимости от пересортицы в сторону недостачи, образовавшейся не по вине материально-ответственных лиц, в протоколах инвентаризационной комиссии должны быть даны исчерпывающие объяснения о причинах, по которым такая разница не отнесена на виновных лиц."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00067",
+      "type": "paragraph",
+      "order": 67,
+      "text": "Предложения о регулировании выявленных при инвентаризации расхождений фактического наличия ценностей и данных бухгалтерского учета представляются на рассмотрение руководителю организации. Окончательное решение о зачете принимает руководитель организации."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00068",
+      "type": "paragraph",
+      "order": 68,
+      "text": "Результаты инвентаризации должны быть отражены в учете и отчетности того месяца, в котором была закончена инвентаризация, а по годовой инвентаризации - в годовом бухгалтерском отчете."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00069",
+      "type": "paragraph",
+      "order": 69,
+      "text": "Данные результатов проведенных в отчетном году инвентаризаций обобщаются в ведомости результатов, выявленных инвентаризацией."
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение N 1",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11011
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "к Методическим указаниям",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11012
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "по инвентаризации имущества",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11013
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "и финансовых обязательств,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11014
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "утвержденных Приказом Минфина РФ",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11015
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "ПРИКАЗ N",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11018
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "(постановление, распоряжение)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11019
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "по _______________________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11021
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "(наименование организации)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11022
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00009",
+      "order": 9
+    },
+    {
+      "type": "paragraph",
+      "text": "от \"__\" _______________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11023
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Для проведения инвентаризации в ______________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11024
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "назначается инвентаризационная комиссия (постоянно действующая,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11025
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00012",
+      "order": 12
+    },
+    {
+      "type": "paragraph",
+      "text": "рабочая) в составе:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11026
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00013",
+      "order": 13
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Председатель (должность, фамилия, имя, отчество) __________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11027
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00014",
+      "order": 14
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Члены комиссии (должность, фамилия, имя, отчество) ________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11029
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00015",
+      "order": 15
+    },
+    {
+      "type": "paragraph",
+      "text": "Инвентаризации подлежат ______________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11031
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00016",
+      "order": 16
+    },
+    {
+      "type": "paragraph",
+      "text": "(имущество и финансовые обязательства)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11033
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00017",
+      "order": 17
+    },
+    {
+      "type": "paragraph",
+      "text": "К инвентаризации приступить __________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11034
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00018",
+      "order": 18
+    },
+    {
+      "type": "paragraph",
+      "text": "(дата)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11035
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00019",
+      "order": 19
+    },
+    {
+      "type": "paragraph",
+      "text": "и окончить ___________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11036
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00020",
+      "order": 20
+    },
+    {
+      "type": "paragraph",
+      "text": "(дата)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11037
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00021",
+      "order": 21
+    },
+    {
+      "type": "paragraph",
+      "text": "Причина инвентаризации _______________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11038
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00022",
+      "order": 22
+    },
+    {
+      "type": "paragraph",
+      "text": "(контрольная проверка,",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11039
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00023",
+      "order": 23
+    },
+    {
+      "type": "paragraph",
+      "text": "смена материально-ответственных лиц, переоценка и т.д.)",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11041
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00024",
+      "order": 24
+    },
+    {
+      "type": "paragraph",
+      "text": "Материалы по инвентаризации сдать в бухгалтерию ______________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11042
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00025",
+      "order": 25
+    },
+    {
+      "type": "paragraph",
+      "text": "_______________________ не позднее __________________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11043
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00026",
+      "order": 26
+    },
+    {
+      "type": "paragraph",
+      "text": "Руководитель _________________________________________________",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11045
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00027",
+      "order": 27
+    },
+    {
+      "type": "paragraph",
+      "text": "Отсутствие хотя бы одного члена комиссии при проведении инвентаризации служит основанием для признания результатов инвентаризации недействительными.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11047
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00028",
+      "order": 28
+    },
+    {
+      "type": "paragraph",
+      "text": "До начала проверки фактического наличия имущества инвентаризационной комиссии надлежит получить последние на момент инвентаризации приходные и расходные документы или отчеты о движении материальных ценностей и денежных средств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11048
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00029",
+      "order": 29
+    },
+    {
+      "type": "paragraph",
+      "text": "Председатель инвентаризационной комиссии визирует все приходные и расходные документы, приложенные к реестрам (отчетам), с указанием \"до инвентаризации на \"___\" (дата)\", что должно служить бухгалтерии основанием для определения остатков имущества к началу инвентаризации по учетным данным.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11049
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00030",
+      "order": 30
+    },
+    {
+      "type": "paragraph",
+      "text": "Материально-ответственные лица дают расписки о том, что к началу инвентаризации все расходные и приходные документы на имущество сданы в бухгалтерию или переданы комиссии и все ценности, поступившие на их ответственность, оприходованы, а выбывшие списаны в расход. Аналогичные расписки дают и лица, имеющие подотчетные суммы на приобретение или доверенности на получение имущества.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11050
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00031",
+      "order": 31
+    },
+    {
+      "type": "paragraph",
+      "text": "Сведения о фактическом наличии имущества и реальности учтенных финансовых обязательств записываются в инвентаризационные описи или акты инвентаризации не менее чем в двух экземплярах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11051
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00032",
+      "order": 32
+    },
+    {
+      "type": "paragraph",
+      "text": "Инвентаризационная комиссия обеспечивает полноту и точность внесения в описи данных о фактических остатках основных средств, запасов, товаров, денежных средств, другого имущества и финансовых обязательств, правильность и своевременность оформления материалов инвентаризации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11052
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00033",
+      "order": 33
+    },
+    {
+      "type": "paragraph",
+      "text": "Фактическое наличие имущества при инвентаризации определяют путем обязательного подсчета, взвешивания, обмера.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11053
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00034",
+      "order": 34
+    },
+    {
+      "type": "paragraph",
+      "text": "Руководитель организации должен создать условия, обеспечивающие полную и точную проверку фактического наличия имущества в установленные сроки (обеспечить рабочей силой для перевешивания и перемещения грузов, технически исправным весовым хозяйством, измерительными и контрольными приборами, мерной тарой).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11054
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00035",
+      "order": 35
+    },
+    {
+      "type": "paragraph",
+      "text": "По материалам и товарам, хранящимся в неповрежденной упаковке поставщика, количество этих ценностей может определяться на основании документов при обязательной проверке в натуре (на выборку) части этих ценностей. Определение веса (или объема) навалочных материалов допускается производить на основании обмеров и технических расчетов.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11055
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00036",
+      "order": 36
+    },
+    {
+      "type": "paragraph",
+      "text": "При инвентаризации большого количества весовых товаров ведомости отвесов ведут раздельно один из членов инвентаризационной комиссии и материально-ответственное лицо. В конце рабочего дня (или по окончании перевески) данные этих ведомостей сличают и выверенный итог вносят в опись. Акты обмеров, технические расчеты и ведомости отвесов прилагают к описи.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11056
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00037",
+      "order": 37
+    },
+    {
+      "type": "paragraph",
+      "text": "Проверка фактического наличия имущества производится при обязательном участии материально-ответственных лиц.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11057
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00038",
+      "order": 38
+    },
+    {
+      "type": "paragraph",
+      "text": "Инвентаризационные описи могут быть заполнены как с использованием средств вычислительной и другой организационной техники, так и ручным способом.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11058
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00039",
+      "order": 39
+    },
+    {
+      "type": "paragraph",
+      "text": "Описи заполняются чернилами или шариковой ручкой четко и ясно, без помарок и подчисток.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11059
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00040",
+      "order": 40
+    },
+    {
+      "type": "paragraph",
+      "text": "Наименования инвентаризуемых ценностей и объектов, их количество указывают в описях по номенклатуре и в единицах измерения, принятых в учете.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11060
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00041",
+      "order": 41
+    },
+    {
+      "type": "paragraph",
+      "text": "На каждой странице описи указывают прописью число порядковых номеров материальных ценностей и общий итог количества в натуральных показателях, записанных на данной странице, вне зависимости от того, в каких единицах измерения (штуках, килограммах, метрах и т.д.) эти ценности показаны.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11061
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00042",
+      "order": 42
+    },
+    {
+      "type": "paragraph",
+      "text": "Исправление ошибок производится во всех экземплярах описей путем зачеркивания неправильных записей и проставления над зачеркнутыми правильных записей. Исправления должны быть оговорены и подписаны всеми членами инвентаризационной комиссии и материально-ответственными лицами.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11062
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00043",
+      "order": 43
+    },
+    {
+      "type": "paragraph",
+      "text": "В описях не допускается оставлять незаполненные строки. На последних страницах незаполненные строки прочеркиваются.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11063
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00044",
+      "order": 44
+    },
+    {
+      "type": "paragraph",
+      "text": "На последней странице описи должна быть сделана отметка о проверке цен, таксировки и подсчета итогов за подписями лиц, производивших эту проверку.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11064
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00045",
+      "order": 45
+    },
+    {
+      "type": "paragraph",
+      "text": "Описи подписывают все члены инвентаризационной комиссии и материально-ответственные лица. В конце описи материально-ответственные лица дают расписку, подтверждающую проверку комиссией имущества в их присутствии, об отсутствии к членам комиссии каких-либо претензий и принятии перечисленного в описи имущества на ответственное хранение.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11065
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00046",
+      "order": 46
+    },
+    {
+      "type": "paragraph",
+      "text": "При проверке фактического наличия имущества в случае смены материально-ответственных лиц принявший имущество расписывается в описи в получении, а сдавший - в сдаче этого имущества.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11066
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00047",
+      "order": 47
+    },
+    {
+      "type": "paragraph",
+      "text": "На имущество, находящееся на ответственном хранении, арендованное или полученное для переработки, составляются отдельные описи.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11067
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00048",
+      "order": 48
+    },
+    {
+      "type": "paragraph",
+      "text": "Если инвентаризация имущества проводится в течение нескольких дней, то помещения, где хранятся материальные ценности, при уходе инвентаризационной комиссии должны быть опечатаны. Во время перерывов в работе инвентаризационных комиссий (в обеденный перерыв, в ночное время, по другим причинам) описи должны храниться в ящике (шкафу, сейфе) в закрытом помещении, где проводится инвентаризация.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11068
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00049",
+      "order": 49
+    },
+    {
+      "type": "paragraph",
+      "text": "В тех случаях, когда материально-ответственные лица обнаружат после инвентаризации ошибки в описях, они должны немедленно (до открытия склада, кладовой, секции и т.п.) заявить об этом председателю инвентаризационной комиссии. Инвентаризационная комиссия осуществляет проверку указанных фактов и в случае их подтверждения производит исправление выявленных ошибок в установленном порядке.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11069
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00050",
+      "order": 50
+    },
+    {
+      "type": "paragraph",
+      "text": "Для оформления инвентаризации необходимо применять формы первичной учетной документации по инвентаризации имущества и финансовых обязательств.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11070
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00051",
+      "order": 51
+    },
+    {
+      "type": "paragraph",
+      "text": "По окончании инвентаризации могут проводиться контрольные проверки правильности проведения инвентаризации. Их следует проводить с участием членов инвентаризационных комиссий и материально-ответственных лиц обязательно до открытия склада, кладовой, секции и т.п., где проводилась инвентаризация.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11071
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00052",
+      "order": 52
+    },
+    {
+      "type": "paragraph",
+      "text": "Результаты контрольных проверок правильности проведения инвентаризаций оформляются актом и регистрируются в книге учета контрольных проверок правильности проведения инвентаризаций.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11072
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00053",
+      "order": 53
+    },
+    {
+      "type": "paragraph",
+      "text": "В межинвентаризационный период в организациях с большой номенклатурой ценностей могут проводиться выборочные инвентаризации материальных ценностей в местах их хранения и переработки.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11073
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00054",
+      "order": 54
+    },
+    {
+      "type": "paragraph",
+      "text": "Контрольные проверки правильности проведения инвентаризаций и выборочные инвентаризации, проводимые в межинвентаризационный период, осуществляются инвентаризационными комиссиями по распоряжению руководителя организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11074
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00055",
+      "order": 55
+    },
+    {
+      "type": "paragraph",
+      "text": "Порядок оформления результатов инвентаризации",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11076
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00056",
+      "order": 56
+    },
+    {
+      "type": "paragraph",
+      "text": "Выявленные при инвентаризации расхождения фактического наличия имущества с данными бухгалтерского учета регулируются в соответствии с Положением о бухгалтерском учете и отчетности в Российской Федерации в следующем порядке:",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11078
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00057",
+      "order": 57
+    },
+    {
+      "type": "paragraph",
+      "text": "- излишек имущества приходуется по рыночной стоимости на дату проведения инвентаризации, и соответствующая сумма зачисляется на финансовые результаты хлебопекарного предприятия;",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11079
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00058",
+      "order": 58
+    },
+    {
+      "type": "paragraph",
+      "text": "- недостача имущества и его порча в пределах норм естественной убыли относятся на издержки производства, сверх норм - на счет виновных лиц. Если виновные лица не установлены или суд отказал во взыскании убытков с них, то убытки от недостачи имущества и его порчи списываются на финансовые результаты организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11080
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00059",
+      "order": 59
+    },
+    {
+      "type": "paragraph",
+      "text": "Нормы убыли могут применяться лишь в случаях выявления фактических недостач.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11081
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00060",
+      "order": 60
+    },
+    {
+      "type": "paragraph",
+      "text": "Убыль ценностей в пределах установленных норм определяется после зачета недостач ценностей излишками по пересортице. В том случае, если после зачета по пересортице, проведенного в установленном порядке, все же оказалась недостача ценностей, то нормы естественной убыли должны применяться только по тому наименованию ценностей, по которому установлена недостача. При отсутствии норм убыль рассматривается как недостача сверх норм.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11082
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00061",
+      "order": 61
+    },
+    {
+      "type": "paragraph",
+      "text": "В документах, представляемых для оформления списания недостач ценностей и порчи сверх норм естественной убыли, должны быть решения следственных или судебных органов, подтверждающие отсутствие виновных лиц, либо отказ на взыскание ущерба с виновных лиц, либо заключение о факте порчи ценностей, полученное от отдела технического контроля или соответствующих специализированных организаций (инспекции по качеству и др.).",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11083
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00062",
+      "order": 62
+    },
+    {
+      "type": "paragraph",
+      "text": "Взаимный зачет излишков и недостач в результате пересортицы может быть допущен только в виде исключения за один и тот же проверяемый период, у одного и того же проверяемого лица, в отношении товарно-материальных ценностей одного и того же наименования и в тождественных количествах.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11084
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00063",
+      "order": 63
+    },
+    {
+      "type": "paragraph",
+      "text": "О допущенной пересортице материально-ответственные лица представляют подробные объяснения инвентаризационной комиссии.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11085
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00064",
+      "order": 64
+    },
+    {
+      "type": "paragraph",
+      "text": "В том случае, когда при зачете недостач излишками по пересортице стоимость недостающих ценностей выше стоимости ценностей, оказавшихся в излишке, эта разница в стоимости относится на виновных лиц. Если конкретные виновники пересортицы не установлены, то суммовые разницы рассматриваются как недостачи сверх норм убыли и списываются в организациях на издержки производства.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11086
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00065",
+      "order": 65
+    },
+    {
+      "type": "paragraph",
+      "text": "На разницу в стоимости от пересортицы в сторону недостачи, образовавшейся не по вине материально-ответственных лиц, в протоколах инвентаризационной комиссии должны быть даны исчерпывающие объяснения о причинах, по которым такая разница не отнесена на виновных лиц.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11087
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00066",
+      "order": 66
+    },
+    {
+      "type": "paragraph",
+      "text": "Предложения о регулировании выявленных при инвентаризации расхождений фактического наличия ценностей и данных бухгалтерского учета представляются на рассмотрение руководителю организации. Окончательное решение о зачете принимает руководитель организации.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11088
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00067",
+      "order": 67
+    },
+    {
+      "type": "paragraph",
+      "text": "Результаты инвентаризации должны быть отражены в учете и отчетности того месяца, в котором была закончена инвентаризация, а по годовой инвентаризации - в годовом бухгалтерском отчете.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11089
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00068",
+      "order": 68
+    },
+    {
+      "type": "paragraph",
+      "text": "Данные результатов проведенных в отчетном году инвентаризаций обобщаются в ведомости результатов, выявленных инвентаризацией.",
+      "style": "Normal",
+      "source": {
+        "sha256": "d3efbfeac48dc33d50630c46c8f7c1214406baaaf669364a8e016dfc307dae4e",
+        "paragraph": 11090
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0018_b_00069",
+      "order": 69
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0017",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_i_otchetnosti_na_d3efbf_a_0019"
+  }
+}

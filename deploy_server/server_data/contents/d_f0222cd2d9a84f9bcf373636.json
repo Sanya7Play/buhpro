@@ -1,0 +1,51 @@
+{
+  "document": {
+    "id": "cbr_instruction_2021_01_11_5694_u",
+    "title": "Указание ЦБ №5694-У",
+    "shortTitle": "О порядке отражения на счетах бухгалтерского учета кредитными организациями операций, связанных с выполнением обязательных резервных требований",
+    "fullTitle": "О ПОРЯДКЕ ОТРАЖЕНИЯ НА СЧЕТАХ БУХГАЛТЕРСКОГО УЧЕТА КРЕДИТНЫМИ ОРГАНИЗАЦИЯМИ ОПЕРАЦИЙ, СВЯЗАННЫХ С ВЫПОЛНЕНИЕМ ОБЯЗАТЕЛЬНЫХ РЕЗЕРВНЫХ ТРЕБОВАНИЙ",
+    "currentVersionId": "cbr_instruction_2021_01_11_5694_u_v1"
+  },
+  "contents": [
+    {
+      "id": "cbr_instruction_2021_01_11_5694_u_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "cbr_instruction_2021_01_11_5694_u_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2021_01_11_5694_u_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "Глава 1. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2021_01_11_5694_u_a_0003",
+          "type": "article",
+          "number": "3",
+          "title": "Глава 2. Бухгалтерский учет кредитной организацией операций, связанных с выполнением обязательных резервных требований",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "cbr_instruction_2021_01_11_5694_u_a_0004",
+          "type": "article",
+          "number": "4",
+          "title": "Глава 3. Заключительные положения",
+          "order": 4,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

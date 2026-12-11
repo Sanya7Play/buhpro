@@ -1,0 +1,477 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "documentTitle": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "number": "4",
+    "title": "Приложение № 3",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 3"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "\n(наименование организации)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": " | код вида выдачи |  | \n | код марки |  | \n | табельный номер приемщика |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": " | Ведомость N |  |  |  | \nучета возврата талонов на |  |  |  |  | \n |  | (наименование и марка ГСМ) |  |  | \nза \"__\" _________ 200_ г. |  |  |  |  | \n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "Приемщик | \n | (фамилия, имя, отчество)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Автомобиль |  | Номер путевого листа | Фамилия, имя, отчество | Табельный номер водителя | Возвращено (литров) |  | Номера талонов | Расписка водителя в сдаче талонов\nмодель | номер |  |  |  |  |  |  | \n |  |  |  |  | цифрами | прописью |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Печатается с оборотом без титульной части. На обороте внизу перед подписями печатается \"Всего по ведомости\""
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "N |  |  | возвращено |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "\n(наименование талонов по маркам и количество прописью)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Приемщик | \n | (подпись)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Указанные в ведомости N _____________________ талоны для повторной выдачи водителям"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "получил | \n | (подпись раздатчика талонов)"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 3",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 638
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00001",
+      "order": 1
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование организации)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование организации)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 643
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00002",
+      "order": 2
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "код вида выдачи",
+          "",
+          ""
+        ],
+        [
+          "",
+          "код марки",
+          "",
+          ""
+        ],
+        [
+          "",
+          "табельный номер приемщика",
+          "",
+          ""
+        ]
+      ],
+      "columns": 4,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": " | код вида выдачи |  | \n | код марки |  | \n | табельный номер приемщика |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 657
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00003",
+      "order": 3
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "",
+          "Ведомость N",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "учета возврата талонов на",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "(наименование и марка ГСМ)",
+          "",
+          "",
+          ""
+        ],
+        [
+          "за \"__\" _________ 200_ г.",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "columnSpan": 3,
+          "rowSpan": 1
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "columnSpan": 6,
+          "rowSpan": 1
+        }
+      ],
+      "text": " | Ведомость N |  |  |  | \nучета возврата талонов на |  |  |  |  | \n |  | (наименование и марка ГСМ) |  |  | \nза \"__\" _________ 200_ г. |  |  |  |  | \n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 680
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00004",
+      "order": 4
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Приемщик",
+          ""
+        ],
+        [
+          "",
+          "(фамилия, имя, отчество)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Приемщик | \n | (фамилия, имя, отчество)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 686
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Автомобиль",
+          "",
+          "Номер путевого листа",
+          "Фамилия, имя, отчество",
+          "Табельный номер водителя",
+          "Возвращено (литров)",
+          "",
+          "Номера талонов",
+          "Расписка водителя в сдаче талонов"
+        ],
+        [
+          "модель",
+          "номер",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "цифрами",
+          "прописью",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 9,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Автомобиль |  | Номер путевого листа | Фамилия, имя, отчество | Табельный номер водителя | Возвращено (литров) |  | Номера талонов | Расписка водителя в сдаче талонов\nмодель | номер |  |  |  |  |  |  | \n |  |  |  |  | цифрами | прописью |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 730
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Печатается с оборотом без титульной части. На обороте внизу перед подписями печатается \"Всего по ведомости\"",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 731
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "N",
+          "",
+          "",
+          "возвращено",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "N |  |  | возвращено |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 738
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00008",
+      "order": 8
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование талонов по маркам и количество прописью)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование талонов по маркам и количество прописью)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 742
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Приемщик",
+          ""
+        ],
+        [
+          "",
+          "(подпись)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Приемщик | \n | (подпись)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 748
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Указанные в ведомости N _____________________ талоны для повторной выдачи водителям",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 749
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00011",
+      "order": 11
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "получил",
+          ""
+        ],
+        [
+          "",
+          "(подпись раздатчика талонов)"
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "получил | \n | (подпись раздатчика талонов)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 754
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004_b_00012",
+      "order": 12
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0005"
+  }
+}

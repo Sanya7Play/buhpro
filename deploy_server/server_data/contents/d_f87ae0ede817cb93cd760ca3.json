@@ -1,0 +1,35 @@
+{
+  "document": {
+    "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_ispolzov_8089cb",
+    "title": "МР «осуществлению контроля за использованием средств федерального…»",
+    "shortTitle": "осуществлению контроля за использованием средств федерального бюджета и бюджетов государственных внебюджетных фондов Российской Федерации на создание развитие эксплуатацию и вывод из эк",
+    "fullTitle": "осуществлению контроля за использованием средств федерального бюджета и бюджетов государственных внебюджетных фондов Российской Федерации на создание развитие эксплуатацию и вывод из эк",
+    "currentVersionId": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_ispolzov_8089cb_v1"
+  },
+  "contents": [
+    {
+      "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_ispolzov_8089cb_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_ispolzov_8089cb_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "other_methodology_unknown_osuschestvleniyu_kontrolya_za_ispolzov_8089cb_a_0002",
+          "type": "article",
+          "number": "2",
+          "title": "III. Подготовка к проведению и проведение",
+          "order": 2,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

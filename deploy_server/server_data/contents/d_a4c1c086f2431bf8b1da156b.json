@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_59",
+    "title": "БМЦ Р-59/2015 «СТОИМОСТЬ ОС, ПОГАШАЕМАЯ ПРИ…»",
+    "shortTitle": "СТОИМОСТЬ ОСНОВНЫХ СРЕДСТВ, ПОГАШАЕМАЯ ПРИ АМОРТИЗАЦИИ",
+    "fullTitle": "Р-59-КпР Амортизируемая стоимость ОС",
+    "currentVersionId": "bmc_r_59_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_59_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_59_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

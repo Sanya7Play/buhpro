@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_24",
+    "title": "БМЦ Р-24/2011 «КАТАЛИЗАТОРЫ»",
+    "shortTitle": "КАТАЛИЗАТОРЫ",
+    "fullTitle": "Р-24 2012-КпР Учет катализаторов",
+    "currentVersionId": "bmc_r_24_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_24_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_24_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

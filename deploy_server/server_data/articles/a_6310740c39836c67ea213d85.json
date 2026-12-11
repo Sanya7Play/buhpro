@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0004",
+    "documentId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6",
+    "documentTitle": "МР «Отраслевая Инструкция по составу затрат и калькуляции себесто…»",
+    "number": "4",
+    "title": "III. Затраты основной деятельности по элементам;",
+    "versionId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0004_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "III. Затраты основной деятельности по элементам;"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "III. Затраты основной деятельности по элементам;",
+      "style": "Normal",
+      "source": {
+        "sha256": "b77ed6cfe600cb53d3915544a2fdce870aae530c4b4e51c2a3e5ddebd0a3fcab",
+        "paragraph": 27
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0004_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0003",
+    "nextArticleId": "other_methodology_unknown_otraslevaya_instrukciya_po_sostavu_zat_b77ed6_a_0005"
+  }
+}

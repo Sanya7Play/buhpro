@@ -1,0 +1,739 @@
+{
+  "article": {
+    "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003",
+    "documentId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df",
+    "documentTitle": "МР «бухгалтерскому учету горюче-смазочных материалов в сельскохоз…»",
+    "number": "3",
+    "title": "Приложение № 2",
+    "versionId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "Приложение 2"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "\n(наименование поставщика ГСМ)"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "Накладная N _____"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "на отпуск талонов на ГСМ"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "\"__\" __________ 200_ г."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Основание |  |  |  |  |  |  | \nКому |  |  |  |  | через кого |  | \nдоверенность N |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Номенклатурный номер | Наименование нефтепродуктов | Ед. измерения | Количество |  | Плотность | Количество в литрах | Цена за единицу | Сумма | Порядковый номер записи по складской картотеке\n |  |  | подлежит отпуску | отпущено |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n | Бензин А-72... |  |  |  |  |  |  |  | \n | Бензин А-76... |  |  |  |  |  |  |  | \n | Бензин АИ-93... |  |  |  |  |  |  |  | \n | Бензин \"Экстра\" и А-98... |  |  |  |  |  |  |  | \n | Топливная смесь |  |  |  |  |  |  |  | \n | Дизтопливо.... |  |  |  |  |  |  |  | \n | Масло автотракторное... |  |  |  |  |  |  |  | \n | Масло автомобильное... |  |  |  |  |  |  |  | \n | Дизмасло... |  |  |  |  |  |  |  | \n | Моторное масло |  |  |  |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "Всего отпущено |  | талонов\n | (прописью) | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00009",
+      "type": "paragraph",
+      "order": 9,
+      "text": "на сумму _____________________________________________________________________ руб. _____________________ коп."
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00010",
+      "type": "paragraph",
+      "order": 10,
+      "text": "Отпуск разрешил |  |  |  | Главный бухгалтер |  |  | \nОтпустил |  |  |  | Получил |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00011",
+      "type": "paragraph",
+      "order": 11,
+      "text": "Оборотная сторона накладной"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00012",
+      "type": "paragraph",
+      "order": 12,
+      "text": "Расшифровка отпущенных талонов на нефтепродукты по купюрам, сериям и номерам"
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00013",
+      "type": "paragraph",
+      "order": 13,
+      "text": "Наименование нефтепродуктов | Купюры | Серия | N N талонов |  | Количество талонов\n |  |  | с номера | по номер | \n1 | 2 | 3 | 4 | 5 | 6\n |  |  |  |  | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00014",
+      "type": "paragraph",
+      "order": 14,
+      "text": "Всего: | \n | "
+    },
+    {
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00015",
+      "type": "paragraph",
+      "order": 15,
+      "text": "Отпустил |  |  |  | Получил |  | "
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "Приложение 2",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 405
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00001",
+      "order": 1
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          ""
+        ],
+        [
+          "(наименование поставщика ГСМ)"
+        ]
+      ],
+      "columns": 1,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "\n(наименование поставщика ГСМ)",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 410
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "Накладная N _____",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 413
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "на отпуск талонов на ГСМ",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 414
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "\"__\" __________ 200_ г.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 415
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00005",
+      "order": 5
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Основание",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Кому",
+          "",
+          "",
+          "",
+          "",
+          "через кого",
+          "",
+          ""
+        ],
+        [
+          "доверенность N",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "columnSpan": 3,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Основание |  |  |  |  |  |  | \nКому |  |  |  |  | через кого |  | \nдоверенность N |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 438
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00006",
+      "order": 6
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Номенклатурный номер",
+          "Наименование нефтепродуктов",
+          "Ед. измерения",
+          "Количество",
+          "",
+          "Плотность",
+          "Количество в литрах",
+          "Цена за единицу",
+          "Сумма",
+          "Порядковый номер записи по складской картотеке"
+        ],
+        [
+          "",
+          "",
+          "",
+          "подлежит отпуску",
+          "отпущено",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "",
+          "Бензин А-72...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Бензин А-76...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Бензин АИ-93...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Бензин \"Экстра\" и А-98...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Топливная смесь",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Дизтопливо....",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Масло автотракторное...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Масло автомобильное...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Дизмасло...",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "Моторное масло",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 10,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 7,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 0,
+          "column": 9,
+          "columnSpan": 1,
+          "rowSpan": 2
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 5,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 6,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 7,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 8,
+          "columnSpan": 1,
+          "rowSpan": 10
+        },
+        {
+          "row": 3,
+          "column": 9,
+          "columnSpan": 1,
+          "rowSpan": 10
+        }
+      ],
+      "text": "Номенклатурный номер | Наименование нефтепродуктов | Ед. измерения | Количество |  | Плотность | Количество в литрах | Цена за единицу | Сумма | Порядковый номер записи по складской картотеке\n |  |  | подлежит отпуску | отпущено |  |  |  |  | \n1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10\n | Бензин А-72... |  |  |  |  |  |  |  | \n | Бензин А-76... |  |  |  |  |  |  |  | \n | Бензин АИ-93... |  |  |  |  |  |  |  | \n | Бензин \"Экстра\" и А-98... |  |  |  |  |  |  |  | \n | Топливная смесь |  |  |  |  |  |  |  | \n | Дизтопливо.... |  |  |  |  |  |  |  | \n | Масло автотракторное... |  |  |  |  |  |  |  | \n | Масло автомобильное... |  |  |  |  |  |  |  | \n | Дизмасло... |  |  |  |  |  |  |  | \n | Моторное масло |  |  |  |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 569
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00007",
+      "order": 7
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Всего отпущено",
+          "",
+          "талонов"
+        ],
+        [
+          "",
+          "(прописью)",
+          ""
+        ]
+      ],
+      "columns": 3,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Всего отпущено |  | талонов\n | (прописью) | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 577
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00008",
+      "order": 8
+    },
+    {
+      "type": "paragraph",
+      "text": "на сумму _____________________________________________________________________ руб. _____________________ коп.",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 578
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00009",
+      "order": 9
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Отпуск разрешил",
+          "",
+          "",
+          "",
+          "Главный бухгалтер",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Отпустил",
+          "",
+          "",
+          "",
+          "Получил",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 8,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 0,
+          "columnSpan": 2,
+          "rowSpan": 1
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Отпуск разрешил |  |  |  | Главный бухгалтер |  |  | \nОтпустил |  |  |  | Получил |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 593
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00010",
+      "order": 10
+    },
+    {
+      "type": "paragraph",
+      "text": "Оборотная сторона накладной",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 595
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00011",
+      "order": 11
+    },
+    {
+      "type": "paragraph",
+      "text": "Расшифровка отпущенных талонов на нефтепродукты по купюрам, сериям и номерам",
+      "style": "Normal",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 597
+      },
+      "numberingPrefix": "",
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00012",
+      "order": 12
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Наименование нефтепродуктов",
+          "Купюры",
+          "Серия",
+          "N N талонов",
+          "",
+          "Количество талонов"
+        ],
+        [
+          "",
+          "",
+          "",
+          "с номера",
+          "по номер",
+          ""
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "columns": 6,
+      "headerRows": 0,
+      "cellSpans": [
+        {
+          "row": 0,
+          "column": 3,
+          "columnSpan": 2,
+          "rowSpan": 1
+        }
+      ],
+      "text": "Наименование нефтепродуктов | Купюры | Серия | N N талонов |  | Количество талонов\n |  |  | с номера | по номер | \n1 | 2 | 3 | 4 | 5 | 6\n |  |  |  |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 621
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00013",
+      "order": 13
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Всего:",
+          ""
+        ],
+        [
+          "",
+          ""
+        ]
+      ],
+      "columns": 2,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Всего: | \n | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 627
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00014",
+      "order": 14
+    },
+    {
+      "type": "table",
+      "rows": [
+        [
+          "Отпустил",
+          "",
+          "",
+          "",
+          "Получил",
+          "",
+          ""
+        ]
+      ],
+      "columns": 7,
+      "headerRows": 0,
+      "cellSpans": [],
+      "text": "Отпустил |  |  |  | Получил |  | ",
+      "sourceFormat": "native",
+      "source": {
+        "sha256": "8fa2df7c36584e18b0c31fb16bb7e0ef1ade4e79c372afc89e60cf06ad303aa7",
+        "paragraph": 636
+      },
+      "id": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0003_b_00015",
+      "order": 15
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0002",
+    "nextArticleId": "other_methodology_unknown_buhgalterskomu_uchetu_goryuche_smazoch_8fa2df_a_0004"
+  }
+}

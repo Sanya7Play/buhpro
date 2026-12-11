@@ -1,0 +1,168 @@
+{
+  "article": {
+    "id": "minagri_order_2004_02_02_74_a_0001",
+    "documentId": "minagri_order_2004_02_02_74",
+    "documentTitle": "Приказ Минсельхоз №74",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minagri_order_2004_02_02_74_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2004-02-02",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО БУХГАЛТЕРСКОМУ УЧЕТУ ЗАЙМОВ И КРЕДИТОВ В ОРГАНИЗАЦИЯХ АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА"
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00002",
+      "type": "paragraph",
+      "order": 2,
+      "text": "В целях совершенствования бухгалтерского учета в сельском хозяйстве приказываю:"
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00003",
+      "type": "paragraph",
+      "order": 3,
+      "text": "1. Утвердить Методические рекомендации по бухгалтерскому учету займов и кредитов в организациях агропромышленного комплекса (далее - Методические рекомендации) согласно Приложению."
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00004",
+      "type": "paragraph",
+      "order": 4,
+      "text": "2. Департаменту бухгалтерского учета и отчетности организовать доведение Методических рекомендаций до организаций агропромышленного комплекса для внедрения в систему бухгалтерского учета."
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00005",
+      "type": "paragraph",
+      "order": 5,
+      "text": "3. Контроль за выполнением настоящего Приказа возложить на заместителя Министра А.В. Антонца."
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00006",
+      "type": "paragraph",
+      "order": 6,
+      "text": "Первый заместитель"
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00007",
+      "type": "paragraph",
+      "order": 7,
+      "text": "Министра"
+    },
+    {
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00008",
+      "type": "paragraph",
+      "order": 8,
+      "text": "С.А.ДАНКВЕРТ"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ МЕТОДИЧЕСКИХ РЕКОМЕНДАЦИЙ ПО БУХГАЛТЕРСКОМУ УЧЕТУ ЗАЙМОВ И КРЕДИТОВ В ОРГАНИЗАЦИЯХ АГРОПРОМЫШЛЕННОГО КОМПЛЕКСА",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 8
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00001",
+      "order": 1
+    },
+    {
+      "type": "paragraph",
+      "text": "В целях совершенствования бухгалтерского учета в сельском хозяйстве приказываю:",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 9
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00002",
+      "order": 2
+    },
+    {
+      "type": "paragraph",
+      "text": "1. Утвердить Методические рекомендации по бухгалтерскому учету займов и кредитов в организациях агропромышленного комплекса (далее - Методические рекомендации) согласно Приложению.",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00003",
+      "order": 3
+    },
+    {
+      "type": "paragraph",
+      "text": "2. Департаменту бухгалтерского учета и отчетности организовать доведение Методических рекомендаций до организаций агропромышленного комплекса для внедрения в систему бухгалтерского учета.",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 11
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00004",
+      "order": 4
+    },
+    {
+      "type": "paragraph",
+      "text": "3. Контроль за выполнением настоящего Приказа возложить на заместителя Министра А.В. Антонца.",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 12
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00005",
+      "order": 5
+    },
+    {
+      "type": "paragraph",
+      "text": "Первый заместитель",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 14
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00006",
+      "order": 6
+    },
+    {
+      "type": "paragraph",
+      "text": "Министра",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 15
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00007",
+      "order": 7
+    },
+    {
+      "type": "paragraph",
+      "text": "С.А.ДАНКВЕРТ",
+      "style": "Normal",
+      "source": {
+        "sha256": "1af6bd8a3be80b9b27db21877534045947e0263a4eab2a35b2a0776bb11b5505",
+        "paragraph": 16
+      },
+      "numberingPrefix": "",
+      "id": "minagri_order_2004_02_02_74_a_0001_b_00008",
+      "order": 8
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minagri_order_2004_02_02_74_a_0002"
+  }
+}

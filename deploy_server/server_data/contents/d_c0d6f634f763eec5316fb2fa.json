@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "minfin_is_uchet_33_2021_06_10_is_uchet_33",
+    "title": "Минфин ИС-учет-33",
+    "shortTitle": "НОВАЯ РЕДАКЦИЯ ПРАВИЛ О ДОКУМЕНТАХ И ДОКУМЕНТООБОРОТЕ В БУХГАЛТЕРСКОМ УЧЕТЕ",
+    "fullTitle": "Информационное сообщение Минфина РФ от 10.06.2021 N ИС УЧЕТ-33 Новая редакция правил о документах и",
+    "currentVersionId": "minfin_is_uchet_33_2021_06_10_is_uchet_33_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_is_uchet_33_2021_06_10_is_uchet_33_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_is_uchet_33_2021_06_10_is_uchet_33_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "document": {
+    "id": "minfin_order_2022_86n",
+    "title": "ФСБУ 14/2022 «НМА»",
+    "shortTitle": "Об утверждении федерального стандарта бухгалтерского учета фсбу 14/2022 \"нематериальные активы\"",
+    "fullTitle": "ОБ УТВЕРЖДЕНИИ ФЕДЕРАЛЬНОГО СТАНДАРТА БУХГАЛТЕРСКОГО УЧЕТА ФСБУ 14/2022 \"НЕМАТЕРИАЛЬНЫЕ АКТИВЫ\"",
+    "currentVersionId": "minfin_order_2022_86n_v1"
+  },
+  "contents": [
+    {
+      "id": "minfin_order_2022_86n_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "minfin_order_2022_86n_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2022_86n_a_0003",
+          "type": "article",
+          "number": "2",
+          "title": "I. Общие положения",
+          "order": 2,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2022_86n_a_0004",
+          "type": "article",
+          "number": "3",
+          "title": "II. Оценка",
+          "order": 3,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2022_86n_a_0005",
+          "type": "article",
+          "number": "4",
+          "title": "III. Амортизация",
+          "order": 4,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2022_86n_a_0006",
+          "type": "article",
+          "number": "5",
+          "title": "IV. Списание",
+          "order": 5,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2022_86n_a_0007",
+          "type": "article",
+          "number": "6",
+          "title": "V. Раскрытие информации в отчетности",
+          "order": 6,
+          "hasChanges": false
+        },
+        {
+          "id": "minfin_order_2022_86n_a_0008",
+          "type": "article",
+          "number": "7",
+          "title": "VI. Изменение учетной политики",
+          "order": 7,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

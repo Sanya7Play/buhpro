@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_109",
+    "title": "БМЦ Р-109/2019 «Регистр учета временных разниц»",
+    "shortTitle": "Регистр учета временных разниц",
+    "fullTitle": "Рекомендация от 11.12.2019 N Р-1092019-КПР Регистр учета временных разниц",
+    "currentVersionId": "bmc_r_109_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_109_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_109_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

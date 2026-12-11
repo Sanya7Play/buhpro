@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_80",
+    "title": "БМЦ Р-80/2017 «НОУ-ХАУ И ПАТЕНТЫ В СОСТАВЕ…»",
+    "shortTitle": "НОУ-ХАУ И ПАТЕНТЫ В СОСТАВЕ ОБОРУДОВАНИЯ",
+    "fullTitle": "Р-80-2017 КпР Ноу хау в составе оборудования",
+    "currentVersionId": "bmc_r_80_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_80_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_80_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

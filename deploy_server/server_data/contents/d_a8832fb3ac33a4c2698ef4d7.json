@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_131",
+    "title": "БМЦ Р-131/2021 «ПЕРЕОФОРМЛЕНИЕ ЛИЦЕНЗИИ НА…»",
+    "shortTitle": "ПЕРЕОФОРМЛЕНИЕ ЛИЦЕНЗИИ НА НЕДРОПОЛЬЗОВАНИЕ ПОД ОБЩИМ КОНТРОЛЕМ",
+    "fullTitle": "Р-131-Переоформление лицензии на недропользование под общим контролем",
+    "currentVersionId": "bmc_r_131_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_131_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_131_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}

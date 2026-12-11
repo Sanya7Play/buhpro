@@ -1,0 +1,42 @@
+{
+  "article": {
+    "id": "minfin_order_2002_12_10_126n_a_0001",
+    "documentId": "minfin_order_2002_12_10_126n",
+    "documentTitle": "Приказ Минфин №126н",
+    "number": "1",
+    "title": "Текст документа",
+    "versionId": "minfin_order_2002_12_10_126n_v1",
+    "versionTitle": "Редакция из предоставленного исходника",
+    "updatedAt": "2002-12-10",
+    "effectiveFrom": "",
+    "sourceParagraphNumber": ""
+  },
+  "content": [
+    {
+      "id": "minfin_order_2002_12_10_126n_a_0001_b_00001",
+      "type": "paragraph",
+      "order": 1,
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ ФИНАНСОВЫХ ВЛОЖЕНИЙ\" ПБУ 19/02"
+    }
+  ],
+  "hasRichContent": true,
+  "richContent": [
+    {
+      "type": "paragraph",
+      "text": "ОБ УТВЕРЖДЕНИИ ПОЛОЖЕНИЯ ПО БУХГАЛТЕРСКОМУ УЧЕТУ \"УЧЕТ ФИНАНСОВЫХ ВЛОЖЕНИЙ\" ПБУ 19/02",
+      "style": "Normal",
+      "source": {
+        "sha256": "bbc73333a9d9cefb9181e23d184bd21972ccd7ea0497938418feea84b8867dd4",
+        "paragraph": 10
+      },
+      "numberingPrefix": "",
+      "id": "minfin_order_2002_12_10_126n_a_0001_b_00001",
+      "order": 1
+    }
+  ],
+  "richContentSchemaVersion": 1,
+  "navigation": {
+    "previousArticleId": "",
+    "nextArticleId": "minfin_order_2002_12_10_126n_a_0002"
+  }
+}

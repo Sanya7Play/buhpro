@@ -1,0 +1,27 @@
+{
+  "document": {
+    "id": "bmc_r_172",
+    "title": "БМЦ Р-172/2025 «Бухгалтерский учет аренды»",
+    "shortTitle": "Бухгалтерский учет аренды",
+    "fullTitle": "Р-172-Срок аренды",
+    "currentVersionId": "bmc_r_172_v1"
+  },
+  "contents": [
+    {
+      "id": "bmc_r_172_ch_reparsed",
+      "type": "chapter",
+      "title": "Документ и приложения",
+      "order": 1,
+      "children": [
+        {
+          "id": "bmc_r_172_a_0001",
+          "type": "article",
+          "number": "1",
+          "title": "Текст документа",
+          "order": 1,
+          "hasChanges": false
+        }
+      ]
+    }
+  ]
+}
